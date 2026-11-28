@@ -87,9 +87,13 @@ def checklist(itens):
     return '<div class="check">' + "".join(f'<label><input type="checkbox"> {t}</label>' for t in itens) + "</div>"
 
 
-def missao(titulo, texto, prof=None, entrega="audio_texto"):
-    """Item de entrega: o aluno grava (ou escreve) e a equipe comenta."""
+def missao(titulo, texto, prof=None, entrega="audio_texto", conversa=None):
+    """Item de entrega: o aluno grava (ou escreve) e a equipe comenta.
+    conversa: roteiro da conversa guiada (o personagem fala, o aluno responde, grava-se tudo)."""
     enunciado = texto
     if prof:
         enunciado += f"\n\nVersão profissional: {prof[0]}. {prof[1]}"
-    return {"tipo": "missao", "titulo": titulo, "url": None, "enunciado": enunciado, "entrega": entrega}
+    item = {"tipo": "missao", "titulo": titulo, "url": None, "enunciado": enunciado, "entrega": entrega}
+    if conversa:
+        item["conversa"] = conversa
+    return item

@@ -5,17 +5,20 @@ import BarraVoltar from "@/components/barra-voltar";
 import { createClient } from "@/lib/supabase/server";
 import { getNovidadesParaAluno, getPendenciasDoAluno } from "@/lib/notificacoes";
 import { getIdiomaDoAluno } from "@/lib/idioma";
+import { getSelosNaoVistos } from "@/lib/selos";
+import ComemoracaoSelo from "@/components/comemoracao-selo";
 
 export default async function AlunoLayout({ children }: { children: React.ReactNode }) {
   const profile = await requireAluno();
   const user = await getUser();
 
   const supabase = await createClient();
-  const [{ data: config }, novidades, pendencias, idioma] = await Promise.all([
+  const [{ data: config }, novidades, pendencias, idioma, selosNovos] = await Promise.all([
     supabase.from("configuracoes").select("chave, valor"),
     getNovidadesParaAluno(supabase, user!.id, profile.ultimo_acesso_novidades),
     getPendenciasDoAluno(supabase, user!.id),
     getIdiomaDoAluno(supabase, user!.id),
+    getSelosNaoVistos(supabase, user!.id),
   ]);
 
   const valor = (chave: string) => config?.find((c) => c.chave === chave)?.valor;
@@ -39,6 +42,7 @@ export default async function AlunoLayout({ children }: { children: React.ReactN
         </Suspense>
         <div className="max-w-5xl mx-auto">{children}</div>
       </main>
+      {selosNovos.length > 0 && <ComemoracaoSelo selos={selosNovos} />}
     </div>
   );
 }

@@ -3,10 +3,26 @@
 (function () {
   var D = JSON.parse(document.getElementById("dados").textContent);
   var tocando = null;
-  function tocar(src) {
+  var botaoTocando = null;
+  function marcarBotao(b, on) {
+    if (!b) return;
+    b.classList.toggle("tocando", on);
+    b.setAttribute("aria-pressed", on ? "true" : "false");
+  }
+  // Toque de novo no mesmo botão para pausar; outro botão troca o áudio.
+  function tocar(src, botao) {
     if (!src) return;
+    if (tocando && botao && botao === botaoTocando) {
+      if (tocando.paused) { tocando.play().catch(function () {}); marcarBotao(botao, true); }
+      else { tocando.pause(); marcarBotao(botao, false); }
+      return;
+    }
     if (tocando) tocando.pause();
+    marcarBotao(botaoTocando, false);
     tocando = new Audio(src);
+    botaoTocando = botao || null;
+    marcarBotao(botaoTocando, true);
+    tocando.onended = function () { marcarBotao(botao, false); };
     tocando.play().catch(function () {});
   }
   function el(tag, cls, html) {
@@ -37,10 +53,10 @@
 
   // Banco Chave: chips que tocam o áudio
   document.querySelectorAll(".banco button[data-src]").forEach(function (b) {
-    b.addEventListener("click", function () { tocar(b.dataset.src); });
+    b.addEventListener("click", function () { tocar(b.dataset.src, b); });
   });
   document.querySelectorAll("[data-ouvir]").forEach(function (b) {
-    b.addEventListener("click", function () { tocar(b.dataset.ouvir); });
+    b.addEventListener("click", function () { tocar(b.dataset.ouvir, b); });
   });
 
   // Listas de verificação e semáforo (só na tela, nada é salvo)
@@ -265,7 +281,7 @@
         if (it.src) {
           var o = el("button", "ouvir", "▶ Ouvir");
           o.type = "button";
-          o.addEventListener("click", function () { tocar(it.src); });
+          o.addEventListener("click", function () { tocar(it.src, o); });
           q.appendChild(o);
         }
         q.appendChild(el("p", "p", it.p));

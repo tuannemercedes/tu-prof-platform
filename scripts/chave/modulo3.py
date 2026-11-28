@@ -368,13 +368,25 @@ def checkpoint():
     for nome, falas, modelo in situacoes:
         botoes = " ".join(f'<button type="button" class="ouvir" data-ouvir="{audio(f)}">▶ {f}</button>' for f in falas)
         linhas.append([nome, botoes, modelo])
-    url = pagina_livre("m3/checkpoint.html", "Módulo 3 · Checkpoint", "Três situações reais: você resolve", "Ouça cada fala do personagem, pause e responda em áudio, como numa conversa. Depois, grave e envie no item seguinte, «Entregar o Checkpoint». Não tem nota: a correção humana chega no Desafio da Base, ao fim do Módulo 4.",
+    url = pagina_livre("m3/checkpoint.html", "Módulo 3 · Checkpoint", "Três situações reais: você resolve", "Aqui você conhece as três situações e as respostas modelo. A conversa de verdade acontece no item seguinte, «Entregar o Checkpoint»: o personagem fala, você responde em voz alta e a plataforma grava tudo. Não tem nota: a correção humana chega no Desafio da Base, ao fim do Módulo 4.",
         tabela(["Situação", "O personagem diz", "Resposta modelo"], linhas)
         + '<div class="grid2"><div class="card"><p class="k">Versões</p><ul class="lista"><li><b>Guiada:</b> escrever as respostas, com as frases-chave visíveis.</li><li><b>Oral (recomendada):</b> responder em áudio, sem ler.</li><li><b>Ampliada:</b> acrescentar em cada situação uma pergunta ou um pedido que não estava no roteiro.</li></ul></div>'
         + '<div class="card"><p class="k">Antes de enviar</p>' + checklist(["Usei «hay» para perguntar se existe e «está» para onde fica", "Usei usted com todos os atendentes", "Repeti o caminho para confirmar", "Usei «quería» ou «¿me podría…?» nos pedidos", "Usei lo, la no lugar de repetir o objeto", "Não troquei propina, cena, vaso ou postre"]) + "</div></div>", R)
     return {"titulo": "Checkpoint · Três situações reais", "itens": [
         {"tipo": "html", "titulo": "Checkpoint: três situações reais", "url": url},
-        missao("Entregar o Checkpoint do Módulo 3", "Grave as suas respostas às três situações (restaurante, caminho e troca), na ordem, como numa conversa. Ouça cada fala do personagem na página anterior antes de responder. Até três minutos no total.\n\nNa versão ampliada, acrescente em cada situação uma pergunta ou um pedido extra.", ("Numa viagem de trabalho", "Se quiser, grave também como você resolveria a situação 3 num hotel que cobrou duas vezes a sua diária."), "audio"),
+        missao("Entregar o Checkpoint do Módulo 3", "Três situações reais, na ordem: restaurante, caminho e troca. O personagem fala, você responde em voz alta e toca em «Próxima fala». A plataforma grava a conversa inteira, e é ela que vai para a equipe.\n\nNa versão ampliada, acrescente em cada situação uma pergunta ou um pedido extra.", ("Numa viagem de trabalho", "Se quiser, grave também como você resolveria a situação 3 num hotel que cobrou duas vezes a sua diária."), "audio",
+            conversa={"situacoes": [
+                {"titulo": "Situação 1 · Restaurante", "falas": [
+                    {"texto": "Buenas noches. ¿Ya sabe qué va a pedir?", "audio": audio("Buenas noches. ¿Ya sabe qué va a pedir?"), "dica": "Peça uma recomendação e faça o seu pedido."},
+                    {"texto": "¿Algo de tomar?", "audio": audio("¿Algo de tomar?"), "dica": "Peça a bebida, com «por favor»."},
+                    {"texto": "¿Algo más?", "audio": audio("¿Algo más?"), "dica": "Agradeça, peça a conta e pergunte se a gorjeta está incluída."}]},
+                {"titulo": "Situação 2 · Caminho", "abre": "Você começa: aborde alguém na rua e pergunte, com usted, como chegar à estação.", "falas": [
+                    {"texto": "Mire, sigue recto dos cuadras, gira a la izquierda y la estación está enfrente del parque.", "audio": audio("Mire, sigue recto dos cuadras, gira a la izquierda y la estación está enfrente del parque."), "dica": "Repita o caminho para confirmar e agradeça."}]},
+                {"titulo": "Situação 3 · Troca", "falas": [
+                    {"texto": "Buenas tardes, ¿en qué le puedo ayudar?", "audio": audio("Buenas tardes, ¿en qué le puedo ayudar?"), "dica": "Diga que quer trocar a camisa e explique o problema."},
+                    {"texto": "¿Tiene el ticket?", "audio": audio("¿Tiene el ticket?"), "dica": "Responda e entregue o comprovante."},
+                    {"texto": "No la tenemos en otro color.", "audio": audio("No la tenemos en otro color."), "dica": "Peça o dinheiro de volta, com «¿me podría…?»."}]},
+            ]}),
     ]}
 
 

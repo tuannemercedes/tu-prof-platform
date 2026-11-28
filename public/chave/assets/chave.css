@@ -93,3 +93,5 @@ ul.lista{margin:6px 0 0;padding-left:20px}ul.lista li{margin:5px 0}
 .semaforo .linha.rev .dica{display:block}
 .rodape{margin-top:30px;padding-top:12px;border-top:1px solid var(--linha);font-size:12.5px;color:var(--suave);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .rodape b{color:var(--noite)}
+/* Áudio tocando: toque de novo para pausar */
+.ouvir.tocando, [data-src].tocando { outline: 2px solid #b8924a; outline-offset: 2px; }

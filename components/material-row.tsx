@@ -24,6 +24,7 @@ type Material = {
   conteudo_html: string | null;
   url: string | null;
   entrega?: string | null;
+  conclui_modulo?: boolean | null;
   fase_id: string | null;
   visivel_todos: boolean;
   idioma?: string | null;
@@ -199,6 +200,11 @@ export default function MaterialRow({
           />
 
           {material.tipo === "missao" && <CamposMissao enunciado={material.conteudo_html ?? ""} entrega={material.entrega ?? "audio_texto"} />}
+
+          <label className="flex items-center gap-2 text-xs text-[var(--text-secondary)]">
+            <input type="checkbox" name="conclui_modulo" defaultChecked={!!material.conclui_modulo} />
+            Conclui o módulo: ao entregar esta aula, o aluno recebe o selo
+          </label>
 
           {material.tipo === "html" && !material.conteudo_html && material.url && (
             <>
