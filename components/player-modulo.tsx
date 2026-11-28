@@ -93,6 +93,7 @@ export default function PlayerModulo({ grupos, readOnly, alunoId }: { grupos: Gr
               enunciado={atual.conteudo_html ?? ""}
               entrega={atual.entrega ?? "audio"}
               entregas={atual.entregas ?? []}
+              conversa={atual.conversa ?? null}
               alunoId={alunoId}
               readOnly={readOnly}
               onEnviada={() => marcar(true, atual.id)}

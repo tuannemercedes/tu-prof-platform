@@ -33,11 +33,11 @@ def esc(s):
 
 
 TOPO = """<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{titulo}</title><link rel="stylesheet" href="/chave/assets/chave.css?v=1"></head><body><div class="w">
+<title>{titulo}</title><link rel="stylesheet" href="/chave/assets/chave.css?v=2"></head><body><div class="w">
 <div class="topo"><img src="/logo-tuprof-claro.png" alt="Tu Prof"><span>Espanhol Chave</span></div>
 <p class="k">{kicker}</p><h1>{titulo}</h1>{lead}"""
 FIM = """<div class="rodape"><span><b>TU PROF</b> · Comunicação profissional e internacional</span><span>{rodape}</span></div>
-</div><script id="dados" type="application/json">{dados}</script><script src="/chave/assets/chave.js?v=1"></script></body></html>"""
+</div><script id="dados" type="application/json">{dados}</script><script src="/chave/assets/chave.js?v=2"></script></body></html>"""
 
 
 def salvar(rel, conteudo):

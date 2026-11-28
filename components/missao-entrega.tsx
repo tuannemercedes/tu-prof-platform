@@ -2,6 +2,7 @@
 
 import { useState, useTransition } from "react";
 import GravadorAudio, { type AudioGravado } from "./gravador-audio";
+import ConversaGuiada, { type Conversa } from "./conversa-guiada";
 import { useRouter } from "next/navigation";
 import { createClient } from "@/lib/supabase/client";
 import { enviarMissao } from "@/app/(aluno)/aluno/missoes/actions";
@@ -47,6 +48,7 @@ export default function MissaoEntrega({
   enunciado,
   entrega,
   entregas,
+  conversa,
   alunoId,
   readOnly,
   onEnviada,
@@ -55,6 +57,7 @@ export default function MissaoEntrega({
   enunciado: string;
   entrega: string | null;
   entregas: EntregaMissao[];
+  conversa?: Conversa | null;
   alunoId: string;
   readOnly: boolean;
   onEnviada: () => void;
@@ -65,6 +68,8 @@ export default function MissaoEntrega({
   const router = useRouter();
   const [audio, setAudio] = useState<AudioGravado | null>(null);
   const [chaveGravador, setChaveGravador] = useState(0);
+  const temConversa = !!conversa?.situacoes?.length;
+  const [livre, setLivre] = useState(!temConversa);
   const [texto, setTexto] = useState("");
   const [erro, setErro] = useState<string | null>(null);
   const [aberto, setAberto] = useState(entregas.length === 0);
@@ -148,8 +153,24 @@ export default function MissaoEntrega({
         <div className="flex flex-col gap-4">
           {pedeAudio && (
             <div className="flex flex-col gap-3">
-              <span className="text-sm font-semibold">Grave a sua resposta</span>
-              <GravadorAudio key={chaveGravador} onPronto={setAudio} onDescartar={() => setAudio(null)} />
+              <span className="text-sm font-semibold">{livre ? "Grave a sua resposta" : "Faça a conversa"}</span>
+              {livre ? (
+                <GravadorAudio key={chaveGravador} onPronto={setAudio} onDescartar={() => setAudio(null)} />
+              ) : (
+                <ConversaGuiada key={chaveGravador} conversa={conversa!} onPronto={setAudio} onDescartar={() => setAudio(null)} />
+              )}
+              {temConversa && !audio && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setLivre(!livre);
+                    setChaveGravador((k) => k + 1);
+                  }}
+                  className="self-start text-[13px] text-[var(--text-secondary)] hover:underline"
+                >
+                  {livre ? "Voltar para a conversa guiada" : "Prefiro gravar livremente, sem o roteiro"}
+                </button>
+              )}
             </div>
           )}
           {pedeTexto && (

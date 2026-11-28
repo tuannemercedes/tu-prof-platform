@@ -1,3 +1,4 @@
+import type { Conversa } from "@/components/conversa-guiada";
 import { urlCapa } from "@/lib/capas";
 import { notFound, redirect } from "next/navigation";
 import { doIdioma } from "@/lib/idioma";
@@ -15,7 +16,7 @@ export default async function TelaModulo({ v, id }: { v: Visao; id: string }) {
     supabase.from("materias").select("id, titulo, capa_path, descricao").eq("id", id).single(),
     supabase
       .from("materiais")
-      .select("id, titulo, tipo, conteudo_html, arquivo_path, capa_path, url, ordem, fase_id, idioma, entrega")
+      .select("id, titulo, tipo, conteudo_html, arquivo_path, capa_path, url, ordem, fase_id, idioma, entrega, conversa")
       .eq("materia_id", id)
       .order("ordem")
       .order("created_at"),
@@ -65,6 +66,7 @@ export default async function TelaModulo({ v, id }: { v: Visao; id: string }) {
           concluido: progressoMap.get(m.id) ?? false,
           fase_id: m.fase_id,
           entrega: m.entrega,
+          conversa: m.tipo === "missao" ? (m.conversa as Conversa | null) : null,
           entregas: m.tipo === "missao" ? entregas.filter((e) => e.material_id === m.id) : undefined,
         };
       }),

@@ -800,8 +800,49 @@
       "tipo": "missao",
       "titulo": "Entregar o Checkpoint do Módulo 2",
       "url": null,
-      "enunciado": "Responda em áudio às oito perguntas da Valeria, uma depois da outra, como numa conversa. Ouça cada pergunta na página anterior, pause e responda. Até três minutos no total.\n\nNa versão ampliada, depois de cada resposta, faça uma pergunta de volta («¿y tú?»).\n\nVersão profissional: A sua semana de trabalho. Nas perguntas 1, 2, 4 e 5, responda pensando no seu trabalho: cargo, horário, rotinas fixas da equipe.",
-      "entrega": "audio"
+      "enunciado": "A Valeria vai entrevistar você: são oito perguntas. Ela pergunta, você responde em voz alta e toca em «Próxima fala». A plataforma grava a entrevista inteira, e é ela que vai para a equipe.\n\nNa versão ampliada, depois de cada resposta, faça uma pergunta de volta («¿y tú?»).\n\nVersão profissional: A sua semana de trabalho. Nas perguntas 1, 2, 4 e 5, responda pensando no seu trabalho: cargo, horário, rotinas fixas da equipe.",
+      "entrega": "audio",
+      "conversa": {
+       "situacoes": [
+        {
+         "titulo": "Entrevista com a Valeria",
+         "falas": [
+          {
+           "texto": "¿A qué te dedicas y dónde trabajas?",
+           "audio": "/audio/chave/608b7702254d1ae5.mp3"
+          },
+          {
+           "texto": "¿A qué hora empiezas a trabajar?",
+           "audio": "/audio/chave/27e12acb6091eb9f.mp3"
+          },
+          {
+           "texto": "¿Qué haces por la mañana?",
+           "audio": "/audio/chave/8b1d4cbbc7381457.mp3"
+          },
+          {
+           "texto": "¿Con qué frecuencia haces ejercicio?",
+           "audio": "/audio/chave/bcc013da93fd3ce2.mp3"
+          },
+          {
+           "texto": "¿Qué haces los fines de semana?",
+           "audio": "/audio/chave/793861647abcc244.mp3"
+          },
+          {
+           "texto": "¿Qué te gusta comer?",
+           "audio": "/audio/chave/22903dca58697040.mp3"
+          },
+          {
+           "texto": "¿Tienes hermanos?",
+           "audio": "/audio/chave/a8664ec4c6d87b9f.mp3"
+          },
+          {
+           "texto": "¿Qué extrañas de tu ciudad? ¿O qué te gusta de ella?",
+           "audio": "/audio/chave/3f0bb5796ed69e11.mp3"
+          }
+         ]
+        }
+       ]
+      }
      }
     ]
    }
@@ -1177,8 +1218,63 @@
       "tipo": "missao",
       "titulo": "Entregar o Checkpoint do Módulo 3",
       "url": null,
-      "enunciado": "Grave as suas respostas às três situações (restaurante, caminho e troca), na ordem, como numa conversa. Ouça cada fala do personagem na página anterior antes de responder. Até três minutos no total.\n\nNa versão ampliada, acrescente em cada situação uma pergunta ou um pedido extra.\n\nVersão profissional: Numa viagem de trabalho. Se quiser, grave também como você resolveria a situação 3 num hotel que cobrou duas vezes a sua diária.",
-      "entrega": "audio"
+      "enunciado": "Três situações reais, na ordem: restaurante, caminho e troca. O personagem fala, você responde em voz alta e toca em «Próxima fala». A plataforma grava a conversa inteira, e é ela que vai para a equipe.\n\nNa versão ampliada, acrescente em cada situação uma pergunta ou um pedido extra.\n\nVersão profissional: Numa viagem de trabalho. Se quiser, grave também como você resolveria a situação 3 num hotel que cobrou duas vezes a sua diária.",
+      "entrega": "audio",
+      "conversa": {
+       "situacoes": [
+        {
+         "titulo": "Situação 1 · Restaurante",
+         "falas": [
+          {
+           "texto": "Buenas noches. ¿Ya sabe qué va a pedir?",
+           "audio": "/audio/chave/a18465cabac7c537.mp3",
+           "dica": "Peça uma recomendação e faça o seu pedido."
+          },
+          {
+           "texto": "¿Algo de tomar?",
+           "audio": "/audio/chave/ed91ed52028e64ae.mp3",
+           "dica": "Peça a bebida, com «por favor»."
+          },
+          {
+           "texto": "¿Algo más?",
+           "audio": "/audio/chave/3c9fbf728b3528eb.mp3",
+           "dica": "Agradeça, peça a conta e pergunte se a gorjeta está incluída."
+          }
+         ]
+        },
+        {
+         "titulo": "Situação 2 · Caminho",
+         "abre": "Você começa: aborde alguém na rua e pergunte, com usted, como chegar à estação.",
+         "falas": [
+          {
+           "texto": "Mire, sigue recto dos cuadras, gira a la izquierda y la estación está enfrente del parque.",
+           "audio": "/audio/chave/1df178cc5b2db264.mp3",
+           "dica": "Repita o caminho para confirmar e agradeça."
+          }
+         ]
+        },
+        {
+         "titulo": "Situação 3 · Troca",
+         "falas": [
+          {
+           "texto": "Buenas tardes, ¿en qué le puedo ayudar?",
+           "audio": "/audio/chave/646065eedbe5574c.mp3",
+           "dica": "Diga que quer trocar a camisa e explique o problema."
+          },
+          {
+           "texto": "¿Tiene el ticket?",
+           "audio": "/audio/chave/267e375a7fb27fe5.mp3",
+           "dica": "Responda e entregue o comprovante."
+          },
+          {
+           "texto": "No la tenemos en otro color.",
+           "audio": "/audio/chave/abf89ab542c79986.mp3",
+           "dica": "Peça o dinheiro de volta, com «¿me podría…?»."
+          }
+         ]
+        }
+       ]
+      }
      }
     ]
    }

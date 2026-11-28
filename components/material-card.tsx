@@ -6,6 +6,7 @@ import ProgressCheckbox from "./progress-checkbox";
 import AccessTracker from "./access-tracker";
 import IconeTipo from "./icone-tipo";
 import type { EntregaMissao } from "./missao-entrega";
+import type { Conversa } from "./conversa-guiada";
 
 export const TIPO_LABELS: Record<string, string> = {
   html: "Página interativa",
@@ -28,6 +29,7 @@ export type MaterialCardData = {
   capaUrl?: string | null;
   entrega?: string | null;
   entregas?: EntregaMissao[];
+  conversa?: Conversa | null;
 };
 
 // Página pronta guardada no site (ex.: /chave/m1/a01-exercicios.html).
