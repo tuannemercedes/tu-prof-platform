@@ -4,7 +4,7 @@ import { useState } from "react";
 import SubmitButton from "./submit-button";
 import BotaoConfirmar from "./botao-confirmar";
 
-const PRONTAS = ["pronta-globo", "pronta-ondas", "pronta-constelacao", "apresentar", "correos", "negociar", "smalltalk", "status", "presenting"].map(
+const PRONTAS = ["pronta-globo", "pronta-ondas", "pronta-constelacao", "pronta-mapa", "apresentar", "correos", "negociar", "smalltalk", "status", "presenting"].map(
   (n) => `/capas-prontas/${n}.jpg`,
 );
 
