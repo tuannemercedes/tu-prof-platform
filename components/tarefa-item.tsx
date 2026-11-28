@@ -1,6 +1,7 @@
 "use client";
 
-import { useRef, useState, useTransition } from "react";
+import { useState, useTransition } from "react";
+import GravadorAudio, { type AudioGravado } from "./gravador-audio";
 import { salvarEntrega } from "@/app/(aluno)/aluno/tarefas/actions";
 import { createClient } from "@/lib/supabase/client";
 import type { TarefaAluno } from "@/lib/tarefas";
@@ -15,7 +16,7 @@ type Props = {
 
 const AJUDA: Record<string, string> = {
   texto: "Escreva a sua resposta aqui",
-  audio: "Grave um áudio pelo celular",
+  audio: "Grave um áudio aqui mesmo",
   link: "A atividade é feita fora da plataforma",
 };
 
@@ -26,7 +27,8 @@ export default function TarefaItem({ tarefa, alunoId, meta, compacta = false, pr
   const [temAudio, setTemAudio] = useState(!!tarefa.arquivoPath);
   const [erro, setErro] = useState<string | null>(null);
   const [isPending, startTransition] = useTransition();
-  const arquivoRef = useRef<HTMLInputElement>(null);
+  const [audio, setAudio] = useState<AudioGravado | null>(null);
+  const [chaveGravador, setChaveGravador] = useState(0);
 
   const simples = tarefa.entrega === "feito";
 
@@ -54,7 +56,7 @@ export default function TarefaItem({ tarefa, alunoId, meta, compacta = false, pr
     else setAberta((a) => !a);
   }
 
-  async function enviarAudio(arquivo: File) {
+  async function enviarAudio(a: AudioGravado) {
     setErro(null);
     if (previa) {
       setTemAudio(true);
@@ -62,14 +64,17 @@ export default function TarefaItem({ tarefa, alunoId, meta, compacta = false, pr
       return;
     }
     const supabase = createClient();
-    const ext = arquivo.name.split(".").pop() || "m4a";
-    const caminho = `${alunoId}/${tarefa.id}/${Date.now()}.${ext}`;
-    const { error } = await supabase.storage.from("entregas").upload(caminho, arquivo, { upsert: true });
+    const caminho = `${alunoId}/${tarefa.id}/${Date.now()}.${a.ext}`;
+    const { error } = await supabase.storage
+      .from("entregas")
+      .upload(caminho, a.blob, { upsert: true, contentType: a.blob.type || undefined });
     if (error) {
       setErro("Não foi possível enviar o áudio. Tente de novo.");
       return;
     }
     setTemAudio(true);
+    setAudio(null);
+    setChaveGravador((k) => k + 1);
     marcar(true, { arquivoPath: caminho });
   }
 
@@ -142,28 +147,20 @@ export default function TarefaItem({ tarefa, alunoId, meta, compacta = false, pr
           )}
 
           {tarefa.entrega === "audio" && (
-            <>
-              <input
-                ref={arquivoRef}
-                type="file"
-                accept="audio/*"
-                capture
-                className="sr-only"
-                aria-label="Gravar ou escolher um áudio"
-                onChange={(e) => {
-                  const f = e.target.files?.[0];
-                  if (f) enviarAudio(f);
-                }}
-              />
-              <button
-                type="button"
-                disabled={isPending}
-                onClick={() => arquivoRef.current?.click()}
-                className="h-11 px-5 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-sm font-semibold disabled:opacity-50"
-              >
-                {temAudio ? "Enviar outro áudio" : "Gravar ou enviar áudio"}
-              </button>
-            </>
+            <div className="flex flex-col gap-3">
+              {temAudio && <span className="text-xs text-[var(--text-secondary)]">Você já enviou um áudio. Pode gravar outro, se quiser.</span>}
+              <GravadorAudio key={chaveGravador} onPronto={setAudio} onDescartar={() => setAudio(null)} />
+              {audio && (
+                <button
+                  type="button"
+                  disabled={isPending}
+                  onClick={() => enviarAudio(audio)}
+                  className="self-start h-11 px-5 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-sm font-semibold disabled:opacity-50"
+                >
+                  Enviar áudio
+                </button>
+              )}
+            </div>
           )}
 
           {tarefa.entrega === "link" && (
