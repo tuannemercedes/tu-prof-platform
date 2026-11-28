@@ -126,9 +126,9 @@ def gerar_audios():
 
 
 if __name__ == "__main__":
-    import comece, modulo1, modulo2
+    import comece, modulo1, modulo2, modulo3
 
-    estrutura = [comece.gerar(), modulo1.gerar(), modulo2.gerar()]
+    estrutura = [comece.gerar(), modulo1.gerar(), modulo2.gerar(), modulo3.gerar()]
     json.dump(estrutura, open(os.path.join(AQUI, "estrutura.json"), "w"), ensure_ascii=False, indent=1)
     n_ex = sum(it.get("exercicios", 0) for m in estrutura for f in m["fases"] for it in f["itens"])
     n_aulas = sum(len(f["itens"]) for m in estrutura for f in m["fases"])
