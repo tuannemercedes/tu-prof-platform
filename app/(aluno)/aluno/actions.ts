@@ -1,6 +1,7 @@
 "use server";
 
 import { revalidatePath } from "next/cache";
+import { concederSelos } from "@/lib/selos";
 import { createClient } from "@/lib/supabase/server";
 import { getUser } from "@/lib/dal";
 
@@ -16,7 +17,10 @@ export async function toggleProgresso(materialId: string, concluido: boolean) {
     updated_at: new Date().toISOString(),
   });
 
-  revalidatePath("/aluno");
+  // Concluiu o último item de um módulo? Concede o selo (a comemoração aparece no layout).
+  const novos = concluido ? await concederSelos(supabase, user.id) : 0;
+  revalidatePath("/aluno", novos ? "layout" : "page");
+  return { novoSelo: novos > 0 };
 }
 
 export async function recordAccess(materialId: string) {

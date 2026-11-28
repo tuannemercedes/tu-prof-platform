@@ -5,12 +5,14 @@ import { nomeDoProfessor, type Visao } from "@/lib/visao";
 import { dataExtenso, tituloDoTipo } from "@/lib/certificados";
 import { nomeDoMes } from "@/lib/relatorio-aluno";
 import Link from "next/link";
+import ColecaoSelos from "@/components/colecao-selos";
+import { getColecaoSelos } from "@/lib/selos";
 
 export default async function TelaEvolucao({ v }: { v: Visao }) {
   const supabase = await createClient();
   const idioma = v.idioma;
 
-  const [{ data: checkpoints }, { data: cfg }, professor, { data: certificados }, { data: relatorios }] = await Promise.all([
+  const [{ data: checkpoints }, { data: cfg }, professor, { data: certificados }, { data: relatorios }, colecao] = await Promise.all([
     supabase
       .from("checkpoints")
       .select("id, data, titulo, niveis, comentario")
@@ -31,6 +33,7 @@ export default async function TelaEvolucao({ v }: { v: Visao }) {
       .eq("aluno_id", v.alunoId)
       .not("publicado_em", "is", null)
       .order("mes", { ascending: false }),
+    getColecaoSelos(supabase, v.alunoId, idioma),
   ]);
 
   const lista = checkpoints ?? [];
@@ -50,6 +53,8 @@ export default async function TelaEvolucao({ v }: { v: Visao }) {
         <p className="m-0 text-xs font-semibold uppercase tracking-[0.1em] text-[var(--gold-text)]">Minha evolução</p>
         <h1 className="m-0 font-serif font-semibold text-[34px] leading-[1.05]">O que mudou desde o início</h1>
       </div>
+
+      <ColecaoSelos colecao={colecao} />
 
       {relatorios && relatorios.length > 0 && !v.previa && (
         <section className="bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-5 flex flex-col gap-2">

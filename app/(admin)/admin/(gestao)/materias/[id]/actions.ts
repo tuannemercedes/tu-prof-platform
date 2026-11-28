@@ -119,7 +119,12 @@ export async function updateMaterial(formData: FormData) {
 
   const visivel_todos = formData.get("todos") === "on";
   const supabase = await createClient();
-  const updates: Record<string, unknown> = { titulo, visivel_todos, idioma: lerIdioma(formData.get("idioma")) };
+  const updates: Record<string, unknown> = {
+    titulo,
+    visivel_todos,
+    idioma: lerIdioma(formData.get("idioma")),
+    conclui_modulo: formData.get("conclui_modulo") === "on",
+  };
 
   if (tipo === "missao") {
     const enunciado = String(formData.get("enunciado") || "").trim();

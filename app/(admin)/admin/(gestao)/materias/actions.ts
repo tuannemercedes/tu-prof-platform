@@ -108,7 +108,11 @@ export async function salvarDadosModulo(formData: FormData) {
   const supabase = await createClient();
   await supabase
     .from("materias")
-    .update({ titulo, descricao: String(formData.get("descricao") ?? "").trim() || null })
+    .update({
+      titulo,
+      descricao: String(formData.get("descricao") ?? "").trim() || null,
+      sem_selo: formData.get("com_selo") !== "on",
+    })
     .eq("id", id);
   revalidatePath(`/admin/materias/${id}`);
   revalidatePath("/admin/materias");

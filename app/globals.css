@@ -589,3 +589,16 @@ nav[class*="sm:hidden"][class*="fixed"][class*="bottom-0"] {
   .carta-entra { animation: none; }
   .baralho::before, .baralho::after, .baralho-face { transition: none; }
 }
+
+/* Selo de cera: cerimônia de conclusão de módulo */
+@keyframes selo-fundo { from { opacity: 0; } to { opacity: 1; } }
+@keyframes selo-carimbo {
+  0% { opacity: 0; transform: scale(1.9) rotate(-14deg); filter: blur(6px); }
+  60% { opacity: 1; transform: scale(0.94) rotate(2deg); filter: blur(0); }
+  100% { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+@keyframes selo-brilho { 0% { opacity: 0; transform: scale(0.6); } 50% { opacity: 1; } 100% { opacity: 0.6; transform: scale(1.25); } }
+@keyframes selo-texto { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  [class*="animate-[selo-"] { animation: none !important; }
+}

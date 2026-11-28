@@ -8,7 +8,7 @@ import {
   moverModulo,
   removerModulo,
   salvarEtapaModelo,
-  updateTurmaCalendario,
+  updateTurmaCalendario, updateTurmaSelo,
   updateTurmaNome,
 } from "./actions";
 import SubmitButton from "@/components/submit-button";
@@ -36,7 +36,7 @@ export default async function ProgramasPage({ searchParams }: { searchParams: Pr
   ] = await Promise.all([
     supabase
       .from("turmas")
-      .select("id, nome, idioma, descricao, calendario_embed_url, turma_membros(count), empresas(nome)")
+      .select("id, nome, idioma, descricao, calendario_embed_url, selo_metal, selo_formacao, turma_membros(count), empresas(nome)")
       .order("ordem")
       .order("nome"),
     supabase.from("materias").select("id, titulo, categoria, materiais(count)").order("ordem"),
@@ -377,6 +377,22 @@ export default async function ProgramasPage({ searchParams }: { searchParams: Pr
                   <label className="flex-1 min-w-[220px] flex flex-col gap-1.5 text-[13px] font-semibold">
                     Calendário (link de incorporação do Google Agenda)
                     <input type="url" name="calendario_embed_url" defaultValue={atual.calendario_embed_url ?? ""} className={campo} />
+                  </label>
+                  <SubmitButton className={botaoLinha}>Salvar</SubmitButton>
+                </form>
+                <form action={updateTurmaSelo} className="flex flex-wrap gap-3 items-end">
+                  <input type="hidden" name="id" value={atual.id} />
+                  <label className="flex flex-col gap-1.5 text-[13px] font-semibold">
+                    Selo dos módulos
+                    <select name="selo_metal" defaultValue={atual.selo_metal ?? "ouro"} className={campo}>
+                      <option value="prata">Prata</option>
+                      <option value="ouro">Ouro</option>
+                      <option value="bronze">Bronze</option>
+                    </select>
+                  </label>
+                  <label className="flex items-center gap-2 text-[13px] h-11">
+                    <input type="checkbox" name="selo_formacao" defaultChecked={!!atual.selo_formacao} />
+                    Selo dourado de formação ao concluir todos os módulos
                   </label>
                   <SubmitButton className={botaoLinha}>Salvar</SubmitButton>
                 </form>

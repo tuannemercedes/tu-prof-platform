@@ -34,11 +34,11 @@ export default async function MateriaDetailPage({
   const supabase = await createClient();
 
   const [{ data: materia }, { data: materiais }, { data: turmas }, { data: alunos }, { data: fases }, { data: programas }] = await Promise.all([
-    supabase.from("materias").select("id, titulo, capa_path, descricao").eq("id", id).single(),
+    supabase.from("materias").select("id, titulo, capa_path, descricao, sem_selo").eq("id", id).single(),
     supabase
       .from("materiais")
       .select(
-        "id, titulo, tipo, ordem, fase_id, conteudo_html, url, entrega, visivel_todos, idioma, material_turmas(turma_id, turmas(nome)), material_alunos(aluno_id, profiles(nome, email))",
+        "id, titulo, tipo, ordem, fase_id, conteudo_html, url, entrega, conclui_modulo, visivel_todos, idioma, material_turmas(turma_id, turmas(nome)), material_alunos(aluno_id, profiles(nome, email))",
       )
       .eq("materia_id", id)
       .order("ordem")
@@ -183,9 +183,16 @@ export default async function MateriaDetailPage({
           aria-label="Descrição"
           className="rounded-[10px] border border-[var(--border-strong)] bg-[var(--surface)] px-3 py-2.5 text-[15px]"
         />
+        <label className="flex items-start gap-2 text-[13px] text-[var(--text-secondary)]">
+          <input type="checkbox" name="com_selo" defaultChecked={!materia.sem_selo} className="mt-0.5" />
+          <span>
+            Dá selo ao concluir. O selo sai quando o aluno entrega a aula marcada como “conclui o módulo” (o Checkpoint); sem ela, quando conclui todas as aulas.
+            Desmarque em módulos de boas-vindas, como o “Comece aqui”.
+          </span>
+        </label>
         <div>
           <SubmitButton className="h-10 px-5 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-sm font-semibold">
-            Salvar nome e descrição
+            Salvar dados do módulo
           </SubmitButton>
         </div>
       </form>

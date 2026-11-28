@@ -3,6 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
 import { getUser } from "@/lib/dal";
+import { concederSelos } from "@/lib/selos";
 
 // O aluno entrega a Missão de uma aula (áudio já enviado ao storage e/ou texto).
 export async function enviarMissao(materialId: string, audioPath: string | null, texto: string | null) {
@@ -27,6 +28,8 @@ export async function enviarMissao(materialId: string, audioPath: string | null,
   if (error) return { error: "Não foi possível registrar a entrega. Tente de novo." };
 
   await supabase.from("progresso").upsert({ aluno_id: user.id, material_id: materialId, concluido: true, updated_at: new Date().toISOString() });
-  revalidatePath("/aluno");
-  return { success: true };
+  const novos = await concederSelos(supabase, user.id);
+  revalidatePath("/aluno", "layout");
+  return { success: true, novoSelo: novos > 0 };
 }
+

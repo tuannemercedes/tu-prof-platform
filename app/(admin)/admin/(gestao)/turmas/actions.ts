@@ -41,6 +41,16 @@ export async function updateTurmaCalendario(formData: FormData) {
   revalidatePath("/admin/turmas");
 }
 
+export async function updateTurmaSelo(formData: FormData) {
+  const id = String(formData.get("id") || "");
+  const metal = String(formData.get("selo_metal") || "");
+  if (!id || !["bronze", "prata", "ouro"].includes(metal)) return;
+
+  const supabase = await createClient();
+  await supabase.from("turmas").update({ selo_metal: metal, selo_formacao: formData.get("selo_formacao") === "on" }).eq("id", id);
+  revalidatePath("/admin/turmas");
+}
+
 export async function deleteTurma(formData: FormData) {
   const id = String(formData.get("id") || "");
   if (!id) return;
