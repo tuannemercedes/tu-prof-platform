@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useRef, useState, useTransition } from "react";
+import { useState, useTransition } from "react";
+import GravadorAudio, { type AudioGravado } from "./gravador-audio";
 import { useRouter } from "next/navigation";
 import { createClient } from "@/lib/supabase/client";
 import { enviarMissao } from "@/app/(aluno)/aluno/missoes/actions";
@@ -15,12 +16,6 @@ export type EntregaMissao = {
   comentario_em: string | null;
   comentario_nome: string | null;
 };
-
-const LIMITE_SEG = 180;
-
-function mm(s: number) {
-  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
-}
 
 // Enunciado em texto simples: parágrafos separados por linha em branco;
 // "Versão profissional:" no começo de um parágrafo vira destaque.
@@ -68,85 +63,17 @@ export default function MissaoEntrega({
   const pedeAudio = entrega !== "texto" && !soMarcar;
   const pedeTexto = entrega === "texto" || entrega === "audio_texto" || soMarcar;
   const router = useRouter();
-  const [estado, setEstado] = useState<"parado" | "gravando" | "gravado">("parado");
-  const [segundos, setSegundos] = useState(0);
-  const [audio, setAudio] = useState<{ blob: Blob; url: string; ext: string } | null>(null);
+  const [audio, setAudio] = useState<AudioGravado | null>(null);
+  const [chaveGravador, setChaveGravador] = useState(0);
   const [texto, setTexto] = useState("");
   const [erro, setErro] = useState<string | null>(null);
   const [aberto, setAberto] = useState(entregas.length === 0);
   const [enviando, startEnvio] = useTransition();
-  const rec = useRef<MediaRecorder | null>(null);
-  const timer = useRef<ReturnType<typeof setInterval> | null>(null);
-  const contagem = useRef(0);
-
-  useEffect(
-    () => () => {
-      if (timer.current) clearInterval(timer.current);
-      rec.current?.stream.getTracks().forEach((t) => t.stop());
-    },
-    [],
-  );
-
-  async function gravar() {
-    setErro(null);
-    if (readOnly) {
-      setErro("Na prévia não dá para gravar. O aluno vê exatamente este gravador.");
-      return;
-    }
-    try {
-      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      const tipo = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4"].find((t) => MediaRecorder.isTypeSupported(t)) ?? "";
-      const r = new MediaRecorder(stream, tipo ? { mimeType: tipo } : undefined);
-      const partes: Blob[] = [];
-      r.ondataavailable = (e) => e.data.size && partes.push(e.data);
-      r.onstop = () => {
-        stream.getTracks().forEach((t) => t.stop());
-        const mime = r.mimeType || tipo || "audio/webm";
-        const blob = new Blob(partes, { type: mime });
-        setAudio({ blob, url: URL.createObjectURL(blob), ext: mime.includes("mp4") ? "m4a" : "webm" });
-        setEstado("gravado");
-      };
-      rec.current = r;
-      r.start();
-      contagem.current = 0;
-      setSegundos(0);
-      setEstado("gravando");
-      timer.current = setInterval(() => {
-        contagem.current += 1;
-        setSegundos(contagem.current);
-        if (contagem.current >= LIMITE_SEG) parar();
-      }, 1000);
-    } catch {
-      setErro("Não conseguimos acessar o microfone. Libere o microfone para este site no navegador ou envie um arquivo de áudio.");
-    }
-  }
-
-  function parar() {
-    if (timer.current) clearInterval(timer.current);
-    if (rec.current?.state === "recording") rec.current.stop();
-  }
-
-  function descartar() {
-    if (audio) URL.revokeObjectURL(audio.url);
-    setAudio(null);
-    setEstado("parado");
-  }
-
-  function escolherArquivo(f: File | undefined) {
-    if (!f) return;
-    if (f.size > 20 * 1024 * 1024) {
-      setErro("O arquivo passa de 20 MB. Grave aqui mesmo ou envie um áudio mais curto.");
-      return;
-    }
-    descartar();
-    setAudio({ blob: f, url: URL.createObjectURL(f), ext: (f.name.split(".").pop() || "m4a").toLowerCase().slice(0, 5) });
-    setEstado("gravado");
-  }
 
   function enviar() {
     setErro(null);
     if (readOnly) {
-      setErro("Na prévia nada é enviado.");
+      setErro("Na prévia dá para testar o microfone e ouvir a gravação, mas nada é enviado.");
       return;
     }
     if (!soMarcar && !audio && !texto.trim()) {
@@ -168,7 +95,8 @@ export default function MissaoEntrega({
         setErro(r.error);
         return;
       }
-      descartar();
+      setAudio(null);
+      setChaveGravador((k) => k + 1);
       setTexto("");
       setAberto(false);
       onEnviada();
@@ -221,36 +149,7 @@ export default function MissaoEntrega({
           {pedeAudio && (
             <div className="flex flex-col gap-3">
               <span className="text-sm font-semibold">Grave a sua resposta</span>
-              {estado === "parado" && (
-                <div className="flex flex-wrap items-center gap-3">
-                  <button type="button" onClick={gravar} className={`${botao} botao-ouro`}>
-                    <span className="w-2.5 h-2.5 rounded-full bg-[#b3261e]" aria-hidden="true" /> Gravar áudio
-                  </button>
-                  <label className="text-sm text-[var(--text-secondary)] cursor-pointer hover:underline">
-                    ou envie um arquivo de áudio
-                    <input type="file" accept="audio/*" className="sr-only" onChange={(e) => escolherArquivo(e.target.files?.[0])} />
-                  </label>
-                </div>
-              )}
-              {estado === "gravando" && (
-                <div className="flex flex-wrap items-center gap-3">
-                  <span className="inline-flex items-center gap-2 text-sm font-semibold text-[#b3261e]" aria-live="polite">
-                    <span className="w-2.5 h-2.5 rounded-full bg-[#b3261e] animate-pulse" aria-hidden="true" /> Gravando {mm(segundos)}
-                  </span>
-                  <span className="text-xs text-[var(--text-secondary)]">até {mm(LIMITE_SEG)}</span>
-                  <button type="button" onClick={parar} className={`${botao} bg-[var(--accent)] text-[var(--accent-contrast)]`}>
-                    Parar
-                  </button>
-                </div>
-              )}
-              {estado === "gravado" && audio && (
-                <div className="flex flex-col gap-2">
-                  <audio src={audio.url} controls className="w-full" />
-                  <button type="button" onClick={descartar} className="self-start text-sm text-[var(--text-secondary)] hover:underline">
-                    Apagar e gravar de novo
-                  </button>
-                </div>
-              )}
+              <GravadorAudio key={chaveGravador} onPronto={setAudio} onDescartar={() => setAudio(null)} />
             </div>
           )}
           {pedeTexto && (
@@ -273,7 +172,7 @@ export default function MissaoEntrega({
           <button
             type="button"
             onClick={enviar}
-            disabled={enviando || estado === "gravando"}
+            disabled={enviando}
             className={`${botao} self-start bg-[var(--accent)] text-[var(--accent-contrast)] disabled:opacity-50`}
           >
             {enviando ? "Enviando…" : soMarcar ? "Fiz a missão" : "Enviar missão"}
