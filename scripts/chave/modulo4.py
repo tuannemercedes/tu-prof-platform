@@ -100,7 +100,7 @@ def checkpoint():
 
 
 def desafio():
-    url = pagina_livre("m4/desafio-da-base.html", "Desafio da Base", "«Me presento y hablo de mi vida»", "A produção que fecha a Base, com devolutiva da nossa equipe em áudio. Concluiu, você ganha o Club Hispano.",
+    url = pagina_livre("m4/desafio-da-base.html", "Desafio da Base", "«Me presento y hablo de mi vida»", "A produção que fecha a Base, com devolutiva da nossa equipe em áudio. Concluiu, você ganha o Club Tu Prof.",
         '<div class="grid2">'
         + '<div class="card"><p class="k">Parte 1 · oral · 3 a 4 minutos</p><p style="margin:0">Um áudio contínuo, sem ler. Fale de quem você é, de onde vem e onde vive; do seu trabalho e da sua rotina; do que gosta e do que faz no tempo livre; e dos seus planos para as próximas semanas. Os seis movimentos da Aula 10 ajudam a organizar.</p></div>'
         + '<div class="card"><p class="k">Parte 2 · escrita · 80 a 100 palavras</p><p style="margin:0">Uma mensagem ou um e-mail combinando um encontro com alguém que você acabou de conhecer: apresentação breve, convite, proposta de dia, hora e lugar e pedido de confirmação.</p></div>'
@@ -114,7 +114,7 @@ def desafio():
             ["Língua", "Usa as estruturas da Base com poucos erros", "Erros típicos do brasileiro, sem atrapalhar", "Portunhol frequente"],
         ])
         + '<div class="grid2"><div class="card"><p class="k">A devolutiva</p><p style="margin:0">Um áudio de 3 a 5 minutos da nossa equipe, em até 3 dias úteis: o que você já faz bem, a comparação com a gravação de partida e dois ou três ajustes, com a aula ou a ficha certa para treinar cada um.</p></div>'
-        + '<div class="card"><p class="k">O Desafio não reprova</p><p style="margin:0">Se aparecerem muitos «ainda não», a devolutiva indica as aulas para rever antes da Ampliação, sem bloquear o seu avanço. Com a devolutiva, o Club Hispano é liberado e, se o seu objetivo é profissional, chega o convite para a conversa de diagnóstico do Portal.</p></div></div>', R)
+        + '<div class="card"><p class="k">O Desafio não reprova</p><p style="margin:0">Se aparecerem muitos «ainda não», a devolutiva indica as aulas para rever antes da Ampliação, sem bloquear o seu avanço. Com a devolutiva, o Club Tu Prof é liberado e, se o seu objetivo é profissional, chega o convite para a conversa de diagnóstico do Portal.</p></div></div>', R)
     return {"titulo": "Desafio da Base", "itens": [
         {"tipo": "html", "titulo": "Desafio da Base: as três partes", "url": url},
         missao("Desafio da Base · Parte 1 · Oral", "Grave um áudio contínuo de 3 a 4 minutos, sem ler: quem você é, de onde vem e onde vive; o seu trabalho e a sua rotina; do que gosta e o que faz no tempo livre; os seus planos para as próximas semanas.", entrega="audio"),

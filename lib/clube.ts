@@ -91,7 +91,7 @@ export async function getResumoRsvpTema(
   return { confirmados, recusados, pendentes };
 }
 
-// ── Clube do Prof: horário do encontro e prazo da confirmação ──────────────
+// ── Club Tu Prof: horário do encontro e prazo da confirmação ──────────────
 export { NOME_CLUBE } from "@/lib/clube-nome";
 export const HORAS_CONFIRMACAO = 24;
 

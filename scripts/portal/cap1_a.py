@@ -273,7 +273,7 @@ S4 = {
         ]},
     ],
     "missao": ("Três frases de abertura",
-               "Use três frases de abertura numa call real esta semana, ou no Club Hispano. Depois, escreva aqui quais você usou e como a outra pessoa reagiu.",
+               "Use três frases de abertura numa call real esta semana, ou no Club Tu Prof. Depois, escreva aqui quais você usou e como a outra pessoa reagiu.",
                "texto"),
 }
 

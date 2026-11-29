@@ -28,7 +28,7 @@ export default async function ClubePage() {
   return (
     <div className="space-y-8 max-w-2xl">
       <div>
-        <h1 className="text-lg font-semibold">Clube do Prof</h1>
+        <h1 className="text-lg font-semibold">Club Tu Prof</h1>
         <p className="text-sm text-[var(--text-secondary)]">
           Link da sala, dia e horário, e os temas de cada encontro (espanhol e inglês). A confirmação de
           presença fecha 24 horas antes de cada encontro.

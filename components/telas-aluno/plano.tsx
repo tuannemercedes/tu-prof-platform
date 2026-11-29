@@ -95,7 +95,7 @@ export default async function TelaPlano({ v }: { v: Visao }) {
           className="mb-3 rounded-[18px] bg-[var(--navy)] text-white px-5 min-h-12 py-3 flex items-center justify-between gap-3"
         >
           <span className="flex flex-col">
-            <span className="text-sm font-semibold">Clube do Prof</span>
+            <span className="text-sm font-semibold">Club Tu Prof</span>
             <span className="text-xs text-[var(--gold-light)]">
               {proximoClube ? `Próximo: ${quandoEncontro(proximoClube)} · ${proximoClube.tema}` : "Temas e confirmação de presença"}
             </span>

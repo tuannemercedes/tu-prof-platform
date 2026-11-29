@@ -309,6 +309,6 @@ S23 = {
         ]},
     ],
     "missao": ("Um caso em dois minutos",
-               "Grave o seu caso de trabalho em até 2 minutos, nas quatro partes: cenário (imperfecto), virada, solução e aprendizado. Depois, conte a mesma história no Club Hispano desta semana.",
+               "Grave o seu caso de trabalho em até 2 minutos, nas quatro partes: cenário (imperfecto), virada, solução e aprendizado. Depois, conte a mesma história no Club Tu Prof desta semana.",
                "audio"),
 }

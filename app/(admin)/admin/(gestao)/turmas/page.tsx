@@ -90,7 +90,7 @@ export default async function ProgramasPage({ searchParams }: { searchParams: Pr
     if (etapasAtual.length) recebe.push("Modelo de plano");
     const incluidos = (inclusoes ?? []).filter((i) => i.turma_id === atual.id).map((i) => (turmas ?? []).find((t) => t.id === i.inclui_id)?.nome).filter(Boolean);
     if (incluidos.length) recebe.push(`Acesso a ${incluidos.join(", ")}`);
-    if (clube && (clube.visivel_todos || (clubeTurmas ?? []).some((c) => c.turma_id === atual.id))) recebe.push("Clube do Prof");
+    if (clube && (clube.visivel_todos || (clubeTurmas ?? []).some((c) => c.turma_id === atual.id))) recebe.push("Club Tu Prof");
     if (atual.uzus) recebe.push("UZUS");
     recebe.push("Biblioteca e FIA");
     if (glossario && (glossario.visivel_todos || (glossarioTurmas ?? []).some((g) => g.turma_id === atual.id))) recebe.push("Glossário");

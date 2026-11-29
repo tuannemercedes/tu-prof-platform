@@ -26,7 +26,7 @@ def como_funciona():
                 ["Antes", "Preparação gravada (12 min) e kit da situação", "Ver como um profissional nativo resolve a situação e pegar as palavras para isso."],
                 ["Antes", "Exercícios da semana (15 min)", "Chegar ao encontro com as expressões e os erros da semana já treinados."],
                 ["Ao vivo", "Encontro de Carreira (90 min)", "Adaptar a situação ao seu trabalho, simular com a turma e receber feedback."],
-                ["Ao vivo", "Club Hispano (60 min)", "Usar o espanhol no cotidiano, na cultura e na atualidade, sem avaliação."],
+                ["Ao vivo", "Club Tu Prof (60 min)", "Usar o espanhol no cotidiano, na cultura e na atualidade, sem avaliação."],
                 ["Depois", "Missão da Semana", "Levar a situação para o seu trabalho de verdade."],
                 ["Depois", "Diário de Bordo (5 min)", "Registrar como foi a missão e as frases que você quer guardar."],
             ],
