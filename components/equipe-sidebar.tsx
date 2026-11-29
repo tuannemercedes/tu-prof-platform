@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { usePathname } from "next/navigation";
+import { usePathname, useSearchParams } from "next/navigation";
 import Logo from "./logo";
 import BotaoBarra from "./botao-barra";
 import SignOutButton from "./sign-out-button";
@@ -91,8 +91,20 @@ const ITENS_PROFESSOR: Item[] = [
   ITENS_ADMIN[3],
 ];
 
-export default function EquipeSidebar({ nome, papel, contagens = {} }: { nome: string; papel: string; contagens?: Record<string, number> }) {
+export default function EquipeSidebar({
+  nome,
+  papel,
+  contagens = {},
+  programas = [],
+}: {
+  nome: string;
+  papel: string;
+  contagens?: Record<string, number>;
+  programas?: { id: string; nome: string }[];
+}) {
   const pathname = usePathname();
+  const programaAtual = useSearchParams().get("p");
+  const [programasAbertos, setProgramasAbertos] = useState(false);
   const [menuAberto, setMenuAberto] = useState(false);
   const itens = papel === "admin" ? ITENS_ADMIN : ITENS_PROFESSOR;
   const iniciais = nome
@@ -133,29 +145,73 @@ export default function EquipeSidebar({ nome, papel, contagens = {} }: { nome: s
       >
         {itens.map((item) => {
           const ativo = item.ativo(pathname);
-          return (
+          const link = (
             <Link
-              key={item.chave}
-              href={item.href}
-              aria-current={ativo ? "page" : undefined}
-              title={item.label}
-              className={`barra-item flex items-center gap-3 h-11 px-3 rounded-[10px] text-[15px] ${
-                ativo ? "bg-[#1e3360] text-white font-semibold" : "text-[var(--on-navy-muted)] hover:text-white"
-              }`}
-            >
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke={ativo ? "#d9b866" : "currentColor"} strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                {ICONES[item.chave]}
-              </svg>
-              <span className="barra-texto">{item.label}</span>
-              {(contagens[item.chave] ?? 0) > 0 && (
-                <span
-                  className="ml-auto min-w-[22px] h-[22px] px-1.5 rounded-full bg-[#d9b866] text-[#0e1b33] text-[11px] font-bold flex items-center justify-center"
-                  aria-label={`${contagens[item.chave]} aguardando`}
+                key={item.chave}
+                href={item.href}
+                aria-current={ativo ? "page" : undefined}
+                title={item.label}
+                className={`barra-item flex items-center gap-3 h-11 px-3 rounded-[10px] text-[15px] ${
+                  ativo ? "bg-[#1e3360] text-white font-semibold" : "text-[var(--on-navy-muted)] hover:text-white"
+                }`}
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke={ativo ? "#d9b866" : "currentColor"} strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  {ICONES[item.chave]}
+                </svg>
+                <span className="barra-texto">{item.label}</span>
+                {(contagens[item.chave] ?? 0) > 0 && (
+                  <span
+                    className="ml-auto min-w-[22px] h-[22px] px-1.5 rounded-full bg-[#d9b866] text-[#0e1b33] text-[11px] font-bold flex items-center justify-center"
+                    aria-label={`${contagens[item.chave]} aguardando`}
+                  >
+                    {contagens[item.chave]! > 99 ? "99+" : contagens[item.chave]}
+                  </span>
+                )}
+              </Link>
+          );
+          if (item.chave !== "programas" || programas.length === 0) return <div key={item.chave}>{link}</div>;
+          // Programas: passando o mouse (ou tocando na setinha), abre a lista com os nomes.
+          // Dentro de Programas, a lista fica aberta.
+          const aberto = programasAbertos || ativo;
+          return (
+            <div key={item.chave} className="group/prog relative">
+              <div className="relative">
+                {link}
+                <button
+                  type="button"
+                  onClick={() => setProgramasAbertos((v) => !v)}
+                  aria-expanded={aberto}
+                  aria-label={aberto ? "Fechar a lista de programas" : "Abrir a lista de programas"}
+                  className="barra-texto absolute right-1 top-1/2 -translate-y-1/2 w-8 h-8 rounded-lg flex items-center justify-center text-[var(--on-navy-muted)] hover:text-white"
                 >
-                  {contagens[item.chave]! > 99 ? "99+" : contagens[item.chave]}
-                </span>
-              )}
-            </Link>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true" className={`transition-transform ${aberto ? "rotate-180" : ""}`}>
+                    <path d="M6 9l6 6 6-6" />
+                  </svg>
+                </button>
+              </div>
+              <ul
+                className={`barra-texto m-0 mt-0.5 mb-1 pl-[42px] pr-1 list-none flex-col gap-0.5 ${
+                  aberto ? "flex" : "hidden group-hover/prog:flex group-focus-within/prog:flex"
+                }`}
+              >
+                {programas.map((p) => {
+                  const atual = pathname.startsWith("/admin/turmas") && programaAtual === p.id;
+                  return (
+                    <li key={p.id}>
+                      <Link
+                        href={`/admin/turmas?p=${p.id}`}
+                        aria-current={atual ? "page" : undefined}
+                        className={`block truncate rounded-lg px-2.5 py-1.5 text-[13.5px] ${
+                          atual ? "text-white font-semibold bg-[#1e3360]" : "text-[var(--on-navy-muted)] hover:text-white hover:bg-[#1e3360]/60"
+                        }`}
+                      >
+                        {p.nome}
+                      </Link>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
           );
         })}
       </nav>
