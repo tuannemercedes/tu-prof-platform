@@ -41,5 +41,11 @@ html = (
 )
 # Imagens guardadas só no Design (/_blob/…): o logo vira o logo da plataforma.
 html = re.sub(r'src="/_blob/[0-9a-f]+"', 'src="/logo-tuprof.png"', html)
+# Logo escrito em texto ("TU PROF") vira o logo original da marca (versão para fundo claro).
+html = re.sub(
+    r'<div style="[^"]*">TU <span[^>]*>PROF</span></div>',
+    '<img src="/logo-tuprof-claro.png" alt="Tu Prof" style="height: 24px; width: auto; display: block">',
+    html,
+)
 open(saida, "w").write(html)
 print(saida, len(paginas), "páginas", len(html), "bytes")
