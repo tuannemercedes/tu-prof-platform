@@ -5,7 +5,7 @@ import PlanoSemanas, { type Semana } from "@/components/plano-semanas";
 import { doIdioma } from "@/lib/idioma";
 import { getLiberados, rota, type Visao, filtroAulas } from "@/lib/visao";
 import { lerPrevia, previaLiberada } from "@/lib/previa";
-import { getClubeAcessoParaAluno, quandoEncontro } from "@/lib/clube";
+import { encontroAindaVem, getClubeAcessoParaAluno, quandoEncontro } from "@/lib/clube";
 import { getFichas } from "@/lib/fichas";
 import Link from "next/link";
 
@@ -72,6 +72,10 @@ export default async function TelaPlano({ v }: { v: Visao }) {
       });
   }
 
+  // Atalho fixo para o Clube: o próximo encontro do idioma atual.
+  const proximoClube =
+    clubeCfg && temClube ? (temas ?? []).find((c) => doIdioma(c.idioma, idioma) && encontroAindaVem(c)) ?? null : null;
+
   const inicioAtual = segundaDaSemana(hoje);
   const semanas = [...mapa.values()].sort((a, b) => (a.inicio < b.inicio ? -1 : 1));
   semanas.forEach((s, i) => {
@@ -85,6 +89,20 @@ export default async function TelaPlano({ v }: { v: Visao }) {
         <p className="m-0 text-xs font-semibold uppercase tracking-[0.1em] text-[var(--gold-text)]">Meu plano</p>
         <h1 className="m-0 font-serif font-semibold text-[34px] leading-[1.05]">Tudo da semana num lugar só</h1>
       </div>
+      {clubeCfg && temClube && (
+        <Link
+          href={rota(v, "/clube")}
+          className="mb-3 rounded-[18px] bg-[var(--navy)] text-white px-5 min-h-12 py-3 flex items-center justify-between gap-3"
+        >
+          <span className="flex flex-col">
+            <span className="text-sm font-semibold">Clube do Prof</span>
+            <span className="text-xs text-[var(--gold-light)]">
+              {proximoClube ? `Próximo: ${quandoEncontro(proximoClube)} · ${proximoClube.tema}` : "Temas e confirmação de presença"}
+            </span>
+          </span>
+          <span className="text-xs text-[var(--gold-light)]">ver temas →</span>
+        </Link>
+      )}
       {fichas.length > 0 && (
         <Link
           href={rota(v, "/fichas")}
