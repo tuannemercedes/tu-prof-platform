@@ -1,0 +1,44 @@
+name: Gerar áudios
+
+# Gera os áudios das aulas com as vozes da Azure e salva no repositório.
+# Roda quando a lista de pedidos muda ou quando alguém clica em "Run workflow".
+on:
+  workflow_dispatch:
+    inputs:
+      lista:
+        description: "Lista de pedidos"
+        default: "scripts/audio/pedidos.json"
+  push:
+    paths:
+      - "scripts/audio/pedidos.json"
+      - "scripts/audio/amostras.json"
+
+permissions:
+  contents: write
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gerar os áudios que faltam
+        env:
+          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+          AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+        run: |
+          if [ -n "${{ github.event.inputs.lista }}" ]; then
+            python3 scripts/audio/azure_tts.py "${{ github.event.inputs.lista }}"
+          else
+            for l in scripts/audio/amostras.json scripts/audio/pedidos.json; do
+              [ -f "$l" ] && python3 scripts/audio/azure_tts.py "$l"
+            done
+          fi
+      - name: Salvar no repositório
+        run: |
+          git config user.name "Tu Prof · áudios"
+          git config user.email "actions@github.com"
+          git add public/audio
+          if git diff --cached --quiet; then echo "nada novo"; exit 0; fi
+          git commit -m "Áudios gerados com as vozes da Azure"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
