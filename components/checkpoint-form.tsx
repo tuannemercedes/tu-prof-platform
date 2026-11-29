@@ -34,6 +34,10 @@ export default function CheckpointForm({ alunoId, competencias, iniciais, numero
   return (
     <section className="bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-[22px] flex flex-col gap-4">
       <h2 className="m-0 font-serif font-semibold text-[26px]">Novo checkpoint</h2>
+      <p className="m-0 text-sm text-[var(--text-secondary)] leading-relaxed">
+        Quem preenche é a professora, mais ou menos a cada 4 aulas (o Início avisa quando chega a hora). Em cada competência, marque como o
+        aluno está hoje e escreva um comentário curto. O primeiro checkpoint é o diagnóstico: é o ponto de partida para mostrar a evolução.
+      </p>
       <label className="flex flex-col gap-1.5 text-[13px] font-semibold max-w-sm">
         Nome
         <input

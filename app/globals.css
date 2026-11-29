@@ -602,3 +602,27 @@ nav[class*="sm:hidden"][class*="fixed"][class*="bottom-0"] {
 @media (prefers-reduced-motion: reduce) {
   [class*="animate-[selo-"] { animation: none !important; }
 }
+
+/* Campos de arquivo: o "Escolher arquivo" vira um botão de verdade. */
+input[type="file"] {
+  font: inherit;
+  font-size: 14px;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+input[type="file"]::file-selector-button {
+  font: inherit;
+  font-weight: 600;
+  font-size: 14px;
+  margin-right: 12px;
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 12px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-2, #f6f2e8);
+  color: var(--text-primary);
+  cursor: pointer;
+}
+input[type="file"]:hover::file-selector-button {
+  border-color: var(--gold);
+}

@@ -48,7 +48,8 @@ export default function RegistrarAulaForm({ alunoId, primeiroNome, aulaHoje, idi
     <form ref={formRef} action={enviar} className="bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-[22px] flex flex-col gap-4">
       <h2 className="m-0 font-serif font-semibold text-[26px]">Registrar a aula de hoje</h2>
       <p className="m-0 text-sm text-[var(--text-secondary)]">
-        Dois campos e pronto. {primeiroNome} vê o resumo e a tarefa no Plano.
+        Tema e resumo e pronto. O registro fica em Aulas anteriores (ao lado) e {primeiroNome} vê o resumo no Plano, na semana da aula. A
+        tarefa aparece para ele no Início e no Plano, com o prazo.
       </p>
       <input type="hidden" name="aluno_id" value={alunoId} />
       {idioma && <input type="hidden" name="idioma" value={idioma} />}
