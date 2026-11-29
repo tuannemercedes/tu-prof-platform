@@ -2,7 +2,7 @@ import { createClient } from "@/lib/supabase/server";
 import SubmitButton from "@/components/submit-button";
 import ClubeCalendarManager from "@/components/clube-calendar-manager";
 import LiberacaoFields from "@/components/liberacao-fields";
-import { getResumoRsvpTema } from "@/lib/clube";
+import { encontroAindaVem, getResumoRsvpTema, quandoEncontro, rotuloPrazo } from "@/lib/clube";
 import { updateClubeConfig, updateClubeAcesso } from "./actions";
 
 export default async function ClubePage() {
@@ -11,7 +11,7 @@ export default async function ClubePage() {
   const [{ data: config }, { data: temas }, { data: turmas }, { data: alunos }, { data: turmasLiberadas }, { data: alunosLiberados }] =
     await Promise.all([
       supabase.from("clube_config").select("link_acesso, dia_horario, visivel_todos").eq("id", 1).single(),
-      supabase.from("clube_temas").select("id, data, tema, descricao").order("data"),
+      supabase.from("clube_temas").select("id, data, hora, tema, descricao, idioma, ficha_url").order("data"),
       supabase.from("turmas").select("id, nome").order("nome"),
       supabase.from("profiles").select("id, nome, email").eq("role", "aluno").order("nome"),
       supabase.from("clube_turmas").select("turma_id"),
@@ -21,18 +21,17 @@ export default async function ClubePage() {
   const turmaIdsLiberadas = new Set((turmasLiberadas ?? []).map((t) => t.turma_id));
   const alunoIdsLiberados = new Set((alunosLiberados ?? []).map((a) => a.aluno_id));
 
-  const hoje = new Date().toISOString().slice(0, 10);
-  const proximoTema =
-    (temas ?? []).filter((t) => t.data >= hoje).sort((a, b) => (a.data < b.data ? -1 : 1))[0] ?? null;
+  // O próximo encontro (o de espanhol primeiro; o de inglês, quando houver).
+  const proximoTema = (temas ?? []).filter((t) => encontroAindaVem(t)).sort((a, b) => (a.data < b.data ? -1 : 1))[0] ?? null;
   const resumoRsvp = proximoTema ? await getResumoRsvpTema(supabase, proximoTema.id) : null;
 
   return (
     <div className="space-y-8 max-w-2xl">
       <div>
-        <h1 className="text-lg font-semibold">Club Hispano</h1>
+        <h1 className="text-lg font-semibold">Clube do Prof</h1>
         <p className="text-sm text-[var(--text-secondary)]">
-          Configure o link de acesso, o dia/horário fixo e os temas de cada encontro. Só quem
-          você liberar lá embaixo vê o botão.
+          Link da sala, dia e horário, e os temas de cada encontro (espanhol e inglês). A confirmação de
+          presença fecha 24 horas antes de cada encontro.
         </p>
       </div>
 
@@ -78,7 +77,7 @@ export default async function ClubePage() {
             <p className="text-sm">
               <span className="font-medium">{proximoTema.tema}</span>{" "}
               <span className="text-[var(--text-secondary)]">
-                ({new Date(`${proximoTema.data}T00:00:00`).toLocaleDateString("pt-BR")})
+                ({quandoEncontro(proximoTema)} · confirmação até {rotuloPrazo(proximoTema)})
               </span>
             </p>
 

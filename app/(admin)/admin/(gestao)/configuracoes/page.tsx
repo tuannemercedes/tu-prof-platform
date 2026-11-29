@@ -105,7 +105,7 @@ export default async function ConfiguracoesPage() {
         <div className="grid gap-2.5 [grid-template-columns:repeat(auto-fit,minmax(200px,1fr))]">
           {[
             { href: "/admin/materias", t: "Módulos e aulas", d: "Conteúdo das trilhas" },
-            { href: "/admin/clube", t: "Club Hispano", d: "Temas, link e presença" },
+            { href: "/admin/clube", t: "Clube do Prof", d: "Temas, link e presença" },
             { href: "/admin/glossario", t: "Glossário", d: "Termos e categorias" },
             { href: "/admin/fia", t: "Coleções da FIA", d: "Organização da biblioteca" },
           ].map((f) => (

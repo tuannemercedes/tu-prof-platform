@@ -19,14 +19,17 @@ export async function saveTema(formData: FormData) {
   const data = String(formData.get("data") || "");
   const tema = String(formData.get("tema") || "").trim();
   const descricao = String(formData.get("descricao") || "").trim() || null;
+  const idioma = formData.get("idioma") === "ingles" ? "ingles" : "espanhol";
+  const hora = String(formData.get("hora") || "19:00");
+  const ficha_url = String(formData.get("ficha_url") || "").trim() || null;
 
   if (!data || !tema) return { error: "Preencha o tema." };
 
   const supabase = await createClient();
 
   const { error } = id
-    ? await supabase.from("clube_temas").update({ data, tema, descricao }).eq("id", id)
-    : await supabase.from("clube_temas").upsert({ data, tema, descricao }, { onConflict: "data" });
+    ? await supabase.from("clube_temas").update({ data, tema, descricao, idioma, hora, ficha_url }).eq("id", id)
+    : await supabase.from("clube_temas").upsert({ data, tema, descricao, idioma, hora, ficha_url }, { onConflict: "data,idioma" });
 
   if (error) return { error: error.message };
 

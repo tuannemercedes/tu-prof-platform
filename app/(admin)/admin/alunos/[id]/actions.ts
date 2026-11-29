@@ -272,3 +272,41 @@ export async function desfazerDupla(formData: FormData) {
     .not("par_id", "is", null);
   atualizar(a);
 }
+
+// Fichas de aula: página (HTML colado) ou link (PDF, Docs, Canva…), ligada ou não a uma aula.
+export async function salvarFicha(formData: FormData) {
+  await requireStaff();
+  const aluno_id = txt(formData, "aluno_id");
+  const titulo = txt(formData, "titulo");
+  const arquivo = formData.get("arquivo");
+  const doArquivo =
+    arquivo instanceof File && arquivo.size > 0 && /\.html?$/i.test(arquivo.name) ? (await arquivo.text()).trim() || null : null;
+  const conteudo_html = doArquivo ?? txt(formData, "conteudo_html");
+  const url = txt(formData, "url");
+  if (!aluno_id || !titulo || (!conteudo_html && !url)) return;
+
+  const supabase = await createClient();
+  await supabase.from("fichas").insert({
+    aluno_id,
+    titulo,
+    descricao: txt(formData, "descricao"),
+    idioma: txt(formData, "idioma") ?? "espanhol",
+    aula_id: txt(formData, "aula_id"),
+    conteudo_html,
+    url: conteudo_html ? null : url,
+  });
+  revalidatePath(`/admin/alunos/${aluno_id}`);
+  revalidatePath("/aluno/fichas");
+  revalidatePath("/aluno/plano");
+}
+
+export async function excluirFicha(formData: FormData) {
+  await requireStaff();
+  const id = txt(formData, "id");
+  const aluno_id = txt(formData, "aluno_id");
+  if (!id) return;
+  const supabase = await createClient();
+  await supabase.from("fichas").delete().eq("id", id);
+  revalidatePath(`/admin/alunos/${aluno_id}`);
+  revalidatePath("/aluno/fichas");
+}

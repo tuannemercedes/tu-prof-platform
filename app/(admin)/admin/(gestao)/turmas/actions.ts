@@ -51,6 +51,20 @@ export async function updateTurmaSelo(formData: FormData) {
   revalidatePath("/admin/turmas");
 }
 
+// UZUS e programas incluídos (ex.: a Mentoria inclui o Espanhol Chave).
+// Quem já está no programa entra nos incluídos na hora (gatilho no banco).
+export async function updateTurmaAcessos(formData: FormData) {
+  const id = String(formData.get("id") || "");
+  if (!id) return;
+  const inclui = formData.getAll("inclui").map(String).filter((x) => x && x !== id);
+
+  const supabase = await createClient();
+  await supabase.from("turmas").update({ uzus: formData.get("uzus") === "on" }).eq("id", id);
+  await supabase.from("turma_inclui").delete().eq("turma_id", id);
+  if (inclui.length) await supabase.from("turma_inclui").insert(inclui.map((inclui_id) => ({ turma_id: id, inclui_id })));
+  revalidatePath("/admin/turmas");
+}
+
 export async function deleteTurma(formData: FormData) {
   const id = String(formData.get("id") || "");
   if (!id) return;

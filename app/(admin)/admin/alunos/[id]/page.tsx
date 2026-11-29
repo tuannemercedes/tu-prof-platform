@@ -32,6 +32,8 @@ import {
   salvarEtapa,
   formarDupla,
   desfazerDupla,
+  salvarFicha,
+  excluirFicha,
 } from "./actions";
 
 const card = "bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-[22px] flex flex-col gap-3.5";
@@ -79,6 +81,7 @@ export default async function FichaAlunoPage({
     { data: pedidos },
     { data: planosFin },
     { data: outrosAlunos },
+    { data: todasFichas },
   ] = await Promise.all([
     supabase.from("turma_membros").select("turma_id, turmas(id, nome, idioma)").eq("aluno_id", id),
     supabase
@@ -112,6 +115,7 @@ export default async function FichaAlunoPage({
       .order("inicio", { ascending: false })
       .limit(1),
     supabase.from("profiles").select("id, nome, email").eq("role", "aluno").neq("id", id).order("nome"),
+    supabase.from("fichas").select("id, titulo, descricao, idioma, aula_id, url, created_at").eq("aluno_id", id).order("created_at", { ascending: false }),
   ]);
   const parceira = aluno.dupla_com ? (outrosAlunos ?? []).find((o) => o.id === aluno.dupla_com) : null;
   const nomeParceira = parceira ? (parceira.nome || parceira.email).split(" ")[0] : null;
@@ -178,6 +182,7 @@ export default async function FichaAlunoPage({
     { chave: "aulas", label: "Aulas e tarefas" },
     { chave: "plano", label: "Plano" },
     { chave: "evolucao", label: "Evolução" },
+    { chave: "fichas", label: "Fichas de aula" },
     { chave: "glossario", label: "Glossário" },
     { chave: "dados", label: "Dados do aluno" },
   ];
@@ -672,6 +677,87 @@ export default async function FichaAlunoPage({
             programaSugerido={programas[0]?.nome ?? ""}
             podeEmitir={eu?.role === "admin"}
           />
+        </div>
+      )}
+
+      {aba === "fichas" && (
+        <div className="grid gap-5 items-start [grid-template-columns:repeat(auto-fit,minmax(320px,1fr))]">
+          <form action={salvarFicha} className={card}>
+            <h2 className={h2}>Nova ficha</h2>
+            <p className="m-0 text-sm text-[var(--text-secondary)]">
+              A ficha aparece para {primeiroNome}{nomeParceira ? ` e ${nomeParceira}` : ""} em Plano → Fichas de aula e dentro da aula escolhida.
+            </p>
+            <input type="hidden" name="aluno_id" value={id} />
+            <input type="hidden" name="idioma" value={idioma} />
+            <label className="flex flex-col gap-1.5 text-[13px] font-semibold">
+              Título
+              <input name="titulo" required placeholder="Ficha 4 · Negociar prazos" className={campo} />
+            </label>
+            <label className="flex flex-col gap-1.5 text-[13px] font-semibold">
+              Descrição (opcional)
+              <input name="descricao" placeholder="O tema da aula numa frase" className={campo} />
+            </label>
+            <label className="flex flex-col gap-1.5 text-[13px] font-semibold">
+              Aula
+              <select name="aula_id" defaultValue="" className={campo}>
+                <option value="">Sem aula ligada</option>
+                {aulas
+                  .filter((a) => a.data && a.status !== "cancelada")
+                  .slice(0, 40)
+                  .map((a) => (
+                    <option key={a.id} value={a.id}>
+                      {diaCurtoComMes(a.data!)} · {a.tema}
+                    </option>
+                  ))}
+              </select>
+            </label>
+            <label className="flex flex-col gap-1.5 text-[13px] font-semibold">
+              Link da ficha (PDF, Google Docs, Canva…)
+              <input type="url" name="url" placeholder="https://..." className={campo} />
+            </label>
+            <label className="flex flex-col gap-1.5 text-[13px] font-semibold">
+              Ou envie o arquivo da ficha (.html)
+              <input type="file" name="arquivo" accept=".html,.htm,text/html" className="text-[13px] font-normal" />
+            </label>
+            <label className="flex flex-col gap-1.5 text-[13px] font-semibold">
+              Ou cole o HTML da ficha
+              <textarea name="conteudo_html" rows={5} className="rounded-[10px] border border-[var(--border-strong)] bg-[var(--surface)] p-3 text-[13px] font-mono font-normal" />
+            </label>
+            <div>
+              <SubmitButton className={botao}>Publicar ficha</SubmitButton>
+            </div>
+          </form>
+          <section className={card}>
+            <h2 className={h2}>Fichas de {primeiroNome}</h2>
+            {(todasFichas ?? []).filter((f) => doIdiomaAtual(f.idioma)).length ? (
+              <ul className="m-0 p-0 list-none divide-y divide-[var(--border)] border border-[var(--border)] rounded-xl">
+                {(todasFichas ?? [])
+                  .filter((f) => doIdiomaAtual(f.idioma))
+                  .map((f) => {
+                    const aula = (todasAulas ?? []).find((a) => a.id === f.aula_id);
+                    return (
+                      <li key={f.id} className="p-3 flex items-start gap-3">
+                        <div className="flex-1 min-w-0 flex flex-col gap-0.5">
+                          <Link href={`/previa/${id}/fichas/${f.id}`} className="text-[15px] font-semibold hover:underline">
+                            {f.titulo}
+                          </Link>
+                          <span className="text-xs text-[var(--text-secondary)]">
+                            {aula ? `Aula: ${aula.tema}` : "Sem aula ligada"} · {f.url ? "link" : "página"}
+                          </span>
+                        </div>
+                        <form action={excluirFicha}>
+                          <input type="hidden" name="id" value={f.id} />
+                          <input type="hidden" name="aluno_id" value={id} />
+                          <ConfirmarExclusao rotulo="Excluir" aviso={`Excluir a ficha “${f.titulo}”? O aluno deixa de vê-la.`} />
+                        </form>
+                      </li>
+                    );
+                  })}
+              </ul>
+            ) : (
+              <p className="m-0 text-sm text-[var(--text-secondary)]">Nenhuma ficha ainda.</p>
+            )}
+          </section>
         </div>
       )}
 

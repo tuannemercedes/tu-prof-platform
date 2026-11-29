@@ -82,15 +82,14 @@ export async function getNovidadesParaAluno(
       (clubeTurmas ?? []).some((ct) => turmaIds.has(ct.turma_id)) || (clubeAlunos ?? []).length > 0;
   }
   if (temClube) {
-    (clubeTemas ?? []).forEach((t) => {
-      novidades.push({
-        id: t.id,
-        tipo: "clube",
-        titulo: `Novo tema no clube: ${t.tema}`,
-        href: "/aluno/clube",
-        criadoEm: t.created_at,
-      });
-    });
+    // Vários temas publicados de uma vez viram um aviso só.
+    const novos = clubeTemas ?? [];
+    if (novos.length === 1) {
+      novidades.push({ id: novos[0].id, tipo: "clube", titulo: `Novo tema no Clube do Prof: ${novos[0].tema}`, href: "/aluno/clube", criadoEm: novos[0].created_at });
+    } else if (novos.length > 1) {
+      const ultimo = novos.reduce((a, b) => (a.created_at > b.created_at ? a : b));
+      novidades.push({ id: ultimo.id, tipo: "clube", titulo: `${novos.length} novos temas no Clube do Prof`, href: "/aluno/clube", criadoEm: ultimo.created_at });
+    }
   }
 
   type PlanRow = {
