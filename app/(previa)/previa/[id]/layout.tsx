@@ -25,6 +25,7 @@ export default async function PreviaLayout({ children, params }: LayoutProps<"/p
 
   const valor = (chave: string) => config?.find((c) => c.chave === chave)?.valor;
   const primeiroNome = v.nome.split(" ")[0];
+  const { data: fotoAluno } = await supabase.from("profiles").select("foto_url").eq("id", id).maybeSingle();
 
   return (
     <>
@@ -40,6 +41,8 @@ export default async function PreviaLayout({ children, params }: LayoutProps<"/p
         <Suspense>
           <AlunoNav
             nome={primeiroNome}
+            foto={fotoAluno?.foto_url}
+            nomeCompleto={v.nome}
             idioma={{ atual: v.idioma, opcoes: v.opcoes }}
             base={v.base}
             previa

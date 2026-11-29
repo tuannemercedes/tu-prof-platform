@@ -5,6 +5,7 @@ import { useState } from "react";
 import { usePathname, useSearchParams } from "next/navigation";
 import SignOutButton from "./sign-out-button";
 import ThemeToggle from "./theme-toggle";
+import Avatar from "./avatar";
 import Logo from "./logo";
 import BotaoBarra from "./botao-barra";
 import NotificationBell from "./notification-bell";
@@ -23,6 +24,8 @@ type Props = {
   base?: string;
   previa?: boolean;
   temClube?: boolean;
+  foto?: string | null;
+  nomeCompleto?: string;
 };
 
 const ICONES: Record<string, React.ReactNode> = {
@@ -111,7 +114,7 @@ function Icone({ nome, ativo }: { nome: string; ativo: boolean }) {
   );
 }
 
-function LinksExtras({ appUrl, appLabel, contatoUrl, contatoLabel }: Omit<Props, "nome" | "novidades" | "pendencias" | "idioma" | "base" | "previa" | "temClube">) {
+function LinksExtras({ appUrl, appLabel, contatoUrl, contatoLabel }: Omit<Props, "nome" | "novidades" | "pendencias" | "idioma" | "base" | "previa" | "temClube" | "foto" | "nomeCompleto">) {
   return (
     <>
       {appUrl && (
@@ -138,7 +141,7 @@ function LinksExtras({ appUrl, appLabel, contatoUrl, contatoLabel }: Omit<Props,
   );
 }
 
-export default function AlunoNav({ nome, novidades = [], pendencias = [], idioma: idiomaBase, base = "/aluno", previa = false, temClube = false, ...extras }: Props) {
+export default function AlunoNav({ nome, novidades = [], pendencias = [], idioma: idiomaBase, base = "/aluno", previa = false, temClube = false, foto = null, nomeCompleto, ...extras }: Props) {
   const pathname = usePathname();
   const pedido = useSearchParams().get("idioma");
   // Na prévia o idioma escolhido vem do endereço.
@@ -164,7 +167,10 @@ export default function AlunoNav({ nome, novidades = [], pendencias = [], idioma
             <img src="/monograma-tp.png" alt="Tu Prof" className="barra-mono w-9 h-9" />
             <BotaoBarra />
           </div>
-          <p className="barra-texto text-xs text-[var(--on-navy-muted)] truncate">Olá, {nome}</p>
+          <Link href={previa ? "#" : "/aluno/perfil"} className="barra-texto flex items-center gap-2.5 pt-2 text-[var(--on-navy-muted)] hover:text-white">
+            <Avatar nome={nomeCompleto || nome} foto={foto} tamanho={34} className="ring-1 ring-[var(--gold)]/60" />
+            <span className="text-xs truncate">Olá, {nome}</span>
+          </Link>
           {idioma.opcoes.length > 1 && (
             <div className="barra-texto pt-3">
               <ChaveIdioma atual={idioma.atual} opcoes={idioma.opcoes} previa={previa} />
@@ -253,7 +259,10 @@ export default function AlunoNav({ nome, novidades = [], pendencias = [], idioma
             }}
           >
             <div className="flex items-center justify-between">
-              <p className="text-sm text-[var(--on-navy-muted)]">Olá, {nome}</p>
+              <span className="flex items-center gap-2.5 text-sm text-[var(--on-navy-muted)]">
+                <Avatar nome={nomeCompleto || nome} foto={foto} tamanho={36} />
+                Olá, {nome}
+              </span>
               <ThemeToggle />
             </div>
             {temClube && (

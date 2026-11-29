@@ -26,12 +26,14 @@ export default async function AlunoLayout({ children }: { children: React.ReactN
   ]);
 
   const valor = (chave: string) => config?.find((c) => c.chave === chave)?.valor;
-  const primeiroNome = (profile.nome || profile.email).split(" ")[0];
+  const primeiroNome = (profile.apelido || profile.nome || profile.email).split(" ")[0];
 
   return (
     <div className="min-h-screen flex flex-col sm:flex-row">
       <AlunoNav
         nome={primeiroNome}
+        foto={profile.foto_url}
+        nomeCompleto={profile.nome || profile.email}
         idioma={idioma}
         novidades={novidades}
         pendencias={pendencias}
