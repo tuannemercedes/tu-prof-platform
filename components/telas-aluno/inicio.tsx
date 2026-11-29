@@ -7,6 +7,7 @@ import { doIdioma, TEXTOS_IDIOMA } from "@/lib/idioma";
 import { lerPrevia, liberaEm, previaLiberada } from "@/lib/previa";
 import { getLiberados, liberado, nomeDoProfessor, rota, type Visao, filtroAulas } from "@/lib/visao";
 import TarefaItem from "@/components/tarefa-item";
+import PesquisaCartao from "@/components/pesquisa-cartao";
 import ClubeCartao from "@/components/clube-cartao";
 import { confirmacaoAberta, encontroAindaVem, getClubeAcessoParaAluno, quandoEncontro, rotuloPrazo } from "@/lib/clube";
 
@@ -77,6 +78,20 @@ export default async function TelaInicio({ v }: { v: Visao }) {
         pct: daTrilha.length ? Math.round((ok / daTrilha.length) * 100) : 0,
       };
     }
+  }
+
+  // Pesquisa de satisfação aberta para a empresa da pessoa (e ainda sem resposta dela).
+  const hojeISO = new Date().toISOString().slice(0, 10);
+  const { data: abertas } = await supabase
+    .from("pesquisas")
+    .select("id, titulo, empresa_id, pesquisa_respostas(aluno_id)")
+    .lte("aberta_em", hojeISO)
+    .gte("fecha_em", hojeISO);
+  let pesquisa = (abertas ?? []).find((q) => !(q.pesquisa_respostas ?? []).some((r: { aluno_id: string }) => r.aluno_id === v.alunoId)) ?? null;
+  if (pesquisa && v.previa) {
+    // Na prévia (equipe vê tudo), mostra só se a pessoa é de um grupo daquela empresa.
+    const { data: dela } = await supabase.from("turma_membros").select("turmas!inner(empresa_id)").eq("aluno_id", v.alunoId).eq("turmas.empresa_id", pesquisa.empresa_id).limit(1);
+    if (!dela?.length) pesquisa = null;
   }
 
   // Club Tu Prof: o próximo encontro do idioma em que a pessoa está.
@@ -225,6 +240,7 @@ export default async function TelaInicio({ v }: { v: Visao }) {
                 {nomeProfessor && <span className="text-[13px] text-[var(--text-secondary)]">{nomeProfessor}</span>}
               </div>
             )}
+            {pesquisa && <PesquisaCartao id={pesquisa.id} titulo={pesquisa.titulo} previa={v.previa} />}
             {clube && (
               <ClubeCartao
                 temaId={clube.id}

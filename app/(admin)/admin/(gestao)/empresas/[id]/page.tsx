@@ -25,7 +25,12 @@ import {
   salvarEmpresa,
   salvarGrupo,
   salvarDiagnostico,
+  removerAcessoRh,
+  abrirPesquisa,
+  encerrarPesquisa,
 } from "../actions";
+import AcessoRhForm from "@/components/acesso-rh-form";
+import ResetPasswordButton from "@/components/reset-password-button";
 
 const campo = "h-[42px] rounded-[10px] border border-[var(--border-strong)] bg-[var(--surface)] px-3 text-[15px] font-normal";
 const rotulo = "flex flex-col gap-1.5 text-[13px] font-semibold";
@@ -36,6 +41,7 @@ const cartao = "bg-[var(--surface)] border border-[var(--border)] rounded-[18px]
 const ABAS = [
   { v: "grupos", l: "Grupos e aulas" },
   { v: "diagnostico", l: "Diagnóstico de entrada" },
+  { v: "pesquisa", l: "Pesquisa" },
   { v: "contrato", l: "Contrato" },
   { v: "dados", l: "Dados da empresa" },
 ];
@@ -160,6 +166,12 @@ export default async function EmpresaPage({
         ])
       : [{ data: null }, { data: null }, { data: null }];
   const competencias = lerCompetencias(cfgComp?.valor);
+  const [{ data: acessosRh }, { data: pesquisas }] = await Promise.all([
+    aba === "dados" ? supabase.from("profiles").select("id, nome, email").eq("role", "rh").eq("empresa_id", empresa.id) : Promise.resolve({ data: null }),
+    aba === "pesquisa"
+      ? supabase.from("pesquisas").select("id, titulo, aberta_em, fecha_em, pesquisa_respostas(nota, ajudou, melhorar)").eq("empresa_id", empresa.id).order("aberta_em", { ascending: false })
+      : Promise.resolve({ data: null }),
+  ]);
 
   return (
     <div className="flex flex-col gap-6">
@@ -595,6 +607,100 @@ export default async function EmpresaPage({
           </label>
           <SubmitButton className={`${botao} self-start`}>Salvar</SubmitButton>
         </form>
+      )}
+
+      {aba === "dados" && (
+        <section className={`${cartao} flex flex-col gap-4 max-w-2xl`}>
+          <div className="flex flex-col gap-1">
+            <h2 className="m-0 font-serif font-semibold text-2xl">Portal do RH</h2>
+            <p className="m-0 text-sm text-[var(--text-secondary)]">
+              Login só de leitura para o RH acompanhar frequência, temas, evolução, satisfação e contrato da empresa. Ele vê apenas a
+              própria empresa e não vê valores nem dados pessoais dos colaboradores.
+            </p>
+          </div>
+          {(acessosRh ?? []).length > 0 && (
+            <ul className="m-0 p-0 list-none divide-y divide-[var(--border)] border border-[var(--border)] rounded-xl">
+              {(acessosRh ?? []).map((r) => (
+                <li key={r.id} className="p-3 flex flex-wrap items-center gap-3">
+                  <span className="flex-1 min-w-0 text-sm">
+                    <b>{r.nome || r.email}</b> <span className="text-[var(--text-secondary)]">{r.email}</span>
+                  </span>
+                  <ResetPasswordButton alunoId={r.id} />
+                  <form action={removerAcessoRh}>
+                    <input type="hidden" name="id" value={r.id} />
+                    <input type="hidden" name="empresa_id" value={empresa.id} />
+                    <ConfirmarExclusao rotulo="Remover acesso" aviso={`Remove o login de ${r.email}.`} />
+                  </form>
+                </li>
+              ))}
+            </ul>
+          )}
+          <AcessoRhForm empresaId={empresa.id} emailSugerido={(acessosRh ?? []).length ? null : empresa.contato_email} nomeSugerido={(acessosRh ?? []).length ? null : empresa.contato_nome} />
+        </section>
+      )}
+
+      {aba === "pesquisa" && (
+        <div className="flex flex-col gap-4 max-w-3xl">
+          <p className="m-0 text-sm text-[var(--text-secondary)]">
+            Uma pergunta de 0 a 10 e dois campos curtos, respondidos em um minuto no Início de cada participante. As respostas são anônimas
+            no relatório do RH. Sugestão: uma rodada por trimestre, antes do relatório.
+          </p>
+          <form action={abrirPesquisa} className={`${cartao} flex flex-wrap items-end gap-3`}>
+            <input type="hidden" name="empresa_id" value={empresa.id} />
+            <label className={`${rotulo} flex-1 min-w-[220px]`}>
+              Título
+              <input name="titulo" defaultValue="Como estão as aulas?" className={campo} />
+            </label>
+            <label className={rotulo}>
+              Fica aberta por
+              <select name="dias" defaultValue="14" className={campo}>
+                {[7, 14, 21].map((d) => (
+                  <option key={d} value={d}>
+                    {d} dias
+                  </option>
+                ))}
+              </select>
+            </label>
+            <SubmitButton className={botao} pendingText="Abrindo..." savedText="✓ Aberta">
+              Abrir pesquisa
+            </SubmitButton>
+          </form>
+          {(pesquisas ?? []).map((q) => {
+            const rs = (q.pesquisa_respostas ?? []) as { nota: number; ajudou: string | null; melhorar: string | null }[];
+            const aberta = hoje >= q.aberta_em && hoje <= q.fecha_em;
+            const media = rs.length ? Math.round((rs.reduce((s2, r) => s2 + r.nota, 0) / rs.length) * 10) / 10 : null;
+            const nps = rs.length ? Math.round(((rs.filter((r) => r.nota >= 9).length - rs.filter((r) => r.nota <= 6).length) / rs.length) * 100) : null;
+            return (
+              <details key={q.id} className={cartao} open={aberta}>
+                <summary className="list-none cursor-pointer flex flex-wrap justify-between gap-2">
+                  <span className="font-semibold">
+                    {q.titulo} {aberta && <span className="ml-1 text-xs text-[var(--success-text)]">aberta até {dataCurta(q.fecha_em)}</span>}
+                  </span>
+                  <span className="text-sm text-[var(--text-secondary)]">
+                    {rs.length} de {pessoas} responderam{media != null ? ` · nota ${media} · NPS ${nps}` : ""}
+                  </span>
+                </summary>
+                <div className="pt-3 flex flex-col gap-2">
+                  {rs.length === 0 && <p className="m-0 text-sm text-[var(--text-secondary)]">Ainda sem respostas.</p>}
+                  {rs.map((r, k) => (
+                    <div key={k} className="rounded-xl border border-[var(--border)] p-3 text-sm flex flex-col gap-1">
+                      <b>Nota {r.nota}</b>
+                      {r.ajudou && <span>Ajudou: {r.ajudou}</span>}
+                      {r.melhorar && <span>Melhorar: {r.melhorar}</span>}
+                    </div>
+                  ))}
+                  {aberta && (
+                    <form action={encerrarPesquisa}>
+                      <input type="hidden" name="id" value={q.id} />
+                      <input type="hidden" name="empresa_id" value={empresa.id} />
+                      <SubmitButton className={botaoLinha}>Encerrar agora</SubmitButton>
+                    </form>
+                  )}
+                </div>
+              </details>
+            );
+          })}
+        </div>
       )}
 
       {aba === "dados" && (
