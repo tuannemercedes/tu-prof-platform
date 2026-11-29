@@ -44,6 +44,7 @@ export default async function EquipeInicioPage({
   }
 
   // Financeiro (só na visão da fundadora): mensalidades em atraso e contratos perto do fim.
+  let empresasRenovar: { id: string; nome: string; fim: string }[] = [];
   let financeiro: { atrasadas: { cliente: string; valor: number; vencimento: string }[]; vencendo: { cliente: string; fim: string }[] } = {
     atrasadas: [],
     vencendo: [],
@@ -51,10 +52,15 @@ export default async function EquipeInicioPage({
   if (ehAdmin && !visaoProfessor) {
     const hoje = diaISO(new Date());
     await supabase.rpc("gerar_mensalidades");
-    const [{ data: cob }, { data: planos }] = await Promise.all([
+    const [{ data: cob }, { data: planos }, { data: contratosEmp }] = await Promise.all([
       supabase.from("cobrancas").select("cliente, valor, vencimento").is("pago_em", null).lt("vencimento", hoje).order("vencimento"),
       supabase.from("planos_alunos").select("cliente, inicio, meses, encerrado_em").is("encerrado_em", null).not("meses", "is", null),
+      supabase.from("contratos").select("fim, empresas(id, nome)").gte("fim", hoje).lte("fim", somarDias(hoje, 30)),
     ]);
+    empresasRenovar = (contratosEmp ?? []).map((k) => {
+      const e = k.empresas as unknown as { id: string; nome: string } | null;
+      return { id: e?.id ?? "", nome: e?.nome ?? "Empresa", fim: k.fim as string };
+    });
     financeiro = {
       atrasadas: (cob ?? []).map((c) => ({ ...c, valor: Number(c.valor) })),
       vencendo: (planos ?? [])
@@ -110,6 +116,14 @@ export default async function EquipeInicioPage({
       acao: "Ver",
       cor: "#c2553e",
       href: "/admin/financeiro?aba=cobrancas",
+    })),
+    ...empresasRenovar.map((e, i) => ({
+      chave: `emp-${i}`,
+      titulo: `Contrato da ${e.nome} termina em ${dataCurta(e.fim)}`,
+      meta: "Mande o relatório do RH e converse sobre a renovação",
+      acao: "Ver",
+      cor: "#c9a24d",
+      href: `/admin/empresas/${e.id}?aba=contrato`,
     })),
     ...financeiro.vencendo.map((p, i) => ({
       chave: `ven-${i}`,

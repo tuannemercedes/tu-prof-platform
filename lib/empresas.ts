@@ -157,3 +157,30 @@ export async function getEmpresas(supabase: Supa, empresaId?: string): Promise<E
       })),
   }));
 }
+
+// Consumo do contrato: aulas feitas × previstas (no mês e desde o início) e dias até o fim.
+export function consumoContrato(c: Contrato | null, grupos: Grupo[], hoje = diaISO(new Date())) {
+  if (!c) return null;
+  const doContrato = grupos.filter((g) => !c.idioma || g.idioma === c.idioma || c.idioma === "espanhol_ingles");
+  const feitas = doContrato.flatMap((g) => g.aulas).filter((a) => a.status === "realizada" && a.data);
+  const mes = hoje.slice(0, 7);
+  const mesFeitas = feitas.filter((a) => diaISO(a.data!).slice(0, 7) === mes).length;
+  const desde = c.inicio ?? null;
+  const totalFeitas = feitas.filter((a) => !desde || diaISO(a.data!) >= desde).length;
+  let mesesCorridos = 0;
+  if (desde && desde <= hoje) {
+    const [a1, m1] = desde.split("-").map(Number);
+    const [a2, m2] = hoje.split("-").map(Number);
+    mesesCorridos = (a2 - a1) * 12 + (m2 - m1) + 1;
+  }
+  const totalPrevistas = c.aulas_mes ? c.aulas_mes * mesesCorridos : null;
+  const diasParaFim = c.fim ? Math.round((Date.parse(c.fim) - Date.parse(hoje)) / 86400000) : null;
+  return {
+    mesFeitas,
+    mesPrevistas: c.aulas_mes,
+    totalFeitas,
+    totalPrevistas,
+    diasParaFim,
+    renovar: diasParaFim != null && diasParaFim >= 0 && diasParaFim <= 30,
+  };
+}

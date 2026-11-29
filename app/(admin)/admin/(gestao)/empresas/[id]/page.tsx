@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
-import { contratoAtual, dataCurta, frequencia, getEmpresas, moeda, type AulaGrupo, type Grupo } from "@/lib/empresas";
+import { consumoContrato, contratoAtual, dataCurta, frequencia, getEmpresas, moeda, type AulaGrupo, type Grupo } from "@/lib/empresas";
+import { lerCompetencias, NIVEIS } from "@/lib/evolucao";
 import { diaISO, quandoCompleto } from "@/lib/datas";
 import { IDIOMAS, rotuloIdioma } from "@/lib/programas";
 import SubmitButton from "@/components/submit-button";
@@ -23,6 +24,7 @@ import {
   salvarContrato,
   salvarEmpresa,
   salvarGrupo,
+  salvarDiagnostico,
 } from "../actions";
 
 const campo = "h-[42px] rounded-[10px] border border-[var(--border-strong)] bg-[var(--surface)] px-3 text-[15px] font-normal";
@@ -33,6 +35,7 @@ const cartao = "bg-[var(--surface)] border border-[var(--border)] rounded-[18px]
 
 const ABAS = [
   { v: "grupos", l: "Grupos e aulas" },
+  { v: "diagnostico", l: "Diagnóstico de entrada" },
   { v: "contrato", l: "Contrato" },
   { v: "dados", l: "Dados da empresa" },
 ];
@@ -146,6 +149,17 @@ export default async function EmpresaPage({
   const hoje = diaISO(new Date());
   const c = contratoAtual(empresa.contratos);
   const pessoas = empresa.grupos.reduce((s, g) => s + g.participantes.length, 0);
+  const consumo = consumoContrato(c, empresa.grupos, hoje);
+  const todos = [...new Map(empresa.grupos.flatMap((g) => g.participantes).map((p) => [p.id, p])).values()];
+  const [{ data: diags }, { data: cfgComp }, { data: cpsDiag }] =
+    aba === "diagnostico"
+      ? await Promise.all([
+          supabase.from("diagnosticos").select("aluno_id, data, nivel, objetivo, uso, desafio, checkpoint_id").in("aluno_id", todos.map((p) => p.id).concat("00000000-0000-0000-0000-000000000000")),
+          supabase.from("configuracoes").select("valor").eq("chave", "competencias").maybeSingle(),
+          supabase.from("checkpoints").select("id, niveis").eq("titulo", "Diagnóstico de entrada").in("aluno_id", todos.map((p) => p.id).concat("00000000-0000-0000-0000-000000000000")),
+        ])
+      : [{ data: null }, { data: null }, { data: null }];
+  const competencias = lerCompetencias(cfgComp?.valor);
 
   return (
     <div className="flex flex-col gap-6">
@@ -161,6 +175,32 @@ export default async function EmpresaPage({
               {c?.max_acessos ? ` · ${pessoas} de ${c.max_acessos} acessos` : ` · ${pessoas} participantes`}
               {empresa.contato_nome ? ` · RH: ${empresa.contato_nome}` : ""}
             </p>
+            {consumo && (
+              <p className="m-0 text-sm">
+                {consumo.mesPrevistas ? (
+                  <>
+                    <b>Este mês:</b> {consumo.mesFeitas} de {consumo.mesPrevistas} aulas
+                    {consumo.mesFeitas > consumo.mesPrevistas && <span className="text-[var(--danger-text)] font-semibold"> (acima do contratado)</span>}
+                  </>
+                ) : (
+                  <>
+                    <b>Este mês:</b> {consumo.mesFeitas} {consumo.mesFeitas === 1 ? "aula" : "aulas"}
+                  </>
+                )}
+                {consumo.totalPrevistas != null && (
+                  <>
+                    {" "}
+                    · <b>Desde o início:</b> {consumo.totalFeitas} de {consumo.totalPrevistas} previstas
+                  </>
+                )}
+                {c?.fim && <> · contrato até {dataCurta(c.fim)}</>}
+              </p>
+            )}
+            {consumo?.renovar && (
+              <p className="m-0 text-sm font-semibold text-[var(--gold-text)]">
+                O contrato termina em {consumo.diasParaFim} {consumo.diasParaFim === 1 ? "dia" : "dias"}: hora de mandar o relatório e conversar sobre a renovação.
+              </p>
+            )}
             {c?.max_acessos && pessoas > c.max_acessos ? (
               <p className="m-0 text-sm font-semibold text-[var(--danger-text)]">
                 {pessoas - c.max_acessos} {pessoas - c.max_acessos === 1 ? "pessoa" : "pessoas"} acima do contratado. Vale falar com o RH sobre ajuste.
@@ -415,6 +455,78 @@ export default async function EmpresaPage({
               Criar grupo
             </SubmitButton>
           </form>
+        </div>
+      )}
+
+      {aba === "diagnostico" && (
+        <div className="flex flex-col gap-4 max-w-3xl">
+          <p className="m-0 text-sm text-[var(--text-secondary)]">
+            Feito na primeira conversa com cada pessoa. As competências viram o ponto de partida da evolução, e o relatório do RH compara
+            esse início com o momento atual. {(diags ?? []).length} de {todos.length} {todos.length === 1 ? "pessoa" : "pessoas"} com diagnóstico.
+          </p>
+          {todos.length === 0 && <p className="m-0 text-sm">Adicione participantes aos grupos para fazer os diagnósticos.</p>}
+          {todos.map((p) => {
+            const d = (diags ?? []).find((x) => x.aluno_id === p.id);
+            const niveis = ((cpsDiag ?? []).find((x) => x.id === d?.checkpoint_id)?.niveis ?? {}) as Record<string, number>;
+            return (
+              <details key={p.id} className={cartao} open={!d && todos.length <= 3}>
+                <summary className="list-none cursor-pointer flex flex-wrap items-center justify-between gap-2">
+                  <span className="font-semibold">{p.nome}</span>
+                  <span className={`text-xs font-semibold ${d ? "text-[var(--success-text)]" : "text-[var(--gold-text)]"}`}>
+                    {d ? `Feito em ${dataCurta(d.data)}${d.nivel ? ` · ${d.nivel}` : ""}` : "Pendente"}
+                  </span>
+                </summary>
+                <form action={salvarDiagnostico} className="pt-4 flex flex-col gap-3">
+                  <input type="hidden" name="aluno_id" value={p.id} />
+                  <input type="hidden" name="empresa_id" value={empresa.id} />
+                  <input type="hidden" name="idioma" value={c?.idioma === "ingles" ? "ingles" : "espanhol"} />
+                  <div className="grid sm:grid-cols-[160px_1fr] gap-3">
+                    <label className={rotulo}>
+                      Data
+                      <input type="date" name="data" defaultValue={d?.data ?? hoje} className={campo} />
+                    </label>
+                    <label className={rotulo}>
+                      Nível (uso interno)
+                      <input name="nivel" defaultValue={d?.nivel ?? ""} placeholder="Ex.: A2 / B1" className={campo} />
+                    </label>
+                  </div>
+                  <label className={rotulo}>
+                    Objetivo
+                    <input name="objetivo" defaultValue={d?.objetivo ?? ""} placeholder="Ex.: conduzir as reuniões semanais com o time do México" className={campo} />
+                  </label>
+                  <label className={rotulo}>
+                    Onde usa o idioma
+                    <input name="uso" defaultValue={d?.uso ?? ""} placeholder="Ex.: calls com clientes, e-mails, apresentações para a diretoria" className={campo} />
+                  </label>
+                  <label className={rotulo}>
+                    Maior desafio hoje
+                    <input name="desafio" defaultValue={d?.desafio ?? ""} placeholder="Ex.: entende, mas trava para responder rápido" className={campo} />
+                  </label>
+                  <fieldset className="flex flex-col gap-2">
+                    <legend className="text-[13px] font-semibold mb-1.5">Ponto de partida por competência</legend>
+                    {competencias.map((comp) => (
+                      <label key={comp} className="flex flex-wrap items-center justify-between gap-2 text-sm">
+                        {comp}
+                        <select name={`comp:${comp}`} defaultValue={niveis[comp] ? String(niveis[comp]) : ""} className={`${campo} h-10`}>
+                          <option value="">—</option>
+                          {NIVEIS.map((n) => (
+                            <option key={n.valor} value={n.valor}>
+                              {n.rotulo}
+                            </option>
+                          ))}
+                        </select>
+                      </label>
+                    ))}
+                  </fieldset>
+                  <div>
+                    <SubmitButton className={botao} pendingText="Salvando..." savedText="✓ Salvo">
+                      Salvar diagnóstico
+                    </SubmitButton>
+                  </div>
+                </form>
+              </details>
+            );
+          })}
         </div>
       )}
 
