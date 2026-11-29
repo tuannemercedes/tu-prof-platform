@@ -28,6 +28,7 @@ export const getProfile = cache(async () => {
 
 export function homeFor(role: string | null | undefined) {
   if (role === "admin" || role === "professor") return "/admin";
+  if (role === "rh") return "/rh";
   return "/aluno";
 }
 
@@ -43,6 +44,14 @@ export async function requireStaff() {
   const profile = await getProfile();
   if (!profile) redirect("/login");
   if (profile.role !== "admin" && profile.role !== "professor") redirect(homeFor(profile.role));
+  return profile;
+}
+
+// RH de uma empresa cliente: só o portal da própria empresa.
+export async function requireRh() {
+  const profile = await getProfile();
+  if (!profile) redirect("/login");
+  if (profile.role !== "rh" || !profile.empresa_id) redirect(homeFor(profile.role));
   return profile;
 }
 

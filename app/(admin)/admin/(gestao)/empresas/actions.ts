@@ -311,3 +311,64 @@ export async function salvarDiagnostico(formData: FormData) {
   });
   revalidatePath(`/admin/empresas/${empresa_id}`);
 }
+
+// Portal do RH: cria o login (só leitura) de alguém do RH da empresa.
+export async function criarAcessoRh(formData: FormData): Promise<{ error?: string; email?: string; senha?: string | null }> {
+  await requireAdmin();
+  const empresa_id = String(formData.get("empresa_id"));
+  const email = String(formData.get("email") || "").trim().toLowerCase();
+  const nome = txt(formData, "nome");
+  if (!email) return { error: "Informe o e-mail." };
+  const admin = createAdminClient();
+  const senha = generatePassword();
+  const { data, error } = await admin.auth.admin.createUser({ email, password: senha, email_confirm: true });
+  let id = data?.user?.id;
+  if (error) {
+    if (!error.message.toLowerCase().includes("already")) return { error: error.message };
+    const { data: lista } = await admin.auth.admin.listUsers();
+    id = lista?.users.find((u) => u.email?.toLowerCase() === email)?.id;
+  }
+  if (!id) return { error: "Não foi possível criar o acesso." };
+  const { data: atual } = await admin.from("profiles").select("role").eq("id", id).maybeSingle();
+  if (atual?.role && atual.role !== "rh" && atual.role !== "aluno") return { error: "Esse e-mail já é de alguém da equipe." };
+  if (atual?.role === "aluno") return { error: "Esse e-mail já é de um aluno. Use outro e-mail para o acesso do RH." };
+  await admin.from("profiles").update({ role: "rh", empresa_id, ...(nome ? { nome } : {}) }).eq("id", id);
+  revalidatePath(`/admin/empresas/${empresa_id}`);
+  return { email, senha: error ? null : senha };
+}
+
+export async function removerAcessoRh(formData: FormData) {
+  await requireAdmin();
+  const id = String(formData.get("id"));
+  const empresa_id = String(formData.get("empresa_id"));
+  const admin = createAdminClient();
+  await admin.auth.admin.deleteUser(id);
+  revalidatePath(`/admin/empresas/${empresa_id}`);
+}
+
+// Pesquisa de satisfação: abre uma rodada para os participantes da empresa.
+export async function abrirPesquisa(formData: FormData) {
+  await requireAdmin();
+  const empresa_id = String(formData.get("empresa_id"));
+  const dias = Math.max(3, Math.min(30, Number(formData.get("dias")) || 14));
+  const hoje = new Date();
+  const fim = new Date(hoje.getTime() + dias * 86400000);
+  const supabase = await createClient();
+  await supabase.from("pesquisas").insert({
+    empresa_id,
+    titulo: txt(formData, "titulo") ?? "Como estão as aulas?",
+    aberta_em: hoje.toISOString().slice(0, 10),
+    fecha_em: fim.toISOString().slice(0, 10),
+  });
+  revalidatePath(`/admin/empresas/${empresa_id}`);
+}
+
+export async function encerrarPesquisa(formData: FormData) {
+  await requireAdmin();
+  const id = String(formData.get("id"));
+  const empresa_id = String(formData.get("empresa_id"));
+  const ontem = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
+  const supabase = await createClient();
+  await supabase.from("pesquisas").update({ fecha_em: ontem }).eq("id", id);
+  revalidatePath(`/admin/empresas/${empresa_id}`);
+}

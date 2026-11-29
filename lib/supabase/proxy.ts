@@ -37,6 +37,7 @@ export async function updateSession(request: NextRequest) {
     request.nextUrl.pathname.startsWith("/professor") ||
     request.nextUrl.pathname.startsWith("/previa") ||
     request.nextUrl.pathname.startsWith("/relatorio") ||
+    request.nextUrl.pathname.startsWith("/rh") ||
     request.nextUrl.pathname.startsWith("/aluno");
 
   // Já entrou: a tela de login leva direto para a plataforma (atualizar a página
