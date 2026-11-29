@@ -107,3 +107,15 @@ ul.lista{margin:6px 0 0;padding-left:20px}ul.lista li{margin:5px 0}
 .expr .pt,.erros .pt{display:block;font-size:14px;color:var(--suave);margin-top:2px}
 .cena details{margin-top:10px;font-size:14.5px}
 .cena summary{cursor:pointer;color:var(--ourot);font-weight:700}
+
+.topo .baixar{margin-left:auto;font:inherit;font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--ourot);background:transparent;border:1px solid currentColor;border-radius:999px;padding:6px 12px;cursor:pointer}
+.topo .baixar+span,.topo span+.baixar{margin-left:12px}
+@media print{
+  @page{size:A4;margin:14mm}
+  body{background:#fff!important}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .w{max-width:none!important;padding:0!important}
+  .baixar,.ouvir,button[data-src],[data-ouvir],audio,.tocador,.cena button,.bt{display:none!important}
+  .expr,.missao,li,.grid2>.card{break-inside:avoid}
+  h2{break-after:avoid}
+}

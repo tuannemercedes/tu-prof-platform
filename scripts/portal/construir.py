@@ -15,8 +15,8 @@ import gerar as G  # motor do Chave: exercícios, páginas livres, áudios
 
 G.VOZES["es3"] = ("es_ES-sharvard-medium", 0)
 G.VOZES.setdefault("mx_m2", ("es_ES-davefx-medium", None))
-G.TOPO = G.TOPO.replace("<span>Espanhol Chave</span>", "<span>O Portal</span>").replace("chave.css?v=2", "chave.css?v=3")
-G.FIM = G.FIM.replace("chave.js?v=2", "chave.js?v=3")
+G.TOPO = G.TOPO.replace("<span>Espanhol Chave</span>", "<span>O Portal</span>")
+# (mesma versão de css/js do Chave)
 
 
 def salvar(rel, conteudo):

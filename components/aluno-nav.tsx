@@ -22,6 +22,7 @@ type Props = {
   contatoLabel?: string | null;
   base?: string;
   previa?: boolean;
+  temClube?: boolean;
 };
 
 const ICONES: Record<string, React.ReactNode> = {
@@ -45,6 +46,12 @@ const ICONES: Record<string, React.ReactNode> = {
       <path d="M4 19a2 2 0 0 0 2 2h13" />
     </>
   ),
+  clube: (
+    <>
+      <path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z" />
+      <path d="M9 11h.01M12.5 11h.01M16 11h.01" />
+    </>
+  ),
   evolucao: <path d="M4 20V10M10 20V4M16 20v-7M22 20H2" />,
   cartas: (
     <>
@@ -55,7 +62,7 @@ const ICONES: Record<string, React.ReactNode> = {
 };
 
 // Caminhos relativos à base ("/aluno" para o aluno, "/previa/<id>" na prévia da equipe).
-const ITENS = [
+const ITENS: { chave: string; caminho: string; label: string; ativo: (p: string) => boolean; soComClube?: boolean }[] = [
   { chave: "inicio", caminho: "", label: "Início", ativo: (p: string) => p === "" },
   {
     chave: "trilha",
@@ -67,8 +74,10 @@ const ITENS = [
     chave: "plano",
     caminho: "/plano",
     label: "Plano",
-    ativo: (p: string) => ["/plano", "/planner", "/cronograma", "/calendario", "/clube", "/aula", "/fichas"].some((r) => p.startsWith(r)),
+    ativo: (p: string) => ["/plano", "/planner", "/cronograma", "/calendario", "/aula", "/fichas"].some((r) => p.startsWith(r)),
   },
+  // Só aparece para quem tem o Club (barra lateral e menu "Mais" do celular).
+  { chave: "clube", caminho: "/clube", label: "Club Tu Prof", ativo: (p: string) => p.startsWith("/clube"), soComClube: true },
   {
     chave: "biblioteca",
     caminho: "/acervo",
@@ -102,7 +111,7 @@ function Icone({ nome, ativo }: { nome: string; ativo: boolean }) {
   );
 }
 
-function LinksExtras({ appUrl, appLabel, contatoUrl, contatoLabel }: Omit<Props, "nome" | "novidades" | "pendencias" | "idioma" | "base" | "previa">) {
+function LinksExtras({ appUrl, appLabel, contatoUrl, contatoLabel }: Omit<Props, "nome" | "novidades" | "pendencias" | "idioma" | "base" | "previa" | "temClube">) {
   return (
     <>
       {appUrl && (
@@ -129,7 +138,7 @@ function LinksExtras({ appUrl, appLabel, contatoUrl, contatoLabel }: Omit<Props,
   );
 }
 
-export default function AlunoNav({ nome, novidades = [], pendencias = [], idioma: idiomaBase, base = "/aluno", previa = false, ...extras }: Props) {
+export default function AlunoNav({ nome, novidades = [], pendencias = [], idioma: idiomaBase, base = "/aluno", previa = false, temClube = false, ...extras }: Props) {
   const pathname = usePathname();
   const pedido = useSearchParams().get("idioma");
   // Na prévia o idioma escolhido vem do endereço.
@@ -164,7 +173,7 @@ export default function AlunoNav({ nome, novidades = [], pendencias = [], idioma
         </div>
 
         <nav aria-label="Menu principal" className="flex flex-col gap-1">
-          {ITENS.map((item) => {
+          {ITENS.filter((item) => !item.soComClube || temClube).map((item) => {
             const ativo = item.ativo(relativo);
             return (
               <Link
@@ -247,6 +256,11 @@ export default function AlunoNav({ nome, novidades = [], pendencias = [], idioma
               <p className="text-sm text-[var(--on-navy-muted)]">Olá, {nome}</p>
               <ThemeToggle />
             </div>
+            {temClube && (
+              <Link href={href("/clube")} className="block text-center rounded-xl border border-current text-sm font-semibold px-3 py-2.5">
+                Club Tu Prof
+              </Link>
+            )}
             <LinksExtras {...extras} />
             <Link href={previa ? "#" : "/aluno/perfil"} className="block text-sm py-2">
               Meu perfil
@@ -263,7 +277,7 @@ export default function AlunoNav({ nome, novidades = [], pendencias = [], idioma
         aria-label="Menu principal"
         className="sm:hidden fixed bottom-0 inset-x-0 z-30 grid grid-cols-6 bg-[var(--surface)] border-t border-[var(--border)] pb-[env(safe-area-inset-bottom)]"
       >
-        {ITENS.map((item) => {
+        {ITENS.filter((item) => !item.soComClube).map((item) => {
           const ativo = item.ativo(relativo);
           return (
             <Link

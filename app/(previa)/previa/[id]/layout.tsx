@@ -5,6 +5,7 @@ import { requireStaff } from "@/lib/dal";
 import { createClient } from "@/lib/supabase/server";
 import { visaoPrevia } from "@/lib/visao";
 import { temUzus } from "@/lib/uzus";
+import { getClubeAcessoParaAluno } from "@/lib/clube";
 import AlunoNav from "@/components/aluno-nav";
 import BarraVoltar from "@/components/barra-voltar";
 
@@ -14,10 +15,11 @@ export default async function PreviaLayout({ children, params }: LayoutProps<"/p
   await requireStaff();
   const { id } = await params;
   const supabase = await createClient();
-  const [v, { data: config }, uzus] = await Promise.all([
+  const [v, { data: config }, uzus, temClube] = await Promise.all([
     visaoPrevia(supabase, id),
     supabase.from("configuracoes").select("chave, valor"),
     temUzus(supabase, id),
+    getClubeAcessoParaAluno(supabase, id),
   ]);
   if (!v) notFound();
 
@@ -42,6 +44,7 @@ export default async function PreviaLayout({ children, params }: LayoutProps<"/p
             base={v.base}
             previa
             appUrl={uzus ? valor("app_treino_url") : undefined}
+        temClube={temClube}
             appLabel={valor("app_treino_label")}
             contatoUrl={valor("contato_url")}
             contatoLabel={valor("contato_label")}
