@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 
 export type AudioGravado = { blob: Blob; url: string; ext: string };
 
-const LIMITE_PADRAO = 180;
+const LIMITE_PADRAO = 300;
 
 function mm(s: number) {
   return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;

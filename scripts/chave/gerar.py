@@ -17,6 +17,12 @@ VOZES = {
     "ar": ("es_AR-daniela-high", None),
     "es": ("es_ES-sharvard-medium", 1),
     "es2": ("es_ES-davefx-medium", None),
+    # Sotaques por país (no Piper, a voz mais próxima; na Azure, a voz do país).
+    "cl": ("es_AR-daniela-high", None),
+    "co": ("es_ES-sharvard-medium", 1),
+    "pe": ("es_ES-sharvard-medium", 1),
+    "ar_m": ("es_ES-sharvard-medium", 0),
+    "es3": ("es_ES-sharvard-medium", 0),
 }
 PEDIDOS = {}  # caminho -> (voz, texto)
 
@@ -126,9 +132,12 @@ def gerar_audios():
 
 
 if __name__ == "__main__":
-    import comece, modulo1, modulo2, modulo3
+    import comece, modulo1, modulo2, modulo3, modulo4
 
-    estrutura = [comece.gerar(), modulo1.gerar(), modulo2.gerar(), modulo3.gerar()]
+    m4 = modulo4.gerar()
+    c = comece.gerar()
+    c["fases"].append(m4.pop("teste"))  # o Teste de Ponto de Partida mora no Comece aqui
+    estrutura = [c, modulo1.gerar(), modulo2.gerar(), modulo3.gerar(), m4]
     json.dump(estrutura, open(os.path.join(AQUI, "estrutura.json"), "w"), ensure_ascii=False, indent=1)
     n_ex = sum(it.get("exercicios", 0) for m in estrutura for f in m["fases"] for it in f["itens"])
     n_aulas = sum(len(f["itens"]) for m in estrutura for f in m["fases"])
