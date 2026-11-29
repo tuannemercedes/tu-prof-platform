@@ -2,6 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
+import { requireAdmin } from "@/lib/dal";
 
 export async function updateConfiguracoes(formData: FormData) {
   const app_treino_url = String(formData.get("app_treino_url") || "").trim();
@@ -35,4 +36,31 @@ export async function salvarCompetencias(formData: FormData) {
   const supabase = await createClient();
   await supabase.from("configuracoes").upsert({ chave: "competencias", valor: JSON.stringify(lista) });
   revalidatePath("/admin/configuracoes");
+}
+
+const CHAVES_ESCOLA = ["escola_nome", "escola_cnpj", "escola_email", "escola_whatsapp", "escola_site", "escola_instagram", "escola_endereco", "escola_assinatura"];
+
+export async function salvarEscola(formData: FormData) {
+  await requireAdmin();
+  const supabase = await createClient();
+  await supabase
+    .from("configuracoes")
+    .upsert(CHAVES_ESCOLA.map((chave) => ({ chave, valor: String(formData.get(chave) || "").trim() || null })));
+  revalidatePath("/admin/configuracoes");
+}
+
+// Acessos de um professor: idiomas, programas que conduz e se corrige missões.
+export async function salvarProfessor(formData: FormData) {
+  await requireAdmin();
+  const id = String(formData.get("id") || "");
+  if (!id) return;
+  const idiomas = formData.getAll("idiomas").map(String);
+  const turmas = formData.getAll("turmas").map(String);
+  const supabase = await createClient();
+  await supabase.from("profiles").update({ permissoes: { idiomas, missoes: formData.get("missoes") === "on" } }).eq("id", id).eq("role", "professor");
+  // Programas: marca os escolhidos e solta os que eram dele e foram desmarcados.
+  await supabase.from("turmas").update({ professor_id: null }).eq("professor_id", id);
+  if (turmas.length) await supabase.from("turmas").update({ professor_id: id }).in("id", turmas);
+  revalidatePath("/admin/configuracoes");
+  revalidatePath("/admin/turmas");
 }

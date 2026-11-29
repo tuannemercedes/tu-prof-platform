@@ -21,15 +21,14 @@ export default async function AlunoPerfilPage() {
   const user = await getUser();
   const supabase = await createClient();
   const [{ data: profile }, { data: privado }, { data: membros }, { data: plano }, { data: pedido }] = await Promise.all([
-    supabase.from("profiles").select("nome, email, avisos, foto_url, apelido, fuso, plano_nome, horario, professor_id").eq("id", user!.id).single(),
+    supabase.from("profiles").select("nome, email, avisos, foto_url, apelido, fuso, plano_nome, horario").eq("id", user!.id).single(),
     supabase.from("aluno_privado").select("telefone, cidade, empresa, cargo, linkedin, aniversario").eq("aluno_id", user!.id).maybeSingle(),
     supabase.from("turma_membros").select("turmas(nome)").eq("aluno_id", user!.id),
     supabase.rpc("meu_plano").maybeSingle(),
     supabase.from("pedidos_conta").select("criado_em").eq("aluno_id", user!.id).is("resolvido_em", null).maybeSingle(),
   ]);
-  const { data: prof } = profile?.professor_id
-    ? await supabase.from("profiles").select("nome").eq("id", profile.professor_id).maybeSingle()
-    : { data: null };
+  const { data: nomeProf } = await supabase.rpc("meu_professor");
+  const prof = nomeProf ? { nome: nomeProf as string } : null;
   const programas = (membros ?? []).map((m) => (m.turmas as unknown as { nome: string } | null)?.nome).filter(Boolean);
   const p = plano as { produto: string | null; inicio: string | null; meses: number | null; encerrado_em: string | null } | null;
   const fim = p?.encerrado_em ?? (p?.inicio ? fimDoPlano({ inicio: p.inicio, meses: p.meses }) : null);
