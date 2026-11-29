@@ -310,3 +310,41 @@ export async function excluirFicha(formData: FormData) {
   revalidatePath(`/admin/alunos/${aluno_id}`);
   revalidatePath("/aluno/fichas");
 }
+
+// Notas para quem dá aula (por idioma): área, interesses, temas, o que evitar.
+export async function salvarNotasAluno(formData: FormData) {
+  await requireStaff();
+  const aluno_id = String(formData.get("aluno_id"));
+  const supabase = await createClient();
+  const { error } = await supabase.from("aluno_notas").upsert({
+    aluno_id,
+    idioma: lerIdioma(formData),
+    area: txt(formData, "area"),
+    interesses: txt(formData, "interesses"),
+    temas: txt(formData, "temas"),
+    evitar: txt(formData, "evitar"),
+    observacoes: txt(formData, "observacoes"),
+    updated_at: new Date().toISOString(),
+  });
+  if (error) throw new Error("Não foi possível salvar.");
+  atualizar(aluno_id);
+}
+
+// Dados confidenciais: só a fundadora vê e edita (o banco também bloqueia).
+export async function salvarPrivadoAluno(formData: FormData) {
+  await requireStaff();
+  const aluno_id = String(formData.get("aluno_id"));
+  const supabase = await createClient();
+  const { error } = await supabase.from("aluno_privado").upsert({
+    aluno_id,
+    empresa: txt(formData, "empresa"),
+    cargo: txt(formData, "cargo"),
+    telefone: txt(formData, "telefone"),
+    email_contato: txt(formData, "email_contato"),
+    endereco: txt(formData, "endereco"),
+    observacoes: txt(formData, "observacoes"),
+    updated_at: new Date().toISOString(),
+  });
+  if (error) throw new Error("Só a fundadora pode salvar estes dados.");
+  atualizar(aluno_id);
+}
