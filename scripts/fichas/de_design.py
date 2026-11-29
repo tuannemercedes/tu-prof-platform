@@ -4,7 +4,9 @@ numa página HTML única para a plataforma: as páginas em sequência, ajustadas
 
 Uso: python3 scripts/fichas/de_design.py <pasta> <saida.html>
 """
-import json, os, re, sys
+import base64, io, json, os, re, sys
+
+from PIL import Image
 
 pasta, saida = sys.argv[1], sys.argv[2]
 canvas = json.load(open(os.path.join(pasta, "canvas.json")))
@@ -39,12 +41,35 @@ html = (
     "p.style.width=w*k+'px';p.style.height=h*k+'px';var i=p.firstChild;i.style.width=w+'px';i.style.transform='scale('+k+')';});}"
     "ajustar();addEventListener('resize',ajustar);</script></body></html>"
 )
-# Imagens guardadas só no Design (/_blob/…): o logo vira o logo da plataforma.
-html = re.sub(r'src="/_blob/[0-9a-f]+"', 'src="/logo-tuprof.png"', html)
-# Logo escrito em texto ("TU PROF") vira o logo original da marca (versão para fundo claro).
+# O logo vai DENTRO do arquivo (uma vez só, no CSS), para aparecer em qualquer lugar:
+# na plataforma, no PDF e no arquivo aberto direto do computador.
+PUB = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "public")
+
+
+def logo_b64(nome):
+    im = Image.open(os.path.join(PUB, nome))
+    im.thumbnail((360, 120))
+    b = io.BytesIO()
+    im.save(b, "PNG", optimize=True)
+    return "data:image/png;base64," + base64.b64encode(b.getvalue()).decode(), im.size
+
+
+(claro, (wc, hc)), (escuro, (we, he)) = logo_b64("logo-tuprof-claro.png"), logo_b64("logo-tuprof.png")
+css_logo = (
+    f".tp-logo{{display:block;background:no-repeat left center/contain;aspect-ratio:{wc}/{hc}}}"
+    f".tp-logo.claro{{background-image:url({claro})}}.tp-logo.escuro{{background-image:url({escuro})}}"
+)
+html = html.replace("</style></head>", css_logo + "</style></head>", 1)
+# Imagens guardadas só no Design (/_blob/…) eram o logo, sobre fundo escuro.
+html = re.sub(
+    r'<img src="/_blob/[0-9a-f]+" alt="[^"]*" style="width: (\d+)px[^"]*">',
+    r'<span class="tp-logo escuro" role="img" aria-label="Tu Prof" style="width: \1px"></span>',
+    html,
+)
+# Logo escrito em texto ("TU PROF") vira o logo original (fundo claro).
 html = re.sub(
     r'<div style="[^"]*">TU <span[^>]*>PROF</span></div>',
-    '<img src="/logo-tuprof-claro.png" alt="Tu Prof" style="height: 24px; width: auto; display: block">',
+    '<span class="tp-logo claro" role="img" aria-label="Tu Prof" style="height: 24px"></span>',
     html,
 )
 open(saida, "w").write(html)
