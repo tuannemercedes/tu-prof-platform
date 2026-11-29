@@ -21,7 +21,14 @@ function espera(iso: string) {
 }
 
 export default async function MissoesPage({ searchParams }: { searchParams: Promise<{ f?: string; aluno?: string }> }) {
-  await requireStaff();
+  const eu = await requireStaff();
+  if (eu.role === "professor" && (eu.permissoes as { missoes?: boolean } | null)?.missoes === false) {
+    return (
+      <p className="max-w-xl m-0 bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-5 text-[15px] text-[var(--text-secondary)]">
+        A correção das missões está com outra pessoa da equipe. Se precisar de acesso, fale com a direção.
+      </p>
+    );
+  }
   const { f, aluno } = await searchParams;
   const filtro: Filtro = f === "comentadas" || f === "todas" ? f : "pendentes";
   const supabase = await createClient();

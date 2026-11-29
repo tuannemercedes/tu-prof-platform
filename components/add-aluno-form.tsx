@@ -7,14 +7,15 @@ import { rotuloIdioma } from "@/lib/programas";
 type Props = {
   turmas: { id: string; nome: string; idioma?: string | null }[];
   professores: { id: string; nome: string | null; email: string }[];
+  soProfessor?: boolean;
 };
 
 type Criado = { email: string; password: string | null; papel: string; boasVindas?: boolean };
 
-export default function AddAlunoForm({ turmas, professores }: Props) {
+export default function AddAlunoForm({ turmas, professores, soProfessor = false }: Props) {
   const [error, setError] = useState<string | null>(null);
   const [created, setCreated] = useState<Criado | null>(null);
-  const [papel, setPapel] = useState<"aluno" | "professor">("aluno");
+  const [papel, setPapel] = useState<"aluno" | "professor">(soProfessor ? "professor" : "aluno");
   const [isPending, startTransition] = useTransition();
   const formRef = useRef<HTMLFormElement>(null);
 
@@ -67,7 +68,8 @@ export default function AddAlunoForm({ turmas, professores }: Props) {
         action={handleSubmit}
         className="space-y-4 border border-[var(--border)] rounded-[18px] bg-[var(--surface)] p-5"
       >
-        <fieldset className="flex gap-2">
+        {soProfessor && <input type="hidden" name="papel" value="professor" />}
+        <fieldset className={soProfessor ? "hidden" : "flex gap-2"}>
           <legend className="text-xs font-medium text-[var(--text-secondary)] mb-1.5">Quem você está adicionando</legend>
           {(["aluno", "professor"] as const).map((p) => (
             <label

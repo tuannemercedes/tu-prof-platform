@@ -39,12 +39,15 @@ export default async function RelatorioEmpresa({
   const noPeriodo = (iso: string | null) => !!iso && diaISO(iso) >= de && diaISO(iso) <= ate;
 
   const participantes = empresa.grupos.flatMap((g) => g.participantes.map((p) => p.id));
-  const [{ data: cps }, { data: cfg }] = await Promise.all([
+  const [{ data: cps }, { data: cfg }, { data: diags }] = await Promise.all([
     participantes.length
       ? supabase.from("checkpoints").select("aluno_id, data, niveis").in("aluno_id", participantes).lte("data", ate).order("data")
       : Promise.resolve({ data: [] as { aluno_id: string; data: string; niveis: unknown }[] }),
     supabase.from("configuracoes").select("valor").eq("chave", "competencias").maybeSingle(),
+    supabase.from("diagnosticos").select("aluno_id, objetivo, uso, desafio").in("aluno_id", participantes.concat("00000000-0000-0000-0000-000000000000")),
   ]);
+  const nomeDe = new Map(empresa.grupos.flatMap((g) => g.participantes).map((p) => [p.id, p.nome]));
+  const partida = (diags ?? []).filter((d) => d.objetivo || d.uso || d.desafio);
   const competencias = lerCompetencias(cfg?.valor);
 
   // Evolução: para cada pessoa, o primeiro checkpoint e o último até o fim do período.
@@ -158,6 +161,33 @@ export default async function RelatorioEmpresa({
             </p>
             <Comentario inicial="" />
           </section>
+
+          {partida.length > 0 && (
+            <section className="flex flex-col gap-2.5 break-inside-avoid">
+              <h2 className="m-0 font-serif font-semibold text-[26px]">Ponto de partida</h2>
+              <p className="m-0 text-sm text-[#5b6372]">O que cada pessoa trouxe no diagnóstico de entrada.</p>
+              <table className="w-full border-collapse">
+                <thead>
+                  <tr>
+                    <th className={th}>Participante</th>
+                    <th className={th}>Objetivo</th>
+                    <th className={th}>Onde usa o idioma</th>
+                    <th className={th}>Maior desafio</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {partida.map((d) => (
+                    <tr key={d.aluno_id}>
+                      <td className={`${td} font-semibold`}>{nomeDe.get(d.aluno_id) ?? "—"}</td>
+                      <td className={td}>{d.objetivo ?? "—"}</td>
+                      <td className={td}>{d.uso ?? "—"}</td>
+                      <td className={td}>{d.desafio ?? "—"}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </section>
+          )}
 
           {temEvolucao && (
             <section className="flex flex-col gap-2.5 break-inside-avoid">

@@ -278,3 +278,36 @@ export async function excluirEmpresa(formData: FormData) {
   revalidatePath("/admin/turmas");
   redirect("/admin/empresas");
 }
+
+// Diagnóstico de entrada de um colaborador. As competências ficam num checkpoint
+// "Diagnóstico de entrada", que é o ponto de partida da evolução no relatório do RH.
+export async function salvarDiagnostico(formData: FormData) {
+  const eu = await requireAdmin();
+  const aluno_id = String(formData.get("aluno_id"));
+  const empresa_id = String(formData.get("empresa_id"));
+  const data = txt(formData, "data") ?? new Date().toISOString().slice(0, 10);
+  const niveis: Record<string, number> = {};
+  for (const [k, v] of formData.entries()) {
+    if (k.startsWith("comp:") && v) niveis[k.slice(5)] = Number(v);
+  }
+  const supabase = await createClient();
+  const { data: atual } = await supabase.from("diagnosticos").select("checkpoint_id").eq("aluno_id", aluno_id).maybeSingle();
+  let checkpoint_id = atual?.checkpoint_id ?? null;
+  if (Object.keys(niveis).length) {
+    const cp = { aluno_id, data, titulo: "Diagnóstico de entrada", niveis, idioma: txt(formData, "idioma") ?? "espanhol", created_by: eu.id };
+    if (checkpoint_id) await supabase.from("checkpoints").update(cp).eq("id", checkpoint_id);
+    else checkpoint_id = (await supabase.from("checkpoints").insert(cp).select("id").single()).data?.id ?? null;
+  }
+  await supabase.from("diagnosticos").upsert({
+    aluno_id,
+    empresa_id,
+    data,
+    nivel: txt(formData, "nivel"),
+    objetivo: txt(formData, "objetivo"),
+    uso: txt(formData, "uso"),
+    desafio: txt(formData, "desafio"),
+    checkpoint_id,
+    updated_at: new Date().toISOString(),
+  });
+  revalidatePath(`/admin/empresas/${empresa_id}`);
+}

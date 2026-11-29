@@ -35,7 +35,9 @@ import {
   excluirFicha,
   salvarNotasAluno,
   salvarPrivadoAluno,
+  resolverPedidoConta,
 } from "./actions";
+import Avatar from "@/components/avatar";
 
 const card = "bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-[22px] flex flex-col gap-3.5";
 const h2 = "m-0 font-serif font-semibold text-[26px]";
@@ -64,7 +66,7 @@ export default async function FichaAlunoPage({
 
   const { data: aluno } = await supabase
     .from("profiles")
-    .select("id, nome, email, role, professor_id, objetivo, foco, horario, plano_nome, link_aula, liberado_em, dupla_com")
+    .select("id, nome, apelido, email, role, professor_id, objetivo, foco, horario, plano_nome, link_aula, liberado_em, dupla_com, foto_url")
     .eq("id", id)
     .maybeSingle();
   if (!aluno || aluno.role !== "aluno") notFound();
@@ -85,6 +87,7 @@ export default async function FichaAlunoPage({
     { data: todasFichas },
     { data: todasNotas },
     { data: privado },
+    { data: pedidoExclusao },
   ] = await Promise.all([
     supabase.from("turma_membros").select("turma_id, turmas(id, nome, idioma)").eq("aluno_id", id),
     supabase
@@ -121,7 +124,8 @@ export default async function FichaAlunoPage({
     supabase.from("fichas").select("id, titulo, descricao, idioma, aula_id, url, created_at").eq("aluno_id", id).order("created_at", { ascending: false }),
     supabase.from("aluno_notas").select("idioma, area, interesses, temas, evitar, observacoes").eq("aluno_id", id),
     // Só volta algo para a fundadora (RLS); para professores, fica vazio.
-    supabase.from("aluno_privado").select("empresa, cargo, telefone, email_contato, endereco, observacoes").eq("aluno_id", id).maybeSingle(),
+    supabase.from("aluno_privado").select("empresa, cargo, telefone, email_contato, endereco, observacoes, cidade, linkedin, aniversario").eq("aluno_id", id).maybeSingle(),
+    supabase.from("pedidos_conta").select("id, mensagem, criado_em").eq("aluno_id", id).is("resolvido_em", null).maybeSingle(),
   ]);
   const parceira = aluno.dupla_com ? (outrosAlunos ?? []).find((o) => o.id === aluno.dupla_com) : null;
   const nomeParceira = parceira ? (parceira.nome || parceira.email).split(" ")[0] : null;
@@ -175,12 +179,6 @@ export default async function FichaAlunoPage({
 
   const nome = aluno.nome || aluno.email;
   const primeiroNome = nome.split(" ")[0];
-  const iniciais = nome
-    .split(" ")
-    .filter(Boolean)
-    .slice(0, 2)
-    .map((p: string) => p[0]?.toUpperCase())
-    .join("");
   const nomeProf = professor ? professor.nome || professor.email : eu?.role === "admin" ? eu.nome || "você" : "—";
   const ehAdmin = eu?.role === "admin";
 
@@ -215,7 +213,9 @@ export default async function FichaAlunoPage({
         { r: "Empresa", v: [privado?.empresa, privado?.cargo].filter(Boolean).join(" · ") },
         { r: "WhatsApp", v: privado?.telefone },
         { r: "E-mail", v: privado?.email_contato || (aluno.email.endsWith(".invalid") ? null : aluno.email) },
-        { r: "Endereço", v: privado?.endereco },
+        { r: "Endereço", v: [privado?.endereco, privado?.cidade].filter(Boolean).join(" · ") },
+        { r: "LinkedIn", v: privado?.linkedin },
+        { r: "Aniversário", v: privado?.aniversario },
         { r: "Nota", v: privado?.observacoes },
       ].filter((x) => x.v)
     : [];
@@ -227,11 +227,21 @@ export default async function FichaAlunoPage({
       </Link>
 
       <div className="bg-[var(--surface)] border border-[var(--border)] rounded-[20px] p-6 flex flex-wrap gap-6 items-center">
-        <span className="w-[72px] h-[72px] rounded-full bg-[var(--navy)] text-[var(--gold-light)] font-serif text-[30px] font-semibold flex items-center justify-center">
-          {iniciais}
-        </span>
+        <Avatar nome={nome} foto={aluno.foto_url} tamanho={72} />
         <div className="flex-[1_1_280px] flex flex-col gap-1.5">
           <h1 className="m-0 font-serif font-semibold text-[36px] leading-[1.05]">{nome}</h1>
+          {aluno.apelido && <span className="text-sm text-[var(--text-secondary)]">Prefere ser chamado(a) de {aluno.apelido}</span>}
+          {ehAdmin && pedidoExclusao && (
+            <form action={resolverPedidoConta} className="flex flex-wrap items-center gap-2 rounded-xl bg-[var(--danger-bg,#fbeaea)] px-3 py-2 text-sm">
+              <input type="hidden" name="id" value={pedidoExclusao.id} />
+              <input type="hidden" name="aluno_id" value={id} />
+              <b className="text-[var(--danger-text)]">Pediu a exclusão da conta</b>
+              {pedidoExclusao.mensagem && <span className="text-[var(--text-secondary)]">“{pedidoExclusao.mensagem}”</span>}
+              <SubmitButton className="underline font-semibold" pendingText="..." savedText="✓">
+                Marcar como resolvido
+              </SubmitButton>
+            </form>
+          )}
           <span className="text-sm text-[var(--text-secondary)]">{linha}</span>
           {parceira && (
             <span className="text-sm">

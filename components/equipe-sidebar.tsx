@@ -81,7 +81,7 @@ const ITENS_ADMIN: Item[] = [
     chave: "config",
     href: "/admin/configuracoes",
     label: "Configurações",
-    ativo: (p) => ["/admin/configuracoes", "/admin/clube", "/admin/planner", "/admin/cronograma"].some((r) => p.startsWith(r)),
+    ativo: (p) => ["/admin/configuracoes", "/admin/conta", "/admin/clube", "/admin/planner", "/admin/cronograma"].some((r) => p.startsWith(r)),
   },
 ];
 
@@ -89,6 +89,7 @@ const ITENS_PROFESSOR: Item[] = [
   ITENS_ADMIN[0],
   { ...ITENS_ADMIN[1], label: "Meus alunos" },
   ITENS_ADMIN[3],
+  { chave: "config", href: "/admin/conta", label: "Minha conta", ativo: (p) => p.startsWith("/admin/conta") },
 ];
 
 export default function EquipeSidebar({
@@ -96,11 +97,13 @@ export default function EquipeSidebar({
   papel,
   contagens = {},
   programas = [],
+  foto = null,
 }: {
   nome: string;
   papel: string;
   contagens?: Record<string, number>;
   programas?: { id: string; nome: string }[];
+  foto?: string | null;
 }) {
   const pathname = usePathname();
   const programaAtual = useSearchParams().get("p");
@@ -216,15 +219,20 @@ export default function EquipeSidebar({
         })}
       </nav>
       <div className={`${menuAberto ? "flex" : "hidden"} sm:flex mt-auto flex-col gap-3`}>
-        <div className="barra-item flex items-center gap-2.5 p-3 rounded-xl bg-[var(--navy-2)]">
-          <span className="w-9 h-9 shrink-0 rounded-full bg-[var(--gold)] text-[var(--navy)] font-semibold flex items-center justify-center">
-            {iniciais || "TP"}
-          </span>
+        <Link href="/admin/conta" title="Minha conta" className="barra-item flex items-center gap-2.5 p-3 rounded-xl bg-[var(--navy-2)] hover:ring-1 hover:ring-[var(--gold)]/60">
+          {foto ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={foto} alt="" className="w-9 h-9 shrink-0 rounded-full object-cover" />
+          ) : (
+            <span className="w-9 h-9 shrink-0 rounded-full bg-[var(--gold)] text-[var(--navy)] font-semibold flex items-center justify-center">
+              {iniciais || "TP"}
+            </span>
+          )}
           <span className="barra-texto flex flex-col min-w-0">
             <span className="text-sm font-semibold truncate">{nome}</span>
             <span className="text-xs text-[var(--on-navy-muted)]">{papel === "admin" ? "Fundadora · admin" : "Professor"}</span>
           </span>
-        </div>
+        </Link>
         <div className="barra-topo flex items-center justify-between px-1 [&_button]:!text-[var(--on-navy-muted)]">
           <span className="barra-texto">
             <SignOutButton />

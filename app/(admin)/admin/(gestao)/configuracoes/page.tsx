@@ -3,13 +3,18 @@ import Link from "next/link";
 import { salvarCompetencias, updateConfiguracoes } from "./actions";
 import { lerCompetencias } from "@/lib/evolucao";
 import SubmitButton from "@/components/submit-button";
-import AvisosPreferencias from "@/components/avisos-preferencias";
 import BotaoTesteEmail from "@/components/botao-teste-email";
-import { AVISOS_EQUIPE, ROTULO_TIPO } from "@/lib/avisos";
+import { ROTULO_TIPO } from "@/lib/avisos";
 import { getProfile } from "@/lib/dal";
 import { quandoCompleto } from "@/lib/datas";
+import AbasConfig from "@/components/abas-config";
+import Avatar from "@/components/avatar";
+import AddAlunoForm from "@/components/add-aluno-form";
+import ResetPasswordButton from "@/components/reset-password-button";
+import { salvarEscola, salvarProfessor } from "./actions";
 
-export default async function ConfiguracoesPage() {
+export default async function ConfiguracoesPage({ searchParams }: { searchParams: Promise<{ aba?: string }> }) {
+  const { aba = "escola" } = await searchParams;
   const supabase = await createClient();
   const [{ data: config }, profile, { data: historico }] = await Promise.all([
     supabase.from("configuracoes").select("chave, valor"),
@@ -32,17 +37,127 @@ export default async function ConfiguracoesPage() {
   const contatoLabel =
     config?.find((c) => c.chave === "contato_label")?.valor ?? "Fale comigo";
   const recadoMentora = config?.find((c) => c.chave === "recado_mentora")?.valor ?? "";
+  const cfg = (k: string) => config?.find((c) => c.chave === k)?.valor ?? "";
+  const [{ data: professores }, { data: turmas }, { data: alunos }] =
+    aba === "equipe"
+      ? await Promise.all([
+          supabase.from("profiles").select("id, nome, email, foto_url, permissoes").eq("role", "professor").order("nome"),
+          supabase.from("turmas").select("id, nome, idioma, professor_id, empresa_id").order("ordem"),
+          supabase.from("profiles").select("professor_id").eq("role", "aluno"),
+        ])
+      : [{ data: null }, { data: null }, { data: null }];
   const competencias = lerCompetencias(config?.find((c) => c.chave === "competencias")?.valor);
 
   return (
     <div className="space-y-6 max-w-2xl">
       <div className="space-y-1.5">
         <h1 className="m-0 font-serif font-semibold text-[40px] leading-[1.05]">Configurações</h1>
-        <p className="text-[15px] text-[var(--text-secondary)]">
-          Recado do Início, botões do UZUS e de contato, competências da evolução e as demais ferramentas.
-        </p>
       </div>
+      <AbasConfig atual={aba} />
 
+      {aba === "escola" && (
+        <form action={salvarEscola} className="bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-5 flex flex-col gap-4">
+          <div className="space-y-1">
+            <h2 className="m-0 font-serif font-semibold text-2xl">Dados da Tu Prof</h2>
+            <p className="m-0 text-[13px] text-[var(--text-secondary)]">Usados em contratos, recibos, relatórios para empresas e certificados.</p>
+          </div>
+          <div className="grid gap-3 sm:grid-cols-2">
+            {[
+              ["escola_nome", "Nome da empresa (razão social)", "Tu Prof"],
+              ["escola_cnpj", "CNPJ", "00.000.000/0001-00"],
+              ["escola_email", "E-mail de contato", "contato@tuprof.com.br"],
+              ["escola_whatsapp", "WhatsApp", "+55 ..."],
+              ["escola_site", "Site", "https://tuprof.com.br"],
+              ["escola_instagram", "Instagram", "@somostuprof"],
+              ["escola_endereco", "Endereço", ""],
+              ["escola_assinatura", "Assinatura dos certificados", "Tuanne Mercedes · Fundadora"],
+            ].map(([k, l, ph]) => (
+              <label key={k} className={`flex flex-col gap-1.5 text-[13px] font-semibold ${k === "escola_endereco" || k === "escola_assinatura" ? "sm:col-span-2" : ""}`}>
+                {l}
+                <input name={k} defaultValue={cfg(k)} placeholder={ph} className="h-11 rounded-xl border border-[var(--border-strong)] bg-[var(--surface)] px-3 text-[15px] font-normal" />
+              </label>
+            ))}
+          </div>
+          <div>
+            <SubmitButton className="h-11 px-5 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-sm font-semibold" savedText="✓ Salvo">
+              Salvar
+            </SubmitButton>
+          </div>
+        </form>
+      )}
+
+      {aba === "equipe" && (
+        <>
+          <section className="flex flex-col gap-3">
+            <h2 className="m-0 font-serif font-semibold text-2xl">Professores e monitores ({professores?.length ?? 0})</h2>
+            {(professores ?? []).length === 0 && (
+              <p className="m-0 text-sm text-[var(--text-secondary)]">Ninguém na equipe ainda. Convide abaixo.</p>
+            )}
+            {(professores ?? []).map((pr) => {
+              const perm = (pr.permissoes ?? {}) as { idiomas?: string[]; missoes?: boolean };
+              const qtd = (alunos ?? []).filter((a) => a.professor_id === pr.id).length;
+              return (
+                <form key={pr.id} action={salvarProfessor} className="bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-5 flex flex-col gap-4">
+                  <input type="hidden" name="id" value={pr.id} />
+                  <div className="flex items-center gap-3">
+                    <Avatar nome={pr.nome || pr.email} foto={pr.foto_url} tamanho={44} />
+                    <div className="flex-1 min-w-0">
+                      <p className="m-0 text-[15px] font-semibold">{pr.nome || pr.email}</p>
+                      <p className="m-0 text-xs text-[var(--text-secondary)]">
+                        {pr.email} · {qtd} {qtd === 1 ? "aluno" : "alunos"} sob responsabilidade
+                      </p>
+                    </div>
+                    <ResetPasswordButton alunoId={pr.id} />
+                  </div>
+                  <fieldset className="flex flex-wrap gap-4 text-sm">
+                    <legend className="text-[13px] font-semibold mb-1.5">Idiomas que ensina</legend>
+                    {[
+                      ["espanhol", "Espanhol"],
+                      ["ingles", "Inglês"],
+                    ].map(([v, r]) => (
+                      <label key={v} className="flex items-center gap-2">
+                        <input type="checkbox" name="idiomas" value={v} defaultChecked={(perm.idiomas ?? []).includes(v)} /> {r}
+                      </label>
+                    ))}
+                  </fieldset>
+                  <fieldset className="flex flex-col gap-1.5 text-sm">
+                    <legend className="text-[13px] font-semibold mb-1.5">Programas que conduz</legend>
+                    {(turmas ?? [])
+                      .filter((t) => !t.empresa_id || t.professor_id === pr.id)
+                      .map((t) => (
+                        <label key={t.id} className="flex items-center gap-2">
+                          <input type="checkbox" name="turmas" value={t.id} defaultChecked={t.professor_id === pr.id} />
+                          {t.nome}
+                          {t.professor_id && t.professor_id !== pr.id && <span className="text-xs text-[var(--text-secondary)]">(hoje com outra pessoa)</span>}
+                        </label>
+                      ))}
+                  </fieldset>
+                  <label className="flex items-center gap-2 text-sm">
+                    <input type="checkbox" name="missoes" defaultChecked={perm.missoes !== false} />
+                    Corrige as missões dos alunos
+                  </label>
+                  <p className="m-0 text-xs text-[var(--text-secondary)]">
+                    O professor vê os próprios alunos e os dos programas que conduz, e as notas de aula do idioma que ensina. Dados confidenciais e o
+                    financeiro ficam só com você.
+                  </p>
+                  <div>
+                    <SubmitButton className="h-10 px-4 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-sm font-semibold" savedText="✓ Salvo">
+                      Salvar acessos
+                    </SubmitButton>
+                  </div>
+                </form>
+              );
+            })}
+          </section>
+          <section className="flex flex-col gap-3">
+            <h2 className="m-0 font-serif font-semibold text-2xl">Convidar para a equipe</h2>
+            <AddAlunoForm turmas={[]} professores={[]} soProfessor />
+          </section>
+        </>
+      )}
+
+      {aba === "avisos" && (
+        <>
       <section id="avisos" className="bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-5 space-y-4 scroll-mt-6">
         <div className="space-y-1">
           <h2 className="m-0 font-serif font-semibold text-2xl">Avisos por e-mail</h2>
@@ -68,10 +183,6 @@ export default async function ConfiguracoesPage() {
           )}
         </div>
         <BotaoTesteEmail email={profile?.email ?? ""} />
-        <div className="space-y-2">
-          <h3 className="m-0 text-sm font-semibold">Os seus avisos</h3>
-          <AvisosPreferencias opcoes={AVISOS_EQUIPE} atuais={(profile?.avisos ?? {}) as Record<string, unknown>} />
-        </div>
         {historico && historico.length > 0 && (
           <details className="rounded-xl border border-[var(--border)]">
             <summary className="cursor-pointer px-3.5 h-11 flex items-center text-sm font-semibold">Últimos avisos</summary>
@@ -100,6 +211,11 @@ export default async function ConfiguracoesPage() {
         )}
       </section>
 
+        </>
+      )}
+
+      {aba === "ferramentas" && (
+        <>
       <section className="bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-5 space-y-3">
         <h2 className="m-0 font-serif font-semibold text-2xl">Ferramentas</h2>
         <div className="grid gap-2.5 [grid-template-columns:repeat(auto-fit,minmax(200px,1fr))]">
@@ -116,23 +232,6 @@ export default async function ConfiguracoesPage() {
           ))}
         </div>
       </section>
-
-      <form action={salvarCompetencias} className="bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-5 space-y-3">
-        <h2 className="m-0 font-serif font-semibold text-2xl">Competências da evolução</h2>
-        <p className="text-[13px] text-[var(--text-secondary)]">
-          Uma por linha. São avaliadas em cada checkpoint (Travando, Em progresso, Segura).
-        </p>
-        <textarea
-          name="competencias"
-          rows={5}
-          defaultValue={competencias.join("\n")}
-          aria-label="Competências"
-          className="bg-[var(--surface)] w-full rounded-[10px] border border-[var(--border-strong)] px-3 py-2 text-sm"
-        />
-        <SubmitButton className="h-10 px-4 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-sm font-semibold">
-          Salvar competências
-        </SubmitButton>
-      </form>
 
       <form action={updateConfiguracoes} className="space-y-3 bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-5">
         <div>
@@ -193,6 +292,25 @@ export default async function ConfiguracoesPage() {
           Salvar
         </SubmitButton>
       </form>
+      <form action={salvarCompetencias} className="bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-5 space-y-3">
+        <h2 className="m-0 font-serif font-semibold text-2xl">Competências da evolução</h2>
+        <p className="text-[13px] text-[var(--text-secondary)]">
+          Uma por linha. São avaliadas em cada checkpoint (Travando, Em progresso, Segura).
+        </p>
+        <textarea
+          name="competencias"
+          rows={5}
+          defaultValue={competencias.join("\n")}
+          aria-label="Competências"
+          className="bg-[var(--surface)] w-full rounded-[10px] border border-[var(--border-strong)] px-3 py-2 text-sm"
+        />
+        <SubmitButton className="h-10 px-4 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-sm font-semibold">
+          Salvar competências
+        </SubmitButton>
+      </form>
+
+        </>
+      )}
     </div>
   );
 }

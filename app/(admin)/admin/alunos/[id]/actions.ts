@@ -348,3 +348,14 @@ export async function salvarPrivadoAluno(formData: FormData) {
   if (error) throw new Error("Só a fundadora pode salvar estes dados.");
   atualizar(aluno_id);
 }
+
+// Pedido de exclusão (LGPD): a fundadora conversa com a pessoa, exclui se for o caso e marca como resolvido.
+export async function resolverPedidoConta(formData: FormData) {
+  await requireStaff();
+  const id = txt(formData, "id");
+  const aluno_id = String(formData.get("aluno_id"));
+  if (!id) return;
+  const supabase = await createClient();
+  await supabase.from("pedidos_conta").update({ resolvido_em: new Date().toISOString() }).eq("id", id);
+  atualizar(aluno_id);
+}
