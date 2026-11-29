@@ -4,7 +4,6 @@ import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { getProfile } from "@/lib/dal";
 import { diaISO, quandoCompleto, diaCurtoComMes } from "@/lib/datas";
-import { rotuloIdioma } from "@/lib/programas";
 import { lerCompetencias, nivel } from "@/lib/evolucao";
 import { idiomasDosProgramas, ROTULO_IDIOMA, type Idioma } from "@/lib/idioma";
 import PreviaForm from "@/components/previa-form";
@@ -34,6 +33,8 @@ import {
   desfazerDupla,
   salvarFicha,
   excluirFicha,
+  salvarNotasAluno,
+  salvarPrivadoAluno,
 } from "./actions";
 
 const card = "bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-[22px] flex flex-col gap-3.5";
@@ -82,6 +83,8 @@ export default async function FichaAlunoPage({
     { data: planosFin },
     { data: outrosAlunos },
     { data: todasFichas },
+    { data: todasNotas },
+    { data: privado },
   ] = await Promise.all([
     supabase.from("turma_membros").select("turma_id, turmas(id, nome, idioma)").eq("aluno_id", id),
     supabase
@@ -116,6 +119,9 @@ export default async function FichaAlunoPage({
       .limit(1),
     supabase.from("profiles").select("id, nome, email").eq("role", "aluno").neq("id", id).order("nome"),
     supabase.from("fichas").select("id, titulo, descricao, idioma, aula_id, url, created_at").eq("aluno_id", id).order("created_at", { ascending: false }),
+    supabase.from("aluno_notas").select("idioma, area, interesses, temas, evitar, observacoes").eq("aluno_id", id),
+    // Só volta algo para a fundadora (RLS); para professores, fica vazio.
+    supabase.from("aluno_privado").select("empresa, cargo, telefone, email_contato, endereco, observacoes").eq("aluno_id", id).maybeSingle(),
   ]);
   const parceira = aluno.dupla_com ? (outrosAlunos ?? []).find((o) => o.id === aluno.dupla_com) : null;
   const nomeParceira = parceira ? (parceira.nome || parceira.email).split(" ")[0] : null;
@@ -188,13 +194,31 @@ export default async function FichaAlunoPage({
   ];
 
   const linha = [
-    programas.map((p) => `${p.nome} · ${rotuloIdioma(p.idioma)}`).join(", ") || "Sem programa",
+    programas.map((p) => p.nome).join(", ") || "Sem programa",
     aluno.plano_nome,
     aluno.horario,
     `professor(a) ${nomeProf}`,
   ]
     .filter(Boolean)
     .join(" · ");
+
+  const notas = (todasNotas ?? []).find((n) => n.idioma === idioma) ?? null;
+  const resumoAula = [
+    { r: "Área", v: notas?.area },
+    { r: "Gosta de", v: notas?.interesses },
+    { r: "Temas sugeridos", v: notas?.temas },
+    { r: "Evitar em aula", v: notas?.evitar, alerta: true },
+    { r: "Observações", v: notas?.observacoes },
+  ].filter((x) => x.v);
+  const resumoPrivado = ehAdmin
+    ? [
+        { r: "Empresa", v: [privado?.empresa, privado?.cargo].filter(Boolean).join(" · ") },
+        { r: "WhatsApp", v: privado?.telefone },
+        { r: "E-mail", v: privado?.email_contato || (aluno.email.endsWith(".invalid") ? null : aluno.email) },
+        { r: "Endereço", v: privado?.endereco },
+        { r: "Nota", v: privado?.observacoes },
+      ].filter((x) => x.v)
+    : [];
 
   return (
     <div key={id} className="flex flex-col gap-6">
@@ -258,6 +282,46 @@ export default async function FichaAlunoPage({
           ) : (
             <Link href={`/admin/alunos/${id}${q("aba=dados")}`} className="text-sm font-semibold text-[var(--gold-text)]">
               Definir o objetivo do aluno →
+            </Link>
+          )}
+          {resumoAula.length > 0 && (
+            <dl className="m-0 mt-1 grid gap-x-4 gap-y-1 text-sm [grid-template-columns:auto_1fr]">
+              {resumoAula.map((x) => (
+                <div key={x.r} className="contents">
+                  <dt className={`font-semibold ${x.alerta ? "text-[var(--danger-text)]" : ""}`}>{x.r}</dt>
+                  <dd className="m-0 text-[var(--text-secondary)]">{x.v}</dd>
+                </div>
+              ))}
+            </dl>
+          )}
+          {ehAdmin && (
+            <div className="mt-2 rounded-xl border border-dashed border-[var(--border-strong)] px-3.5 py-2.5 flex flex-col gap-1">
+              <span className="text-[11px] font-semibold uppercase tracking-wide text-[var(--text-secondary)] flex items-center gap-1.5">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+                  <rect x="5" y="11" width="14" height="10" rx="2" />
+                  <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+                </svg>
+                Confidencial · só você vê
+              </span>
+              {resumoPrivado.length ? (
+                <dl className="m-0 grid gap-x-4 gap-y-0.5 text-sm [grid-template-columns:auto_1fr]">
+                  {resumoPrivado.map((x) => (
+                    <div key={x.r} className="contents">
+                      <dt className="font-semibold">{x.r}</dt>
+                      <dd className="m-0 text-[var(--text-secondary)] break-words">{x.v}</dd>
+                    </div>
+                  ))}
+                </dl>
+              ) : (
+                <Link href={`/admin/alunos/${id}${q("aba=dados")}`} className="text-sm font-semibold text-[var(--gold-text)]">
+                  Preencher empresa, contato e endereço →
+                </Link>
+              )}
+            </div>
+          )}
+          {resumoAula.length === 0 && (
+            <Link href={`/admin/alunos/${id}${q("aba=dados")}#notas`} className="text-sm font-semibold text-[var(--gold-text)]">
+              Anotar interesses, temas e o que evitar em aula →
             </Link>
           )}
         </div>
@@ -706,7 +770,7 @@ export default async function FichaAlunoPage({
                   .slice(0, 40)
                   .map((a) => (
                     <option key={a.id} value={a.id}>
-                      {diaCurtoComMes(a.data!)} · {a.tema}
+                      {diaCurtoComMes(a.data!.slice(0, 10))} · {a.tema}
                     </option>
                   ))}
               </select>
@@ -790,6 +854,59 @@ export default async function FichaAlunoPage({
 
       {aba === "dados" && (
         <>
+          <form id="notas" action={salvarNotasAluno} className={`${card} max-w-2xl scroll-mt-6`}>
+            <h2 className={h2}>Para quem dá aula · {ROTULO_IDIOMA[idioma]}</h2>
+            <p className="m-0 text-sm text-[var(--text-secondary)]">
+              Aparece no resumo do aluno para você e para os professores de {ROTULO_IDIOMA[idioma].toLowerCase()} dele.
+            </p>
+            <input type="hidden" name="aluno_id" value={id} />
+            <input type="hidden" name="idioma" value={idioma} />
+            {[
+              { n: "area", l: "Área e profissão", v: notas?.area, p: "Ex.: engenharia de software, trabalha com times da América Latina" },
+              { n: "interesses", l: "Gosta de", v: notas?.interesses, p: "Ex.: futebol, música, filmes, viagens, a filha" },
+              { n: "temas", l: "Temas sugeridos para as aulas", v: notas?.temas, p: "Ex.: reuniões com o time do México, apresentações" },
+              { n: "evitar", l: "Evitar em aula", v: notas?.evitar, p: "Ex.: política e religião" },
+              { n: "observacoes", l: "Observações", v: notas?.observacoes, p: "Ex.: prefere correção no fim da aula" },
+            ].map((c) => (
+              <label key={c.n} className="flex flex-col gap-1.5 text-[13px] font-semibold">
+                {c.l}
+                <input name={c.n} defaultValue={c.v ?? ""} placeholder={c.p} className={campo} />
+              </label>
+            ))}
+            <div>
+              <SubmitButton className={botao} pendingText="Salvando..." savedText="✓ Salvo">
+                Salvar
+              </SubmitButton>
+            </div>
+          </form>
+
+          {ehAdmin && (
+            <form action={salvarPrivadoAluno} className={`${card} max-w-2xl`}>
+              <h2 className={h2}>Confidencial · só você vê</h2>
+              <p className="m-0 text-sm text-[var(--text-secondary)]">
+                Nenhum professor vê estes dados, em nenhum idioma. O banco de dados também bloqueia o acesso.
+              </p>
+              <input type="hidden" name="aluno_id" value={id} />
+              {[
+                { n: "empresa", l: "Empresa", v: privado?.empresa, p: "" },
+                { n: "cargo", l: "Cargo", v: privado?.cargo, p: "" },
+                { n: "telefone", l: "WhatsApp", v: privado?.telefone, p: "+55 ..." },
+                { n: "email_contato", l: "E-mail de contato (se for outro)", v: privado?.email_contato, p: "" },
+                { n: "endereco", l: "Endereço", v: privado?.endereco, p: "" },
+                { n: "observacoes", l: "Nota pessoal", v: privado?.observacoes, p: "Só para você" },
+              ].map((c) => (
+                <label key={c.n} className="flex flex-col gap-1.5 text-[13px] font-semibold">
+                  {c.l}
+                  <input name={c.n} defaultValue={c.v ?? ""} placeholder={c.p} className={campo} />
+                </label>
+              ))}
+              <div>
+                <SubmitButton className={botao} pendingText="Salvando..." savedText="✓ Salvo">
+                  Salvar
+                </SubmitButton>
+              </div>
+            </form>
+          )}
           <section className={`${card} max-w-2xl`}>
             <h2 className={h2}>Mentoria em dupla</h2>
             {parceira ? (
