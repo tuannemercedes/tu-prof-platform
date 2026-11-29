@@ -23,7 +23,7 @@ def gerar():
 <div class="card"><p class="k">Se você já estudou espanhol</p><h3>Teste de Ponto de Partida</h3><p style="margin:0">Três blocos de 12 questões, um por etapa, e uma gravação curta. Com 80% ou mais num bloco, os módulos daquela etapa ficam como revisão opcional. O monitor ouve a gravação e confirma o seu ponto de início em até um dia útil.</p></div>
 <div class="card dark"><p class="k">O que não muda</p><h3>Certificado e Club</h3><p style="margin:0">Para o certificado continuam valendo todos os Checkpoints e os três Desafios Finais. Quem começa na Ampliação faz o Desafio da Base para liberar o Club Hispano.</p></div>
 </div>
-<p class="nota">O teste completo entra aqui junto com o Módulo 4, quando a Base estiver fechada. Até lá, quem já estudou pode falar com o monitor para combinar o ponto de início.</p>
+<p class="nota">O teste está na etapa «Teste de Ponto de Partida», mais abaixo neste módulo. É opcional: quem está começando do zero pode pular.</p>
 """,
         R,
     )

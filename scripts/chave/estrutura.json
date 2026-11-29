@@ -50,6 +50,24 @@
       "url": "/chave/comece/combinados.html"
      }
     ]
+   },
+   {
+    "titulo": "Teste de Ponto de Partida (opcional)",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Teste de Ponto de Partida (36)",
+      "url": "/chave/comece/teste-ponto-de-partida.html",
+      "exercicios": 36
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Teste de Ponto de Partida · Gravação final",
+      "url": null,
+      "enunciado": "Grave um minuto respondendo: «Cuéntame quién eres, a qué te dedicas y qué hiciste el fin de semana pasado». Escreva também quantas questões você acertou em cada bloco. O monitor ouve e confirma o seu ponto de início em até 1 dia útil.",
+      "entrega": "audio_texto"
+     }
+    ]
    }
   ]
  },
@@ -1275,6 +1293,425 @@
         }
        ]
       }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Módulo 4 · Planos, agora e mensagens",
+  "descricao": "A semana antes de Oaxaca: planos, o que está acontecendo, obrigações, combinar e recusar, instruções, o tempo e as primeiras mensagens e e-mails. Fecha a Base com o Desafio da Base.",
+  "capa": "/capas-prontas/correos.jpg",
+  "fases": [
+   {
+    "titulo": "Boas-vindas",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 0 · Um mês no México",
+      "url": null
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 1 · Voy a: falar de planos",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Voy a: falar de planos",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m4/a01-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m4/a01-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O seu próximo fim de semana",
+      "url": null,
+      "enunciado": "Grave um áudio de 40 segundos sobre os seus planos para o próximo fim de semana: aonde vai, com quem, o que vai fazer. Pelo menos cinco frases com «voy a» ou «vamos a».\n\nVersão profissional: O próximo trimestre. Grave como você apresentaria os planos do próximo trimestre para uma equipe da Colômbia: «Este trimestre vamos a lanzar…, vamos a contratar…, voy a coordinar…».",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 2 · Estoy trabajando: o que acontece agora",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Estoy trabajando: o que acontece agora",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m4/a02-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m4/a02-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Três momentos de hoje",
+      "url": null,
+      "enunciado": "Escolha três momentos de hoje. Em cada um, pare e escreva uma frase: o que você está fazendo e o que uma pessoa perto de você está fazendo.\n\nVersão profissional: Status sem gerundismo. Escreva a atualização de status de um projeto para um cliente hispânico: o que a sua equipe está fazendo esta semana, sem nenhum «vou estar».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 3 · Tengo que, hay que: obrigações",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Tengo que, hay que: obrigações",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m4/a03-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m4/a03-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · A sua lista de amanhã",
+      "url": null,
+      "enunciado": "Escreva a sua lista de tarefas de amanhã em espanhol, com «tengo que». Depois, escreva três regras da sua casa ou do seu prédio com «hay que».\n\nVersão profissional: As regras do projeto. Escreva as regras de um projeto para uma equipe nova: o que todos precisam fazer (hay que) e o que cada área precisa entregar (tiene que, tienen que).",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 4 · ¿Quedamos?: combinar encontros",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · ¿Quedamos?: combinar encontros",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m4/a04-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m4/a04-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Um café no sábado",
+      "url": null,
+      "enunciado": "Escreva para um amigo (de verdade ou imaginário) combinando um café no sábado: proponha dia, hora e lugar, ajuste uma vez e confirme. Esta é a Missão de destaque do módulo: ela volta no Checkpoint.\n\nVersão profissional: A call com o Chile. Escreva a troca de mensagens para combinar uma videochamada com um cliente do Chile: proponha, receba um ajuste e confirme, sempre com usted.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Pronúncia em Foco · O S, o Z e o C",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · O S, o Z e o C",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios de escuta (10)",
+      "url": "/chave/m4/pronuncia-exercicios.html",
+      "exercicios": 10
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 5 · Convidar, aceitar e recusar com educação",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Convidar, aceitar e recusar com educação",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m4/a05-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m4/a05-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Dois convites, duas respostas",
+      "url": null,
+      "enunciado": "Escreva dois convites e duas respostas: uma aceitando e outra recusando em três partes. Poste a recusa na comunidade; os colegas respondem como se fossem quem convidou.\n\nVersão profissional: O almoço que não dá. Um cliente argentino convida você para um almoço no mesmo horário de uma reunião interna. Escreva a recusa em três partes, com usted, propondo outra data.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 6 · Haz esto: instruções com imperativo",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Haz esto: instruções com imperativo",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m4/a06-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m4/a06-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · A sua receita",
+      "url": null,
+      "enunciado": "Grave a receita de um prato que você sabe fazer, com pelo menos seis verbos no imperativo com tú. Se não cozinha, explique como fazer um café do seu jeito.\n\nVersão profissional: O procedimento para o colega novo. Escreva as instruções de acesso a um sistema ou de um procedimento da sua empresa para um colega novo do Peru, com usted: abra, complete, envíe, espere.",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 7 · O tempo, as estações e o clima",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · O tempo, as estações e o clima",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m4/a07-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m4/a07-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O boletim do tempo",
+      "url": null,
+      "enunciado": "Veja a previsão do tempo da sua cidade para os próximos três dias e grave um boletim de 30 segundos, como se fosse do jornal: hoy hace…, mañana va a…\n\nVersão profissional: Os primeiros 30 segundos da call. Grave os primeiros 30 segundos de uma call com uma equipe de outro país: você pergunta do tempo lá, comenta o tempo aqui e passa para a agenda.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aprender a Aprender · Ouvir com e sem legenda",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · As três passadas",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ouvir com e sem legenda",
+      "url": "/chave/m4/aprender-a-aprender.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 8 · Mensagens curtas: WhatsApp e e-mail simples",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Mensagens curtas: WhatsApp e e-mail simples",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m4/a08-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m4/a08-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Um WhatsApp e um e-mail",
+      "url": null,
+      "enunciado": "Escreva duas mensagens: um WhatsApp para um amigo confirmando o café da Missão da Aula 4, e um e-mail curto para a recepção de um hotel pedindo um quarto para três noites.\n\nVersão profissional: O e-mail depois da reunião. Escreva um e-mail de acompanhamento depois de uma reunião com um cliente: assunto, saudação com dois-pontos, três linhas sobre o que foi combinado, um anexo e a despedida.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 9 · Primero, después, luego: organizar ideias",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Primero, después, luego: organizar ideias",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m4/a09-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m4/a09-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O dia de folga ideal",
+      "url": null,
+      "enunciado": "Grave o roteiro ideal de um dia de folga numa cidade que você ama, usando primero, después, luego, más tarde, por último e pelo menos um «antes de» ou «después de».\n\nVersão profissional: O processo da sua área. Grave como você explicaria o processo de trabalho da sua área numa reunião, em quatro etapas: «Primero analizamos…, después…, luego…, por último…».",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 10 · Juntando tudo: a Camila recebe quem chega",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Juntando tudo: a Camila recebe quem chega",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m4/a10-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m4/a10-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Receber alguém novo",
+      "url": null,
+      "enunciado": "Grave, em até dois minutos, como você receberia uma pessoa nova no seu prédio, na sua academia ou no seu bairro: apresentação, o que há por perto, um convite e um encontro combinado.\n\nVersão profissional: O colega que chega da Espanha. Grave a recepção de um colega novo vindo da Espanha para a sua equipe: dê as boas-vindas, apresente-se, explique duas regras da empresa com «hay que» e combine um café para o primeiro dia.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Imersão Cultural · Colômbia",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Colômbia e o espanhol de Medellín (8)",
+      "url": "/chave/m4/imersao.html",
+      "exercicios": 8
+     }
+    ]
+   },
+   {
+    "titulo": "Revisão Inteligente",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · O grupo do Casa Común",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Quiz do módulo (12)",
+      "url": "/chave/m4/revisao-quiz.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Semáforo: o que rever",
+      "url": "/chave/m4/revisao-semaforo.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Checkpoint · Minha semana, falada e escrita",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Checkpoint: minha semana, falada e escrita",
+      "url": "/chave/m4/checkpoint.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Entregar o Checkpoint do Módulo 4",
+      "url": null,
+      "enunciado": "Duas partes. Escreva aqui a mensagem de cerca de 60 palavras combinando um encontro (Parte 1) e grave o áudio de um minuto sobre os planos da sua próxima semana (Parte 2).\n\nVersão profissional: Na sua agenda real. Use a sua semana de trabalho de verdade: a reunião que você tem que preparar, o cliente que vai encontrar, o relatório que está terminando.",
+      "entrega": "audio_texto",
+      "conclui_modulo": true
+     }
+    ]
+   },
+   {
+    "titulo": "Desafio da Base",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Desafio da Base: as três partes",
+      "url": "/chave/m4/desafio-da-base.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Desafio da Base · Parte 1 · Oral",
+      "url": null,
+      "enunciado": "Grave um áudio contínuo de 3 a 4 minutos, sem ler: quem você é, de onde vem e onde vive; o seu trabalho e a sua rotina; do que gosta e o que faz no tempo livre; os seus planos para as próximas semanas.",
+      "entrega": "audio"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Desafio da Base · Parte 2 · Escrita",
+      "url": null,
+      "enunciado": "Escreva uma mensagem ou um e-mail de 80 a 100 palavras combinando um encontro com alguém que você acabou de conhecer: apresentação breve, convite, proposta de dia, hora e lugar e pedido de confirmação.",
+      "entrega": "texto"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Desafio da Base · Parte 3 · Espelho",
+      "url": null,
+      "enunciado": "Grave de novo, em até um minuto, a resposta a «¿Quién eres?». Depois, ouça a sua gravação de partida, do Comece aqui, e a de agora, uma depois da outra.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Fechamento da Base",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Fechamento da Base: o Club, o Portal e a Ampliação",
+      "url": null
      }
     ]
    }
