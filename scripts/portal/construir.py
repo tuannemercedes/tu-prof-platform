@@ -14,6 +14,7 @@ sys.path.insert(0, AQUI)
 import gerar as G  # motor do Chave: exercícios, páginas livres, áudios
 
 G.VOZES["es3"] = ("es_ES-sharvard-medium", 0)
+G.VOZES.setdefault("mx_m2", ("es_ES-davefx-medium", None))
 G.TOPO = G.TOPO.replace("<span>Espanhol Chave</span>", "<span>O Portal</span>").replace("chave.css?v=2", "chave.css?v=3")
 G.FIM = G.FIM.replace("chave.js?v=2", "chave.js?v=3")
 
@@ -32,13 +33,16 @@ audio = G.audio
 
 # Vozes dos personagens do universo dos casos.
 VOZ = {
-    "Ana": "mx", "Paulo": "es2", "Jorge": "mx2", "Sofía": "ar", "Francisca": "ar", "Rosa": "ar",
-    "Martín": "es3", "Camila": "ar", "Camilo": "es2", "Lucía": "es",
+    "Ana": "mx", "Paulo": "es2", "Jorge": "mx2", "Sofía": "mx_f2", "Francisca": "cl", "Rosa": "pe",
+    "Martín": "ar_m", "Camila": "ar", "Camilo": "co_m", "Lucía": "es", "Marcela": "co", "Ignacio": "co_m",
+    "Mesero": "mx_m2",
 }
 EMPRESA = {
     "Ana": "Vértice", "Paulo": "Vértice", "Jorge": "Grupo Altamira", "Sofía": "Grupo Altamira",
     "Francisca": "Logística Andes", "Rosa": "Distribuidora Pacífico", "Martín": "Banco Rioplata",
     "Camila": "Banco Rioplata", "Camilo": "Cafés del Sur", "Lucía": "Ibérica Consultores",
+    "Marcela": "Transportes Paredes", "Ignacio": "Transportes Paredes",
+    "Mesero": "restaurante",
 }
 CENAS = {}  # caminho do áudio da cena inteira -> lista de áudios das falas
 
@@ -79,12 +83,26 @@ def erros_html(itens):
     return f'<h2>Os erros do brasileiro</h2><div class="card"><ul class="lista erros">{li}</ul></div>'
 
 
+def capitulo(n):
+    """Pasta e rótulo do capítulo de uma semana."""
+    if n <= 12:
+        return "cap1", "Capítulo I · Expresar"
+    if n <= 26:
+        return "cap2", "Capítulo II · Conectar"
+    return "cap3", "Capítulo III · Posicionar"
+
+
 def kit(sem):
     """Página do kit da situação de uma semana."""
     n = sem["n"]
+    pasta, rotulo = capitulo(n)
+    if sem.get("cena"):
+        cena = cena_html(f"s{n:02d}", sem["contexto"], sem["cena"], sem["traducao"])
+    else:  # semanas sem cena falada (e-mails, chats): o material aparece na tela
+        cena = sem["cena_html"].replace("</h2>", f'</h2><div class="card cena"><p class="ctx" style="margin:0">{sem["contexto"]}</p></div>', 1)
     corpo = (
         f'<div class="card dark"><p class="k">Objetivo da semana</p><p style="margin:0">{sem["obj"]}</p></div>'
-        + cena_html(f"s{n:02d}", sem["contexto"], sem["cena"], sem["traducao"])
+        + cena
         + (f'<div class="card"><p class="k">Repare</p>{"".join(f"<p>{x}</p>" for x in sem["repare"])}</div>' if sem.get("repare") else "")
         + expressoes_html(sem["expr"])
         + erros_html(sem["erros"])
@@ -94,8 +112,8 @@ def kit(sem):
         + "</div>"
     )
     return G.pagina_livre(
-        f"cap1/s{n:02d}-kit.html",
-        f"Semana {n} · Capítulo I · Expresar",
+        f"{pasta}/s{n:02d}-kit.html",
+        f"Semana {n} · {rotulo}",
         f'{sem["es"]}',
         sem["pt"],
         corpo,
@@ -106,7 +124,7 @@ def kit(sem):
 def exercicios(sem):
     n = sem["n"]
     url, total = G.pagina_exercicios(
-        f"cap1/s{n:02d}-exercicios.html",
+        f"{capitulo(n)[0]}/s{n:02d}-exercicios.html",
         f"Semana {n} · Exercícios",
         sem["es"],
         "Antes do encontro: a cena, as expressões e os erros da semana. Leva uns 15 minutos.",
@@ -140,9 +158,9 @@ def gerar_cenas():
 
 
 if __name__ == "__main__":
-    import atrio, cap1
+    import atrio, cap1, cap2
 
-    estrutura = [atrio.gerar(), cap1.gerar()]
+    estrutura = [atrio.gerar(), cap1.gerar(), cap2.gerar()]
     json.dump(estrutura, open(os.path.join(AQUI, "estrutura.json"), "w"), ensure_ascii=False, indent=1)
     n_ex = sum(it.get("exercicios", 0) for m in estrutura for f in m["fases"] for it in f["itens"])
     n_it = sum(len(f["itens"]) for m in estrutura for f in m["fases"])

@@ -377,5 +377,339 @@
     ]
    }
   ]
+ },
+ {
+  "titulo": "Capítulo II · Conectar",
+  "descricao": "Do falar ao conversar: opinar, concordar e discordar, conduzir videochamadas, ligar, atender e acalmar um cliente, escrever e-mails e mensagens, almoçar com um cliente e contar um caso. Termina no Marco II.",
+  "capa": "/capas-prontas/smalltalk.jpg",
+  "fases": [
+   {
+    "titulo": "Abertura do capítulo",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Capítulo II, Conectar",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "O Capítulo II: as dez situações",
+      "url": "/portal/cap2/abertura.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 14 · Dar tu opinión",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Dar tu opinión",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da situação",
+      "url": "/portal/cap2/s14-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (10)",
+      "url": "/portal/cap2/s14-exercicios.html",
+      "exercicios": 10
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da Semana · Uma opinião com razão",
+      "url": null,
+      "enunciado": "Dê uma opinião com razão numa reunião real esta semana. Escreva aqui a frase que você usou, a razão que deu e como as pessoas reagiram.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 15 · Estar de acuerdo y en desacuerdo",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Estar de acuerdo y en desacuerdo",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da situação",
+      "url": "/portal/cap2/s15-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (10)",
+      "url": "/portal/cap2/s15-exercicios.html",
+      "exercicios": 10
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da Semana · Uma reunião com divergência",
+      "url": null,
+      "enunciado": "Grave a simulação de uma reunião em que você discorda de alguém: reconheça o ponto da outra pessoa, diga como vê e proponha pelo menos uma alternativa.\n\nQuando o UZUS estiver disponível para a turma, faça também a simulação de reunião com divergência, com a meta de propor pelo menos uma alternativa.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 16 · Videollamadas",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Videollamadas",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da situação",
+      "url": "/portal/cap2/s16-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (10)",
+      "url": "/portal/cap2/s16-exercicios.html",
+      "exercicios": 10
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da Semana · Abrir e fechar uma call",
+      "url": null,
+      "enunciado": "Abra e feche uma call em espanhol esta semana, real ou com um colega da turma. Conte aqui as frases que você usou na abertura, num imprevisto (se houve) e no fechamento.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 17 · Llamar a alguien que no conoces",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Llamar a alguien que no conoces",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da situação",
+      "url": "/portal/cap2/s17-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (10)",
+      "url": "/portal/cap2/s17-exercicios.html",
+      "exercicios": 10
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da Semana · Uma ligação em espanhol",
+      "url": null,
+      "enunciado": "Faça uma ligação real em espanhol esta semana: os primeiros vinte segundos com quem você é, de onde, quem recomendou e para que liga. Se não for possível, grave a simulação aqui.",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 18 · Atender a un cliente",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Atender a un cliente",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da situação",
+      "url": "/portal/cap2/s18-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (10)",
+      "url": "/portal/cap2/s18-exercicios.html",
+      "exercicios": 10
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da Semana · Um atendimento",
+      "url": null,
+      "enunciado": "Registre um atendimento real (ou simulado) a um cliente: o que ele pediu, a sua confirmação com «si le entiendo bien…» e o próximo passo com data. Escreva as frases que você usou.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 19 · Un cliente insatisfecho",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Un cliente insatisfecho",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da situação",
+      "url": "/portal/cap2/s19-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (10)",
+      "url": "/portal/cap2/s19-exercicios.html",
+      "exercicios": 10
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da Semana · Responder a uma reclamação",
+      "url": null,
+      "enunciado": "Responda por escrito a uma reclamação, real (sem dados sigilosos) ou esta: «El pedido llegó con tres días de retraso y sin factura». Siga os quatro passos: escutar, assumir, explicar e propor, sem prometer demais.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 20 · El correo profesional",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · El correo profesional",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da situação",
+      "url": "/portal/cap2/s20-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (10)",
+      "url": "/portal/cap2/s20-exercicios.html",
+      "exercicios": 10
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da Semana · Três e-mails reescritos",
+      "url": null,
+      "enunciado": "Reescreva em espanhol três e-mails reais do seu trabalho (sem dados sigilosos), com objetivo na primeira linha, o registro certo para cada destinatário, saudação com dois-pontos e despedida por extenso. Cole os três aqui. Se algum puder ser enviado de verdade, envie!",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 21 · Mensajes rápidos",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Mensajes rápidos",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da situação",
+      "url": "/portal/cap2/s21-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (10)",
+      "url": "/portal/cap2/s21-exercicios.html",
+      "exercicios": 10
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da Semana · Uma semana de chat em espanhol",
+      "url": null,
+      "enunciado": "Durante uma semana, escreva as suas mensagens de trabalho em espanhol (reais ou no grupo da turma). No fim, escreva aqui as três frases que você mais usou e uma mensagem que você reescreveu para ficar menos seca.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 22 · Almuerzo de negocios",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Almuerzo de negocios",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da situação",
+      "url": "/portal/cap2/s22-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (10)",
+      "url": "/portal/cap2/s22-exercicios.html",
+      "exercicios": 10
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da Semana · Um almoço de networking",
+      "url": null,
+      "enunciado": "Grave a simulação de um almoço com um cliente (2 a 3 minutos, você fazendo os dois papéis ou com um colega): pedir, uma pergunta pessoal, a transição para o negócio e a conta.\n\nQuando o UZUS estiver disponível para a turma, faça também a simulação de networking num almoço.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 23 · Contar un caso para conectar",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Contar un caso para conectar",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da situação",
+      "url": "/portal/cap2/s23-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (10)",
+      "url": "/portal/cap2/s23-exercicios.html",
+      "exercicios": 10
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da Semana · Um caso em dois minutos",
+      "url": null,
+      "enunciado": "Grave o seu caso de trabalho em até 2 minutos, nas quatro partes: cenário (imperfecto), virada, solução e aprendizado. Depois, conte a mesma história no Club Hispano desta semana.",
+      "entrega": "audio"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Marco II · A minha conversa",
+      "url": null,
+      "enunciado": "Escreva qual conversa do seu trabalho você vai usar no Marco II, quem é a sua dupla e, numa frase, o seu objetivo: «Al final de la conversación, quiero…».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Marco II · semanas 24 e 25",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Marco II: como funciona e o briefing",
+      "url": "/portal/cap2/marco-ii.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Marco II · O briefing",
+      "url": null,
+      "enunciado": "Escreva o briefing do outro papel da sua conversa, em espanhol, em cinco linhas: quién eres, qué empresa, qué quieres, qué te preocupa, cómo eres. Na última linha, o seu objetivo: «Al final de la conversación, quiero…». Entregue até o ensaio da semana 24.",
+      "entrega": "texto"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Diário de Bordo · Da Primera Voz ao Marco II",
+      "url": null,
+      "enunciado": "Depois do Marco II, ouça a gravação da sua conversa ao lado da sua Primera Voz. Escreva (ou grave) o que mudou: na escuta, no registro, no tom, no que você conseguiu responder sem preparar.\n\nQuando você guardar este registro, o Capítulo II se fecha, e você recebe o selo do capítulo.",
+      "entrega": "registro",
+      "conclui_modulo": true
+     }
+    ]
+   }
+  ]
  }
 ]
