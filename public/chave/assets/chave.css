@@ -95,3 +95,15 @@ ul.lista{margin:6px 0 0;padding-left:20px}ul.lista li{margin:5px 0}
 .rodape b{color:var(--noite)}
 /* Áudio tocando: toque de novo para pausar */
 .ouvir.tocando, [data-src].tocando { outline: 2px solid #b8924a; outline-offset: 2px; }
+/* Portal: cena-modelo e expressões */
+.cena .ctx{font-size:14.5px;color:var(--suave);margin:0 0 12px}
+.cena .falas{margin:14px 0 6px}
+.fala,.expr{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start;padding:9px 0;border-bottom:1px solid var(--linha)}
+.fala:last-child,.expr:last-child{border-bottom:0}
+.fala .ouvir,.expr .ouvir{margin:0;padding:6px 10px}
+.fala .quem{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--ourot)}
+.fala .quem i{font-style:normal;font-weight:400;color:var(--suave);letter-spacing:0}
+.fala .es,.expr .es{display:block;font-size:16px}
+.expr .pt,.erros .pt{display:block;font-size:14px;color:var(--suave);margin-top:2px}
+.cena details{margin-top:10px;font-size:14.5px}
+.cena summary{cursor:pointer;color:var(--ourot);font-weight:700}

@@ -45,6 +45,7 @@ function Enunciado({ texto }: { texto: string }) {
 
 export default function MissaoEntrega({
   materialId,
+  titulo,
   enunciado,
   entrega,
   entregas,
@@ -54,6 +55,7 @@ export default function MissaoEntrega({
   onEnviada,
 }: {
   materialId: string;
+  titulo?: string;
   enunciado: string;
   entrega: string | null;
   entregas: EntregaMissao[];
@@ -63,8 +65,16 @@ export default function MissaoEntrega({
   onEnviada: () => void;
 }) {
   const soMarcar = entrega === "feito";
+  const registro = entrega === "registro";
   const pedeAudio = entrega !== "texto" && !soMarcar;
-  const pedeTexto = entrega === "texto" || entrega === "audio_texto" || soMarcar;
+  const pedeTexto = entrega === "texto" || entrega === "audio_texto" || soMarcar || registro;
+  const rotulo = registro
+    ? "Diário de Bordo"
+    : titulo?.startsWith("Missão da Semana")
+      ? "Missão da Semana"
+      : titulo && !titulo.startsWith("Missão Chave") && !titulo.startsWith("Entregar o Checkpoint")
+        ? "Missão"
+        : "Missão Chave · 24 horas";
   const router = useRouter();
   const [audio, setAudio] = useState<AudioGravado | null>(null);
   const [chaveGravador, setChaveGravador] = useState(0);
@@ -73,16 +83,35 @@ export default function MissaoEntrega({
   const [texto, setTexto] = useState("");
   const [erro, setErro] = useState<string | null>(null);
   const [aberto, setAberto] = useState(entregas.length === 0);
+  // Na prévia, a entrega é simulada só na tela, para a equipe ver a experiência do aluno.
+  const [simuladas, setSimuladas] = useState<EntregaMissao[]>([]);
+  const lista = [...entregas, ...simuladas];
   const [enviando, startEnvio] = useTransition();
 
   function enviar() {
     setErro(null);
-    if (readOnly) {
-      setErro("Na prévia dá para testar o microfone e ouvir a gravação, mas nada é enviado.");
-      return;
-    }
     if (!soMarcar && !audio && !texto.trim()) {
       setErro(pedeAudio ? "Grave o áudio antes de enviar." : "Escreva a sua resposta antes de enviar.");
+      return;
+    }
+    if (readOnly) {
+      setSimuladas((l) => [
+        ...l,
+        {
+          id: `simulada-${l.length}`,
+          created_at: new Date().toISOString(),
+          texto: texto.trim() || null,
+          audioUrl: audio?.url ?? null,
+          comentario: null,
+          comentario_em: null,
+          comentario_nome: null,
+        },
+      ]);
+      setAudio(null);
+      setChaveGravador((k) => k + 1);
+      setTexto("");
+      setAberto(false);
+      onEnviada();
       return;
     }
     startEnvio(async () => {
@@ -114,17 +143,20 @@ export default function MissaoEntrega({
   return (
     <div className="p-5 sm:p-7 flex flex-col gap-6 bg-[var(--surface)]">
       <div className="rounded-2xl border border-dashed border-[var(--gold)] bg-[#fffdf7] dark:bg-transparent p-5">
-        <span className="block text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--gold-text)] mb-2">Missão Chave · 24 horas</span>
+        <span className="block text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--gold-text)] mb-2">{rotulo}</span>
         <Enunciado texto={enunciado} />
       </div>
 
-      {entregas.length > 0 && (
+      {lista.length > 0 && (
         <div className="flex flex-col gap-3">
-          <span className="text-sm font-semibold">{soMarcar ? "Feita" : entregas.length === 1 ? "A sua entrega" : "As suas entregas"}</span>
-          {entregas.map((e) => (
+          <span className="text-sm font-semibold">{soMarcar ? "Feita" : registro ? "No seu Diário de Bordo" : lista.length === 1 ? "A sua entrega" : "As suas entregas"}</span>
+          {simuladas.length > 0 && (
+            <span className="text-[13px] text-[var(--gold-text)]">Prévia: é assim que o aluno vê a entrega. Nada foi salvo nem enviado para a equipe.</span>
+          )}
+          {lista.map((e) => (
             <div key={e.id} className="rounded-2xl border border-[var(--border)] p-4 flex flex-col gap-3">
               <span className="text-xs text-[var(--text-secondary)]">
-                {soMarcar ? "Você marcou como feita em" : "Enviada em"} {dataHora(e.created_at)}
+                {soMarcar ? "Você marcou como feita em" : registro ? "Guardado em" : "Enviada em"} {dataHora(e.created_at)}
               </span>
               {e.audioUrl && <audio src={e.audioUrl} controls preload="none" className="w-full" />}
               {e.texto && <p className="m-0 text-[15px] whitespace-pre-wrap">{e.texto}</p>}
@@ -136,14 +168,14 @@ export default function MissaoEntrega({
                   </span>
                   <p className="m-0 text-[15px] whitespace-pre-wrap">{e.comentario}</p>
                 </div>
-              ) : soMarcar ? null : (
+              ) : soMarcar || registro ? null : (
                 <span className="text-[13px] text-[var(--text-secondary)]">Aguardando o comentário da equipe (até 2 dias úteis).</span>
               )}
             </div>
           ))}
           {!aberto && !soMarcar && (
             <button type="button" onClick={() => setAberto(true)} className="self-start text-sm font-semibold text-[var(--gold-text)]">
-              Enviar uma nova versão
+              {registro ? "Guardar mais um registro" : "Enviar uma nova versão"}
             </button>
           )}
         </div>
@@ -153,7 +185,7 @@ export default function MissaoEntrega({
         <div className="flex flex-col gap-4">
           {pedeAudio && (
             <div className="flex flex-col gap-3">
-              <span className="text-sm font-semibold">{livre ? "Grave a sua resposta" : "Faça a conversa"}</span>
+              <span className="text-sm font-semibold">{!livre ? "Faça a conversa" : registro ? "Grave (opcional, se preferir escrever)" : "Grave a sua resposta"}</span>
               {livre ? (
                 <GravadorAudio key={chaveGravador} onPronto={setAudio} onDescartar={() => setAudio(null)} />
               ) : (
@@ -176,10 +208,13 @@ export default function MissaoEntrega({
           {pedeTexto && (
             <label className="flex flex-col gap-2">
               <span className="text-sm font-semibold">
-                {soMarcar ? "Quer contar como foi? (opcional)" : pedeAudio ? "Quer escrever também? (opcional)" : "Escreva a sua resposta"}
+                {soMarcar ? "Quer contar como foi? (opcional)" : registro ? "Ou escreva no Diário" : pedeAudio ? "Quer escrever também? (opcional)" : "Escreva a sua resposta"}
               </span>
               {soMarcar && (
                 <span className="text-[13px] text-[var(--text-secondary)]">Esta missão não precisa de correção: é só marcar quando fizer.</span>
+              )}
+              {registro && (
+                <span className="text-[13px] text-[var(--text-secondary)]">Fica guardado no seu Diário de Bordo, só para você rever depois. Não vai para correção.</span>
               )}
               <textarea
                 value={texto}
@@ -196,7 +231,7 @@ export default function MissaoEntrega({
             disabled={enviando}
             className={`${botao} self-start bg-[var(--accent)] text-[var(--accent-contrast)] disabled:opacity-50`}
           >
-            {enviando ? "Enviando…" : soMarcar ? "Fiz a missão" : "Enviar missão"}
+            {enviando ? "Enviando…" : soMarcar ? "Fiz a missão" : registro ? "Guardar no Diário" : "Enviar missão"}
           </button>
         </div>
       )}

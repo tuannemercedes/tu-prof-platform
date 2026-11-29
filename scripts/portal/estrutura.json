@@ -1,0 +1,381 @@
+[
+ {
+  "titulo": "O Átrio · Boas-vindas ao Portal",
+  "descricao": "A entrada do Portal: como funcionam os doze meses, os combinados da turma, a primeira linha do Diário de Bordo e a gravação do seu ponto zero.",
+  "capa": "/capas-prontas/smalltalk.jpg",
+  "sem_selo": true,
+  "fases": [
+   {
+    "titulo": "Boas-vindas",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Bienvenidos al Portal",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Como funciona o Portal",
+      "url": "/portal/atrio/como-funciona.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 0 · O Átrio",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "O Átrio: o primeiro encontro",
+      "url": "/portal/atrio/o-atrio.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Diário de Bordo · A primeira linha",
+      "url": null,
+      "enunciado": "Escreva a primeira frase do seu Diário de Bordo: «Em doze meses, quero conseguir…». Pode ser em espanhol ou em português. Hoje vale tudo.\n\nPense numa situação concreta do seu trabalho: a reunião em que você quer falar, o cliente que você quer atender, a apresentação que você quer fazer.",
+      "entrega": "registro"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Diário de Bordo · Ponto zero",
+      "url": null,
+      "enunciado": "Grave 2 minutos respondendo, em espanhol: «¿Me cuentas qué haces en tu trabajo y qué te gustaría lograr con el español?»\n\nNo Átrio, você grava numa sala sozinho. Se não pôde estar no encontro, grave aqui. Ninguém mais vai ouvir esta gravação: ela é o seu ponto de partida, e você vai ouvi-la de novo na última semana do Portal.",
+      "entrega": "registro"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Capítulo I · Expresar",
+  "descricao": "Sair do silêncio: apresentar-se, falar do trabalho e da empresa, acompanhar a reunião, pedir esclarecimentos, dar status, combinar próximos passos e fazer a sua intervenção. Termina na Primera Voz.",
+  "capa": "/capas-prontas/apresentar.jpg",
+  "fases": [
+   {
+    "titulo": "Abertura do capítulo",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Capítulo I, Expresar",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "O Capítulo I: as dez situações",
+      "url": "/portal/cap1/abertura.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 1 · Presentarse en una reunión",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Presentarse en una reunión",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da situação",
+      "url": "/portal/cap1/s01-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (10)",
+      "url": "/portal/cap1/s01-exercicios.html",
+      "exercicios": 10
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da Semana · Apresente-se de verdade",
+      "url": null,
+      "enunciado": "Apresente-se em espanhol numa call real esta semana: nome, cargo e o que você faz, no tratamento certo. Depois, conte aqui como foi.\n\nSe não tiver nenhuma call com estrangeiros, grave a sua apresentação de 60 segundos, como se estivesse abrindo uma reunião com um cliente do México.",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 2 · Hablar de tu trabajo",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Hablar de tu trabajo",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da situação",
+      "url": "/portal/cap1/s02-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (10)",
+      "url": "/portal/cap1/s02-exercicios.html",
+      "exercicios": 10
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da Semana · Un día en mi trabajo",
+      "url": null,
+      "enunciado": "Grave um áudio de 2 minutos: «un día en mi trabajo». Conte como você começa, o que faz de manhã e à tarde e algo que faz uma vez por semana. Use pelo menos três expressões de frequência (normalmente, suelo, por lo general, una vez a la semana…).",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 3 · Presentar la empresa",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Presentar la empresa",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da situação",
+      "url": "/portal/cap1/s03-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (10)",
+      "url": "/portal/cap1/s03-exercicios.html",
+      "exercicios": 10
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da Semana · A sua empresa em um minuto",
+      "url": null,
+      "enunciado": "Grave a apresentação da sua empresa em até 1 minuto, respondendo às cinco perguntas: o que são, onde estão, que tamanho têm, o que fazem e com quem trabalham. Cuidado com os números.\n\nQuando o UZUS estiver disponível para a turma, faça também a simulação de apresentação da empresa, com a meta de melhorar a nota de estrutura na segunda tentativa.",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 4 · La conversación antes de la reunión",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · La conversación antes de la reunión",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da situação",
+      "url": "/portal/cap1/s04-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (10)",
+      "url": "/portal/cap1/s04-exercicios.html",
+      "exercicios": 10
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da Semana · Três frases de abertura",
+      "url": null,
+      "enunciado": "Use três frases de abertura numa call real esta semana, ou no Club Hispano. Depois, escreva aqui quais você usou e como a outra pessoa reagiu.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 5 · Seguir una reunión",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Seguir una reunión",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da situação",
+      "url": "/portal/cap1/s05-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (10)",
+      "url": "/portal/cap1/s05-exercicios.html",
+      "exercicios": 10
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da Semana · Dez expressões de uma reunião real",
+      "url": null,
+      "enunciado": "Assista a uma reunião ou a um painel real em espanhol (por exemplo, uma entrevista de negócios no YouTube) e anote dez expressões que as pessoas usam para escutar, confirmar ou reformular. Escreva aqui as dez e de onde as tirou.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 6 · Pedir aclaraciones",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Pedir aclaraciones",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da situação",
+      "url": "/portal/cap1/s06-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (10)",
+      "url": "/portal/cap1/s06-exercicios.html",
+      "exercicios": 10
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da Semana · Um esclarecimento real",
+      "url": null,
+      "enunciado": "Peça um esclarecimento numa reunião real esta semana, em espanhol ou na reunião que você tiver. Escreva aqui a frase que você usou, o que estava ambíguo e o que mudou depois que você perguntou.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 7 · Dar un update",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Dar un update",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da situação",
+      "url": "/portal/cap1/s07-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (10)",
+      "url": "/portal/cap1/s07-exercicios.html",
+      "exercicios": 10
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da Semana · O update da sua semana",
+      "url": null,
+      "enunciado": "Mande o update da sua semana em espanhol: feito, pendente, bloqueio e próximo passo. Pode ser em áudio ou por escrito, para um colega ou só aqui. Cuidado com «ayer» + indefinido.",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 8 · Contar tu trayectoria",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Contar tu trayectoria",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da situação",
+      "url": "/portal/cap1/s08-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (10)",
+      "url": "/portal/cap1/s08-exercicios.html",
+      "exercicios": 10
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da Semana · A sua trajetória em dois minutos",
+      "url": null,
+      "enunciado": "Grave a sua trajetória em até 2 minutos: como você começou, o que mudou, onde está agora e o que mais aprendeu. Termine com uma pergunta para quem está ouvindo, como faria num café de evento.",
+      "entrega": "audio"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Primera Voz · O meu tema",
+      "url": null,
+      "enunciado": "Escreva o tema da sua Primera Voz e, em duas ou três frases, por que você o escolheu. O facilitador confirma o tema ou ajuda a ajustar o foco.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 9 · Planes y próximos pasos",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Planes y próximos pasos",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da situação",
+      "url": "/portal/cap1/s09-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (10)",
+      "url": "/portal/cap1/s09-exercicios.html",
+      "exercicios": 10
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da Semana · Feche uma reunião em espanhol",
+      "url": null,
+      "enunciado": "Feche uma reunião real com os próximos passos ditos em espanhol: quem faz o quê, até quando e a próxima conversa. Se a reunião foi em português, escreva aqui, em espanhol, o resumo que você teria dito.",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 10 · Hacer una intervención",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Hacer una intervención",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da situação",
+      "url": "/portal/cap1/s10-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (10)",
+      "url": "/portal/cap1/s10-exercicios.html",
+      "exercicios": 10
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da Semana · Uma intervenção real",
+      "url": null,
+      "enunciado": "Faça uma intervenção numa reunião real esta semana: uma frase de entrada, um dado ou uma ideia, em até 30 segundos. Conte aqui como foi: a frase que você usou e como a reunião reagiu.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Primera Voz · semanas 11 e 12",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Como preparar a sua Primera Voz",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Primera Voz: estrutura e checklist",
+      "url": "/portal/cap1/primera-voz.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Diário de Bordo · Da primeira linha à Primera Voz",
+      "url": null,
+      "enunciado": "Depois da sua Primera Voz, ouça a gravação ao lado do seu ponto zero, do Átrio. Escreva (ou grave) o que mudou: no ritmo, na confiança, no que você conseguiu dizer sem voltar ao português.\n\nQuando você guardar este registro, o Capítulo I se fecha, e você recebe o selo do capítulo.",
+      "entrega": "registro",
+      "conclui_modulo": true
+     }
+    ]
+   }
+  ]
+ }
+]

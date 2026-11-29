@@ -14,8 +14,9 @@ export async function enviarMissao(materialId: string, audioPath: string | null,
   const supabase = await createClient();
   const { data: material } = await supabase.from("materiais").select("entrega").eq("id", materialId).eq("tipo", "missao").maybeSingle();
   if (!material) return { error: "Missão não encontrada." };
-  // Missões de "só marcar que fez" não entram na fila de correção.
+  // "Só marcar que fez" e "registro no Diário de Bordo" não entram na fila de correção.
   const soMarcar = material.entrega === "feito";
+  const semCorrecao = soMarcar || material.entrega === "registro";
   if (!soMarcar && !audioPath && !texto?.trim()) return { error: "Envie um áudio ou escreva a resposta." };
 
   const { error } = await supabase.from("missao_entregas").insert({
@@ -23,7 +24,7 @@ export async function enviarMissao(materialId: string, audioPath: string | null,
     aluno_id: user.id,
     audio_path: audioPath,
     texto: texto?.trim().slice(0, 5000) || null,
-    precisa_correcao: !soMarcar,
+    precisa_correcao: !semCorrecao,
   });
   if (error) return { error: "Não foi possível registrar a entrega. Tente de novo." };
 

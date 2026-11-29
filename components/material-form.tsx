@@ -167,6 +167,7 @@ export function CamposMissao({ enunciado = "", entrega = "audio_texto" }: { enun
           <option value="audio">Só áudio</option>
           <option value="texto">Só texto</option>
           <option value="feito">Só marcar que fez (sem correção)</option>
+          <option value="registro">Registro no Diário de Bordo: áudio ou texto, sem correção</option>
         </select>
       </label>
     </div>
