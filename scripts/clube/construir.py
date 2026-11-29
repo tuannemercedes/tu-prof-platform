@@ -1,4 +1,4 @@
-"""Fichas dos encontros do Clube do Prof (public/clube/<idioma>/) e o SQL dos temas.
+"""Fichas dos encontros do Club Tu Prof (public/clube/<idioma>/) e o SQL dos temas.
 
 Uso: python3 scripts/clube/construir.py [--sem-audio]
 """
@@ -12,7 +12,7 @@ sys.path.insert(0, AQUI)
 import gerar as G  # motor das páginas do Chave
 from temas_espanhol import TEMAS
 
-G.TOPO = G.TOPO.replace("<span>Espanhol Chave</span>", "<span>Clube do Prof</span>")
+G.TOPO = G.TOPO.replace("<span>Espanhol Chave</span>", "<span>Club Tu Prof</span>")
 esc = G.esc
 
 
@@ -55,11 +55,11 @@ def ficha(n, t):
     data = G.esc(t["data"][8:10] + "/" + t["data"][5:7])
     return G.pagina_livre(
         f"espanhol/{n:02d}-{t['slug']}.html",
-        f"Clube do Prof · Encontro {n} · {data}",
+        f"Club Tu Prof · Encontro {n} · {data}",
         t["es"],
         t["pt"],
         corpo,
-        "Clube do Prof · Ficha do encontro",
+        "Club Tu Prof · Ficha do encontro",
     )
 
 

@@ -250,7 +250,7 @@ export default async function EquipeInicioPage({
                     {new Intl.DateTimeFormat("pt-BR", { weekday: "short", timeZone: "UTC" }).format(new Date(c.data + "T12:00:00Z")).replace(".", "")}
                   </span>
                   <span className="flex-1 flex flex-col gap-0.5">
-                    <span className="text-[15px] font-semibold">Clube do Prof</span>
+                    <span className="text-[15px] font-semibold">Club Tu Prof</span>
                     <span className="text-[13px] text-[var(--text-secondary)]">{c.tema}</span>
                   </span>
                   <span className="text-xs font-semibold px-2.5 py-1 rounded-[10px]" style={tag("#0e1b33", "#d9b866")}>

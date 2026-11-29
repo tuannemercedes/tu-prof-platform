@@ -1,4 +1,4 @@
-"""Clube do Prof · espanhol · fevereiro a abril de 2027 (quartas, 19h).
+"""Club Tu Prof · espanhol · fevereiro a abril de 2027 (quartas, 19h).
 Cada tema: data, título em espanhol, descrição em PT, pergunta de abertura,
 vocabulário (palavra, tradução), expressões (frase, uso), perguntas
 para começar e para ir mais fundo, erros do brasileiro e o preparo."""

@@ -79,7 +79,7 @@ export default async function TelaInicio({ v }: { v: Visao }) {
     }
   }
 
-  // Clube do Prof: o próximo encontro do idioma em que a pessoa está.
+  // Club Tu Prof: o próximo encontro do idioma em que a pessoa está.
   let clube: { id: string; tema: string; quando: string; vou: boolean | null; aberta: boolean; prazo: string } | null = null;
   const tema = (clubeTemas ?? []).find((t) => doIdioma(t.idioma, idioma) && encontroAindaVem(t));
   const temClube = !v.previa || (await getClubeAcessoParaAluno(supabase, v.alunoId));

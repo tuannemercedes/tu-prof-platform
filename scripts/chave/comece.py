@@ -21,7 +21,7 @@ def gerar():
 <p style="margin:0">Ninguém vai avaliar este áudio. Ele fica guardado e volta para você no fim de cada etapa, para você ouvir o quanto mudou. Grave e envie no item seguinte, <b>«Gravação de partida»</b>.</p></div>
 <div class="grid2">
 <div class="card"><p class="k">Se você já estudou espanhol</p><h3>Teste de Ponto de Partida</h3><p style="margin:0">Três blocos de 12 questões, um por etapa, e uma gravação curta. Com 80% ou mais num bloco, os módulos daquela etapa ficam como revisão opcional. O monitor ouve a gravação e confirma o seu ponto de início em até um dia útil.</p></div>
-<div class="card dark"><p class="k">O que não muda</p><h3>Certificado e Club</h3><p style="margin:0">Para o certificado continuam valendo todos os Checkpoints e os três Desafios Finais. Quem começa na Ampliação faz o Desafio da Base para liberar o Club Hispano.</p></div>
+<div class="card dark"><p class="k">O que não muda</p><h3>Certificado e Club</h3><p style="margin:0">Para o certificado continuam valendo todos os Checkpoints e os três Desafios Finais. Quem começa na Ampliação faz o Desafio da Base para liberar o Club Tu Prof.</p></div>
 </div>
 <p class="nota">O teste está na etapa «Teste de Ponto de Partida», mais abaixo neste módulo. É opcional: quem está começando do zero pode pular.</p>
 """,
@@ -59,7 +59,7 @@ def gerar():
 <div class="card"><h3>Garantia</h3><p style="margin:0">Nos primeiros 7 dias, se a formação não for para você, devolvemos 100% do valor. É só falar com a gente.</p></div>
 <div class="card"><h3>Certificado</h3><p style="margin:0">Ao concluir os 12 módulos, com os Checkpoints, os três Desafios Finais e a gravação final.</p></div>
 <div class="card"><h3>Dúvidas e Missões</h3><p style="margin:0">Dúvidas sobre as aulas, no WhatsApp ou na central de dúvidas, por texto, áudio de até 2 minutos ou vídeo de pronúncia: resposta em até 1 dia útil. Missões que pedem correção recebem um comentário em até 2 dias úteis, na própria aula. As de «só marcar que fez» não têm correção. A correção completa dos seus textos e áudios acontece nos Desafios Finais.</p></div>
-<div class="card"><h3>Club Hispano</h3><p style="margin:0">Liberado ao concluir a Base. Encontro semanal ao vivo; quem perde um encontro participa do seguinte, sem reposição.</p></div>
+<div class="card"><h3>Club Tu Prof</h3><p style="margin:0">Liberado ao concluir a Base. Encontro semanal ao vivo; quem perde um encontro participa do seguinte, sem reposição.</p></div>
 <div class="card"><h3>Comunidade</h3><p style="margin:0">Respeito sempre. Tente em espanhol, sem medo de errar. Dúvidas individuais vão para o monitor. Nada de divulgação ou venda no grupo.</p></div>
 </div>
 <div class="card dark"><h3>Suas gravações</h3><p style="margin:0">Seus áudios e vídeos ficam guardados na plataforma e são ouvidos só pela equipe da Tu Prof, para acompanhar a sua evolução. Nada é publicado sem a sua autorização por escrito.</p></div>
