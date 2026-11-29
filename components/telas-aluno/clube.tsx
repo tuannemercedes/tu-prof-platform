@@ -1,4 +1,8 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
+import FichaConteudo from "@/components/ficha-conteudo";
+import { rota } from "@/lib/visao";
 import ClubeRsvpButtons from "@/components/clube-rsvp-buttons";
 import { doIdioma } from "@/lib/idioma";
 import { confirmacaoAberta, encontroAindaVem, getClubeAcessoParaAluno, NOME_CLUBE, quandoEncontro, rotuloPrazo } from "@/lib/clube";
@@ -96,14 +100,12 @@ export default async function TelaClube({ v }: { v: Visao }) {
                       previa={v.previa}
                     />
                     {t.ficha_url && (
-                      <a
-                        href={t.ficha_url}
-                        target="_blank"
-                        rel="noopener noreferrer"
+                      <Link
+                        href={rota(v, `/clube/${t.id}`)}
                         className="h-10 px-4 rounded-full border border-[var(--gold)] text-sm font-semibold text-[var(--gold-text)] flex items-center"
                       >
-                        Ficha do encontro ↗
-                      </a>
+                        Ficha do encontro →
+                      </Link>
                     )}
                   </div>
                 </article>
@@ -111,6 +113,41 @@ export default async function TelaClube({ v }: { v: Visao }) {
             })}
           </section>
         ))
+      )}
+    </div>
+  );
+}
+
+// A ficha de um encontro, dentro da plataforma (com "Baixar PDF" na própria ficha).
+export async function TelaClubeFicha({ v, id }: { v: Visao; id: string }) {
+  const supabase = await createClient();
+  const temAcesso = !v.previa || (await getClubeAcessoParaAluno(supabase, v.alunoId));
+  const [{ data: t }, { data: rsvp }] = await Promise.all([
+    supabase.from("clube_temas").select("id, data, hora, tema, descricao, ficha_url").eq("id", id).maybeSingle(),
+    supabase.from("clube_rsvps").select("confirmado").eq("tema_id", id).eq("aluno_id", v.alunoId).maybeSingle(),
+  ]);
+  if (!t || !temAcesso) notFound();
+  return (
+    <div className="flex flex-col gap-5">
+      <Link href={rota(v, "/clube")} className="text-sm font-semibold text-[var(--gold-text)]">
+        ← {NOME_CLUBE}
+      </Link>
+      <div className="space-y-1.5">
+        <p className="m-0 text-xs font-semibold uppercase tracking-[0.1em] text-[var(--gold-text)]">{quandoEncontro(t)}</p>
+        <h1 className="m-0 font-serif font-semibold text-[30px] leading-tight">{t.tema}</h1>
+        {t.descricao && <p className="m-0 text-[15px] text-[var(--text-secondary)]">{t.descricao}</p>}
+      </div>
+      <ClubeRsvpButtons
+        temaId={t.id}
+        confirmadoInicial={rsvp ? (rsvp.confirmado as boolean) : null}
+        aberta={confirmacaoAberta(t)}
+        prazo={rotuloPrazo(t)}
+        previa={v.previa}
+      />
+      {t.ficha_url ? (
+        <FichaConteudo titulo={t.tema} conteudoHtml={null} url={t.ficha_url} />
+      ) : (
+        <p className="m-0 text-[15px] text-[var(--text-secondary)]">A ficha deste encontro ainda não foi publicada.</p>
       )}
     </div>
   );

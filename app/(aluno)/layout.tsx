@@ -8,19 +8,21 @@ import { getIdiomaDoAluno } from "@/lib/idioma";
 import { getSelosNaoVistos } from "@/lib/selos";
 import ComemoracaoSelo from "@/components/comemoracao-selo";
 import { temUzus } from "@/lib/uzus";
+import { getClubeAcessoParaAluno } from "@/lib/clube";
 
 export default async function AlunoLayout({ children }: { children: React.ReactNode }) {
   const profile = await requireAluno();
   const user = await getUser();
 
   const supabase = await createClient();
-  const [{ data: config }, novidades, pendencias, idioma, selosNovos, uzus] = await Promise.all([
+  const [{ data: config }, novidades, pendencias, idioma, selosNovos, uzus, temClube] = await Promise.all([
     supabase.from("configuracoes").select("chave, valor"),
     getNovidadesParaAluno(supabase, user!.id, profile.ultimo_acesso_novidades),
     getPendenciasDoAluno(supabase, user!.id),
     getIdiomaDoAluno(supabase, user!.id),
     getSelosNaoVistos(supabase, user!.id),
     temUzus(supabase, user!.id),
+    getClubeAcessoParaAluno(supabase, user!.id),
   ]);
 
   const valor = (chave: string) => config?.find((c) => c.chave === chave)?.valor;
@@ -34,6 +36,7 @@ export default async function AlunoLayout({ children }: { children: React.ReactN
         novidades={novidades}
         pendencias={pendencias}
         appUrl={uzus ? valor("app_treino_url") : undefined}
+        temClube={temClube}
         appLabel={valor("app_treino_label")}
         contatoUrl={valor("contato_url")}
         contatoLabel={valor("contato_label")}

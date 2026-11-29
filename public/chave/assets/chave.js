@@ -1,3 +1,17 @@
+/* Baixar em PDF: nas páginas de leitura (kits, fichas, guias), um botão no topo abre
+   a impressão do navegador ("Salvar como PDF"). Os áudios ficam de fora no PDF.
+   As páginas de exercícios não têm o botão: elas são para fazer na tela. */
+(function () {
+  if (document.getElementById("exercicios")) return;
+  var topo = document.querySelector(".topo");
+  if (!topo) return;
+  var b = document.createElement("button");
+  b.type = "button";
+  b.className = "baixar";
+  b.textContent = "Baixar PDF ↓";
+  b.addEventListener("click", function () { window.print(); });
+  topo.appendChild(b);
+})();
 /* Espanhol Chave · motor das páginas de aula.
    Lê o JSON em <script id="dados">, monta os exercícios, corrige na hora e mostra o placar. */
 (function () {

@@ -21,6 +21,11 @@ export default async function ClubePage() {
   const turmaIdsLiberadas = new Set((turmasLiberadas ?? []).map((t) => t.turma_id));
   const alunoIdsLiberados = new Set((alunosLiberados ?? []).map((a) => a.aluno_id));
 
+  // Quantos confirmaram em cada encontro (para a lista ao lado do calendário).
+  const { data: sim } = await supabase.from("clube_rsvps").select("tema_id").eq("confirmado", true);
+  const presencas: Record<string, number> = {};
+  (sim ?? []).forEach((r) => (presencas[r.tema_id] = (presencas[r.tema_id] ?? 0) + 1));
+
   // O próximo encontro (o de espanhol primeiro; o de inglês, quando houver).
   const proximoTema = (temas ?? []).filter((t) => encontroAindaVem(t)).sort((a, b) => (a.data < b.data ? -1 : 1))[0] ?? null;
   const resumoRsvp = proximoTema ? await getResumoRsvpTema(supabase, proximoTema.id) : null;
@@ -135,8 +140,8 @@ export default async function ClubePage() {
         <h2 className="text-sm font-semibold text-[var(--text-secondary)] uppercase tracking-wide">
           Temas por data
         </h2>
-        <p className="text-xs text-[var(--text-secondary)]">Clique num dia do calendário pra adicionar ou editar o tema.</p>
-        <ClubeCalendarManager temas={temas ?? []} />
+        <p className="text-xs text-[var(--text-secondary)]">Clique num dia do calendário (ou num encontro da lista) para adicionar ou editar o tema.</p>
+        <ClubeCalendarManager temas={temas ?? []} presencas={presencas} />
       </section>
 
       <section className="space-y-3">

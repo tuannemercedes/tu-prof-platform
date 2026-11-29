@@ -6,13 +6,25 @@ import { saveTema, deleteTema } from "@/app/(admin)/admin/(gestao)/clube/actions
 
 type Tema = { id: string; data: string; tema: string; descricao: string | null; idioma: string; hora: string; ficha_url: string | null };
 
-export default function ClubeCalendarManager({ temas }: { temas: Tema[] }) {
+const quando = (t: Tema) => {
+  const dia = new Intl.DateTimeFormat("pt-BR", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" })
+    .format(new Date(t.data + "T12:00:00Z"))
+    .replace(/\./g, "");
+  const [h, m] = (t.hora || "19:00").split(":");
+  return `${dia} · ${m === "00" ? `${Number(h)}h` : `${Number(h)}h${m}`}`;
+};
+const mes = (data: string) =>
+  new Intl.DateTimeFormat("pt-BR", { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(data + "T12:00:00Z"));
+
+export default function ClubeCalendarManager({ temas, presencas = {} }: { temas: Tema[]; presencas?: Record<string, number> }) {
   const [selecionado, setSelecionado] = useState<string | null>(null);
   const [idioma, setIdioma] = useState<"espanhol" | "ingles">("espanhol");
   const doIdioma = temas.filter((t) => t.idioma === idioma);
   const [error, setError] = useState<string | null>(null);
   const [isPending, startTransition] = useTransition();
 
+  const hoje = new Date().toISOString().slice(0, 10);
+  const proximos = doIdioma.filter((t) => t.data >= hoje).sort((a, b) => (a.data < b.data ? -1 : 1));
   const temaDoDia = doIdioma.find((t) => t.data === selecionado) ?? null;
 
   function handleSubmit(formData: FormData) {
@@ -53,6 +65,8 @@ export default function ClubeCalendarManager({ temas }: { temas: Tema[] }) {
           </button>
         ))}
       </div>
+      <div className="grid gap-5 items-start lg:grid-cols-[minmax(0,1fr)_340px]">
+      <div className="space-y-3 min-w-0">
       <CalendarGrid
         eventos={doIdioma.map((t) => ({ data: t.data, tema: t.tema }))}
         selectedDate={selecionado}
@@ -139,6 +153,41 @@ export default function ClubeCalendarManager({ temas }: { temas: Tema[] }) {
           {error && <p className="text-sm text-[var(--danger-text)]">{error}</p>}
         </form>
       )}
+      </div>
+
+      {/* A mesma lista que o aluno vê: próximos encontros por mês. Clique para editar. */}
+      <aside className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-3 flex flex-col gap-3 lg:max-h-[640px] lg:overflow-y-auto">
+        <p className="m-0 text-xs font-semibold uppercase tracking-wide text-[var(--text-secondary)]">Próximos encontros</p>
+        {proximos.length === 0 && <p className="m-0 text-sm text-[var(--text-secondary)]">Nenhum tema publicado.</p>}
+        {[...new Set(proximos.map((t) => mes(t.data)))].map((m) => (
+          <div key={m} className="flex flex-col gap-1">
+            <p className="m-0 text-[13px] font-semibold first-letter:uppercase">{m}</p>
+            {proximos
+              .filter((t) => mes(t.data) === m)
+              .map((t) => (
+                <button
+                  key={t.id}
+                  type="button"
+                  onClick={() => {
+                    setSelecionado(t.data);
+                    setError(null);
+                  }}
+                  className={`text-left rounded-lg px-2.5 py-2 flex flex-col gap-0.5 border ${
+                    selecionado === t.data ? "border-[var(--gold)] bg-[var(--surface-2)]" : "border-transparent hover:bg-[var(--surface-2)]"
+                  }`}
+                >
+                  <span className="text-[11px] font-semibold uppercase tracking-wide text-[var(--gold-text)]">{quando(t)}</span>
+                  <span className="text-sm font-medium leading-snug">{t.tema}</span>
+                  <span className="text-xs text-[var(--text-secondary)]">
+                    {presencas[t.id] ? `${presencas[t.id]} confirmado${presencas[t.id] > 1 ? "s" : ""}` : "ninguém confirmou ainda"}
+                    {t.ficha_url ? " · com ficha" : " · sem ficha"}
+                  </span>
+                </button>
+              ))}
+          </div>
+        ))}
+      </aside>
+      </div>
     </div>
   );
 }

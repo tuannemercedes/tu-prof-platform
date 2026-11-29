@@ -72,7 +72,7 @@ export function HtmlFrame({ conteudoHtml, src, titulo }: { conteudoHtml?: string
   return (
     <iframe
       ref={iframeRef}
-      sandbox="allow-scripts allow-same-origin"
+      sandbox="allow-scripts allow-same-origin allow-modals allow-downloads allow-popups"
       {...(conteudoHtml ? { srcDoc: conteudoHtml } : { src: src ?? undefined })}
       style={{ height }}
       className="w-full block border-0 transition-[height] duration-200"
