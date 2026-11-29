@@ -83,16 +83,35 @@ export default function MissaoEntrega({
   const [texto, setTexto] = useState("");
   const [erro, setErro] = useState<string | null>(null);
   const [aberto, setAberto] = useState(entregas.length === 0);
+  // Na prévia, a entrega é simulada só na tela, para a equipe ver a experiência do aluno.
+  const [simuladas, setSimuladas] = useState<EntregaMissao[]>([]);
+  const lista = [...entregas, ...simuladas];
   const [enviando, startEnvio] = useTransition();
 
   function enviar() {
     setErro(null);
-    if (readOnly) {
-      setErro("Na prévia dá para testar o microfone e ouvir a gravação, mas nada é enviado.");
-      return;
-    }
     if (!soMarcar && !audio && !texto.trim()) {
       setErro(pedeAudio ? "Grave o áudio antes de enviar." : "Escreva a sua resposta antes de enviar.");
+      return;
+    }
+    if (readOnly) {
+      setSimuladas((l) => [
+        ...l,
+        {
+          id: `simulada-${l.length}`,
+          created_at: new Date().toISOString(),
+          texto: texto.trim() || null,
+          audioUrl: audio?.url ?? null,
+          comentario: null,
+          comentario_em: null,
+          comentario_nome: null,
+        },
+      ]);
+      setAudio(null);
+      setChaveGravador((k) => k + 1);
+      setTexto("");
+      setAberto(false);
+      onEnviada();
       return;
     }
     startEnvio(async () => {
@@ -128,10 +147,13 @@ export default function MissaoEntrega({
         <Enunciado texto={enunciado} />
       </div>
 
-      {entregas.length > 0 && (
+      {lista.length > 0 && (
         <div className="flex flex-col gap-3">
-          <span className="text-sm font-semibold">{soMarcar ? "Feita" : registro ? "No seu Diário de Bordo" : entregas.length === 1 ? "A sua entrega" : "As suas entregas"}</span>
-          {entregas.map((e) => (
+          <span className="text-sm font-semibold">{soMarcar ? "Feita" : registro ? "No seu Diário de Bordo" : lista.length === 1 ? "A sua entrega" : "As suas entregas"}</span>
+          {simuladas.length > 0 && (
+            <span className="text-[13px] text-[var(--gold-text)]">Prévia: é assim que o aluno vê a entrega. Nada foi salvo nem enviado para a equipe.</span>
+          )}
+          {lista.map((e) => (
             <div key={e.id} className="rounded-2xl border border-[var(--border)] p-4 flex flex-col gap-3">
               <span className="text-xs text-[var(--text-secondary)]">
                 {soMarcar ? "Você marcou como feita em" : registro ? "Guardado em" : "Enviada em"} {dataHora(e.created_at)}
