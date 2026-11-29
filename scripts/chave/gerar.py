@@ -23,6 +23,8 @@ VOZES = {
     "pe": ("es_ES-sharvard-medium", 1),
     "ar_m": ("es_ES-sharvard-medium", 0),
     "es3": ("es_ES-sharvard-medium", 0),
+    "co_m": ("es_ES-davefx-medium", None),
+    "mx_f2": ("es_AR-daniela-high", None),
 }
 PEDIDOS = {}  # caminho -> (voz, texto)
 

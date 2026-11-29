@@ -249,7 +249,7 @@ S4 = {
     "ex": [
         {"titulo": "Na cena", "sub": "Os minutos antes da call com o Banco Rioplata.", "itens": [
             mc("Ouça o Martín. O que ele fez no fim de semana?", ["passeou de lancha em Tigre com a família", "ficou em casa por causa da chuva", "trabalhou no lançamento"], 0,
-               "«Fuimos con la familia a Tigre, a pasear en lancha.»", audio="Bárbaro. Fuimos con la familia a Tigre, a pasear en lancha.", voz="es3"),
+               "«Fuimos con la familia a Tigre, a pasear en lancha.»", audio="Bárbaro. Fuimos con la familia a Tigre, a pasear en lancha.", voz="ar_m"),
             mc("A Ana diz que o trabalho está «a mil». O que isso quer dizer?", ["está muito corrido", "está parado", "está quase terminado"], 0, "«A mil»: a todo vapor."),
             mc("Ouça. Qual frase faz a transição para a pauta?", ["Bueno, ¿arrancamos?", "¿Qué tal el fin de semana?", "¿Cómo andás?"], 0,
                "«Arrancar» = começar.", audio="Hola, Camila, no te preocupes. Bueno, ¿arrancamos?"),
@@ -328,9 +328,9 @@ S5 = {
     "ex": [
         {"titulo": "Na cena", "sub": "O status da Logística Andes.", "itens": [
             mc("Ouça. Onde o envio de março ficou retido?", ["na alfândega de Lima", "no porto de Santiago", "no armazém da Pacífico"], 0,
-               "«Se quedó retenido en la aduana de Lima.»", audio="El envío de marzo salió de Santiago el lunes, pero se quedó retenido en la aduana de Lima.", voz="ar"),
+               "«Se quedó retenido en la aduana de Lima.»", audio="El envío de marzo salió de Santiago el lunes, pero se quedó retenido en la aduana de Lima.", voz="cl"),
             mc("Ouça. Quando o envio chega ao armazém, se o documento chegar amanhã?", ["na quinta", "na quarta", "na segunda"], 0,
-               "Liberado na quarta, chega na quinta.", audio="Si llega, el envío se libera el miércoles y llega a la bodega de Pacífico el jueves.", voz="ar"),
+               "Liberado na quarta, chega na quinta.", audio="Si llega, el envío se libera el miércoles y llega a la bodega de Pacífico el jueves.", voz="cl"),
             vf("Na reformulação, a Ana confirma que o problema está no transporte.", False, "«El problema está en la aduana y no en el transporte.»"),
         ]},
         {"titulo": "As expressões", "sub": "Escutar, confirmar e reformular.", "itens": [

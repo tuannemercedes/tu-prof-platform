@@ -50,9 +50,9 @@ S6 = {
     "ex": [
         {"titulo": "Na cena", "sub": "O processo da Cafés del Sur, com o áudio falhando.", "itens": [
             mc("Ouça. Quantos pontos um lote precisa tirar para entrar na linha de especiais?", ["mais de 84", "mais de 86", "mais de 100"], 0,
-               "«Si el lote saca más de ochenta y cuatro puntos.»", audio="Si el lote saca más de ochenta y cuatro puntos en la cata, entra en la línea de especiales.", voz="es2"),
+               "«Si el lote saca más de ochenta y cuatro puntos.»", audio="Si el lote saca más de ochenta y cuatro puntos en la cata, entra en la línea de especiales.", voz="co_m"),
             mc("Ouça. O prazo de quinze dias conta a partir de onde?", ["do porto", "da fazenda", "da chegada ao cliente"], 0,
-               "«Desde el puerto.»", audio="Decía que el despacho sale por Buenaventura y el plazo es de quince días, desde el puerto.", voz="es2"),
+               "«Desde el puerto.»", audio="Decía que el despacho sale por Buenaventura y el plazo es de quince días, desde el puerto.", voz="co_m"),
             match("Ligue cada pedido da Ana ao que ela queria:", [
                 ["¿Podrías repetir lo último?", "ouvir de novo o que cortou"],
                 ["¿Te refieres a… o a…?", "escolher entre duas interpretações"],
@@ -329,7 +329,7 @@ S10 = {
         {"titulo": "Na cena", "sub": "A escolha do fornecedor de logística.", "itens": [
             mc("Ouça a primeira intervenção da Ana. O que ela traz?", ["um dado sobre os prazos da Andes", "uma proposta de teste", "o preço do fornecedor novo"], 0,
                "«Andes cumplió el noventa y cinco por ciento de los plazos.»", audio="Si me permiten, quería añadir algo. Desde nuestro lado, vemos que Andes cumplió el noventa y cinco por ciento de los plazos este año."),
-            fill("Ouça o Camilo e digite só a porcentagem de desconto do fornecedor novo:", ["20", "20%"], "«Un veinte por ciento menos.»", audio="Sí, pero el proveedor nuevo nos ofrece un veinte por ciento menos.", voz="es2", ph="Ex.: 15"),
+            fill("Ouça o Camilo e digite só a porcentagem de desconto do fornecedor novo:", ["20", "20%"], "«Un veinte por ciento menos.»", audio="Sí, pero el proveedor nuevo nos ofrece un veinte por ciento menos.", voz="co_m", ph="Ex.: 15"),
             mc("Na segunda intervenção, a Ana se conecta à fala de quem?", ["da Rosa", "do Camilo", "do Jorge"], 0, "«Para complementar lo que dijo Rosa…»"),
         ]},
         {"titulo": "As expressões", "sub": "Entrada, dado ou ideia, conexão.", "itens": [
