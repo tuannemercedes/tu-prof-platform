@@ -23,7 +23,8 @@ def corr(p, a, e="", **kw):
 
 
 def order(p, w, e="", **kw):
-    return {"t": "order", "p": p, "w": w, "e": e, "tag": "monte a frase", **kw}
+    # A frase pode vir como texto ou como lista de palavras.
+    return {"t": "order", "p": p, "w": " ".join(w) if isinstance(w, list) else w, "e": e, "tag": "monte a frase", **kw}
 
 
 def match(p, pares, e="", **kw):
