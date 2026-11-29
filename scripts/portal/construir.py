@@ -1,0 +1,154 @@
+"""Gera as páginas do Portal (kit da situação, exercícios, ritos) em public/portal/
+e os áudios das cenas, reaproveitando o motor das páginas do Espanhol Chave.
+Também escreve scripts/portal/estrutura.json, usado para criar os módulos no banco.
+
+Uso: python3 scripts/portal/construir.py [--sem-audio]
+"""
+import html, json, os, subprocess, sys
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+RAIZ = os.path.dirname(os.path.dirname(AQUI))
+sys.path.insert(0, os.path.join(RAIZ, "scripts", "chave"))
+sys.path.insert(0, AQUI)
+
+import gerar as G  # motor do Chave: exercícios, páginas livres, áudios
+
+G.VOZES["es3"] = ("es_ES-sharvard-medium", 0)
+G.TOPO = G.TOPO.replace("<span>Espanhol Chave</span>", "<span>O Portal</span>").replace("chave.css?v=2", "chave.css?v=3")
+G.FIM = G.FIM.replace("chave.js?v=2", "chave.js?v=3")
+
+
+def salvar(rel, conteudo):
+    destino = os.path.join(G.PUB, "portal", rel)
+    os.makedirs(os.path.dirname(destino), exist_ok=True)
+    with open(destino, "w") as f:
+        f.write(conteudo)
+    return f"/portal/{rel}"
+
+
+G.salvar = salvar
+esc = G.esc
+audio = G.audio
+
+# Vozes dos personagens do universo dos casos.
+VOZ = {
+    "Ana": "mx", "Paulo": "es2", "Jorge": "mx2", "Sofía": "ar", "Francisca": "ar", "Rosa": "ar",
+    "Martín": "es3", "Camila": "ar", "Camilo": "es2", "Lucía": "es",
+}
+EMPRESA = {
+    "Ana": "Vértice", "Paulo": "Vértice", "Jorge": "Grupo Altamira", "Sofía": "Grupo Altamira",
+    "Francisca": "Logística Andes", "Rosa": "Distribuidora Pacífico", "Martín": "Banco Rioplata",
+    "Camila": "Banco Rioplata", "Camilo": "Cafés del Sur", "Lucía": "Ibérica Consultores",
+}
+CENAS = {}  # caminho do áudio da cena inteira -> lista de áudios das falas
+
+
+def cena_html(rel_base, contexto, falas, traducao):
+    """falas: [(personagem, texto)]. traducao: [texto em PT], na mesma ordem."""
+    srcs = [audio(t, VOZ[p]) for p, t in falas]
+    inteira = f"/audio/chave/cena-portal-{rel_base.replace('/', '-')}.mp3"
+    CENAS[inteira] = srcs
+    linhas = "".join(
+        f'<div class="fala"><button type="button" class="ouvir" data-ouvir="{s}" aria-label="Ouvir">▶</button>'
+        f'<div><span class="quem">{esc(p)} <i>{EMPRESA[p]}</i></span><span class="es">{esc(t)}</span></div></div>'
+        for (p, t), s in zip(falas, srcs)
+    )
+    trad = "".join(f"<li><b>{esc(p)}:</b> {esc(pt)}</li>" for (p, _), pt in zip(falas, traducao))
+    return (
+        '<h2>A cena-modelo<small>Ouça a cena inteira e depois fala por fala. Toque de novo para pausar.</small></h2>'
+        f'<div class="card cena"><p class="ctx">{contexto}</p>'
+        f'<button type="button" class="bt ouro" data-ouvir="{inteira}">▶ Ouvir a cena inteira</button>'
+        f'<div class="falas">{linhas}</div>'
+        f'<details><summary>Ver a tradução</summary><ul class="lista">{trad}</ul></details></div>'
+    )
+
+
+def expressoes_html(itens):
+    """itens: [(expressão, explicação em PT)]."""
+    li = "".join(
+        f'<div class="expr"><button type="button" class="ouvir" data-ouvir="{audio(e)}" aria-label="Ouvir">▶</button>'
+        f'<div><span class="es">{esc(e)}</span><span class="pt">{x}</span></div></div>'
+        for e, x in itens
+    )
+    return f'<h2>As seis expressões-chave<small>Toque para ouvir e repita em voz alta.</small></h2><div class="card">{li}</div>'
+
+
+def erros_html(itens):
+    """itens: [(errado, certo, por quê)]."""
+    li = "".join(f"<li><s>{esc(a)}</s> → <b>{esc(b)}</b><br><span class=\"pt\">{x}</span></li>" for a, b, x in itens)
+    return f'<h2>Os erros do brasileiro</h2><div class="card"><ul class="lista erros">{li}</ul></div>'
+
+
+def kit(sem):
+    """Página do kit da situação de uma semana."""
+    n = sem["n"]
+    corpo = (
+        f'<div class="card dark"><p class="k">Objetivo da semana</p><p style="margin:0">{sem["obj"]}</p></div>'
+        + cena_html(f"s{n:02d}", sem["contexto"], sem["cena"], sem["traducao"])
+        + (f'<div class="card"><p class="k">Repare</p>{"".join(f"<p>{x}</p>" for x in sem["repare"])}</div>' if sem.get("repare") else "")
+        + expressoes_html(sem["expr"])
+        + erros_html(sem["erros"])
+        + '<div class="grid2">'
+        + f'<div class="missao"><p class="k">Para o encontro</p><p style="margin:0">{sem["encontro"]}</p></div>'
+        + f'<div class="card"><p class="k">Revisão e extra</p><p><b>No Espanhol Chave:</b> {sem["chave"]}</p><p style="margin:0"><b>Extra:</b> {sem["extra"]}</p></div>'
+        + "</div>"
+    )
+    return G.pagina_livre(
+        f"cap1/s{n:02d}-kit.html",
+        f"Semana {n} · Capítulo I · Expresar",
+        f'{sem["es"]}',
+        sem["pt"],
+        corpo,
+        "O Portal · Kit da situação",
+    )
+
+
+def exercicios(sem):
+    n = sem["n"]
+    url, total = G.pagina_exercicios(
+        f"cap1/s{n:02d}-exercicios.html",
+        f"Semana {n} · Exercícios",
+        sem["es"],
+        "Antes do encontro: a cena, as expressões e os erros da semana. Leva uns 15 minutos.",
+        sem["ex"],
+        "O Portal · Exercícios",
+    )
+    return url, total
+
+
+def gerar_cenas():
+    """Junta as falas de cada cena num áudio só, com uma pausa curta entre elas."""
+    feitos = 0
+    for caminho, srcs in CENAS.items():
+        destino = os.path.join(G.PUB, caminho.lstrip("/"))
+        if os.path.exists(destino):
+            continue
+        lista = "/tmp/cena-lista.txt"
+        silencio = "/tmp/cena-pausa.mp3"
+        if not os.path.exists(silencio):
+            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=22050:cl=mono", "-t", "0.6",
+                            "-codec:a", "libmp3lame", "-b:a", "48k", silencio], check=True)
+        with open(lista, "w") as f:
+            for i, s in enumerate(srcs):
+                if i:
+                    f.write(f"file '{silencio}'\n")
+                f.write(f"file '{os.path.join(G.PUB, s.lstrip('/'))}'\n")
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", lista,
+                        "-ac", "1", "-ar", "22050", "-codec:a", "libmp3lame", "-b:a", "48k", destino], check=True)
+        feitos += 1
+    print("cenas novas:", feitos, "· total:", len(CENAS))
+
+
+if __name__ == "__main__":
+    import atrio, cap1
+
+    estrutura = [atrio.gerar(), cap1.gerar()]
+    json.dump(estrutura, open(os.path.join(AQUI, "estrutura.json"), "w"), ensure_ascii=False, indent=1)
+    n_ex = sum(it.get("exercicios", 0) for m in estrutura for f in m["fases"] for it in f["itens"])
+    n_it = sum(len(f["itens"]) for m in estrutura for f in m["fases"])
+    print("módulos:", len(estrutura), "· itens:", n_it, "· exercícios:", n_ex)
+    if "--sem-audio" not in sys.argv:
+        import construir as C  # o mesmo módulo que as páginas usaram para registrar as cenas
+
+        G.gerar_audios()
+        C.gerar_cenas()

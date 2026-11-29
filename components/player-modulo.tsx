@@ -90,6 +90,7 @@ export default function PlayerModulo({ grupos, readOnly, alunoId }: { grupos: Gr
             <MissaoEntrega
               key={atual.id}
               materialId={atual.id}
+              titulo={atual.titulo}
               enunciado={atual.conteudo_html ?? ""}
               entrega={atual.entrega ?? "audio"}
               entregas={atual.entregas ?? []}
