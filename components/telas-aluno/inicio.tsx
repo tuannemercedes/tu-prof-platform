@@ -8,7 +8,7 @@ import { lerPrevia, liberaEm, previaLiberada } from "@/lib/previa";
 import { getLiberados, liberado, nomeDoProfessor, rota, type Visao, filtroAulas } from "@/lib/visao";
 import TarefaItem from "@/components/tarefa-item";
 import ClubeCartao from "@/components/clube-cartao";
-import { getClubeAcessoParaAluno } from "@/lib/clube";
+import { confirmacaoAberta, encontroAindaVem, getClubeAcessoParaAluno, quandoEncontro, rotuloPrazo } from "@/lib/clube";
 
 type MateriaRelation = { id: string; titulo: string; categoria: string } | null;
 
@@ -44,7 +44,7 @@ export default async function TelaInicio({ v }: { v: Visao }) {
     supabase.from("configuracoes").select("chave, valor").eq("chave", "recado_mentora"),
     supabase.from("turma_membros").select("turmas(nome, idioma)").eq("aluno_id", v.alunoId),
     nomeDoProfessor(supabase, v),
-    supabase.from("clube_temas").select("id, data, tema").gte("data", hoje).order("data").limit(1),
+    supabase.from("clube_temas").select("id, data, hora, tema, idioma").gte("data", hoje).order("data").limit(6),
   ]);
 
   const tarefas = todasTarefas.filter((t) => doIdioma(t.idioma, idioma));
@@ -79,22 +79,24 @@ export default async function TelaInicio({ v }: { v: Visao }) {
     }
   }
 
-  // Club Hispano
-  let clube: { id: string; tema: string; quando: string; vou: boolean } | null = null;
-  const tema = clubeTemas?.[0];
+  // Clube do Prof: o próximo encontro do idioma em que a pessoa está.
+  let clube: { id: string; tema: string; quando: string; vou: boolean | null; aberta: boolean; prazo: string } | null = null;
+  const tema = (clubeTemas ?? []).find((t) => doIdioma(t.idioma, idioma) && encontroAindaVem(t));
   const temClube = !v.previa || (await getClubeAcessoParaAluno(supabase, v.alunoId));
-  // O Club Hispano é do espanhol: no modo inglês ele não aparece.
-  if (tema && temClube && TEXTOS_IDIOMA[idioma].temClube) {
+  if (tema && temClube) {
     const [{ data: cfg }, { data: rsvp }] = await Promise.all([
       supabase.from("clube_config").select("dia_horario").eq("id", 1).maybeSingle(),
       supabase.from("clube_rsvps").select("confirmado").eq("tema_id", tema.id).eq("aluno_id", v.alunoId).maybeSingle(),
     ]);
     if (cfg) {
-      const d = new Date(tema.data + "T12:00:00Z");
-      const dia = new Intl.DateTimeFormat("pt-BR", { weekday: "long", timeZone: "UTC" })
-        .format(d)
-        .replace("-feira", "");
-      clube = { id: tema.id, tema: tema.tema, quando: cfg.dia_horario ? `${dia}, ${cfg.dia_horario}` : dia, vou: rsvp?.confirmado ?? false };
+      clube = {
+        id: tema.id,
+        tema: tema.tema,
+        quando: quandoEncontro(tema),
+        vou: rsvp ? rsvp.confirmado : null,
+        aberta: confirmacaoAberta(tema),
+        prazo: rotuloPrazo(tema),
+      };
     }
   }
 
@@ -223,7 +225,18 @@ export default async function TelaInicio({ v }: { v: Visao }) {
                 {nomeProfessor && <span className="text-[13px] text-[var(--text-secondary)]">{nomeProfessor}</span>}
               </div>
             )}
-            {clube && <ClubeCartao temaId={clube.id} tema={clube.tema} quando={clube.quando} confirmadoInicial={clube.vou} previa={v.previa} />}
+            {clube && (
+              <ClubeCartao
+                temaId={clube.id}
+                tema={clube.tema}
+                quando={clube.quando}
+                confirmadoInicial={clube.vou}
+                aberta={clube.aberta}
+                prazo={clube.prazo}
+                href={rota(v, "/clube")}
+                previa={v.previa}
+              />
+            )}
           </section>
         )}
       </div>

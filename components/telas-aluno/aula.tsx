@@ -7,6 +7,8 @@ import { nomeDoProfessor, rota, type Visao } from "@/lib/visao";
 import PedirRemarcacao from "@/components/pedir-remarcacao";
 import PreviaConteudo from "@/components/previa-conteudo";
 import MarcarPreviaVista from "@/components/marcar-previa-vista";
+import { getFichas } from "@/lib/fichas";
+import { ListaFichas } from "@/components/telas-aluno/fichas";
 
 // Prévia de uma aula, como o aluno vê.
 export default async function TelaAula({ v, id }: { v: Visao; id: string }) {
@@ -20,6 +22,7 @@ export default async function TelaAula({ v, id }: { v: Visao; id: string }) {
   if (!aula || (v.previa && aula.aluno_id !== v.alunoId && !(aula.turma_id && v.turmas.includes(aula.turma_id)))) notFound();
 
   const previa = lerPrevia(aula.previa);
+  const fichas = await getFichas(supabase, v, aula.id);
   const aberta = previaLiberada(aula.data);
   const grupo = (aula.turmas as unknown as { nome: string } | null)?.nome;
   const futura = aula.status === "agendada";
@@ -70,6 +73,13 @@ export default async function TelaAula({ v, id }: { v: Visao; id: string }) {
         <p className="m-0 bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-5 text-[15px] text-[var(--text-secondary)]">
           A prévia desta aula ainda não foi publicada.
         </p>
+      )}
+
+      {fichas.length > 0 && (
+        <section className="flex flex-col gap-3">
+          <h2 className="m-0 font-serif font-semibold text-[24px]">{fichas.length === 1 ? "Ficha da aula" : "Fichas da aula"}</h2>
+          <ListaFichas v={v} fichas={fichas} />
+        </section>
       )}
 
       {futura && v.linkAula && aula.aluno_id && (

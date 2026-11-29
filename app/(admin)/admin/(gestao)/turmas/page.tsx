@@ -8,7 +8,7 @@ import {
   moverModulo,
   removerModulo,
   salvarEtapaModelo,
-  updateTurmaCalendario, updateTurmaSelo,
+  updateTurmaCalendario, updateTurmaSelo, updateTurmaAcessos,
   updateTurmaNome,
 } from "./actions";
 import SubmitButton from "@/components/submit-button";
@@ -33,10 +33,11 @@ export default async function ProgramasPage({ searchParams }: { searchParams: Pr
     { data: clubeTurmas },
     { data: glossario },
     { data: glossarioTurmas },
+    { data: inclusoes },
   ] = await Promise.all([
     supabase
       .from("turmas")
-      .select("id, nome, idioma, descricao, calendario_embed_url, selo_metal, selo_formacao, turma_membros(count), empresas(nome)")
+      .select("id, nome, idioma, descricao, calendario_embed_url, selo_metal, selo_formacao, uzus, turma_membros(count), empresas(nome)")
       .order("ordem")
       .order("nome"),
     supabase.from("materias").select("id, titulo, categoria, materiais(count)").order("ordem"),
@@ -46,6 +47,7 @@ export default async function ProgramasPage({ searchParams }: { searchParams: Pr
     supabase.from("clube_turmas").select("turma_id"),
     supabase.from("glossario_config").select("visivel_todos").eq("id", 1).maybeSingle(),
     supabase.from("glossario_turmas").select("turma_id"),
+    supabase.from("turma_inclui").select("turma_id, inclui_id"),
   ]);
 
   const lista = (turmas ?? []).filter((t) => idioma === "todos" || t.idioma === idioma || t.idioma === "espanhol_ingles");
@@ -86,7 +88,10 @@ export default async function ProgramasPage({ searchParams }: { searchParams: Pr
   if (atual) {
     if (modulosAtual.length) recebe.push(`Trilha com ${modulosAtual.length} ${modulosAtual.length === 1 ? "módulo" : "módulos"}`);
     if (etapasAtual.length) recebe.push("Modelo de plano");
-    if (clube && (clube.visivel_todos || (clubeTurmas ?? []).some((c) => c.turma_id === atual.id))) recebe.push("Club Hispano");
+    const incluidos = (inclusoes ?? []).filter((i) => i.turma_id === atual.id).map((i) => (turmas ?? []).find((t) => t.id === i.inclui_id)?.nome).filter(Boolean);
+    if (incluidos.length) recebe.push(`Acesso a ${incluidos.join(", ")}`);
+    if (clube && (clube.visivel_todos || (clubeTurmas ?? []).some((c) => c.turma_id === atual.id))) recebe.push("Clube do Prof");
+    if (atual.uzus) recebe.push("UZUS");
     recebe.push("Biblioteca e FIA");
     if (glossario && (glossario.visivel_todos || (glossarioTurmas ?? []).some((g) => g.turma_id === atual.id))) recebe.push("Glossário");
     recebe.push("Certificado");
@@ -395,6 +400,32 @@ export default async function ProgramasPage({ searchParams }: { searchParams: Pr
                     Selo dourado de formação ao concluir todos os módulos
                   </label>
                   <SubmitButton className={botaoLinha}>Salvar</SubmitButton>
+                </form>
+                <form action={updateTurmaAcessos} className="flex flex-col gap-2.5">
+                  <input type="hidden" name="id" value={atual.id} />
+                  <label className="flex items-center gap-2 text-[13px]">
+                    <input type="checkbox" name="uzus" defaultChecked={!!atual.uzus} />
+                    Acesso ao UZUS (o botão do simulador aparece para quem está neste programa)
+                  </label>
+                  <fieldset className="flex flex-col gap-1.5 text-[13px]">
+                    <legend className="font-semibold mb-1">Quem entra neste programa ganha também</legend>
+                    {(turmas ?? [])
+                      .filter((t) => t.id !== atual.id && !t.empresas)
+                      .map((t) => (
+                        <label key={t.id} className="flex items-center gap-2">
+                          <input
+                            type="checkbox"
+                            name="inclui"
+                            value={t.id}
+                            defaultChecked={(inclusoes ?? []).some((i) => i.turma_id === atual.id && i.inclui_id === t.id)}
+                          />
+                          {t.nome}
+                        </label>
+                      ))}
+                  </fieldset>
+                  <div>
+                    <SubmitButton className={botaoLinha}>Salvar acessos</SubmitButton>
+                  </div>
                 </form>
                 <form action={deleteTurma}>
                   <input type="hidden" name="id" value={atual.id} />

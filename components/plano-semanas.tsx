@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import TarefaItem from "./tarefa-item";
 import { formatarPrazo, type TarefaAluno } from "@/lib/tarefas";
+import { NOME_CLUBE } from "@/lib/clube-nome";
 
 export type Semana = {
   inicio: string;
@@ -11,7 +12,7 @@ export type Semana = {
   intervalo: string;
   aulas: { id: string; quando: string; tema: string; descricao: string | null; realizada: boolean; previaHref?: string | null; desmarcada?: boolean; remarcadaDe?: string | null; remarcarHref?: string | null }[];
   tarefas: TarefaAluno[];
-  club: { id: string; tema: string; quando: string }[];
+  club: { id: string; tema: string; quando: string; href: string }[];
 };
 
 function Marcador({ tipo, ultimo }: { tipo: "aula" | "tarefa" | "club"; ultimo?: boolean }) {
@@ -146,9 +147,9 @@ export default function PlanoSemanas({
             <div className="flex-1 flex flex-col gap-2">
               {s.club.map((c) => (
                 <div key={c.id} className="flex flex-col gap-2">
-                  <Rotulo>Club Hispano · {c.quando}</Rotulo>
+                  <Rotulo>{NOME_CLUBE} · {c.quando}</Rotulo>
                   <Link
-                    href={previa ? "#" : "/aluno/clube"}
+                    href={c.href}
                     className="bg-[var(--warning-bg)] rounded-xl p-3.5 flex flex-col gap-1"
                   >
                     <span className="text-[15px] font-semibold">{c.tema}</span>

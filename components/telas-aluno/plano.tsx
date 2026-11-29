@@ -2,10 +2,12 @@ import { createClient } from "@/lib/supabase/server";
 import { getTarefasDoAluno } from "@/lib/tarefas";
 import { diaISO, quandoCompleto, rotuloIntervalo, segundaDaSemana, somarDias } from "@/lib/datas";
 import PlanoSemanas, { type Semana } from "@/components/plano-semanas";
-import { doIdioma, TEXTOS_IDIOMA } from "@/lib/idioma";
+import { doIdioma } from "@/lib/idioma";
 import { getLiberados, rota, type Visao, filtroAulas } from "@/lib/visao";
 import { lerPrevia, previaLiberada } from "@/lib/previa";
-import { getClubeAcessoParaAluno } from "@/lib/clube";
+import { getClubeAcessoParaAluno, quandoEncontro } from "@/lib/clube";
+import { getFichas } from "@/lib/fichas";
+import Link from "next/link";
 
 export default async function TelaPlano({ v }: { v: Visao }) {
   const supabase = await createClient();
@@ -15,6 +17,7 @@ export default async function TelaPlano({ v }: { v: Visao }) {
   const lib = await getLiberados(supabase, v);
   const temClube = !v.previa || (await getClubeAcessoParaAluno(supabase, v.alunoId));
 
+  const fichas = await getFichas(supabase, v);
   const [todasTarefas, { data: aulas }, { data: temas }, { data: clubeCfg }, { data: todasEtapas }] = await Promise.all([
     getTarefasDoAluno(supabase, v.alunoId, lib),
     supabase
@@ -22,7 +25,7 @@ export default async function TelaPlano({ v }: { v: Visao }) {
       .select("id, data, tema, descricao, resumo, status, previa, aluno_id, remarcada_de, idioma")
       .or(filtroAulas(v))
       .order("data"),
-    supabase.from("clube_temas").select("id, data, tema").order("data"),
+    supabase.from("clube_temas").select("id, data, hora, tema, idioma").order("data"),
     supabase.from("clube_config").select("dia_horario").eq("id", 1).maybeSingle(),
     supabase.from("plano_etapas").select("id, periodo, tema, entrega, idioma").eq("aluno_id", v.alunoId).order("ordem"),
   ]);
@@ -61,15 +64,12 @@ export default async function TelaPlano({ v }: { v: Visao }) {
     semanaDe(ref).tarefas.push(t);
   });
 
-  if (clubeCfg && temClube && TEXTOS_IDIOMA[idioma].temClube) {
-    (temas ?? []).forEach((c) => {
-      const d = new Date(c.data + "T12:00:00Z");
-      const dia = new Intl.DateTimeFormat("pt-BR", { weekday: "long", day: "numeric", month: "short", timeZone: "UTC" })
-        .format(d)
-        .replace("-feira", "")
-        .replace(".", "");
-      semanaDe(c.data).club.push({ id: c.id, tema: c.tema, quando: clubeCfg.dia_horario ? `${dia} · ${clubeCfg.dia_horario}` : dia });
-    });
+  if (clubeCfg && temClube) {
+    (temas ?? [])
+      .filter((c) => doIdioma(c.idioma, idioma))
+      .forEach((c) => {
+        semanaDe(c.data).club.push({ id: c.id, tema: c.tema, quando: quandoEncontro(c), href: rota(v, "/clube") });
+      });
   }
 
   const inicioAtual = segundaDaSemana(hoje);
@@ -85,6 +85,17 @@ export default async function TelaPlano({ v }: { v: Visao }) {
         <p className="m-0 text-xs font-semibold uppercase tracking-[0.1em] text-[var(--gold-text)]">Meu plano</p>
         <h1 className="m-0 font-serif font-semibold text-[34px] leading-[1.05]">Tudo da semana num lugar só</h1>
       </div>
+      {fichas.length > 0 && (
+        <Link
+          href={rota(v, "/fichas")}
+          className="mb-5 rounded-[18px] border border-[var(--border)] bg-[var(--surface)] px-5 min-h-12 py-3 flex items-center justify-between gap-3 hover:border-[var(--gold)] transition-colors"
+        >
+          <span className="text-sm font-semibold">Fichas de aula</span>
+          <span className="text-xs text-[var(--text-secondary)]">
+            {fichas.length} {fichas.length === 1 ? "ficha" : "fichas"} · ver
+          </span>
+        </Link>
+      )}
       {etapas.length > 0 && (
         <details className="mb-5 rounded-[18px] border border-[var(--border)] bg-[var(--surface)]">
           <summary className="list-none cursor-pointer px-5 min-h-12 py-3 flex items-center justify-between gap-3">

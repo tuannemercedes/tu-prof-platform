@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { requireStaff } from "@/lib/dal";
 import { createClient } from "@/lib/supabase/server";
 import { visaoPrevia } from "@/lib/visao";
+import { temUzus } from "@/lib/uzus";
 import AlunoNav from "@/components/aluno-nav";
 import BarraVoltar from "@/components/barra-voltar";
 
@@ -13,7 +14,11 @@ export default async function PreviaLayout({ children, params }: LayoutProps<"/p
   await requireStaff();
   const { id } = await params;
   const supabase = await createClient();
-  const [v, { data: config }] = await Promise.all([visaoPrevia(supabase, id), supabase.from("configuracoes").select("chave, valor")]);
+  const [v, { data: config }, uzus] = await Promise.all([
+    visaoPrevia(supabase, id),
+    supabase.from("configuracoes").select("chave, valor"),
+    temUzus(supabase, id),
+  ]);
   if (!v) notFound();
 
   const valor = (chave: string) => config?.find((c) => c.chave === chave)?.valor;
@@ -36,7 +41,7 @@ export default async function PreviaLayout({ children, params }: LayoutProps<"/p
             idioma={{ atual: v.idioma, opcoes: v.opcoes }}
             base={v.base}
             previa
-            appUrl={valor("app_treino_url")}
+            appUrl={uzus ? valor("app_treino_url") : undefined}
             appLabel={valor("app_treino_label")}
             contatoUrl={valor("contato_url")}
             contatoLabel={valor("contato_label")}

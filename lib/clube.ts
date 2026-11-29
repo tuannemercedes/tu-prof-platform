@@ -90,3 +90,46 @@ export async function getResumoRsvpTema(
 
   return { confirmados, recusados, pendentes };
 }
+
+// ── Clube do Prof: horário do encontro e prazo da confirmação ──────────────
+export { NOME_CLUBE } from "@/lib/clube-nome";
+export const HORAS_CONFIRMACAO = 24;
+
+export type TemaClube = { id: string; data: string; hora: string | null; tema: string; descricao?: string | null; ficha_url?: string | null; idioma?: string | null };
+
+// Início do encontro (horário de Brasília, UTC-3).
+export function inicioEncontro(t: { data: string; hora: string | null }) {
+  return new Date(`${t.data}T${(t.hora || "19:00").slice(0, 5)}:00-03:00`);
+}
+export function prazoConfirmacao(t: { data: string; hora: string | null }) {
+  return new Date(inicioEncontro(t).getTime() - HORAS_CONFIRMACAO * 60 * 60 * 1000);
+}
+export function confirmacaoAberta(t: { data: string; hora: string | null }) {
+  return Date.now() < prazoConfirmacao(t).getTime();
+}
+export function horaCurta(hora: string | null) {
+  const [h, m] = (hora || "19:00").split(":");
+  return m === "00" ? `${Number(h)}h` : `${Number(h)}h${m}`;
+}
+// "quarta, 3 fev · 19h"
+export function quandoEncontro(t: { data: string; hora: string | null }) {
+  const dia = new Intl.DateTimeFormat("pt-BR", { weekday: "long", day: "numeric", month: "short", timeZone: "UTC" })
+    .format(new Date(t.data + "T12:00:00Z"))
+    .replace("-feira", "")
+    .replace(".", "");
+  return `${dia} · ${horaCurta(t.hora)}`;
+}
+// "terça, 19h"
+export function rotuloPrazo(t: { data: string; hora: string | null }) {
+  const p = prazoConfirmacao(t);
+  const dia = new Intl.DateTimeFormat("pt-BR", { weekday: "long", day: "numeric", month: "short", timeZone: "America/Sao_Paulo" })
+    .format(p)
+    .replace("-feira", "")
+    .replace(".", "");
+  const hora = new Intl.DateTimeFormat("pt-BR", { hour: "2-digit", minute: "2-digit", timeZone: "America/Sao_Paulo" }).format(p);
+  return `${dia}, ${horaCurta(hora)}`;
+}
+// O encontro continua na lista até 2 horas depois do início.
+export function encontroAindaVem(t: { data: string; hora: string | null }) {
+  return Date.now() < inicioEncontro(t).getTime() + 2 * 60 * 60 * 1000;
+}
