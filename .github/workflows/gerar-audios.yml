@@ -30,7 +30,7 @@ jobs:
             python3 scripts/audio/azure_tts.py "${{ github.event.inputs.lista }}"
           else
             for l in scripts/audio/amostras.json scripts/audio/pedidos.json; do
-              [ -f "$l" ] && python3 scripts/audio/azure_tts.py "$l"
+              if [ -f "$l" ]; then python3 scripts/audio/azure_tts.py "$l"; fi
             done
           fi
       - name: Salvar no repositório
