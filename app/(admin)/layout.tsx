@@ -1,6 +1,7 @@
 import { requireStaff } from "@/lib/dal";
 import EquipeSidebar from "@/components/equipe-sidebar";
 import { createClient } from "@/lib/supabase/server";
+import { getAvisosEquipe } from "@/lib/avisos-equipe";
 
 export default async function EquipeLayout({ children }: { children: React.ReactNode }) {
   const profile = await requireStaff();
@@ -18,9 +19,11 @@ export default async function EquipeLayout({ children }: { children: React.React
       ? await supabase.from("turmas").select("id, nome").is("empresa_id", null).order("ordem").order("nome")
       : { data: [] };
 
+  const avisos = await getAvisosEquipe(supabase, { id: profile.id, role: profile.role });
+
   return (
     <div className="min-h-screen flex flex-col sm:flex-row">
-      <EquipeSidebar nome={profile.nome || profile.email} papel={profile.role} contagens={{ missoes: missoesPendentes ?? 0 }} programas={programas ?? []} foto={profile.foto_url} />
+      <EquipeSidebar nome={profile.nome || profile.email} papel={profile.role} contagens={{ missoes: missoesPendentes ?? 0 }} avisos={avisos} programas={programas ?? []} foto={profile.foto_url} />
       <main className="flex-1 min-w-0 box-border px-4 sm:px-[clamp(20px,4vw,56px)] pt-6 sm:pt-9 pb-14">
         <div className="max-w-[1280px] mx-auto">
         {children}

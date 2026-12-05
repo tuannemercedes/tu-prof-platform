@@ -1,75 +1,94 @@
 import { periodo, tituloDoTipo, dataExtenso, type Certificado } from "@/lib/certificados";
 
-// A arte do certificado (modelo oficial Tu Prof), em unidades relativas à largura:
-// cabe no celular e sai em A4 deitado na impressão/PDF.
-const u = (px: number) => `${(px / 11.23).toFixed(3)}cqw`;
+// A arte do certificado no padrão oficial Tu Prof (o mesmo da Sensorama):
+// fundo com o mapa iluminado, moldura dourada dupla e selo de cera já na imagem;
+// logo original, textos e assinatura por cima. Medidas relativas à largura
+// (desenho de 1600 px), então cabe no celular e sai em A4 deitado no PDF.
+// Espanhol Chave usa a versão areia; os demais, a azul-marinho.
+const u = (px: number) => `${(px / 16).toFixed(3)}cqw`;
 
-export default function CertificadoArte({ c, verificacao }: { c: Certificado; verificacao: string }) {
+export type VarianteCertificado = "marinho" | "areia";
+
+export const varianteDo = (c: Pick<Certificado, "titulo">): VarianteCertificado => (/espa(nh|ñ|n)ol\s+chave/i.test(c.titulo) ? "areia" : "marinho");
+
+const CORES = {
+  marinho: {
+    fundo: "/certificado/fundo-marinho.jpg",
+    logo: "/logo-tuprof.png",
+    texto: "#F4F1EA",
+    suave: "#D5DCE6",
+    destaque: "#E3C77D",
+    linha: "#D9B866",
+    assinatura: "rgba(220,230,242,0.7)",
+  },
+  areia: {
+    fundo: "/certificado/fundo-areia.jpg",
+    logo: "/logo-tuprof-claro.png",
+    texto: "#3B2A20",
+    suave: "#3B2A20",
+    destaque: "#3B2A20",
+    linha: "#B8892E",
+    assinatura: "rgba(59,42,32,0.75)",
+  },
+} as const;
+
+const serif = "'Noto Serif', 'DejaVu Serif', Georgia, 'Times New Roman', serif";
+
+export default function CertificadoArte({ c, verificacao, variante }: { c: Certificado; verificacao: string; variante?: VarianteCertificado }) {
+  const k = CORES[variante ?? varianteDo(c)];
   const quando = periodo(c.inicio, c.fim);
-  const carga = c.carga_horaria ? (
-    <>
-      , com carga horária de <strong style={{ color: "#F7F4EE" }}>{c.carga_horaria} {c.carga_horaria === 1 ? "hora" : "horas"}</strong>
-    </>
-  ) : null;
+  const subtitulo = tituloDoTipo(c.tipo).replace(/^Certificado\s+/i, "");
+  const centro = { position: "absolute" as const, left: 0, right: 0, textAlign: "center" as const };
 
   return (
     <div className="certificado-caixa" style={{ containerType: "inline-size", width: "100%", maxWidth: 1123 }}>
       <div
         style={{
-          aspectRatio: "1123 / 794",
-          boxSizing: "border-box",
-          padding: u(24),
+          position: "relative",
+          aspectRatio: "1600 / 1131",
+          overflow: "hidden",
           fontFamily: "'Arimo', 'Helvetica Neue', Helvetica, Arial, sans-serif",
-          background:
-            "linear-gradient(118deg, #06101B 0%, #0D2340 18%, #2A5A93 34%, #7FA6D6 42%, #1D4475 52%, #0B1C33 70%, #1A3A63 88%, #07111D 100%)",
+          color: k.texto,
+          backgroundImage: `url(${k.fundo})`,
+          backgroundSize: "100% 100%",
           WebkitPrintColorAdjust: "exact",
           printColorAdjust: "exact",
         }}
       >
-        <div
-          style={{
-            width: "100%",
-            height: "100%",
-            boxSizing: "border-box",
-            border: "1px solid #C8A66B",
-            borderRadius: u(6),
-            background: "#0D1B2A",
-            padding: `${u(52)} ${u(76)} ${u(46)}`,
-            display: "flex",
-            flexDirection: "column",
-            alignItems: "center",
-            textAlign: "center",
-            color: "#F7F4EE",
-          }}
-        >
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/logo-tuprof.png" alt="Tu Prof" style={{ width: u(260), height: "auto", display: "block" }} />
-          <div style={{ marginTop: u(30), fontSize: u(17), fontWeight: 700, letterSpacing: "0.32em", color: "#C8A66B", textTransform: "uppercase" }}>
-            {tituloDoTipo(c.tipo)}
-          </div>
-          <div style={{ marginTop: u(28), fontSize: u(20), color: "#C9D6E4" }}>Certificamos que</div>
-          <div style={{ marginTop: u(12), fontSize: u(52), lineHeight: 1.05, fontWeight: 700, letterSpacing: "-0.03em" }}>{c.nome_impresso}</div>
-          <div style={{ marginTop: u(20), width: u(150), height: u(6), borderRadius: u(4), background: "#C8A66B" }} />
-          <p style={{ margin: `${u(26)} 0 0`, maxWidth: u(800), fontSize: u(21), lineHeight: 1.55, color: "#DCE6F2" }}>
-            {c.tipo === "participacao" ? "participou do " : "concluiu "}
-            <strong style={{ color: "#F7F4EE" }}>{c.titulo}</strong>
-            {c.tipo === "participacao" ? (c.empresa ? `, oferecido pela Tu Prof à equipe da ${c.empresa}` : ", oferecido pela Tu Prof") : " na Tu Prof"}
-            {quando ? `, ${quando}` : ""}
-            {carga}.
-          </p>
-          <div style={{ marginTop: "auto", width: "100%", display: "flex", justifyContent: "space-between", alignItems: "flex-end" }}>
-            <div style={{ textAlign: "left" }}>
-              <div style={{ width: u(320), height: 1, background: "rgba(220,230,242,0.6)" }} />
-              <div style={{ marginTop: u(12), fontSize: u(19), fontWeight: 700 }}>Tuanne Mercedes</div>
-              <div style={{ marginTop: u(2), fontSize: u(17), color: "#C9D6E4" }}>Fundadora da Tu Prof</div>
-            </div>
-            <div style={{ textAlign: "right", fontSize: u(15), lineHeight: 1.6, color: "#C9D6E4" }}>
-              Emitido em {dataExtenso(c.emitido_em)}
-              <br />
-              Código {c.codigo}
-              <br />
-              Verifique em {verificacao}
-            </div>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={k.logo} alt="Tu Prof" style={{ position: "absolute", top: u(104), left: "50%", transform: "translateX(-50%)", width: u(340), height: "auto" }} />
+
+        <div style={{ ...centro, top: u(212), fontFamily: serif, fontSize: u(46), lineHeight: 1.2, letterSpacing: "0.02em" }}>CERTIFICADO</div>
+        <div style={{ ...centro, top: u(290), fontSize: u(15), fontWeight: 700, letterSpacing: "0.34em", textTransform: "uppercase", color: k.destaque }}>
+          {subtitulo}
+        </div>
+        <div style={{ position: "absolute", top: u(330), left: "50%", transform: "translateX(-50%)", width: u(145), height: u(3), background: k.linha }} />
+
+        <div style={{ ...centro, top: u(358), fontSize: u(19), color: k.suave }}>Certificamos que</div>
+        <div style={{ ...centro, top: u(400), padding: `0 ${u(120)}`, fontFamily: serif, fontSize: u(54), fontWeight: 700, lineHeight: 1.15 }}>
+          {c.nome_impresso}
+        </div>
+        <div style={{ position: "absolute", top: u(484), left: "50%", transform: "translateX(-50%)", width: u(205), height: u(4), background: k.linha }} />
+
+        <p style={{ ...centro, top: u(542), margin: "0 auto", width: u(860), fontSize: u(20.5), lineHeight: 1.6, color: k.suave }}>
+          {c.tipo === "participacao" ? "participou do " : "concluiu "}
+          {c.titulo}
+          {c.tipo === "participacao" ? (c.empresa ? `, oferecido pela Tu Prof à equipe da ${c.empresa}` : ", oferecido pela Tu Prof") : " na Tu Prof"}
+          {quando ? `, ${quando}` : ""}
+          {c.carga_horaria ? `, com carga horária total de ${c.carga_horaria} ${c.carga_horaria === 1 ? "hora" : "horas"}` : ""}.
+        </p>
+
+        <div style={{ position: "absolute", left: u(213), top: u(890), width: u(400) }}>
+          <div style={{ height: 1, background: k.assinatura }} />
+          <div style={{ marginTop: u(12), fontSize: u(19), fontWeight: 700, letterSpacing: "0.01em" }}>Tuanne Mercedes</div>
+          <div style={{ marginTop: u(4), fontSize: u(15.5), color: k.suave }}>Fundadora e coordenadora pedagógica</div>
+        </div>
+
+        <div style={{ position: "absolute", right: u(214), top: u(906), textAlign: "right", fontSize: u(16), lineHeight: 1.75, color: k.suave }}>
+          <div>Emitido em {dataExtenso(c.emitido_em)}</div>
+          <div style={{ fontWeight: 700, color: k.destaque === k.texto ? k.texto : "#E3C77D" }}>tuprof.com.br</div>
+          <div style={{ fontSize: u(11.5), opacity: 0.75 }}>
+            Código {c.codigo} · verifique em {verificacao.replace(/^https?:\/\//, "")}
           </div>
         </div>
       </div>
