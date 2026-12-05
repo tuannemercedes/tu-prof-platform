@@ -3,6 +3,7 @@ import { createClient } from "@/lib/supabase/server";
 import { dataCurta, moeda } from "@/lib/empresas";
 import SubmitButton from "@/components/submit-button";
 import ConfirmarExclusao from "@/components/confirmar-exclusao";
+import ContratoArquivo from "@/components/contrato-arquivo";
 import {
   CATEGORIAS_DESPESA,
   FORMAS_PAGAMENTO,
@@ -633,6 +634,11 @@ function LinhaPlano({ p, hoje, alunos }: { p: Plano; hoje: string; alunos: { id:
           <span className="text-[15px] font-semibold">
             {p.cliente}
             <span className={`ml-2 text-[11px] font-semibold rounded-md px-1.5 py-0.5 ${COR_SITUACAO[s]}`}>{ROTULO_SITUACAO[s]}</span>
+            {p.contrato_path && (
+              <span className="ml-1.5 text-[11px] font-semibold text-[var(--text-secondary)]" title="Contrato assinado anexado">
+                📎 assinado
+              </span>
+            )}
           </span>
           <span className="text-[13px] text-[var(--text-secondary)]">
             {p.produto ? `${p.produto} · ` : ""}
@@ -652,6 +658,7 @@ function LinhaPlano({ p, hoje, alunos }: { p: Plano; hoje: string; alunos: { id:
             Abrir ficha do aluno →
           </Link>
         )}
+        <ContratoArquivo planoId={p.id} path={p.contrato_path} />
         <FormPlano p={p} alunos={alunos} />
         <div className="flex flex-wrap gap-3 items-center pt-2 border-t border-[var(--border-soft)]">
           <form action={encerrarPlano}>

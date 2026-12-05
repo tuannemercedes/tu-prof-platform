@@ -2,9 +2,20 @@
 
 import { useState, useTransition } from "react";
 import CalendarGrid from "./calendar-grid";
+import DetalheEncontro from "./clube-detalhe-encontro";
 import { saveTema, deleteTema } from "@/app/(admin)/admin/(gestao)/clube/actions";
 
-type Tema = { id: string; data: string; tema: string; descricao: string | null; idioma: string; hora: string; ficha_url: string | null };
+type Tema = {
+  id: string;
+  data: string;
+  tema: string;
+  descricao: string | null;
+  idioma: string;
+  hora: string;
+  ficha_url: string | null;
+  roteiro: string | null;
+};
+export type MaterialClube = { id: string; tema_id: string; titulo: string; url: string; para_alunos: boolean };
 
 const quando = (t: Tema) => {
   const dia = new Intl.DateTimeFormat("pt-BR", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" })
@@ -16,8 +27,21 @@ const quando = (t: Tema) => {
 const mes = (data: string) =>
   new Intl.DateTimeFormat("pt-BR", { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(data + "T12:00:00Z"));
 
-export default function ClubeCalendarManager({ temas, presencas = {} }: { temas: Tema[]; presencas?: Record<string, number> }) {
-  const [selecionado, setSelecionado] = useState<string | null>(null);
+export default function ClubeCalendarManager({
+  temas,
+  presencas = {},
+  materiais = [],
+}: {
+  temas: Tema[];
+  presencas?: Record<string, number>;
+  materiais?: MaterialClube[];
+}) {
+  const [selecionado, setSelecionadoBase] = useState<string | null>(null);
+  const [editando, setEditando] = useState(false);
+  const setSelecionado = (d: string | null) => {
+    setSelecionadoBase(d);
+    setEditando(false);
+  };
   const [idioma, setIdioma] = useState<"espanhol" | "ingles">("espanhol");
   const doIdioma = temas.filter((t) => t.idioma === idioma);
   const [error, setError] = useState<string | null>(null);
@@ -32,7 +56,7 @@ export default function ClubeCalendarManager({ temas, presencas = {} }: { temas:
     startTransition(async () => {
       const result = await saveTema(formData);
       if (result?.error) setError(result.error);
-      else setSelecionado(null);
+      else setEditando(false);
     });
   }
 
@@ -76,7 +100,17 @@ export default function ClubeCalendarManager({ temas, presencas = {} }: { temas:
         }}
       />
 
-      {selecionado && (
+      {selecionado && temaDoDia && !editando && (
+        <DetalheEncontro
+          tema={temaDoDia}
+          confirmados={presencas[temaDoDia.id] ?? 0}
+          materiais={materiais.filter((m) => m.tema_id === temaDoDia.id)}
+          onEditar={() => setEditando(true)}
+          onFechar={() => setSelecionado(null)}
+        />
+      )}
+
+      {selecionado && (!temaDoDia || editando) && (
         <form action={handleSubmit} className="space-y-2 border border-[var(--border)] rounded-lg p-3">
           <input type="hidden" name="id" value={temaDoDia?.id ?? ""} />
           <input type="hidden" name="data" value={selecionado} />
@@ -96,13 +130,26 @@ export default function ClubeCalendarManager({ temas, presencas = {} }: { temas:
             placeholder="Tema da conversa"
             className="bg-[var(--surface)] w-full rounded-md border border-[var(--border-strong)] px-3 py-2 text-sm"
           />
-          <textarea
-            name="descricao"
-            defaultValue={temaDoDia?.descricao ?? ""}
-            placeholder="Descrição (opcional)"
-            rows={2}
-            className="bg-[var(--surface)] w-full rounded-md border border-[var(--border-strong)] px-3 py-2 text-sm"
-          />
+          <label className="flex flex-col gap-1 text-xs text-[var(--text-secondary)]">
+            Descrição (o aluno vê)
+            <textarea
+              name="descricao"
+              defaultValue={temaDoDia?.descricao ?? ""}
+              placeholder="Uma frase sobre o tema"
+              rows={2}
+              className="bg-[var(--surface)] w-full rounded-md border border-[var(--border-strong)] px-3 py-2 text-sm text-[var(--text-primary)]"
+            />
+          </label>
+          <label className="flex flex-col gap-1 text-xs text-[var(--text-secondary)]">
+            O que faremos em sala (roteiro · só a equipe vê)
+            <textarea
+              name="roteiro"
+              defaultValue={temaDoDia?.roteiro ?? ""}
+              placeholder={"1. Abertura: pergunta para todos\n2. Vocabulário da ficha\n3. Conversa em duplas\n4. Roda aberta\n5. Fechamento"}
+              rows={7}
+              className="bg-[var(--surface)] w-full rounded-md border border-[var(--border-strong)] px-3 py-2 text-sm text-[var(--text-primary)]"
+            />
+          </label>
           <div className="flex flex-wrap gap-2">
             <label className="flex flex-col gap-1 text-xs text-[var(--text-secondary)]">
               Horário
@@ -114,7 +161,7 @@ export default function ClubeCalendarManager({ temas, presencas = {} }: { temas:
               />
             </label>
             <label className="flex-1 min-w-[220px] flex flex-col gap-1 text-xs text-[var(--text-secondary)]">
-              Ficha do encontro (link)
+              Ficha principal do encontro (link)
               <input
                 type="text"
                 name="ficha_url"
@@ -134,7 +181,7 @@ export default function ClubeCalendarManager({ temas, presencas = {} }: { temas:
             </button>
             <button
               type="button"
-              onClick={() => setSelecionado(null)}
+              onClick={() => (temaDoDia ? setEditando(false) : setSelecionado(null))}
               className="text-xs text-[var(--text-secondary)] hover:underline"
             >
               Cancelar
@@ -146,7 +193,7 @@ export default function ClubeCalendarManager({ temas, presencas = {} }: { temas:
                 disabled={isPending}
                 className="text-xs text-[var(--text-faint)] hover:text-[var(--danger-text)] ml-auto"
               >
-                Excluir
+                Excluir encontro
               </button>
             )}
           </div>
@@ -181,6 +228,7 @@ export default function ClubeCalendarManager({ temas, presencas = {} }: { temas:
                   <span className="text-xs text-[var(--text-secondary)]">
                     {presencas[t.id] ? `${presencas[t.id]} confirmado${presencas[t.id] > 1 ? "s" : ""}` : "ninguém confirmou ainda"}
                     {t.ficha_url ? " · com ficha" : " · sem ficha"}
+                    {materiais.some((m) => m.tema_id === t.id) ? ` · +${materiais.filter((m) => m.tema_id === t.id).length} material` : ""}
                   </span>
                 </button>
               ))}

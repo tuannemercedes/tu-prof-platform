@@ -2,6 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
+import { requireStaff } from "@/lib/dal";
 
 export async function updateClubeConfig(formData: FormData) {
   const link_acesso = String(formData.get("link_acesso") || "").trim() || null;
@@ -22,14 +23,15 @@ export async function saveTema(formData: FormData) {
   const idioma = formData.get("idioma") === "ingles" ? "ingles" : "espanhol";
   const hora = String(formData.get("hora") || "19:00");
   const ficha_url = String(formData.get("ficha_url") || "").trim() || null;
+  const roteiro = String(formData.get("roteiro") || "").trim() || null;
 
   if (!data || !tema) return { error: "Preencha o tema." };
 
   const supabase = await createClient();
 
   const { error } = id
-    ? await supabase.from("clube_temas").update({ data, tema, descricao, idioma, hora, ficha_url }).eq("id", id)
-    : await supabase.from("clube_temas").upsert({ data, tema, descricao, idioma, hora, ficha_url }, { onConflict: "data,idioma" });
+    ? await supabase.from("clube_temas").update({ data, tema, descricao, idioma, hora, ficha_url, roteiro }).eq("id", id)
+    : await supabase.from("clube_temas").upsert({ data, tema, descricao, idioma, hora, ficha_url, roteiro }, { onConflict: "data,idioma" });
 
   if (error) return { error: error.message };
 
@@ -69,4 +71,38 @@ export async function updateClubeAcesso(formData: FormData) {
 
   revalidatePath("/admin/clube");
   revalidatePath("/aluno/clube");
+}
+
+// Materiais extras de um encontro (arquivo enviado pelo navegador para o bucket "clube", ou um link).
+export async function salvarMaterialClube(m: { tema_id: string; titulo: string; url?: string | null; arquivo_path?: string | null; para_alunos: boolean }) {
+  await requireStaff();
+  const titulo = m.titulo.trim();
+  const url = m.url?.trim() || null;
+  const arquivo_path = m.arquivo_path || null;
+  if (!titulo) return { error: "Dê um nome ao material." };
+  if (!url && !arquivo_path) return { error: "Envie um arquivo, cole um link ou o HTML." };
+  if (url && !/^(https?:\/\/|\/)/.test(url)) return { error: "O link precisa começar com https:// ou /." };
+  const supabase = await createClient();
+  const { error } = await supabase.from("clube_materiais").insert({ tema_id: m.tema_id, titulo, url, arquivo_path, para_alunos: m.para_alunos });
+  if (error) return { error: "Não foi possível salvar o material." };
+  revalidatePath("/admin/clube");
+  revalidatePath("/aluno/clube", "layout");
+  return { ok: true };
+}
+
+export async function alternarMaterialClube(id: string, para_alunos: boolean) {
+  await requireStaff();
+  const supabase = await createClient();
+  await supabase.from("clube_materiais").update({ para_alunos }).eq("id", id);
+  revalidatePath("/admin/clube");
+  revalidatePath("/aluno/clube", "layout");
+}
+
+export async function excluirMaterialClube(id: string) {
+  await requireStaff();
+  const supabase = await createClient();
+  const { data } = await supabase.from("clube_materiais").delete().eq("id", id).select("arquivo_path").maybeSingle();
+  if (data?.arquivo_path) await supabase.storage.from("clube").remove([data.arquivo_path]);
+  revalidatePath("/admin/clube");
+  revalidatePath("/aluno/clube", "layout");
 }

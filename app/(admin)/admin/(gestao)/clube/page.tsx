@@ -11,7 +11,7 @@ export default async function ClubePage() {
   const [{ data: config }, { data: temas }, { data: turmas }, { data: alunos }, { data: turmasLiberadas }, { data: alunosLiberados }] =
     await Promise.all([
       supabase.from("clube_config").select("link_acesso, dia_horario, visivel_todos").eq("id", 1).single(),
-      supabase.from("clube_temas").select("id, data, hora, tema, descricao, idioma, ficha_url").order("data"),
+      supabase.from("clube_temas").select("id, data, hora, tema, descricao, idioma, ficha_url, roteiro").order("data"),
       supabase.from("turmas").select("id, nome").order("nome"),
       supabase.from("profiles").select("id, nome, email").eq("role", "aluno").order("nome"),
       supabase.from("clube_turmas").select("turma_id"),
@@ -24,6 +24,14 @@ export default async function ClubePage() {
   // Quantos confirmaram em cada encontro (para a lista ao lado do calendário).
   const { data: sim } = await supabase.from("clube_rsvps").select("tema_id").eq("confirmado", true);
   const presencas: Record<string, number> = {};
+  const { data: mats } = await supabase.from("clube_materiais").select("id, tema_id, titulo, url, arquivo_path, para_alunos").order("created_at");
+  const materiais = (mats ?? []).map((m) => ({
+    id: m.id,
+    tema_id: m.tema_id,
+    titulo: m.titulo,
+    para_alunos: m.para_alunos,
+    url: m.arquivo_path ? supabase.storage.from("clube").getPublicUrl(m.arquivo_path).data.publicUrl : (m.url as string),
+  }));
   (sim ?? []).forEach((r) => (presencas[r.tema_id] = (presencas[r.tema_id] ?? 0) + 1));
 
   // O próximo encontro (o de espanhol primeiro; o de inglês, quando houver).
@@ -31,7 +39,7 @@ export default async function ClubePage() {
   const resumoRsvp = proximoTema ? await getResumoRsvpTema(supabase, proximoTema.id) : null;
 
   return (
-    <div className="space-y-8 max-w-2xl">
+    <div className="space-y-8 max-w-5xl">
       <div>
         <h1 className="text-lg font-semibold">Club Tu Prof</h1>
         <p className="text-sm text-[var(--text-secondary)]">
@@ -140,8 +148,10 @@ export default async function ClubePage() {
         <h2 className="text-sm font-semibold text-[var(--text-secondary)] uppercase tracking-wide">
           Temas por data
         </h2>
-        <p className="text-xs text-[var(--text-secondary)]">Clique num dia do calendário (ou num encontro da lista) para adicionar ou editar o tema.</p>
-        <ClubeCalendarManager temas={temas ?? []} presencas={presencas} />
+        <p className="text-xs text-[var(--text-secondary)]">
+          Clique num encontro da lista (ou num dia do calendário) para ver o roteiro e os materiais, baixar, adicionar novos ou editar.
+        </p>
+        <ClubeCalendarManager temas={temas ?? []} presencas={presencas} materiais={materiais} />
       </section>
 
       <section className="space-y-3">
