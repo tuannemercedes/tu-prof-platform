@@ -177,3 +177,26 @@ export async function salvarConfigFinanceiro(formData: FormData) {
   await supabase.from("configuracoes").upsert({ chave: "financeiro", valor: JSON.stringify(config) }, { onConflict: "chave" });
   atualizar();
 }
+
+// Contrato assinado: o arquivo vai do navegador para o bucket privado "contratos";
+// aqui só se guarda o caminho e se gera um link temporário para abrir.
+export async function salvarContratoArquivo(planoId: string, path: string | null) {
+  await requireAdmin();
+  if (path && !path.startsWith(`${planoId}/`)) return { error: "Arquivo inválido." };
+  const supabase = await createClient();
+  const { data: antes } = await supabase.from("planos_alunos").select("contrato_path").eq("id", planoId).maybeSingle();
+  const { error } = await supabase.from("planos_alunos").update({ contrato_path: path }).eq("id", planoId);
+  if (error) return { error: "Não foi possível salvar." };
+  if (antes?.contrato_path && antes.contrato_path !== path) await supabase.storage.from("contratos").remove([antes.contrato_path]);
+  revalidatePath("/admin/financeiro");
+  return { ok: true };
+}
+
+export async function linkContratoArquivo(planoId: string) {
+  await requireAdmin();
+  const supabase = await createClient();
+  const { data } = await supabase.from("planos_alunos").select("contrato_path").eq("id", planoId).maybeSingle();
+  if (!data?.contrato_path) return { error: "Nenhum contrato anexado." };
+  const { data: link } = await supabase.storage.from("contratos").createSignedUrl(data.contrato_path, 120);
+  return link?.signedUrl ? { url: link.signedUrl } : { error: "Não foi possível abrir." };
+}

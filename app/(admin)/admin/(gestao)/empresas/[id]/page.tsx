@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { consumoContrato, contratoAtual, dataCurta, frequencia, getEmpresas, moeda, type AulaGrupo, type Grupo } from "@/lib/empresas";
-import { lerCompetencias, NIVEIS } from "@/lib/evolucao";
+import { lerCompetencias, NIVEIS, configEvolucao } from "@/lib/evolucao";
 import { diaISO, quandoCompleto } from "@/lib/datas";
 import { IDIOMAS, rotuloIdioma } from "@/lib/programas";
 import SubmitButton from "@/components/submit-button";
@@ -161,7 +161,7 @@ export default async function EmpresaPage({
     aba === "diagnostico"
       ? await Promise.all([
           supabase.from("diagnosticos").select("aluno_id, data, nivel, objetivo, uso, desafio, checkpoint_id").in("aluno_id", todos.map((p) => p.id).concat("00000000-0000-0000-0000-000000000000")),
-          supabase.from("configuracoes").select("valor").eq("chave", "competencias").maybeSingle(),
+          configEvolucao(supabase),
           supabase.from("checkpoints").select("id, niveis").eq("titulo", "Diagnóstico de entrada").in("aluno_id", todos.map((p) => p.id).concat("00000000-0000-0000-0000-000000000000")),
         ])
       : [{ data: null }, { data: null }, { data: null }];
@@ -521,7 +521,7 @@ export default async function EmpresaPage({
                         {comp}
                         <select name={`comp:${comp}`} defaultValue={niveis[comp] ? String(niveis[comp]) : ""} className={`${campo} h-10`}>
                           <option value="">—</option>
-                          {NIVEIS.map((n) => (
+                          {(cfgComp?.niveis ?? NIVEIS).map((n) => (
                             <option key={n.valor} value={n.valor}>
                               {n.rotulo}
                             </option>
@@ -645,6 +645,16 @@ export default async function EmpresaPage({
             Uma pergunta de 0 a 10 e dois campos curtos, respondidos em um minuto no Início de cada participante. As respostas são anônimas
             no relatório do RH. Sugestão: uma rodada por trimestre, antes do relatório.
           </p>
+          {pessoas === 0 ? (
+            <p className="m-0 text-sm font-semibold rounded-xl bg-[var(--warning-bg)] text-[var(--warning-text)] px-4 py-3">
+              Ninguém vai ver a pesquisa ainda: os grupos desta empresa estão sem participantes. Ela aparece no Início de quem está num grupo da
+              empresa (aba Grupos).
+            </p>
+          ) : (
+            <p className="m-0 text-sm text-[var(--text-secondary)]">
+              Aparece para {pessoas} {pessoas === 1 ? "participante" : "participantes"} dos grupos desta empresa. A prévia de outros alunos não mostra.
+            </p>
+          )}
           <form action={abrirPesquisa} className={`${cartao} flex flex-wrap items-end gap-3`}>
             <input type="hidden" name="empresa_id" value={empresa.id} />
             <label className={`${rotulo} flex-1 min-w-[220px]`}>

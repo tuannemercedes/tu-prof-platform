@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* O tema escuro vem do [data-theme] no <html>, não da preferência do sistema. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
 /* ===== Tu Prof: identidade 2026 ==========================================
    Azul-marinho, marfim, dourado e prata. Títulos em Arimo (fonte oficial da marca).
    Tema controlado via [data-theme] em <html> (ver app/layout.tsx). */
@@ -549,6 +552,18 @@ nav[class*="sm:hidden"][class*="fixed"][class*="bottom-0"] {
   text-decoration-color: rgba(232, 120, 104, 0.85);
   text-decoration-thickness: 2px;
 }
+/* Palavras corrigidas no verso: mais peso e grifo dourado */
+.carta-corrigida {
+  font-weight: 800;
+  color: #7a5a12;
+  background: linear-gradient(transparent 58%, rgba(217, 184, 102, 0.55) 58%);
+  padding: 0 0.08em;
+  border-radius: 2px;
+}
+[data-theme="dark"] .carta-corrigida {
+  color: #f0d58c;
+  background: linear-gradient(transparent 60%, rgba(217, 184, 102, 0.32) 60%);
+}
 /* Baralho na escolha: pilha de cartas com profundidade */
 .baralho {
   position: relative;
@@ -601,4 +616,28 @@ nav[class*="sm:hidden"][class*="fixed"][class*="bottom-0"] {
 @keyframes selo-texto { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) {
   [class*="animate-[selo-"] { animation: none !important; }
+}
+
+/* Campos de arquivo: o "Escolher arquivo" vira um botão de verdade. */
+input[type="file"] {
+  font: inherit;
+  font-size: 14px;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+input[type="file"]::file-selector-button {
+  font: inherit;
+  font-weight: 600;
+  font-size: 14px;
+  margin-right: 12px;
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 12px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-2, #f6f2e8);
+  color: var(--text-primary);
+  cursor: pointer;
+}
+input[type="file"]:hover::file-selector-button {
+  border-color: var(--gold);
 }

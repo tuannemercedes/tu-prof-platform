@@ -9,6 +9,9 @@ import { getLiberados, liberado, nomeDoProfessor, rota, type Visao, filtroAulas 
 import TarefaItem from "@/components/tarefa-item";
 import PesquisaCartao from "@/components/pesquisa-cartao";
 import ClubeCartao from "@/components/clube-cartao";
+import JornadaAluno from "@/components/jornada-aluno";
+import { getColecaoSelos } from "@/lib/selos";
+import { sequenciaDeDias, hojeISO as hojeCartas } from "@/lib/cartas";
 import { confirmacaoAberta, encontroAindaVem, getClubeAcessoParaAluno, quandoEncontro, rotuloPrazo } from "@/lib/clube";
 
 type MateriaRelation = { id: string; titulo: string; categoria: string } | null;
@@ -30,6 +33,10 @@ export default async function TelaInicio({ v }: { v: Visao }) {
     { data: programas },
     professor,
     { data: clubeTemas },
+    colecao,
+    { data: etapasTodas },
+    { count: aulasFeitas },
+    { data: diasCartas },
   ] = await Promise.all([
     getTarefasDoAluno(supabase, v.alunoId, lib),
     supabase
@@ -46,7 +53,13 @@ export default async function TelaInicio({ v }: { v: Visao }) {
     supabase.from("turma_membros").select("turmas(nome, idioma)").eq("aluno_id", v.alunoId),
     nomeDoProfessor(supabase, v),
     supabase.from("clube_temas").select("id, data, hora, tema, idioma").gte("data", hoje).order("data").limit(6),
+    getColecaoSelos(supabase, v.alunoId, idioma),
+    supabase.from("plano_etapas").select("id, periodo, tema, idioma").eq("aluno_id", v.alunoId).order("ordem"),
+    supabase.from("aulas").select("id", { count: "exact", head: true }).or(filtroAulas(v)).eq("status", "realizada").or(`idioma.is.null,idioma.eq.${idioma}`),
+    supabase.from("cartas_dias").select("dia").eq("aluno_id", v.alunoId).order("dia", { ascending: false }).limit(120),
   ]);
+  const etapas = (etapasTodas ?? []).filter((e) => doIdioma(e.idioma, idioma));
+  const sequencia = sequenciaDeDias((diasCartas ?? []).map((d) => d.dia as string), hojeCartas());
 
   const tarefas = todasTarefas.filter((t) => doIdioma(t.idioma, idioma));
   const materiais = (todosMateriais ?? []).filter((m) => doIdioma(m.idioma, idioma) && liberado(lib, m.id));
@@ -57,7 +70,8 @@ export default async function TelaInicio({ v }: { v: Visao }) {
   const daSemana = tarefas.filter(
     (t) => !t.concluida || (t.prazo && t.prazo >= segunda && t.prazo <= domingo)
   );
-  const visiveis = daSemana.slice(0, 3);
+  const visiveis = daSemana.slice(0, 4);
+  const entregues = tarefas.filter((t) => t.concluida).length;
   const feitas = daSemana.filter((t) => t.concluida).length;
 
   // Continue de onde parou
@@ -136,6 +150,19 @@ export default async function TelaInicio({ v }: { v: Visao }) {
             {prog.nome} · {rotuloIdioma(prog.idioma)}
           </p>
         )}
+        {v.objetivo && (
+          <div className="mt-4 max-w-2xl flex gap-3 items-start rounded-2xl border border-[var(--gold)]/35 bg-white/[0.04] px-4 py-3">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold-light)" strokeWidth="1.6" strokeLinecap="round" aria-hidden="true" className="mt-0.5 shrink-0">
+              <circle cx="12" cy="12" r="9" />
+              <circle cx="12" cy="12" r="5" />
+              <circle cx="12" cy="12" r="1.5" fill="var(--gold-light)" />
+            </svg>
+            <span className="flex flex-col gap-0.5">
+              <span className="text-[11px] tracking-[0.12em] uppercase text-[var(--gold-light)] font-semibold">Seu objetivo</span>
+              <span className="text-[15px] leading-snug text-[var(--on-navy)]">{v.objetivo}</span>
+            </span>
+          </div>
+        )}
       </header>
 
       <div className="px-5 sm:px-10">
@@ -187,6 +214,24 @@ export default async function TelaInicio({ v }: { v: Visao }) {
           )}
         </section>
 
+        <section className="pt-5 grid grid-cols-3 gap-2.5 sm:gap-3" aria-label="Seus números">
+          {[
+            { v: aulasFeitas ?? 0, l: (aulasFeitas ?? 0) === 1 ? "aula feita" : "aulas feitas", href: rota(v, "/evolucao") },
+            { v: entregues, l: entregues === 1 ? "tarefa entregue" : "tarefas entregues", href: rota(v, "/plano") },
+            { v: sequencia, l: sequencia === 1 ? "dia seguido nas Cartas" : "dias seguidos nas Cartas", href: rota(v, "/cartas") },
+          ].map((n) => (
+            <Link key={n.l} href={n.href} className="bg-[var(--surface)] border border-[var(--border)] rounded-2xl px-3.5 py-3 sm:px-4 sm:py-3.5 flex flex-col gap-0.5">
+              <span className="font-serif text-[26px] sm:text-[30px] font-semibold leading-none">{n.v}</span>
+              <span className="text-[12px] sm:text-[13px] text-[var(--text-secondary)] leading-tight">{n.l}</span>
+            </Link>
+          ))}
+        </section>
+
+        <div className="pt-5">
+          <JornadaAluno colecao={colecao} etapas={etapas} href={rota(v, colecao.length ? "/evolucao" : "/plano")} />
+        </div>
+
+        <div className="grid gap-x-6 items-start lg:grid-cols-2">
         {daSemana.length > 0 && (
           <section className="pt-7 flex flex-col gap-3">
             <div className="flex items-baseline justify-between">
@@ -229,8 +274,8 @@ export default async function TelaInicio({ v }: { v: Visao }) {
           </section>
         )}
 
-        {(recado || clube) && (
-          <section className="pt-7 flex flex-col gap-3">
+        {(recado || clube || pesquisa) && (
+          <section className="pt-7 flex flex-col gap-3 lg:col-span-2">
             {recado && (
               <div className="bg-[var(--warning-bg)] rounded-2xl p-[18px] flex flex-col gap-2">
                 <span className="text-xs tracking-[0.1em] uppercase text-[var(--warning-text)] font-semibold">
@@ -255,6 +300,7 @@ export default async function TelaInicio({ v }: { v: Visao }) {
             )}
           </section>
         )}
+        </div>
       </div>
     </div>
   );

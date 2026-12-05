@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { contratoAtual, dataCurta, getEmpresas } from "@/lib/empresas";
 import { diaISO, somarDias } from "@/lib/datas";
-import { lerCompetencias, NIVEIS } from "@/lib/evolucao";
+import { lerCompetencias, NIVEIS, configEvolucao, type Nivel } from "@/lib/evolucao";
 import { rotuloIdioma } from "@/lib/programas";
 import Logo from "@/components/logo";
 import { lerPrevia } from "@/lib/previa";
@@ -12,9 +12,9 @@ import { BotaoImprimir, Comentario } from "@/components/relatorio-acoes";
 // Relatório para o RH: frequência, temas trabalhados e evolução no período.
 // A fundadora revisa, escreve o comentário e salva em PDF pelo navegador.
 
-const rotuloNivel = (v: number | null) => {
+const rotuloNivel = (v: number | null, niveis: readonly Nivel[] = NIVEIS) => {
   if (v == null) return "—";
-  const n = NIVEIS.reduce((a, b) => (Math.abs(b.valor - v) < Math.abs(a.valor - v) ? b : a));
+  const n = niveis.reduce((a, b) => (Math.abs(b.valor - v) < Math.abs(a.valor - v) ? b : a));
   return n.rotulo;
 };
 
@@ -44,7 +44,7 @@ export default async function RelatorioEmpresaView({
     participantes.length
       ? supabase.from("checkpoints").select("aluno_id, data, niveis").in("aluno_id", participantes).lte("data", ate).order("data")
       : Promise.resolve({ data: [] as { aluno_id: string; data: string; niveis: unknown }[] }),
-    supabase.from("configuracoes").select("valor").eq("chave", "competencias").maybeSingle(),
+    configEvolucao(supabase),
     supabase.from("diagnosticos").select("aluno_id, objetivo, uso, desafio").in("aluno_id", participantes.concat("00000000-0000-0000-0000-000000000000")),
     supabase.from("pesquisas").select("id, titulo, aberta_em, fecha_em, pesquisa_respostas(nota, ajudou, melhorar)").eq("empresa_id", id).lte("aberta_em", ate).order("aberta_em", { ascending: false }).limit(1),
   ]);
@@ -137,7 +137,7 @@ export default async function RelatorioEmpresaView({
 
       <article className="max-w-[820px] mx-auto my-6 print:my-0 bg-white rounded-2xl print:rounded-none shadow-[0_8px_24px_rgba(14,27,51,0.08)] print:shadow-none overflow-hidden">
         <header className="bg-[#0e1b33] text-white px-10 py-8 flex flex-col gap-4 print:[-webkit-print-color-adjust:exact] print:[print-color-adjust:exact]">
-          <Logo className="h-8" fundo="claro" />
+          <Logo className="h-9 self-start" fundo="escuro" />
           <div className="flex flex-col gap-1">
             <span className="text-xs tracking-[0.14em] uppercase text-[#e3c77d] font-semibold">Relatório de acompanhamento</span>
             <h1 className="m-0 font-serif font-semibold text-[38px] leading-tight">{empresa.nome}</h1>
@@ -265,8 +265,8 @@ export default async function RelatorioEmpresaView({
                   {evolucao.map((e) => (
                     <tr key={e.comp}>
                       <td className={`${td} font-semibold`}>{e.comp}</td>
-                      <td className={td}>{rotuloNivel(e.inicio)}</td>
-                      <td className={td}>{rotuloNivel(e.agora)}</td>
+                      <td className={td}>{rotuloNivel(e.inicio, cfg?.niveis)}</td>
+                      <td className={td}>{rotuloNivel(e.agora, cfg?.niveis)}</td>
                       <td className={td}>{e.avancaram}</td>
                     </tr>
                   ))}

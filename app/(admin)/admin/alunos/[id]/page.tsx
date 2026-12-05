@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { getProfile } from "@/lib/dal";
 import { diaISO, quandoCompleto, diaCurtoComMes } from "@/lib/datas";
-import { lerCompetencias, nivel } from "@/lib/evolucao";
+import { lerCompetencias, nivel, configEvolucao } from "@/lib/evolucao";
 import { idiomasDosProgramas, ROTULO_IDIOMA, type Idioma } from "@/lib/idioma";
 import PreviaForm from "@/components/previa-form";
 import AulaMudar from "@/components/aula-mudar";
@@ -97,7 +97,7 @@ export default async function FichaAlunoPage({
       .order("data", { ascending: false }),
     supabase.from("plano_etapas").select("id, periodo, tema, entrega, idioma").eq("aluno_id", id).order("ordem"),
     supabase.from("checkpoints").select("id, data, titulo, niveis, comentario, idioma").eq("aluno_id", id).order("data", { ascending: false }),
-    supabase.from("configuracoes").select("valor").eq("chave", "competencias").maybeSingle(),
+    configEvolucao(supabase),
     supabase
       .from("tarefas")
       .select("id, texto, entrega, prazo, created_at, aluno_id, idioma")
@@ -527,6 +527,10 @@ export default async function FichaAlunoPage({
           <div className="flex flex-col gap-5">
             <section className={card}>
               <h2 className={h2}>Tarefas e entregas</h2>
+              <p className="m-0 text-sm text-[var(--text-secondary)] leading-relaxed">
+                As tarefas aparecem para {primeiroNome} no Início (com o prazo) e no Plano, na semana do prazo. Quando ele entrega, a resposta, o
+                áudio ou o link aparecem aqui embaixo de cada tarefa para você comentar.
+              </p>
               {tarefas.length ? (
                 tarefas.map((t) => {
                   const e = entregaDe.get(t.id);
@@ -617,6 +621,10 @@ export default async function FichaAlunoPage({
 
             <section className={card}>
               <h2 className={h2}>Aulas anteriores</h2>
+              <p className="m-0 text-sm text-[var(--text-secondary)] leading-relaxed">
+                Cada aula registrada fica aqui, com o resumo. {primeiroNome} vê o mesmo resumo no Plano, na semana da aula, e ele entra no
+                relatório do mês.
+              </p>
               {realizadas.length ? (
                 realizadas.map((a) => (
                   <div key={a.id} className="py-3 border-b border-[var(--border-soft)] flex flex-col gap-1">
@@ -660,7 +668,14 @@ export default async function FichaAlunoPage({
       {aba === "plano" && (
         <section className={card}>
           <div className="flex flex-wrap gap-3 justify-between items-center">
-            <h2 className={h2}>Plano do semestre</h2>
+            <div className="flex flex-col gap-1 max-w-xl">
+              <h2 className={h2}>Plano do semestre</h2>
+              <p className="m-0 text-sm text-[var(--text-secondary)] leading-relaxed">
+                O mapa do semestre: em cada período, o tema e a <b>entrega real</b>, ou seja, o que {primeiroNome} vai conseguir fazer no
+                trabalho ao final (ex.: conduzir a weekly em espanhol). Ele vê esse mapa no topo do Plano e acompanha o que já cumpriu. Para
+                começar rápido, use o modelo do programa e ajuste.
+              </p>
+            </div>
             {programas.length > 0 && (
               <form action={aplicarModelo} className="flex gap-2 items-center">
                 <input type="hidden" name="aluno_id" value={id} />
@@ -719,9 +734,13 @@ export default async function FichaAlunoPage({
             iniciais={(ultimo?.niveis ?? {}) as Record<string, number>}
             numero={checkpoints.length + 1}
             idioma={idioma}
+            niveis={cfg?.niveis ?? []}
           />
           <section className={card}>
             <h2 className={h2}>Histórico</h2>
+            <p className="m-0 text-sm text-[var(--text-secondary)] leading-relaxed">
+              {primeiroNome} vê os checkpoints em Evolução. Eles também alimentam o relatório do mês e, para alunos de empresas, o relatório do RH.
+            </p>
             {checkpoints.length ? (
               checkpoints.map((c) => {
                 const n = (c.niveis ?? {}) as Record<string, number>;
@@ -733,7 +752,7 @@ export default async function FichaAlunoPage({
                     </span>
                     <span className="text-[13px] text-[var(--text-secondary)]">
                       {Object.entries(n)
-                        .map(([k, v]) => `${k}: ${nivel(v)?.rotulo ?? "—"}`)
+                        .map(([k, v]) => `${k}: ${nivel(v, cfg?.niveis)?.rotulo ?? "—"}`)
                         .join(" · ")}
                     </span>
                     {c.comentario && <span className="text-[13px]">{c.comentario}</span>}

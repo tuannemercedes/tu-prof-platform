@@ -1,5 +1,7 @@
 "use client";
 
+import SinoEquipe from "./sino-equipe";
+import type { AvisoEquipe } from "@/lib/avisos-equipe";
 import Link from "next/link";
 import { useState } from "react";
 import { usePathname, useSearchParams } from "next/navigation";
@@ -96,12 +98,14 @@ export default function EquipeSidebar({
   nome,
   papel,
   contagens = {},
+  avisos,
   programas = [],
   foto = null,
 }: {
   nome: string;
   papel: string;
   contagens?: Record<string, number>;
+  avisos?: { pendencias: AvisoEquipe[]; novidades: AvisoEquipe[] };
   programas?: { id: string; nome: string }[];
   foto?: string | null;
 }) {
@@ -125,6 +129,7 @@ export default function EquipeSidebar({
         </span>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/monograma-tp.png" alt="Tu Prof" className="barra-mono w-9 h-9" />
+        {avisos && <SinoEquipe pendencias={avisos.pendencias} novidades={avisos.novidades} />}
         <BotaoBarra />
         {/* Celular: o menu abre e fecha por este botão */}
         <button

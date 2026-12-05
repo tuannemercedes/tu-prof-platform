@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import FichaConteudo from "@/components/ficha-conteudo";
+import MaterialClubeBotoes from "@/components/material-clube-botoes";
 import { rota } from "@/lib/visao";
 import ClubeRsvpButtons from "@/components/clube-rsvp-buttons";
 import { doIdioma } from "@/lib/idioma";
@@ -14,11 +15,13 @@ const MES = (data: string) =>
 export default async function TelaClube({ v }: { v: Visao }) {
   const supabase = await createClient();
   const temAcesso = !v.previa || (await getClubeAcessoParaAluno(supabase, v.alunoId));
-  const [{ data: config }, { data: todos }, { data: rsvps }] = await Promise.all([
+  const [{ data: config }, { data: todos }, { data: rsvps }, { data: mats }] = await Promise.all([
     supabase.from("clube_config").select("link_acesso, dia_horario").eq("id", 1).maybeSingle(),
     supabase.from("clube_temas").select("id, data, hora, tema, descricao, ficha_url, idioma").order("data"),
     supabase.from("clube_rsvps").select("tema_id, confirmado").eq("aluno_id", v.alunoId),
+    supabase.from("clube_materiais").select("tema_id").eq("para_alunos", true),
   ]);
+  const comMaterial = new Set((mats ?? []).map((m) => m.tema_id));
 
   if (!config || !temAcesso) {
     return (
@@ -99,7 +102,7 @@ export default async function TelaClube({ v }: { v: Visao }) {
                       prazo={rotuloPrazo(t)}
                       previa={v.previa}
                     />
-                    {t.ficha_url && (
+                    {(t.ficha_url || comMaterial.has(t.id)) && (
                       <Link
                         href={rota(v, `/clube/${t.id}`)}
                         className="h-10 px-4 rounded-full border border-[var(--gold)] text-sm font-semibold text-[var(--gold-text)] flex items-center"
@@ -122,10 +125,16 @@ export default async function TelaClube({ v }: { v: Visao }) {
 export async function TelaClubeFicha({ v, id }: { v: Visao; id: string }) {
   const supabase = await createClient();
   const temAcesso = !v.previa || (await getClubeAcessoParaAluno(supabase, v.alunoId));
-  const [{ data: t }, { data: rsvp }] = await Promise.all([
+  const [{ data: t }, { data: rsvp }, { data: mats }] = await Promise.all([
     supabase.from("clube_temas").select("id, data, hora, tema, descricao, ficha_url").eq("id", id).maybeSingle(),
     supabase.from("clube_rsvps").select("confirmado").eq("tema_id", id).eq("aluno_id", v.alunoId).maybeSingle(),
+    supabase.from("clube_materiais").select("id, titulo, url, arquivo_path").eq("tema_id", id).eq("para_alunos", true).order("created_at"),
   ]);
+  const materiais = (mats ?? []).map((m) => ({
+    id: m.id,
+    titulo: m.titulo,
+    url: m.arquivo_path ? supabase.storage.from("clube").getPublicUrl(m.arquivo_path).data.publicUrl : (m.url as string),
+  }));
   if (!t || !temAcesso) notFound();
   return (
     <div className="flex flex-col gap-5">
@@ -144,10 +153,24 @@ export async function TelaClubeFicha({ v, id }: { v: Visao; id: string }) {
         prazo={rotuloPrazo(t)}
         previa={v.previa}
       />
+      {materiais.length > 0 && (
+        <section className="flex flex-col gap-2">
+          <h2 className="m-0 text-sm font-semibold uppercase tracking-[0.1em] text-[var(--text-secondary)]">Materiais do encontro</h2>
+          {materiais.map((m) => (
+            <div
+              key={m.id}
+              className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-[var(--border)] bg-[var(--surface)] px-4 py-3"
+            >
+              <span className="text-[15px] font-semibold">{m.titulo}</span>
+              <MaterialClubeBotoes url={m.url} titulo={m.titulo} />
+            </div>
+          ))}
+        </section>
+      )}
       {t.ficha_url ? (
         <FichaConteudo titulo={t.tema} conteudoHtml={null} url={t.ficha_url} />
       ) : (
-        <p className="m-0 text-[15px] text-[var(--text-secondary)]">A ficha deste encontro ainda não foi publicada.</p>
+        !materiais.length && <p className="m-0 text-[15px] text-[var(--text-secondary)]">A ficha deste encontro ainda não foi publicada.</p>
       )}
     </div>
   );

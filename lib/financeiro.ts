@@ -21,6 +21,7 @@ export type Plano = {
   dia_vencimento: number;
   observacoes: string | null;
   encerrado_em: string | null;
+  contrato_path: string | null;
 };
 
 export type Cobranca = {

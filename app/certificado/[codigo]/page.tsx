@@ -39,7 +39,7 @@ export default async function CertificadoPage({ params }: { params: Promise<{ co
       `}</style>
       <link rel="preconnect" href="https://fonts.googleapis.com" />
       {/* eslint-disable-next-line @next/next/no-page-custom-font */}
-      <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&display=swap" rel="stylesheet" />
+      <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Noto+Serif:wght@400;700&display=swap" rel="stylesheet" />
       <div className="print:hidden w-full max-w-[1123px] flex flex-wrap items-center justify-between gap-3">
         <span className="inline-flex items-center gap-2 rounded-full bg-[#e5f2e8] text-[#1f6b3a] px-3.5 py-1.5 text-sm font-semibold">
           ✓ Certificado válido · {tituloDoTipo(c.tipo).toLowerCase()} emitido pela Tu Prof

@@ -39,8 +39,11 @@ export function quandoCompleto(d: string | Date) {
   return `${dia.replace("-feira", "")} · ${hora(data)}`;
 }
 
+// Aceita só o dia ("2026-11-12") ou data e hora ("2026-11-12T21:00:00+00:00").
 export function diaCurtoComMes(iso: string) {
-  return fmt({ day: "numeric", month: "short" }).format(new Date(iso + "T12:00:00Z")).replace(".", "");
+  const data = iso.length > 10 ? new Date(iso) : new Date(iso + "T12:00:00Z");
+  if (Number.isNaN(data.getTime())) return "";
+  return fmt({ day: "numeric", month: "short" }).format(data).replace(".", "");
 }
 
 // Segunda-feira (AAAA-MM-DD) da semana que contém o dia ISO informado.

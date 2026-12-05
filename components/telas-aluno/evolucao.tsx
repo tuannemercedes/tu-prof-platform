@@ -1,6 +1,6 @@
 import { createClient } from "@/lib/supabase/server";
 import { diaCurtoComMes } from "@/lib/datas";
-import { lerCompetencias, nivel } from "@/lib/evolucao";
+import { lerCompetencias, nivel, configEvolucao } from "@/lib/evolucao";
 import { nomeDoProfessor, type Visao } from "@/lib/visao";
 import { dataExtenso, tituloDoTipo } from "@/lib/certificados";
 import { nomeDoMes } from "@/lib/relatorio-aluno";
@@ -20,7 +20,7 @@ export default async function TelaEvolucao({ v }: { v: Visao }) {
       .or(`idioma.is.null,idioma.eq.${idioma}`)
       .order("data", { ascending: false })
       .order("created_at", { ascending: false }),
-    supabase.from("configuracoes").select("valor").eq("chave", "competencias").maybeSingle(),
+    configEvolucao(supabase),
     nomeDoProfessor(supabase, v),
     supabase
       .from("certificados")
@@ -108,7 +108,7 @@ export default async function TelaEvolucao({ v }: { v: Visao }) {
               <span className="text-xs text-[var(--text-secondary)]">{diaCurtoComMes(ultimo.data)}</span>
             </div>
             {competencias.map((nome) => {
-              const n = nivel(niveis[nome]);
+              const n = nivel(niveis[nome], cfg?.niveis);
               const v = n?.valor ?? 0;
               return (
                 <div key={nome} className="flex flex-col gap-2">
