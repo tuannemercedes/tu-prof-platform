@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, useTransition } from "react";
 import { responderCarta } from "@/app/(aluno)/aluno/cartas/actions";
+import { diffPalavras, type Trecho } from "@/lib/diff-palavras";
 import { CATEGORIAS, hojeISO, INTERVALOS, NIVEL_MAX, proximoNivel, somarDias, type Carta, type ProgressoCarta } from "@/lib/cartas";
 
 type Idioma = "espanhol" | "ingles";
@@ -543,8 +544,7 @@ export default function JogoCartas({ porIdioma, idiomaInicial, progresso: progre
                 <Nivel n={nivel} />
               </div>
               <div className="flex-1 flex flex-col justify-center items-center gap-4 text-center">
-                <p className={`text-sm opacity-60 ${carta.tipo === "erro" ? "carta-errada" : ""}`}>{carta.incorreta}</p>
-                <p className="font-serif text-[28px] sm:text-[32px] leading-[1.2] font-semibold">{carta.correta}</p>
+                <FrasesCorrigidas incorreta={carta.incorreta} correta={carta.correta} erro={carta.tipo === "erro"} />
                 {carta.audio && (
                   <button
                     type="button"
@@ -588,6 +588,33 @@ export default function JogoCartas({ porIdioma, idiomaInicial, progresso: progre
       <SeletorVelocidade atual={velocidade} />
       <p className="hidden sm:block text-center text-xs text-[var(--text-faint)]">Atalhos: espaço vira · 1 ainda não · 2 acertei</p>
     </div>
+  );
+}
+
+// No verso: a frase errada com só as palavras trocadas riscadas, e a certa com
+// as correções em negrito e grifadas em dourado.
+function FrasesCorrigidas({ incorreta, correta, erro }: { incorreta: string; correta: string; erro: boolean }) {
+  const d = diffPalavras(incorreta, correta);
+  const marcou = d.correta.some((t) => t.mudou);
+  const pedaco = (t: Trecho, k: number, classe: string) => {
+    if (!t.mudou) return <span key={k}>{t.texto}</span>;
+    const palavra = t.texto.trimEnd();
+    return (
+      <span key={k}>
+        <span className={classe}>{palavra}</span>
+        {t.texto.slice(palavra.length)}
+      </span>
+    );
+  };
+  return (
+    <>
+      <p className={`text-sm ${marcou ? "opacity-75" : `opacity-60 ${erro ? "carta-errada" : ""}`}`}>
+        {marcou ? d.errada.map((t, k) => pedaco(t, k, erro ? "carta-errada font-semibold" : "font-semibold")) : incorreta}
+      </p>
+      <p className="font-serif text-[28px] sm:text-[32px] leading-[1.2] font-semibold">
+        {marcou ? d.correta.map((t, k) => pedaco(t, k, "carta-corrigida")) : correta}
+      </p>
+    </>
   );
 }
 

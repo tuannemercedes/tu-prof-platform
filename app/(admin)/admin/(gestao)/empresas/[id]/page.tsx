@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { consumoContrato, contratoAtual, dataCurta, frequencia, getEmpresas, moeda, type AulaGrupo, type Grupo } from "@/lib/empresas";
-import { lerCompetencias, NIVEIS } from "@/lib/evolucao";
+import { lerCompetencias, NIVEIS, configEvolucao } from "@/lib/evolucao";
 import { diaISO, quandoCompleto } from "@/lib/datas";
 import { IDIOMAS, rotuloIdioma } from "@/lib/programas";
 import SubmitButton from "@/components/submit-button";
@@ -161,7 +161,7 @@ export default async function EmpresaPage({
     aba === "diagnostico"
       ? await Promise.all([
           supabase.from("diagnosticos").select("aluno_id, data, nivel, objetivo, uso, desafio, checkpoint_id").in("aluno_id", todos.map((p) => p.id).concat("00000000-0000-0000-0000-000000000000")),
-          supabase.from("configuracoes").select("valor").eq("chave", "competencias").maybeSingle(),
+          configEvolucao(supabase),
           supabase.from("checkpoints").select("id, niveis").eq("titulo", "Diagnóstico de entrada").in("aluno_id", todos.map((p) => p.id).concat("00000000-0000-0000-0000-000000000000")),
         ])
       : [{ data: null }, { data: null }, { data: null }];
@@ -521,7 +521,7 @@ export default async function EmpresaPage({
                         {comp}
                         <select name={`comp:${comp}`} defaultValue={niveis[comp] ? String(niveis[comp]) : ""} className={`${campo} h-10`}>
                           <option value="">—</option>
-                          {NIVEIS.map((n) => (
+                          {(cfgComp?.niveis ?? NIVEIS).map((n) => (
                             <option key={n.valor} value={n.valor}>
                               {n.rotulo}
                             </option>

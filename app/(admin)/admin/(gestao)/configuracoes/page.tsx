@@ -1,7 +1,7 @@
 import { createClient } from "@/lib/supabase/server";
 import Link from "next/link";
 import { salvarCompetencias, updateConfiguracoes } from "./actions";
-import { lerCompetencias } from "@/lib/evolucao";
+import { lerCompetencias, lerNiveis } from "@/lib/evolucao";
 import SubmitButton from "@/components/submit-button";
 import BotaoTesteEmail from "@/components/botao-teste-email";
 import { ROTULO_TIPO } from "@/lib/avisos";
@@ -47,6 +47,7 @@ export default async function ConfiguracoesPage({ searchParams }: { searchParams
         ])
       : [{ data: null }, { data: null }, { data: null }];
   const competencias = lerCompetencias(config?.find((c) => c.chave === "competencias")?.valor);
+  const niveis = lerNiveis(config?.find((c) => c.chave === "niveis_rotulos")?.valor);
 
   return (
     <div className="space-y-6 max-w-2xl">
@@ -293,9 +294,10 @@ export default async function ConfiguracoesPage({ searchParams }: { searchParams
         </SubmitButton>
       </form>
       <form action={salvarCompetencias} className="bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-5 space-y-3">
-        <h2 className="m-0 font-serif font-semibold text-2xl">Competências da evolução</h2>
+        <h2 className="m-0 font-serif font-semibold text-2xl">Checkpoint: competências e níveis</h2>
         <p className="text-[13px] text-[var(--text-secondary)]">
-          Uma por linha. São avaliadas em cada checkpoint (Travando, Em progresso, Segura).
+          Competências: uma por linha. São as categorias avaliadas em cada checkpoint, no relatório do aluno e no do RH.
+          Se você renomear uma competência, os checkpoints antigos com o nome anterior deixam de aparecer na comparação.
         </p>
         <textarea
           name="competencias"
@@ -304,8 +306,28 @@ export default async function ConfiguracoesPage({ searchParams }: { searchParams
           aria-label="Competências"
           className="bg-[var(--surface)] w-full rounded-[10px] border border-[var(--border-strong)] px-3 py-2 text-sm"
         />
+        <fieldset className="flex flex-col gap-2">
+          <legend className="text-[13px] font-semibold mb-1">Nomes dos três níveis (do mais baixo ao mais alto)</legend>
+          <div className="grid gap-2 sm:grid-cols-3">
+            {niveis.map((n) => (
+              <label key={n.valor} className="flex flex-col gap-1 text-xs text-[var(--text-secondary)]">
+                <span className="flex items-center gap-1.5">
+                  <span className="w-2.5 h-2.5 rounded-full" style={{ background: n.barra }} aria-hidden="true" />
+                  Nível {n.valor}
+                </span>
+                <input
+                  name={`nivel_${n.valor}`}
+                  defaultValue={n.rotulo}
+                  required
+                  maxLength={30}
+                  className="h-10 bg-[var(--surface)] rounded-[10px] border border-[var(--border-strong)] px-3 text-sm text-[var(--text-primary)]"
+                />
+              </label>
+            ))}
+          </div>
+        </fieldset>
         <SubmitButton className="h-10 px-4 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-sm font-semibold">
-          Salvar competências
+          Salvar
         </SubmitButton>
       </form>
 

@@ -1,10 +1,10 @@
 import type { ReactNode } from "react";
-import { NIVEIS } from "@/lib/evolucao";
+import { NIVEIS, type Nivel } from "@/lib/evolucao";
 import { nomeDoMes, type RelatorioAluno } from "@/lib/relatorio-aluno";
 import { diaCurtoComMes } from "@/lib/datas";
 
 // O relatório mensal de um aluno, no visual dos documentos Tu Prof (imprime em A4).
-const rotuloNivel = (v: number | null) => (v ? NIVEIS.find((n) => n.valor === v)?.rotulo ?? "—" : "—");
+const rotuloNivel = (v: number | null, niveis: readonly Nivel[] = NIVEIS) => (v ? niveis.find((n) => n.valor === v)?.rotulo ?? "—" : "—");
 const th = "text-left text-[11px] uppercase tracking-[0.08em] text-[#5b6372] font-semibold py-2 pr-3";
 const td = "py-2 pr-3 border-t border-[#e7e2d6] text-[14px]";
 const h2 = "m-0 font-serif font-semibold text-[24px]";
@@ -60,9 +60,9 @@ export default function RelatorioAlunoDoc({ r, comentario }: { r: RelatorioAluno
                 {r.evolucao.map((e) => (
                   <tr key={e.competencia}>
                     <td className={`${td} font-semibold`}>{e.competencia}</td>
-                    <td className={td}>{rotuloNivel(e.inicio)}</td>
+                    <td className={td}>{rotuloNivel(e.inicio, r.niveis)}</td>
                     <td className={`${td} font-semibold`} style={{ color: e.agora && e.inicio && e.agora > e.inicio ? "#1f6b3a" : undefined }}>
-                      {rotuloNivel(e.agora)}
+                      {rotuloNivel(e.agora, r.niveis)}
                       {e.agora && e.inicio && e.agora > e.inicio ? " ↑" : ""}
                     </td>
                   </tr>

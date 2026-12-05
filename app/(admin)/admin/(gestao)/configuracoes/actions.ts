@@ -32,9 +32,14 @@ export async function salvarCompetencias(formData: FormData) {
     .split("\n")
     .map((s) => s.trim())
     .filter(Boolean);
-  if (!lista.length) return;
+  await requireAdmin();
+  const nomes = [1, 2, 3].map((n) => String(formData.get(`nivel_${n}`) || "").trim().slice(0, 30));
   const supabase = await createClient();
-  await supabase.from("configuracoes").upsert({ chave: "competencias", valor: JSON.stringify(lista) });
+  const linhas = [];
+  if (lista.length) linhas.push({ chave: "competencias", valor: JSON.stringify(lista) });
+  if (nomes.every(Boolean)) linhas.push({ chave: "niveis_rotulos", valor: JSON.stringify(nomes) });
+  if (!linhas.length) return;
+  await supabase.from("configuracoes").upsert(linhas);
   revalidatePath("/admin/configuracoes");
 }
 

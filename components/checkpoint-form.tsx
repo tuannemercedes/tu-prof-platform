@@ -2,7 +2,8 @@
 
 import { useState, useTransition } from "react";
 import { salvarCheckpoint } from "@/app/(admin)/admin/alunos/[id]/actions";
-import { NIVEIS } from "@/lib/evolucao";
+import Link from "next/link";
+import { NIVEIS, type Nivel } from "@/lib/evolucao";
 
 type Props = {
   alunoId: string;
@@ -10,9 +11,10 @@ type Props = {
   iniciais: Record<string, number>;
   numero: number;
   idioma: "espanhol" | "ingles" | null;
+  niveis?: readonly Nivel[];
 };
 
-export default function CheckpointForm({ alunoId, competencias, iniciais, numero, idioma }: Props) {
+export default function CheckpointForm({ alunoId, competencias, iniciais, numero, idioma, niveis: rotulos }: Props) {
   const [niveis, setNiveis] = useState<Record<string, number>>(iniciais);
   const [comentario, setComentario] = useState("");
   const [titulo, setTitulo] = useState(numero === 1 ? "Diagnóstico inicial" : `Checkpoint ${numero - 1}`);
@@ -37,6 +39,11 @@ export default function CheckpointForm({ alunoId, competencias, iniciais, numero
       <p className="m-0 text-sm text-[var(--text-secondary)] leading-relaxed">
         Quem preenche é a professora, mais ou menos a cada 4 aulas (o Início avisa quando chega a hora). Em cada competência, marque como o
         aluno está hoje e escreva um comentário curto. O primeiro checkpoint é o diagnóstico: é o ponto de partida para mostrar a evolução.
+        Clicar de novo num nível marcado desmarca. Para mudar as competências ou o nome dos níveis, vá em{" "}
+        <Link href="/admin/configuracoes?aba=ferramentas" className="font-semibold underline">
+          Configurações → Ferramentas
+        </Link>
+        .
       </p>
       <label className="flex flex-col gap-1.5 text-[13px] font-semibold max-w-sm">
         Nome
@@ -50,14 +57,21 @@ export default function CheckpointForm({ alunoId, competencias, iniciais, numero
         <div key={c} className="flex flex-wrap gap-3 items-center justify-between py-2 border-b border-[var(--border-soft)]">
           <span className="text-[15px] font-semibold">{c}</span>
           <div className="flex gap-1.5" role="group" aria-label={c}>
-            {NIVEIS.map((n) => {
+            {(rotulos?.length ? rotulos : NIVEIS).map((n) => {
               const on = niveis[c] === n.valor;
               return (
                 <button
                   key={n.valor}
                   type="button"
                   aria-pressed={on}
-                  onClick={() => setNiveis({ ...niveis, [c]: n.valor })}
+                  onClick={() => {
+                    // Clicar de novo no nível marcado desmarca (a competência fica sem avaliação).
+                    const novo = { ...niveis };
+                    if (on) delete novo[c];
+                    else novo[c] = n.valor;
+                    setNiveis(novo);
+                  }}
+                  title={on ? "Clique de novo para desmarcar" : undefined}
                   className={`h-[38px] px-3 rounded-full text-[13px] font-medium border ${
                     on
                       ? "bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)]"

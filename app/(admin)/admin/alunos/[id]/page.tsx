@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { getProfile } from "@/lib/dal";
 import { diaISO, quandoCompleto, diaCurtoComMes } from "@/lib/datas";
-import { lerCompetencias, nivel } from "@/lib/evolucao";
+import { lerCompetencias, nivel, configEvolucao } from "@/lib/evolucao";
 import { idiomasDosProgramas, ROTULO_IDIOMA, type Idioma } from "@/lib/idioma";
 import PreviaForm from "@/components/previa-form";
 import AulaMudar from "@/components/aula-mudar";
@@ -97,7 +97,7 @@ export default async function FichaAlunoPage({
       .order("data", { ascending: false }),
     supabase.from("plano_etapas").select("id, periodo, tema, entrega, idioma").eq("aluno_id", id).order("ordem"),
     supabase.from("checkpoints").select("id, data, titulo, niveis, comentario, idioma").eq("aluno_id", id).order("data", { ascending: false }),
-    supabase.from("configuracoes").select("valor").eq("chave", "competencias").maybeSingle(),
+    configEvolucao(supabase),
     supabase
       .from("tarefas")
       .select("id, texto, entrega, prazo, created_at, aluno_id, idioma")
@@ -734,6 +734,7 @@ export default async function FichaAlunoPage({
             iniciais={(ultimo?.niveis ?? {}) as Record<string, number>}
             numero={checkpoints.length + 1}
             idioma={idioma}
+            niveis={cfg?.niveis ?? []}
           />
           <section className={card}>
             <h2 className={h2}>Histórico</h2>
@@ -751,7 +752,7 @@ export default async function FichaAlunoPage({
                     </span>
                     <span className="text-[13px] text-[var(--text-secondary)]">
                       {Object.entries(n)
-                        .map(([k, v]) => `${k}: ${nivel(v)?.rotulo ?? "—"}`)
+                        .map(([k, v]) => `${k}: ${nivel(v, cfg?.niveis)?.rotulo ?? "—"}`)
                         .join(" · ")}
                     </span>
                     {c.comentario && <span className="text-[13px]">{c.comentario}</span>}

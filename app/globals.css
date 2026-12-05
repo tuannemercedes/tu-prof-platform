@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* O tema escuro vem do [data-theme] no <html>, não da preferência do sistema. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
 /* ===== Tu Prof: identidade 2026 ==========================================
    Azul-marinho, marfim, dourado e prata. Títulos em Arimo (fonte oficial da marca).
    Tema controlado via [data-theme] em <html> (ver app/layout.tsx). */
@@ -548,6 +551,18 @@ nav[class*="sm:hidden"][class*="fixed"][class*="bottom-0"] {
   text-decoration: line-through;
   text-decoration-color: rgba(232, 120, 104, 0.85);
   text-decoration-thickness: 2px;
+}
+/* Palavras corrigidas no verso: mais peso e grifo dourado */
+.carta-corrigida {
+  font-weight: 800;
+  color: #7a5a12;
+  background: linear-gradient(transparent 58%, rgba(217, 184, 102, 0.55) 58%);
+  padding: 0 0.08em;
+  border-radius: 2px;
+}
+[data-theme="dark"] .carta-corrigida {
+  color: #f0d58c;
+  background: linear-gradient(transparent 60%, rgba(217, 184, 102, 0.32) 60%);
 }
 /* Baralho na escolha: pilha de cartas com profundidade */
 .baralho {
