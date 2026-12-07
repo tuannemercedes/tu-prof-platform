@@ -1,5 +1,17 @@
 [
 {
+"arquivo": "public/audio/chave/001e5aa4fc3815d7.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El día 20 activamos las tiendas que no dependen del cobro, para que el lanzamiento se mantenga, y el 3 de junio completamos la integración.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/001f191a123b75b5.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Les propongo el siguiente plan.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/006f99e11c063bfd.mp3",
 "voz": "es-PE-CamilaNeural",
 "texto": "El equipo de Lima pidió trabajar desde casa tres días por semana. Antes de decidir, quiero escuchar a todos. Camilo, ¿tú qué opinas?",
@@ -27,6 +39,12 @@
 "arquivo": "public/audio/chave/00d2b87a0e150772.mp3",
 "voz": "es-MX-JorgeNeural",
 "texto": "Bueno, Ana, y sobre lo de abril.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/017e8e1326a12eca.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Hablaría con el cliente un mes antes, cuando aparecieron las primeras señales. Uno de los aspectos que estoy desarrollando es justamente anticipar las conversaciones difíciles.",
 "velocidade": "-6%"
 },
 {
@@ -96,9 +114,21 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/04bea01c7fcba9a5.mp3",
+"voz": "es-US-PalomaNeural",
+"texto": "¿Y cuál diría que es su principal punto fuerte? Deme un ejemplo.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/04c70b9fb76489d6.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "Se lo confirmo por escrito.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/0539cf0432030a19.mp3",
+"voz": "es-US-PalomaNeural",
+"texto": "Veo en su currículum un periodo de casi un año sin trabajo formal. ¿Qué pasó?",
 "velocidade": "-6%"
 },
 {
@@ -111,6 +141,12 @@
 "arquivo": "public/audio/chave/05c660d0097e3c3b.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "lo dejamos para otro día.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/062c4581045cac6c.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Andrés, me encantaría seguir la conversación con más calma. ¿Te parece si conectamos por LinkedIn y agendamos un café la semana que viene?",
 "velocidade": "-6%"
 },
 {
@@ -162,15 +198,33 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/07c34847960abbfe.mp3",
+"voz": "es-US-PalomaNeural",
+"texto": "Muy bien. ¿Tiene alguna pregunta para nosotros?",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/087eccd5566b6e90.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "hermano.",
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/088f774264b92812.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Si tuviéramos más plazo, podríamos.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/0894db2b5e185097.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "sal. salga.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/08a3cb6d78e01393.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Un aspecto que estoy desarrollando es.",
 "velocidade": "-6%"
 },
 {
@@ -183,6 +237,18 @@
 "arquivo": "public/audio/chave/096064959a0f49b9.mp3",
 "voz": "es-CO-GonzaloNeural",
 "texto": "Sí, pero el proveedor nuevo nos ofrece un veinte por ciento menos.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/09a7efc79f5b25e5.mp3",
+"voz": "es-US-PalomaNeural",
+"texto": "¿Y cuál es su expectativa salarial?",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/09bb5f6643158e6b.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Gracias, Rosa. Retomemos el punto dos, entonces: los reportes.",
 "velocidade": "-6%"
 },
 {
@@ -228,6 +294,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/0b808713b2617045.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Muy buen punto. Os lo confirmo el viernes. Os mando un resumen por escrito hoy mismo.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/0b99e25276d2e8e4.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "¿cómo estás?",
@@ -258,6 +330,18 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/0d2baf9f0b80c2af.mp3",
+"voz": "es-MX-JorgeNeural",
+"texto": "¿Y cómo sé que la nueva fecha no se va a mover también?",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/0d2fd983542ceae3.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Tienes razón en algo importante: debí consultarte antes. Eso lo voy a cambiar. Al mismo tiempo, necesito que los desacuerdos los hablemos entre nosotros antes de las reuniones con clientes. ¿Qué te ayudaría a llegar a esas reuniones con la información que necesitas?",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/0d5ce8f1bc037887.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "almorzar.",
@@ -276,9 +360,27 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/0e076f397cdc8f8e.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Fue un gusto. Los dejo conversar; voy a saludar a una colega de Madrid.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/0e3e4b5737ad313d.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "nos vemos allá.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/0e61f70fd764e4ff.mp3",
+"voz": "es-US-PalomaNeural",
+"texto": "Cuénteme una situación en la que tuvo que tomar una decisión difícil sin toda la información.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/0e72cf2c99df97ec.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El objetivo de esta reunión es.",
 "velocidade": "-6%"
 },
 {
@@ -297,6 +399,12 @@
 "arquivo": "public/audio/chave/0ec2e6e9200349c3.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "muy bien.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/0ef915c2369f1da3.mp3",
+"voz": "es-AR-TomasNeural",
+"texto": "Bueno, ¿entonces cómo quedamos?",
 "velocidade": "-6%"
 },
 {
@@ -327,6 +435,12 @@
 "arquivo": "public/audio/chave/10b7fa405e855a89.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "me queda bien.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/10d031084e6f5c9b.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Vértice me dio la oportunidad de crecer en América Latina y estoy muy agradecida. Hoy busco un desafío en el que pueda liderar la operación de toda la región, con equipos en varios países. Esta posición es exactamente eso.",
 "velocidade": "-6%"
 },
 {
@@ -384,6 +498,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/12e5f6af7be5612b.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Retomemos el punto dos.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/12e78b2e8d8dd09a.mp3",
 "voz": "es-CL-CatalinaNeural",
 "texto": "Bien. Lucía, ¿y por el lado de ustedes?",
@@ -393,6 +513,12 @@
 "arquivo": "public/audio/chave/1327df714b836094.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "antes de.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/13663736f8e718b0.mp3",
+"voz": "es-US-AlonsoNeural",
+"texto": "Perfecto. Te escribo.",
 "velocidade": "-6%"
 },
 {
@@ -420,6 +546,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/14019afed088658b.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Martín, es un punto importante y quiero que lo veamos con calma. Para no extendernos, ¿te parece si lo agendamos para una reunión específica el jueves?",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/142c5cdd1e99c09d.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "¿Y si lo miramos desde otro ángulo?",
@@ -435,6 +567,12 @@
 "arquivo": "public/audio/chave/1473ba0518cf83e1.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "el equipo.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/14acc4be8dd24895.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Mi expectativa salarial está en torno a.",
 "velocidade": "-6%"
 },
 {
@@ -486,6 +624,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/164d38cd3dcc74d8.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Hecho. Acordemos cómo seguimos: yo te consulto los plazos antes de proponerlos, tú me traes los desacuerdos antes de la reunión con el cliente, y nos vemos quince minutos el día anterior a cada reunión importante. Y hoy revisamos juntos el plazo de Pacífico con números reales.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/16745ed5e5350b1c.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "el otoño. el invierno.",
@@ -525,6 +669,18 @@
 "arquivo": "public/audio/chave/17974980d163201d.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "el asado.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/179d5d018e0631ba.mp3",
+"voz": "es-MX-JorgeNeural",
+"texto": "Mire, esto nos deja en una posición muy difícil con nuestra dirección.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/17aeb1bfd61a8021.mp3",
+"voz": "es-US-PalomaNeural",
+"texto": "Hablemos con franqueza: ¿por qué quiere dejar su empresa actual?",
 "velocidade": "-6%"
 },
 {
@@ -576,6 +732,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/1aff1684e2f7eab0.mp3",
+"voz": "es-MX-JorgeNeural",
+"texto": "¿Cómo que no? Esto ya lo habíamos acordado hace un mes. ¿Qué pasó?",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/1b34585fdf672ec5.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "la pluma.",
@@ -609,6 +771,12 @@
 "arquivo": "public/audio/chave/1c5b9305b2375cfe.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "autónomo.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/1cc28e19aaa34b8b.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Tengo que comunicarles algo importante.",
 "velocidade": "-6%"
 },
 {
@@ -744,6 +912,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/2238eb185ba0fe7b.mp3",
+"voz": "es-PE-AlexNeural",
+"texto": "Entiendo, pero ¿esto quiere decir que vamos a perder gente en el equipo?",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/223dfae3c8d095a2.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "les presento a.",
@@ -825,6 +999,12 @@
 "arquivo": "public/audio/chave/246deeef4adec4ae.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "la identificación.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/248447f1995a29ac.mp3",
+"voz": "es-PE-AlexNeural",
+"texto": "Mi equipo ya trabaja los sábados y nadie me consultó antes de prometerle eso al cliente.",
 "velocidade": "-6%"
 },
 {
@@ -942,6 +1122,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/282484a33b87f75b.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Les cuento lo que se decidió.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/2894f8245c70e2fd.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "bañarse.",
@@ -951,6 +1137,12 @@
 "arquivo": "public/audio/chave/28cb2ed19d6453c6.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "carro.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/28f3efed948071e9.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Busquemos una solución que funcione para todos.",
 "velocidade": "-6%"
 },
 {
@@ -975,6 +1167,12 @@
 "arquivo": "public/audio/chave/294b9bead772ae25.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "haz. haga.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/29cbc1d457ee734c.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Ya estamos trabajando en.",
 "velocidade": "-6%"
 },
 {
@@ -1023,6 +1221,12 @@
 "arquivo": "public/audio/chave/2aaeb976efea0ddc.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "¿va? ¡va!",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/2ab3bdcccc9fcbbd.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Me encantaría seguir la conversación.",
 "velocidade": "-6%"
 },
 {
@@ -1152,6 +1356,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/2f74b06212e1b9a2.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Pongamos todo sobre la mesa.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/2fd0c8deb8e7e067.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "todos los días.",
@@ -1176,9 +1386,21 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/3037e9141838041a.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Y tú a qué te dedicas?",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/3067da3c473b21be.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "este fin de semana.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/30b4aeec137f38f7.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Tienes razón en algo importante: debí consultarte antes. Eso lo voy a cambiar.",
 "velocidade": "-6%"
 },
 {
@@ -1368,6 +1590,18 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/3732a2e5492dd15f.mp3",
+"voz": "es-PE-AlexNeural",
+"texto": "Sí. Los clientes nos van a preguntar si vamos a perder calidad.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/375c372f360832f2.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Puedo sumarme?",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/376cc35a36ba5863.mp3",
 "voz": "es-AR-TomasNeural",
 "texto": "Mirá, la propuesta me gusta, pero el precio no nos cierra. Necesitamos un veinte por ciento menos.",
@@ -1395,6 +1629,12 @@
 "arquivo": "public/audio/chave/37e93a6823b5ddd3.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "mexicano.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/383b0ac6f50f9888.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Hola, ¿puedo sumarme? Estaba escuchando lo que decían sobre trazabilidad y me pareció muy interesante.",
 "velocidade": "-6%"
 },
 {
@@ -1680,6 +1920,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/42f270dc3c13815a.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Asumimos la responsabilidad.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/43559f944e7143f0.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "¿qué me recomienda?",
@@ -1695,6 +1941,18 @@
 "arquivo": "public/audio/chave/4372ecb1c0a76ce2.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "enseguida.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/43a46adb93d52a76.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Fue un gusto. Te dejo seguir.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/43b960297385866d.mp3",
+"voz": "es-PE-AlexNeural",
+"texto": "Sí, me imaginé.",
 "velocidade": "-6%"
 },
 {
@@ -1824,6 +2082,18 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/4833557cd120e0ae.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Hola, Javier; hola a todos. Os cuento lo que se decidió ayer: desde junio, el soporte de nivel dos se centraliza en São Paulo. Os pedimos que documentéis los casos abiertos antes de esa fecha. ¿Qué os parece? ¿Veis algún riesgo?",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/483e72cb987c322b.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Pongamos todo sobre la mesa. Camilo, ¿qué pasa exactamente si el café sale en abril?",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/484e6bea6b07d51b.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "Buenos días, le habla Ana Ribeiro, de Vértice.",
@@ -1842,9 +2112,27 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/49f79d3c165dd64c.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Se había previsto,, pero.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/49f981d03dd33bf0.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "Buenos días, señor Paredes. Le habla Ana Ribeiro, de Vértice. Le llamo porque Camilo Restrepo nos recomendó su empresa para el transporte entre Medellín y Buenaventura.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/4a34a1e086a2695d.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Cuenten conmigo para, Contad conmigo para.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/4a72eaaab312af50.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Lo que esperamos de ustedes es que.",
 "velocidade": "-6%"
 },
 {
@@ -1875,6 +2163,12 @@
 "arquivo": "public/audio/chave/4b4b29ea914dcbba.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "En mi opinión.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/4b982ee9354824ad.mp3",
+"voz": "es-US-PalomaNeural",
+"texto": "¿Y qué haría diferente hoy?",
 "velocidade": "-6%"
 },
 {
@@ -1911,6 +2205,12 @@
 "arquivo": "public/audio/chave/4c1015d10b138ef1.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "Lo más relevante de este gráfico es la línea azul: las faltas de stock. En el primer trimestre, el catorce por ciento de los productos faltaba en las tiendas. Hoy, solo el seis por ciento. Es decir, casi la mitad.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/4c1597b8330d21be.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Cuando dijiste delante de Rosa que el plazo que yo había propuesto era imposible, el cliente empezó a dudar de todo el plan.",
 "velocidade": "-6%"
 },
 {
@@ -1974,6 +2274,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/4f6320cc672cc119.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Lo entiendo, y asumimos la responsabilidad.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/4f70bab25a694b6c.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "Estábamos en plena reunión cuando.",
@@ -2007,6 +2313,12 @@
 "arquivo": "public/audio/chave/5025311f3272982e.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "Voy a dividir la presentación en tres partes.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/5032afae1b175dfe.mp3",
+"voz": "es-CL-CatalinaNeural",
+"texto": "Si tuviéramos la confirmación del volumen antes, podríamos intentarlo.",
 "velocidade": "-6%"
 },
 {
@@ -2124,9 +2436,21 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/530c404838d29278.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Sí, dos. Me gustaría saber cómo mide la empresa el éxito en este puesto durante el primer año. Y ¿cuáles serían los próximos pasos del proceso?",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/53737a4772449591.mp3",
 "voz": "es-MX-JorgeNeural",
 "texto": "Un placer conocerlos. Yo soy Jorge Medina, director de compras del Grupo Altamira. Me acompaña Sofía.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/537f4bb79709fbc2.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Qué te ayudaría a?",
 "velocidade": "-6%"
 },
 {
@@ -2274,6 +2598,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/592fab1f6ca867af.mp3",
+"voz": "es-CO-GonzaloNeural",
+"texto": "Eso me interesa, pero lo tengo que consultar con mi socio.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/59323df652571158.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "el pantalón.",
@@ -2406,6 +2736,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/5de7cd84569378ff.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Lamentablemente, no vamos a poder entregar el día 20. Se había previsto la integración con su sistema de cobro para el lunes, pero ayer detectamos un problema de seguridad que tenemos que resolver antes. Prefiero entregar dos semanas después que entregar algo que no sea seguro.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/5e176cb7a6b03a0e.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "Rosa, se te congeló la imagen, Creo que se cayó la conexión de Rosa. La esperamos un minuto y, si no vuelve, empezamos y le mando un resumen.",
@@ -2415,6 +2751,18 @@
 "arquivo": "public/audio/chave/5e1aa6d4e8e20ba8.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "Nuestra propuesta permitiría.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/5e3df443bdf22fcf.mp3",
+"voz": "es-PE-AlexNeural",
+"texto": "Mira, Ana, el plazo es imposible. Mi equipo ya está trabajando los sábados y nadie me preguntó antes de proponerlo.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/5e460adfc38864cc.mp3",
+"voz": "es-MX-JorgeNeural",
+"texto": "Ana, eso nos complica mucho. Ya anunciamos el lanzamiento.",
 "velocidade": "-6%"
 },
 {
@@ -2538,6 +2886,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/6168754518601c44.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Uno de mis puntos fuertes es.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/616d1a2915e1b234.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "Además.",
@@ -2577,6 +2931,12 @@
 "arquivo": "public/audio/chave/637d6488a77131c7.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "leyendo.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/63de6d6e8477261a.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Me preocupa que.",
 "velocidade": "-6%"
 },
 {
@@ -2643,6 +3003,12 @@
 "arquivo": "public/audio/chave/6700597ad76ea6be.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "Trato hecho. Muchas gracias, estuvo delicioso.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/671fa2299479bcc4.mp3",
+"voz": "es-CO-GonzaloNeural",
+"texto": "Nosotros necesitamos que el café salga en marzo. Si no, perdemos la temporada.",
 "velocidade": "-6%"
 },
 {
@@ -2724,6 +3090,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/6943ad1fa20e854e.mp3",
+"voz": "es-US-AlonsoNeural",
+"texto": "¡Claro! Andrés Mejía, mucho gusto. ¿Y tú a qué te dedicas?",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/6a75ae2cb58f81e5.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "Estamos buscando un proveedor para un nuevo proyecto. ¿Le parece bien si agendamos una reunión esta semana para contarle los detalles?",
@@ -2760,6 +3132,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/6cf73a6e287f7a9e.mp3",
+"voz": "es-CL-CatalinaNeural",
+"texto": "Si tuviéramos el volumen confirmado en enero, podríamos reservar los contenedores con anticipación.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/6d239445ed2ddc21.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "cansado.",
@@ -2778,6 +3156,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/6e1d4ff739eb6196.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Cómo mide la empresa el éxito en este puesto?",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/6e5948e4b25b1043.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "aquella.",
@@ -2793,6 +3177,12 @@
 "arquivo": "public/audio/chave/6eacf387fb3e5b4c.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "Perfecto. Entonces quedamos en que ustedes mandan los datos el viernes y nosotros entregamos Valparaíso el 1 de mayo y Santiago el 15.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/6f25e6d0f434ff8e.mp3",
+"voz": "es-ES-AlvaroNeural",
+"texto": "Vale, lo entendemos. Pero nos preocupa la diferencia horaria. ¿Quién nos atiende por la mañana?",
 "velocidade": "-6%"
 },
 {
@@ -2880,6 +3270,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/737c0cf13e2f2465.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Buenos días, equipo. Les cuento lo que se decidió ayer en la reunión de dirección. A partir de junio, el soporte técnico de nivel dos se va a centralizar en São Paulo. La dirección nos pidió que, hasta entonces, documentáramos todos los casos abiertos. Lo que esperamos de ustedes es que sigan siendo el primer contacto con los clientes: ese rol no cambia. ¿Hay algo que les preocupe?",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/74e7206a42b1113b.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "cenar.",
@@ -2910,15 +3306,39 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/758d0343e3b419ce.mp3",
+"voz": "es-CO-GonzaloNeural",
+"texto": "Para nosotros es simple: o el café sale en marzo, o este contrato no nos sirve.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/759d858011512b5f.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "te envío adjunto.",
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/75a7908f2a6101a9.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Sergio, gracias por el tiempo. Me gustaría que habláramos de lo que pasó ayer en la reunión con Pacífico.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/75cf28f3661df804.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Me tocó liderar un proyecto en el que.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/75fbc70b19677bb1.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "estadounidense.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/76873eba86c00a3c.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Entonces lo importante no es que salga en marzo, sino que el comprador confirme la compra en abril. Francisca, ¿qué necesitarían ustedes para tener contenedores a fines de marzo?",
 "velocidade": "-6%"
 },
 {
@@ -3102,6 +3522,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/7c5d34feb8d309e4.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Como resultado, entregamos el proyecto con dos semanas de retraso en lugar de dos meses, el cliente renovó por tres años y la rotación del equipo bajó a cero ese año.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/7c80a2be873531cf.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "colombiano.",
@@ -3123,6 +3549,12 @@
 "arquivo": "public/audio/chave/7d7e4be6fab44995.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "quedamos así.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/7e077b9226771ee4.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Primero, el módulo de reportes es la prioridad y lo entregamos el 30 de abril; Francisca valida los datos de Andes antes del 15.",
 "velocidade": "-6%"
 },
 {
@@ -3282,6 +3714,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/8353efb2b6e71435.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Es una preocupación legítima.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/83757ef24f9e8c11.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "Le llamo porque.",
@@ -3309,6 +3747,12 @@
 "arquivo": "public/audio/chave/84ebcb6c8ef80673.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "La farmacia está en la esquina, al lado del banco.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/855b6f36ec0a79ad.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Lamentablemente, no vamos a poder entregar el día 20.",
 "velocidade": "-6%"
 },
 {
@@ -3342,9 +3786,21 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/86c940720338b4ba.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Te parece si conectamos por LinkedIn?",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/86cb6b9fdba2c823.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "abogada.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/86cdf584a6e0922a.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Busco un desafío en el que pueda.",
 "velocidade": "-6%"
 },
 {
@@ -3387,6 +3843,12 @@
 "arquivo": "public/audio/chave/87f44396b7647d6f.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "libre.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/88308ff1bf06936d.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Me interesa mucho esta posición porque.",
 "velocidade": "-6%"
 },
 {
@@ -3564,6 +4026,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/8e94a2603d2d1c98.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Lo que hice fue, primero, reunirme con el cliente para entender qué era innegociable para él.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/8f1733d876e6d473.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "La próxima semana va a ser intensa. El lunes tengo que presentar un informe y por eso hoy estoy terminando las diapositivas. El miércoles voy a almorzar con un cliente. El jueves hay que cerrar el mes. Y el viernes, si hace buen tiempo, voy a correr en el parque.",
@@ -3585,6 +4053,12 @@
 "arquivo": "public/audio/chave/9060d159c323f833.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "Me llamo Lucía y llego mañana.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/907219e8b15fa46c.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Te presento a Camilo, que trabaja en.",
 "velocidade": "-6%"
 },
 {
@@ -3714,6 +4188,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/94882113f1450669.mp3",
+"voz": "es-PE-AlexNeural",
+"texto": "Mira, yo solo dije la verdad. Ese plazo no se puede cumplir y alguien tenía que decirlo.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/949596a9f8a67691.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "el color.",
@@ -3804,6 +4284,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/9827327d5de9d3e8.mp3",
+"voz": "es-US-PalomaNeural",
+"texto": "Buenos días. Para empezar, cuénteme brevemente su trayectoria y por qué este puesto tiene sentido para usted.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/9847102b96bf108c.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "el visitante.",
@@ -3819,6 +4305,12 @@
 "arquivo": "public/audio/chave/98ad934e8738820d.mp3",
 "voz": "es-CL-CatalinaNeural",
 "texto": "Perfecto, Ana.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/994e0f00e46efdfb.mp3",
+"voz": "es-CL-CatalinaNeural",
+"texto": "Desde Andes necesitamos saber cuándo llegan los reportes. Sin eso no podemos cerrar el trimestre.",
 "velocidade": "-6%"
 },
 {
@@ -3843,6 +4335,12 @@
 "arquivo": "public/audio/chave/99c0ca581a351040.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "encantada.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/9ace35987e8d1a59.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Quisiera resumir lo que decidimos.",
 "velocidade": "-6%"
 },
 {
@@ -3882,6 +4380,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/9ba604493bd404b2.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Lo que esperamos de ustedes es que sigan siendo el primer contacto con los clientes: ese rol no cambia.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/9be881ec566fc0a5.mp3",
 "voz": "es-AR-ElenaNeural",
 "texto": "Hola, ¿cómo estás? Me llamo Lucía y trabajo en una empresa internacional.",
@@ -3903,6 +4407,12 @@
 "arquivo": "public/audio/chave/9c1838bda5431100.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "el almuerzo.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/9ceb6a04e9dfc7d7.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Y si nuestro sistema le mostrara al comprador el lote disponible en tiempo real, Camilo podría cerrar la venta en abril aunque el café salga unos días después. Busquemos una solución que funcione para todos: Camilo confirma el volumen en enero, Francisca reserva los contenedores para fines de marzo y nosotros conectamos al comprador al sistema en febrero.",
 "velocidade": "-6%"
 },
 {
@@ -4056,6 +4566,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/a262cdefd4e28e67.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Qué necesitarían ustedes para aceptar?",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/a2641a4b65c9f51d.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "No creo que sea la mejor opción.",
@@ -4092,15 +4608,45 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/a411555630874abd.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Cuando dijiste delante de Rosa que el plazo que yo había propuesto era imposible, el cliente empezó a dudar de todo el plan. Me preocupa que el cliente perciba que no estamos alineados. Antes de seguir, ¿cómo lo estás viviendo tú?",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/a447ae5a83441c65.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "¡me encantaría!",
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/a53dd1ec0bd65653.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Vértice me dio la oportunidad de crecer en América Latina y estoy muy agradecida. Hoy busco un desafío en el que pueda liderar la operación de toda la región, con equipos en varios países.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/a56f5d3e6bff9087.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Tenemos treinta minutos y tres temas.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/a5abfc3ef391fad8.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "el mes que viene.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/a5ebebff3cadf8d7.mp3",
+"voz": "es-PE-AlexNeural",
+"texto": "¿Y qué le decimos a los clientes si preguntan?",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/a60e2ee230da965a.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Considerando el alcance regional del puesto, mi expectativa salarial está en torno a cuarenta y cinco mil reales mensuales, más el bono anual. Estaría abierta a conversarlo dentro del paquete completo.",
 "velocidade": "-6%"
 },
 {
@@ -4113,6 +4659,12 @@
 "arquivo": "public/audio/chave/a635ca73e71fe091.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "¿cada cuánto?",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/a643e4769da4c973.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Para no extendernos, ¿te parece si?",
 "velocidade": "-6%"
 },
 {
@@ -4134,6 +4686,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/a709208edc92d22e.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Lo que hice fue.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/a7225a6d5cccf597.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "a mí no.",
@@ -4143,6 +4701,12 @@
 "arquivo": "public/audio/chave/a7476096707e1c52.mp3",
 "voz": "es-ES-ElviraNeural",
 "texto": "¡Qué interesante! Yo empecé en un banco, fíjate, y acabé en consultoría.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/a750f68944c565b2.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Con gusto. En mi último puesto, en Vértice, me tocó liderar la implementación en México cuando el cliente más importante amenazó con cancelar el contrato por los retrasos. El equipo estaba desmotivado y había perdido a dos personas clave. Lo que hice fue, primero, reunirme con el cliente para entender qué era innegociable para él. Después, reorganicé el equipo en dos frentes y fijé entregas semanales visibles para el cliente. Como resultado, entregamos el proyecto con dos semanas de retraso en lugar de dos meses, el cliente renovó por tres años y la rotación del equipo bajó a cero ese año.",
 "velocidade": "-6%"
 },
 {
@@ -4242,6 +4806,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/ab78a097ad1af946.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Hola, Javier; hola a todos. Os cuento lo que se decidió ayer.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/abb4f6b98a9a4f76.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "Muchas gracias. ¿Alguna pregunta?",
@@ -4275,6 +4845,18 @@
 "arquivo": "public/audio/chave/ac03847dedc72ab5.mp3",
 "voz": "es-ES-ElviraNeural",
 "texto": "Yo matizaría un poco eso: junio para pruebas internas y julio para el cliente.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/ac590f7df8f67ce7.mp3",
+"voz": "es-US-PalomaNeural",
+"texto": "Ana, ¿por qué quiere dejar Vértice?",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/ac8454ed02e8021f.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Cuáles serían los próximos pasos del proceso?",
 "velocidade": "-6%"
 },
 {
@@ -4323,6 +4905,12 @@
 "arquivo": "public/audio/chave/afac78ffe80d28b8.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "Con mucho gusto. Somos una empresa de tecnología con sede en São Paulo. Contamos con trescientos cincuenta colaboradores y operamos en seis países de la región. Nuestro principal servicio es la gestión de inventarios para empresas minoristas. Trabajamos con clientes como el Grupo Altamira, en México. El año pasado facturamos alrededor de ochenta millones de reales.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/b00d5942d6516e34.mp3",
+"voz": "es-PE-CamilaNeural",
+"texto": "Por nosotros está bien.",
 "velocidade": "-6%"
 },
 {
@@ -4413,6 +5001,12 @@
 "arquivo": "public/audio/chave/b30b957350b033b3.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "nos vemos.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/b30e22d8cec4df37.mp3",
+"voz": "es-PE-AlexNeural",
+"texto": "Una reunión de quince minutos el día anterior.",
 "velocidade": "-6%"
 },
 {
@@ -4650,6 +5244,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/be213cb81717037c.mp3",
+"voz": "es-MX-JorgeNeural",
+"texto": "Está bien. Gracias por avisar a tiempo.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/be49b888322e796b.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "terminar.",
@@ -4686,6 +5286,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/bf5b87275730d8e9.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Me gustaría que habláramos de.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/bf6b716f7700424d.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "llegar.",
@@ -4695,6 +5301,18 @@
 "arquivo": "public/audio/chave/bfa29b9797c5d58f.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "fecha.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/bfbc34af611af6d9.mp3",
+"voz": "es-US-PalomaNeural",
+"texto": "¿Y qué aspecto está desarrollando hoy?",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/bff91ea17eb4dd86.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Estaría abierta a conversarlo.",
 "velocidade": "-6%"
 },
 {
@@ -4788,15 +5406,39 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/c534be1c897ced7f.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "En mi último puesto.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/c58057f7d34fb3ef.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "Una vez a la semana nos reunimos con dirección.",
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/c5839787df4a4469.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Acordemos cómo seguimos.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/c668eb6b6bc383cc.mp3",
+"voz": "es-CL-CatalinaNeural",
+"texto": "En marzo no tenemos contenedores. Abril, como muy pronto.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/c686dd784013935d.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "guion.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/c70569b954fafdf0.mp3",
+"voz": "es-CO-GonzaloNeural",
+"texto": "Eso sí nos sirve.",
 "velocidade": "-6%"
 },
 {
@@ -4830,6 +5472,18 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/ca29defcd72d433b.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Me gustaría que habláramos de lo que pasó.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/ca7290f47e17f309.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Propongo que hagamos una pausa y lo retomemos.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/ca985391472775a3.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "El principal riesgo es la conexión a internet en las fincas más lejanas. Por eso empezamos con las dos que tienen mejor señal.",
@@ -4857,6 +5511,12 @@
 "arquivo": "public/audio/chave/cb3d5a5800ed79e6.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "enseñar.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/cbf3376a5d65814e.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Te presento a Andrés, que trabaja en innovación en un banco. Camilo es gerente de Cafés del Sur y ya usa nuestro sistema en sus fincas.",
 "velocidade": "-6%"
 },
 {
@@ -4905,6 +5565,12 @@
 "arquivo": "public/audio/chave/cc8dd9f8c998836d.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "la chaqueta.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/ccfad0dba1d53eb8.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Alguien quiere añadir algo antes de cerrar? Bien. Quisiera resumir lo que decidimos: primero, el módulo de reportes es la prioridad y lo entregamos el 30 de abril; Francisca valida los datos de Andes antes del 15. Segundo, el tema de Martín lo vemos el jueves a las diez. Y tercero, el calendario de capacitaciones lo envío yo el lunes. Les mando el acta hoy. Muchas gracias a todos.",
 "velocidade": "-6%"
 },
 {
@@ -5010,6 +5676,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/d067ea50be58942a.mp3",
+"voz": "es-US-PalomaNeural",
+"texto": "Perfecto. ¿Tiene alguna pregunta para nosotros?",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/d09c06b0366eafa3.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "gerente.",
@@ -5019,6 +5691,12 @@
 "arquivo": "public/audio/chave/d0f20454e54610c5.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "Para la próxima semana, vamos a cerrar el contrato.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/d126f7c09bd3b64d.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Hay algo que les preocupe?",
 "velocidade": "-6%"
 },
 {
@@ -5106,6 +5784,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/d54eb643f63f19d1.mp3",
+"voz": "es-AR-TomasNeural",
+"texto": "Antes de empezar, che, quiero volver a lo del año pasado, porque la verdad que el soporte nos falló varias veces y nadie nos explicó bien por qué, y además.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/d57ce5306e41fd51.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "empezar.",
@@ -5115,6 +5799,12 @@
 "arquivo": "public/audio/chave/d5e76f18fb18cd81.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "¿cómo se escribe?",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/d5ea5d5d84f98591.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "La dirección nos pidió que documentáramos.",
 "velocidade": "-6%"
 },
 {
@@ -5214,6 +5904,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/da256b74f15781d8.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Entonces tienes que conocer a Camilo. ¡Camilo! Te presento a Andrés, que trabaja en innovación en un banco. Camilo es gerente de Cafés del Sur y ya usa nuestro sistema en sus fincas.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/da3731e4c7e5a7af.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "¿dónde está?",
@@ -5256,6 +5952,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/dc41abe5b63305ed.mp3",
+"voz": "es-CO-GonzaloNeural",
+"texto": "El comprador de Europa abre su compra anual en abril. Si llegamos después, compra a otro productor.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/dc462a628a778695.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "hace calor. frío. fresco.",
@@ -5271,6 +5973,12 @@
 "arquivo": "public/audio/chave/dce28a08de0cb518.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "Estoy de acuerdo en parte, pero.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/dd6e985a397a4992.mp3",
+"voz": "es-CL-CatalinaNeural",
+"texto": "Y nosotros en marzo no tenemos contenedores. No es una cuestión de voluntad.",
 "velocidade": "-6%"
 },
 {
@@ -5319,6 +6027,12 @@
 "arquivo": "public/audio/chave/dfaec7bb2bfe6507.mp3",
 "voz": "es-AR-TomasNeural",
 "texto": "¡Hola, Ana! ¿Cómo andás?",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/dfe6b8006409d6ff.mp3",
+"voz": "es-PE-AlexNeural",
+"texto": "Está bien. ¿Y qué propones?",
 "velocidade": "-6%"
 },
 {
@@ -5376,9 +6090,21 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/e18e3aed00f10459.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Rosa, ¿cómo lo ven desde Lima?",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/e1a22abbb34b90a5.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "el estacionamiento.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/e1aabe0e553a1211.mp3",
+"voz": "es-US-PalomaNeural",
+"texto": "Ana, cuénteme una situación en la que tuvo que liderar un equipo en un momento difícil.",
 "velocidade": "-6%"
 },
 {
@@ -5400,15 +6126,33 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/e2b397b36f909bf7.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Martín, es un punto importante y quiero que lo veamos con calma. Para no extendernos, ¿te parece si lo agendamos para una reunión específica el jueves? Rosa, ¿cómo lo ven ustedes desde Lima?",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/e37a981fcda912f9.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "Perfecto, quedamos así.",
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/e38f865747d5f1c3.mp3",
+"voz": "es-PE-CamilaNeural",
+"texto": "Para nosotros, lo urgente son los reportes. Sin ellos, no podemos planificar.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/e3901a7a7e925e16.mp3",
 "voz": "es-MX-JorgeNeural",
 "texto": "Va, quedamos a las seis. Nos vemos allá.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/e3b78b677d4242d0.mp3",
+"voz": "es-ES-AlvaroNeural",
+"texto": "Lo vemos bien, pero necesitamos saber el horario de soporte, por la diferencia horaria.",
 "velocidade": "-6%"
 },
 {
@@ -5421,6 +6165,12 @@
 "arquivo": "public/audio/chave/e3dec2ed77bc041b.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "me llamo.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/e52f26626b65de98.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Lo importante no es,, sino.",
 "velocidade": "-6%"
 },
 {
@@ -5463,6 +6213,12 @@
 "arquivo": "public/audio/chave/e66aa1e39fdc4456.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "Perfecto, anotado.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/e6acb4a5650d74e1.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Necesito que.",
 "velocidade": "-6%"
 },
 {
@@ -5616,6 +6372,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/ed29ea8a26810f6e.mp3",
+"voz": "es-MX-JorgeNeural",
+"texto": "Dígame.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/ed91ed52028e64ae.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "¿Algo de tomar?",
@@ -5655,6 +6417,12 @@
 "arquivo": "public/audio/chave/ef6b2def2c18f65c.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "Excelente. Te mando la invitación hoy.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/ef9e98e9265e8dd0.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Jorge, buenos días. Gracias por atenderme. Tengo que comunicarle algo importante sobre la entrega de Monterrey.",
 "velocidade": "-6%"
 },
 {
@@ -5748,6 +6516,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/f392f37cea3ab04d.mp3",
+"voz": "es-US-AlonsoNeural",
+"texto": "Estoy en innovación en un banco. Estamos buscando justamente soluciones de trazabilidad para clientes del agro.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/f3b9c2659b21e6d7.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "Excelente. ¿Lo dejamos por escrito? Te mando la propuesta actualizada hoy.",
@@ -5778,6 +6552,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/f5a77575e5181eb0.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Es una preocupación legítima. Les voy a mandar hoy un argumentario para esas conversaciones. Y cuenten conmigo para hablar con cualquier cliente que lo necesite.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/f63064f4021fd5f2.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "repetir.",
@@ -5802,9 +6582,21 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/f6c465439241f1df.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Entonces, si entendí bien, el acuerdo es este. Propongo que hagamos una pausa, cada uno lo valide con su equipo y lo retomemos el lunes para firmar.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/f6d027900f5747d1.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "yo invito.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/f6e7e3443fc3b5d8.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Como resultado.",
 "velocidade": "-6%"
 },
 {
@@ -5946,6 +6738,18 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/fd7475b8d286e7bb.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Ana Ribeiro. Dirijo las operaciones de Vértice para América Latina; trabajamos con inventarios en tiempo real. ¿Y tú?",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/fd9b1472ed6caca8.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Cómo lo estás viviendo tú?",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/fdf5ceab8a717259.mp3",
 "voz": "es-CL-CatalinaNeural",
 "texto": "Sí, se ve bien.",
@@ -5970,6 +6774,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/feaa7e2d996818dd.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Lo entiendo, y asumimos la responsabilidad. Ya estamos trabajando en la corrección con un equipo dedicado. Les propongo el siguiente plan: el día 20 activamos las tiendas que no dependen del cobro, para que el lanzamiento se mantenga, y el 3 de junio completamos la integración. Le voy a enviar un informe cada dos días hasta la entrega.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/fecf5ae3764d574f.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "Me parece que vale la pena probar.",
@@ -5991,6 +6801,12 @@
 "arquivo": "public/audio/chave/ff2e628a1ffdd577.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "la agenda.",
+"velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/chave/ff344a17b77a186f.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Buenos días a todos. El objetivo de esta reunión es definir las prioridades del próximo trimestre. Tenemos cuarenta minutos y tres temas: los plazos de abril, el nuevo módulo de reportes y el calendario de capacitaciones.",
 "velocidade": "-6%"
 },
 {
@@ -6316,6 +7132,97 @@
 "public/audio/chave/7a625e499586544b.mp3",
 "public/audio/chave/0cf34267e4664ef9.mp3",
 "public/audio/chave/f992f75a3059a2f3.mp3"
+]
+},
+{
+"arquivo": "public/audio/chave/cena-portal-s40.mp3",
+"juntar": [
+"public/audio/chave/ff344a17b77a186f.mp3",
+"public/audio/chave/e2b397b36f909bf7.mp3",
+"public/audio/chave/e38f865747d5f1c3.mp3",
+"public/audio/chave/09bb5f6643158e6b.mp3",
+"public/audio/chave/ccfad0dba1d53eb8.mp3"
+]
+},
+{
+"arquivo": "public/audio/chave/cena-portal-s41.mp3",
+"juntar": [
+"public/audio/chave/737c0cf13e2f2465.mp3",
+"public/audio/chave/3732a2e5492dd15f.mp3",
+"public/audio/chave/f5a77575e5181eb0.mp3",
+"public/audio/chave/4833557cd120e0ae.mp3",
+"public/audio/chave/e3b78b677d4242d0.mp3",
+"public/audio/chave/0b808713b2617045.mp3"
+]
+},
+{
+"arquivo": "public/audio/chave/cena-portal-s42.mp3",
+"juntar": [
+"public/audio/chave/671fa2299479bcc4.mp3",
+"public/audio/chave/c668eb6b6bc383cc.mp3",
+"public/audio/chave/483e72cb987c322b.mp3",
+"public/audio/chave/dc41abe5b63305ed.mp3",
+"public/audio/chave/76873eba86c00a3c.mp3",
+"public/audio/chave/6cf73a6e287f7a9e.mp3",
+"public/audio/chave/9ceb6a04e9dfc7d7.mp3",
+"public/audio/chave/c70569b954fafdf0.mp3",
+"public/audio/chave/f6c465439241f1df.mp3"
+]
+},
+{
+"arquivo": "public/audio/chave/cena-portal-s43.mp3",
+"juntar": [
+"public/audio/chave/e1aabe0e553a1211.mp3",
+"public/audio/chave/a750f68944c565b2.mp3",
+"public/audio/chave/4b982ee9354824ad.mp3",
+"public/audio/chave/017e8e1326a12eca.mp3"
+]
+},
+{
+"arquivo": "public/audio/chave/cena-portal-s44.mp3",
+"juntar": [
+"public/audio/chave/ac590f7df8f67ce7.mp3",
+"public/audio/chave/10d031084e6f5c9b.mp3",
+"public/audio/chave/09a7efc79f5b25e5.mp3",
+"public/audio/chave/a60e2ee230da965a.mp3",
+"public/audio/chave/07c34847960abbfe.mp3",
+"public/audio/chave/530c404838d29278.mp3"
+]
+},
+{
+"arquivo": "public/audio/chave/cena-portal-s45.mp3",
+"juntar": [
+"public/audio/chave/383b0ac6f50f9888.mp3",
+"public/audio/chave/6943ad1fa20e854e.mp3",
+"public/audio/chave/fd7475b8d286e7bb.mp3",
+"public/audio/chave/f392f37cea3ab04d.mp3",
+"public/audio/chave/da256b74f15781d8.mp3",
+"public/audio/chave/062c4581045cac6c.mp3",
+"public/audio/chave/13663736f8e718b0.mp3",
+"public/audio/chave/0e076f397cdc8f8e.mp3"
+]
+},
+{
+"arquivo": "public/audio/chave/cena-portal-s46.mp3",
+"juntar": [
+"public/audio/chave/ef9e98e9265e8dd0.mp3",
+"public/audio/chave/ed29ea8a26810f6e.mp3",
+"public/audio/chave/5de7cd84569378ff.mp3",
+"public/audio/chave/5e460adfc38864cc.mp3",
+"public/audio/chave/feaa7e2d996818dd.mp3",
+"public/audio/chave/be213cb81717037c.mp3"
+]
+},
+{
+"arquivo": "public/audio/chave/cena-portal-s47.mp3",
+"juntar": [
+"public/audio/chave/75a7908f2a6101a9.mp3",
+"public/audio/chave/43b960297385866d.mp3",
+"public/audio/chave/a411555630874abd.mp3",
+"public/audio/chave/5e3df443bdf22fcf.mp3",
+"public/audio/chave/0d2fd983542ceae3.mp3",
+"public/audio/chave/b30e22d8cec4df37.mp3",
+"public/audio/chave/164d38cd3dcc74d8.mp3"
 ]
 }
 ]

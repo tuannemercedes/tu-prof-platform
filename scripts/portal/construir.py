@@ -46,14 +46,14 @@ audio = G.audio
 VOZ = {
     "Ana": "mx", "Paulo": "es2", "Jorge": "mx2", "Sofía": "mx_f2", "Francisca": "cl", "Rosa": "pe",
     "Martín": "ar_m", "Camila": "ar", "Camilo": "co_m", "Lucía": "es", "Marcela": "co", "Ignacio": "co_m",
-    "Mesero": "mx_m2", "Ricardo": "es3", "Diego": "pe_m", "Ana · versión 1": "mx", "Ana · versión 2": "mx",
+    "Mesero": "mx_m2", "Ricardo": "es3", "Diego": "pe_m", "Javier": "es2", "Carmen": "us_f", "Andrés": "us_m", "Sergio": "pe_m", "Ana · versión 1": "mx", "Ana · versión 2": "mx",
 }
 EMPRESA = {
     "Ana": "Vértice", "Paulo": "Vértice", "Jorge": "Grupo Altamira", "Sofía": "Grupo Altamira",
     "Francisca": "Logística Andes", "Rosa": "Distribuidora Pacífico", "Martín": "Banco Rioplata",
     "Camila": "Banco Rioplata", "Camilo": "Cafés del Sur", "Lucía": "Ibérica Consultores",
     "Marcela": "Transportes Paredes", "Ignacio": "Transportes Paredes",
-    "Mesero": "restaurante", "Ricardo": "Vértice", "Diego": "Vértice Lima",
+    "Mesero": "restaurante", "Ricardo": "Vértice", "Diego": "Vértice Lima", "Javier": "Ibérica Consultores", "Carmen": "multinacional", "Andrés": "banco", "Sergio": "Vértice Lima",
     "Ana · versión 1": "Vértice", "Ana · versión 2": "Vértice",
 }
 
@@ -87,13 +87,14 @@ def cena_html(rel_base, contexto, falas, traducao, L=TEXTOS["pt"]):
         f'<div><span class="quem">{esc(p)} <i>{EMPRESA[p]}</i></span><span class="es">{esc(t)}</span></div></div>'
         for (p, t), s in zip(falas, srcs)
     )
-    trad = "".join(f"<li><b>{esc(p)}:</b> {esc(pt)}</li>" for (p, _), pt in zip(falas, traducao))
+    trad = "".join(f"<li><b>{esc(p)}:</b> {esc(pt)}</li>" for (p, _), pt in zip(falas, traducao or []))
+    detalhes = f'<details><summary>{L["trad"]}</summary><ul class="lista">{trad}</ul></details>' if traducao else ""
     return (
         f'<h2>{L["cena"]}<small>{L["cena_sub"]}</small></h2>'
         f'<div class="card cena"><p class="ctx">{contexto}</p>'
         f'<button type="button" class="bt ouro" data-ouvir="{inteira}">{L["ouvir"]}</button>'
         f'<div class="falas">{linhas}</div>'
-        f'<details><summary>{L["trad"]}</summary><ul class="lista">{trad}</ul></details></div>'
+        f'{detalhes}</div>'
     )
 
 
@@ -119,7 +120,9 @@ def capitulo(n):
         return "cap1", "Capítulo I · Expresar"
     if n <= 26:
         return "cap2", "Capítulo II · Conectar"
-    return "cap3", "Capítulo III · Posicionar"
+    if n <= 39:
+        return "cap3", "Capítulo III · Posicionar"
+    return "cap4", "Capítulo IV · Actuar"
 
 
 def kit(sem):
@@ -128,7 +131,7 @@ def kit(sem):
     pasta, rotulo = capitulo(n)
     L = TEXTOS[idioma(n)]
     if sem.get("cena"):
-        cena = cena_html(f"s{n:02d}", sem["contexto"], sem["cena"], sem["traducao"], L)
+        cena = cena_html(f"s{n:02d}", sem["contexto"], sem["cena"], sem.get("traducao"), L)
     else:  # semanas sem cena falada (e-mails, chats): o material aparece na tela
         cena = sem["cena_html"].replace("</h2>", f'</h2><div class="card cena"><p class="ctx" style="margin:0">{sem["contexto"]}</p></div>', 1)
     corpo = (
@@ -190,9 +193,9 @@ def gerar_cenas():
 
 
 if __name__ == "__main__":
-    import atrio, cap1, cap2, cap3
+    import atrio, cap1, cap2, cap3, cap4
 
-    estrutura = [atrio.gerar(), cap1.gerar(), cap2.gerar(), cap3.gerar()]
+    estrutura = [atrio.gerar(), cap1.gerar(), cap2.gerar(), cap3.gerar(), cap4.gerar()]
     json.dump(estrutura, open(os.path.join(AQUI, "estrutura.json"), "w"), ensure_ascii=False, indent=1)
     n_ex = sum(it.get("exercicios", 0) for m in estrutura for f in m["fases"] for it in f["itens"])
     n_it = sum(len(f["itens"]) for m in estrutura for f in m["fases"])
