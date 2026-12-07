@@ -37,7 +37,7 @@ jobs:
         run: |
           git config user.name "Tu Prof · áudios"
           git config user.email "actions@github.com"
-          git add public/audio scripts/audio/feitos-azure.json
+          git add -A public/audio scripts/audio
           if git diff --cached --quiet; then echo "nada novo"; exit 0; fi
           git commit -m "Áudios gerados com as vozes da Azure"
           git pull --rebase origin "${GITHUB_REF_NAME}"
