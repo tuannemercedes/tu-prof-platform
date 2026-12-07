@@ -94,19 +94,25 @@ export default async function TelaInicio({ v }: { v: Visao }) {
     }
   }
 
-  // Pesquisa de satisfação aberta para a empresa da pessoa (e ainda sem resposta dela).
+  // Pesquisa de satisfação aberta para a empresa da pessoa. Se já respondeu,
+  // o cartão fica pequeno, com a opção de mudar a resposta enquanto estiver aberta.
   const hojeISO = new Date().toISOString().slice(0, 10);
   const { data: abertas } = await supabase
     .from("pesquisas")
     .select("id, titulo, empresa_id, pesquisa_respostas(aluno_id)")
     .lte("aberta_em", hojeISO)
-    .gte("fecha_em", hojeISO);
-  let pesquisa = (abertas ?? []).find((q) => !(q.pesquisa_respostas ?? []).some((r: { aluno_id: string }) => r.aluno_id === v.alunoId)) ?? null;
-  if (pesquisa && v.previa) {
-    // Na prévia (equipe vê tudo), mostra só se a pessoa é de um grupo daquela empresa.
-    const { data: dela } = await supabase.from("turma_membros").select("turmas!inner(empresa_id)").eq("aluno_id", v.alunoId).eq("turmas.empresa_id", pesquisa.empresa_id).limit(1);
-    if (!dela?.length) pesquisa = null;
+    .gte("fecha_em", hojeISO)
+    .order("aberta_em", { ascending: false });
+  let candidatas = abertas ?? [];
+  if (v.previa && candidatas.length) {
+    // Na prévia (equipe vê tudo), só as empresas de que a pessoa participa.
+    const { data: delas } = await supabase.from("turma_membros").select("turmas!inner(empresa_id)").eq("aluno_id", v.alunoId);
+    const empresas = new Set(((delas ?? []) as unknown as { turmas: { empresa_id: string | null } }[]).map((d) => d.turmas?.empresa_id));
+    candidatas = candidatas.filter((q) => empresas.has(q.empresa_id));
   }
+  const respondeu = (q: (typeof candidatas)[number]) => (q.pesquisa_respostas ?? []).some((r: { aluno_id: string }) => r.aluno_id === v.alunoId);
+  const escolhida = candidatas.find((q) => !respondeu(q)) ?? candidatas[0] ?? null;
+  const pesquisa = escolhida ? { ...escolhida, respondida: respondeu(escolhida) } : null;
 
   // Club Tu Prof: o próximo encontro do idioma em que a pessoa está.
   let clube: { id: string; tema: string; quando: string; vou: boolean | null; aberta: boolean; prazo: string } | null = null;
@@ -285,7 +291,7 @@ export default async function TelaInicio({ v }: { v: Visao }) {
                 {nomeProfessor && <span className="text-[13px] text-[var(--text-secondary)]">{nomeProfessor}</span>}
               </div>
             )}
-            {pesquisa && <PesquisaCartao id={pesquisa.id} titulo={pesquisa.titulo} previa={v.previa} />}
+            {pesquisa && <PesquisaCartao id={pesquisa.id} titulo={pesquisa.titulo} previa={v.previa} respondida={pesquisa.respondida} />}
             {clube && (
               <ClubeCartao
                 temaId={clube.id}

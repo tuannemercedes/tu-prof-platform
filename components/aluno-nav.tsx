@@ -122,7 +122,7 @@ function LinksExtras({ appUrl, appLabel, contatoUrl, contatoLabel }: Omit<Props,
           href={appUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="botao-ouro block text-center rounded-xl text-sm font-semibold px-3 py-2.5"
+          className="botao-ouro botao-extra block text-center rounded-xl text-sm font-semibold px-3 py-2.5"
         >
           {appLabel || "UZUS · seu simulador"} ↗
         </a>
@@ -132,7 +132,7 @@ function LinksExtras({ appUrl, appLabel, contatoUrl, contatoLabel }: Omit<Props,
           href={contatoUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="block text-center rounded-xl border border-current text-sm font-semibold px-3 py-2.5 opacity-90 hover:opacity-100"
+          className="botao-extra block text-center rounded-xl border border-current text-sm font-semibold px-3 py-2.5 opacity-90 hover:opacity-100"
         >
           {contatoLabel || "Fale com a sua professora"} ↗
         </a>
@@ -157,7 +157,7 @@ export default function AlunoNav({ nome, novidades = [], pendencias = [], idioma
   return (
     <>
       {/* ===== Computador: barra lateral azul-marinho ===== */}
-      <aside className="barra-lateral hidden sm:flex sm:w-64 shrink-0 flex-col gap-8 bg-[var(--navy)] text-[var(--on-navy)] px-5 py-7 sm:h-screen sm:sticky sm:top-0 overflow-y-auto overflow-x-hidden">
+      <aside className="barra-lateral barra-aluno hidden sm:flex sm:w-64 shrink-0 flex-col gap-8 bg-[var(--navy)] text-[var(--on-navy)] px-5 py-7 sm:h-screen sm:sticky sm:top-0 overflow-y-auto overflow-x-hidden">
         <div className="space-y-1 px-2 barra-topo-wrap">
           <div className="barra-topo flex items-center justify-between gap-2">
             <span className="barra-texto">
@@ -205,16 +205,21 @@ export default function AlunoNav({ nome, novidades = [], pendencias = [], idioma
             <LinksExtras {...extras} />
           </div>
           <div className="barra-topo flex items-center justify-between gap-2 px-2 pt-3 border-t border-[var(--navy-2)] text-[var(--on-navy-muted)]">
-            <Link href={previa ? "#" : "/aluno/perfil"} className="barra-texto text-sm hover:text-white">
-              Meu perfil
-            </Link>
+            <span className="barra-texto flex items-center gap-3 text-sm [&_button]:!text-[var(--on-navy-muted)] [&_button]:text-sm">
+              <Link href={previa ? "#" : "/aluno/perfil"} className="hover:text-white">
+                Meu perfil
+              </Link>
+              {!previa && (
+                <>
+                  <span aria-hidden="true" className="opacity-40">·</span>
+                  <SignOutButton />
+                </>
+              )}
+            </span>
             <div className="barra-topo flex items-center gap-3">
               {!previa && <NotificationBell novidades={novidades} pendencias={pendencias} />}
               <ThemeToggle />
             </div>
-          </div>
-          <div className="barra-texto px-2 [&_button]:!text-[var(--on-navy-muted)]">
-            {!previa && <SignOutButton />}
           </div>
         </div>
       </aside>
