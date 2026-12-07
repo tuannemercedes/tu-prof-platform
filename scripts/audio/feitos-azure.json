@@ -1,1 +1,16 @@
-{}
+{
+"public/audio/amostras/es-MX-DaliaNeural.mp3": "7762f062ac5a6288",
+"public/audio/amostras/es-MX-JorgeNeural.mp3": "ff62a0fc6a67916d",
+"public/audio/amostras/es-AR-ElenaNeural.mp3": "b9d2a21e1057f976",
+"public/audio/amostras/es-AR-TomasNeural.mp3": "f8e1285a11d62b6e",
+"public/audio/amostras/es-CO-SalomeNeural.mp3": "212aa662c806671c",
+"public/audio/amostras/es-CO-GonzaloNeural.mp3": "12e07cc98de33cfa",
+"public/audio/amostras/es-CL-CatalinaNeural.mp3": "a719080e8c87e4eb",
+"public/audio/amostras/es-CL-LorenzoNeural.mp3": "4bbca69bb7d49856",
+"public/audio/amostras/es-PE-CamilaNeural.mp3": "51bb86cfa5e5c0e8",
+"public/audio/amostras/es-PE-AlexNeural.mp3": "e2e36c152de471b4",
+"public/audio/amostras/es-ES-ElviraNeural.mp3": "fa1c067191c23f2d",
+"public/audio/amostras/es-ES-AlvaroNeural.mp3": "17210baf3fcd3ee8",
+"public/audio/amostras/es-US-PalomaNeural.mp3": "a8ec3e88d7f7b103",
+"public/audio/amostras/es-US-AlonsoNeural.mp3": "080fc0e43027fbb3"
+}
