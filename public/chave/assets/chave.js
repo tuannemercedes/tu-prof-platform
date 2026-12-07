@@ -1,3 +1,7 @@
+/* Idioma da interface: do Capítulo III do Portal em diante, as páginas pedem espanhol (data-ui="es"). */
+var UI_ES = document.documentElement.getAttribute("data-ui") === "es";
+var UI_DIC = {"Baixar PDF ↓": "Descargar PDF ↓", "Perfeito. Agora é a Missão Chave.": "Perfecto. Ahora, la misión de la semana.", "Muito bom. Releia as explicações das que errou e siga para a Missão.": "Muy bien. Relee las explicaciones de las que fallaste y sigue con la misión.", "Vale rever a aula e refazer os que errou antes da Missão.": "Vale la pena repasar el kit y rehacer las que fallaste antes de la misión.", "Conferir": "Comprobar", "Escreva aqui": "Escribe aquí", "Escolha…": "Elige…", "Escolha uma opção em cada linha.": "Elige una opción en cada línea.", "Exercício ": "Ejercicio ", "▶ Ouvir": "▶ Escuchar", "<b>Isso.</b> ": "<b>Eso es.</b> ", "<b>Não é essa.</b> ": "<b>No es esa.</b> ", "<b>Faltou ou sobrou alguma.</b> ": "<b>Falta o sobra alguna.</b> ", "<b>Quase: falta o acento.</b> O certo é <b>": "<b>Casi: falta la tilde.</b> Lo correcto es <b>", "<b>Resposta:</b> ": "<b>Respuesta:</b> ", "<b>A ordem é:</b> ": "<b>El orden es:</b> ", "<b>Gabarito:</b> ": "<b>Respuesta:</b> ", " respondidas · ": " respondidas · ", " certas": " correctas", " de ": " de ", "marque todas as certas": "marca todas las correctas", "corrija": "corrige", "monte a frase": "ordena la frase", "ligue": "relaciona", "verdadeiro ou falso": "verdadero o falso", "Verdadeiro": "Verdadero", "Falso": "Falso"};
+function t(s) { return UI_ES && UI_DIC[s] != null ? UI_DIC[s] : s; }
 /* Baixar em PDF: nas páginas de leitura (kits, fichas, guias), um botão no topo abre
    a impressão do navegador ("Salvar como PDF"). Os áudios ficam de fora no PDF.
    As páginas de exercícios não têm o botão: elas são para fazer na tela. */
@@ -8,7 +12,7 @@
   var b = document.createElement("button");
   b.type = "button";
   b.className = "baixar";
-  b.textContent = "Baixar PDF ↓";
+  b.textContent = t("Baixar PDF ↓");
   b.addEventListener("click", function () { window.print(); });
   topo.appendChild(b);
 })();
@@ -92,14 +96,14 @@
   var fim = document.getElementById("fim");
 
   function atualizar() {
-    placar.querySelector("span").textContent = respondidas + " de " + total + " respondidas · " + certas + " certas";
+    placar.querySelector("span").textContent = respondidas + " de " + total + " respondidas · " + certas + t(" certas");
     placar.querySelector(".barra i").style.width = (100 * respondidas / total) + "%";
     if (respondidas === total) {
       fim.classList.add("on");
       fim.querySelector(".grande").textContent = certas + "/" + total;
-      var msg = certas === total ? "Perfeito. Agora é a Missão Chave." :
-        certas >= Math.ceil(total * 0.8) ? "Muito bom. Releia as explicações das que errou e siga para a Missão." :
-        "Vale rever a aula e refazer os que errou antes da Missão.";
+      var msg = certas === total ? t("Perfeito. Agora é a Missão Chave.") :
+        certas >= Math.ceil(total * 0.8) ? t("Muito bom. Releia as explicações das que errou e siga para a Missão.") :
+        t("Vale rever a aula e refazer os que errou antes da Missão.");
       fim.querySelector("p").textContent = msg;
       fim.querySelector("[data-refazer-erros]").style.display = certas === total ? "none" : "";
     }
@@ -131,7 +135,7 @@
           b.classList.add(ok ? "ok" : "no");
           if (!ok) q.querySelectorAll(".op").forEach(function (x) { if (x.textContent === it.o[it.c]) x.classList.add("ok"); });
           q.classList.add(ok ? "certo" : "errado");
-          resposta(r, ok ? "ok" : "no", (ok ? "<b>Isso.</b> " : "<b>Não é essa.</b> ") + (it.e || ""));
+          resposta(r, ok ? "ok" : "no", (ok ? t("<b>Isso.</b> ") : t("<b>Não é essa.</b> ")) + (it.e || ""));
           registrar(i, ok);
         });
         q.appendChild(b);
@@ -151,7 +155,7 @@
         });
         q.appendChild(b);
       });
-      var conf = el("button", "bt", "Conferir");
+      var conf = el("button", "bt", t("Conferir"));
       conf.type = "button";
       conf.addEventListener("click", function () {
         var ok = it.o.every(function (_, k) { return !!marcados[k] === (it.c.indexOf(k) >= 0); });
@@ -163,7 +167,7 @@
         });
         conf.disabled = true;
         q.classList.add(ok ? "certo" : "errado");
-        resposta(r, ok ? "ok" : "no", (ok ? "<b>Isso.</b> " : "<b>Faltou ou sobrou alguma.</b> ") + (it.e || ""));
+        resposta(r, ok ? "ok" : "no", (ok ? t("<b>Isso.</b> ") : t("<b>Faltou ou sobrou alguma.</b> ")) + (it.e || ""));
         registrar(i, ok);
       });
       q.appendChild(conf);
@@ -177,8 +181,8 @@
       inp.autocomplete = "off";
       inp.spellcheck = false;
       inp.setAttribute("autocapitalize", "off");
-      inp.placeholder = it.ph || "Escreva aqui";
-      var b = el("button", "bt", "Conferir");
+      inp.placeholder = it.ph || t("Escreva aqui");
+      var b = el("button", "bt", t("Conferir"));
       b.type = "button";
       function conferir() {
         if (!inp.value.trim() || b.disabled) return;
@@ -187,9 +191,9 @@
         var quase = !ok && it.a.some(function (a) { return semAcento(a) === semAcento(inp.value); });
         inp.disabled = true; b.disabled = true;
         q.classList.add(ok ? "certo" : "errado");
-        if (ok) resposta(r, "ok", "<b>Isso.</b> " + (it.e || ""));
-        else if (quase) resposta(r, "quase", "<b>Quase: falta o acento.</b> O certo é <b>" + it.a[0] + "</b>. " + (it.e || ""));
-        else resposta(r, "no", "<b>Resposta:</b> " + it.a[0] + ". " + (it.e || ""));
+        if (ok) resposta(r, "ok", t("<b>Isso.</b> ") + (it.e || ""));
+        else if (quase) resposta(r, "quase", t("<b>Quase: falta o acento.</b> O certo é <b>") + it.a[0] + "</b>. " + (it.e || ""));
+        else resposta(r, "no", t("<b>Resposta:</b> ") + it.a[0] + ". " + (it.e || ""));
         registrar(i, ok);
       }
       b.addEventListener("click", conferir);
@@ -223,7 +227,7 @@
         });
         banco.appendChild(b);
       });
-      var conf = el("button", "bt", "Conferir");
+      var conf = el("button", "bt", t("Conferir"));
       conf.type = "button";
       conf.addEventListener("click", function () {
         var frase = Array.prototype.map.call(montada.children, function (x) { return x.textContent; }).join(" ");
@@ -232,7 +236,7 @@
         conf.disabled = true;
         banco.querySelectorAll(".chip").forEach(function (x) { x.disabled = true; });
         q.classList.add(ok ? "certo" : "errado");
-        resposta(r, ok ? "ok" : "no", (ok ? "<b>Isso.</b> " : "<b>A ordem é:</b> " + it.w + " ") + (it.e || ""));
+        resposta(r, ok ? "ok" : "no", (ok ? t("<b>Isso.</b> ") : t("<b>A ordem é:</b> ") + it.w + " ") + (it.e || ""));
         registrar(i, ok);
       });
       q.appendChild(montada); q.appendChild(banco); q.appendChild(conf); q.appendChild(r);
@@ -245,17 +249,17 @@
         var linha = el("div", "par");
         linha.appendChild(el("b", "", p[0]));
         var s = el("select");
-        s.appendChild(new Option("Escolha…", ""));
+        s.appendChild(new Option(t("Escolha…"), ""));
         direitas.forEach(function (d) { s.appendChild(new Option(d, d)); });
         linha.appendChild(s);
         sels.push({ s: s, certo: p[1], linha: linha });
         q.appendChild(linha);
       });
-      var conf = el("button", "bt", "Conferir");
+      var conf = el("button", "bt", t("Conferir"));
       conf.type = "button";
       conf.style.marginTop = "6px";
       conf.addEventListener("click", function () {
-        if (sels.some(function (x) { return !x.s.value; })) { resposta(r, "quase", "Escolha uma opção em cada linha."); return; }
+        if (sels.some(function (x) { return !x.s.value; })) { resposta(r, "quase", t("Escolha uma opção em cada linha.")); return; }
         var ok = true;
         sels.forEach(function (x) {
           var bom = x.s.value === x.certo;
@@ -267,7 +271,7 @@
         conf.disabled = true;
         q.classList.add(ok ? "certo" : "errado");
         var gab = it.pares.map(function (p) { return p[0] + " → " + p[1]; }).join(" · ");
-        resposta(r, ok ? "ok" : "no", (ok ? "<b>Isso.</b> " : "<b>Gabarito:</b> " + gab + ". ") + (it.e || ""));
+        resposta(r, ok ? "ok" : "no", (ok ? t("<b>Isso.</b> ") : t("<b>Gabarito:</b> ") + gab + ". ") + (it.e || ""));
         registrar(i, ok);
       });
       q.appendChild(conf); q.appendChild(r);
@@ -290,10 +294,10 @@
         var it = x.it;
         total++;
         var q = el("div", "q");
-        q.appendChild(el("div", "n", "Exercício " + (x.i + 1) + (it.tag ? " · " + it.tag : "")));
+        q.appendChild(el("div", "n", t("Exercício ") + (x.i + 1) + (it.tag ? " · " + t(it.tag) : "")));
         if (it.ctx) q.appendChild(el("div", "ctx", it.ctx));
         if (it.src) {
-          var o = el("button", "ouvir", "▶ Ouvir");
+          var o = el("button", "ouvir", t("▶ Ouvir"));
           o.type = "button";
           o.addEventListener("click", function () { tocar(it.src, o); });
           q.appendChild(o);
