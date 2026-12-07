@@ -10,7 +10,7 @@ import hashlib, json, os, sys, time, urllib.request, urllib.error
 from xml.sax.saxutils import escape
 
 CHAVE = os.environ.get("AZURE_SPEECH_KEY", "").strip()
-REGIAO = os.environ.get("AZURE_SPEECH_REGION", "brazilsouth").strip()
+REGIAO = os.environ.get("AZURE_SPEECH_REGION", "").strip() or "brazilsouth"
 URL = f"https://{REGIAO}.tts.speech.microsoft.com/cognitiveservices/v1"
 
 
