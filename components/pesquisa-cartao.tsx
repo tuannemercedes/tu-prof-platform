@@ -1,12 +1,12 @@
 "use client";
 
 import { useState, useTransition } from "react";
-import { responderPesquisa } from "@/app/(aluno)/aluno/pesquisa-actions";
+import { apagarRespostaPesquisa, responderPesquisa } from "@/app/(aluno)/aluno/pesquisa-actions";
 
 // Pesquisa de 1 minuto no Início dos participantes de empresas.
-export default function PesquisaCartao({ id, titulo, previa = false }: { id: string; titulo: string; previa?: boolean }) {
+export default function PesquisaCartao({ id, titulo, previa = false, respondida = false }: { id: string; titulo: string; previa?: boolean; respondida?: boolean }) {
   const [nota, setNota] = useState<number | null>(null);
-  const [feito, setFeito] = useState<"" | "enviado" | "previa">("");
+  const [feito, setFeito] = useState<"" | "enviado" | "previa">(respondida ? "enviado" : "");
   const [erro, setErro] = useState<string | null>(null);
   const [pend, start] = useTransition();
 
@@ -21,7 +21,32 @@ export default function PesquisaCartao({ id, titulo, previa = false }: { id: str
     );
   }
   if (feito) {
-    return <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-4 text-sm">Obrigada pela resposta! Ela ajuda a deixar as aulas melhores.</div>;
+    return (
+      <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-4 text-sm flex flex-wrap items-center justify-between gap-2">
+        <span>
+          <strong>{titulo}</strong> · obrigada pela resposta! Ela ajuda a deixar as aulas melhores.
+        </span>
+        <button
+          type="button"
+          disabled={pend}
+          onClick={() =>
+            start(async () => {
+              if (!previa) {
+                const r = await apagarRespostaPesquisa(id);
+                if (r.error) return setErro(r.error);
+              }
+              setNota(null);
+              setErro(null);
+              setFeito("");
+            })
+          }
+          className="text-sm font-semibold underline underline-offset-2 disabled:opacity-60"
+        >
+          {pend ? "Abrindo..." : "Mudar minha resposta"}
+        </button>
+        {erro && <p className="m-0 w-full text-sm text-[var(--danger-text)]">{erro}</p>}
+      </div>
+    );
   }
   return (
     <form

@@ -23,3 +23,14 @@ export async function responderPesquisa(formData: FormData): Promise<{ error?: s
   revalidatePath("/aluno");
   return {};
 }
+
+// Mudar a resposta: apaga a resposta da pessoa (só enquanto a pesquisa está aberta) para ela responder de novo.
+export async function apagarRespostaPesquisa(pesquisaId: string): Promise<{ error?: string }> {
+  const user = await getUser();
+  if (!user) return { error: "Faça login de novo." };
+  const supabase = await createClient();
+  const { data, error } = await supabase.from("pesquisa_respostas").delete().eq("pesquisa_id", pesquisaId).eq("aluno_id", user.id).select("pesquisa_id");
+  if (error || !data?.length) return { error: "Não deu para mudar: a pesquisa pode já ter sido encerrada." };
+  revalidatePath("/aluno");
+  return {};
+}

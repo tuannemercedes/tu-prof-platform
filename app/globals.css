@@ -368,6 +368,18 @@ main [class*="bg-[var(--accent)]"]:not([class*="bg-[var(--accent)]/"]):hover::af
   transform: translateX(120%);
 }
 
+/* Barra do aluno em telas baixas (notebook): tudo compacto para caber inteiro, sem cortar o rodapé */
+@media (min-width: 640px) and (max-height: 880px) {
+  .barra-aluno { padding-top: 18px !important; padding-bottom: 14px !important; gap: 16px !important; }
+  .barra-aluno .barra-item { height: 38px !important; }
+  .barra-aluno .botao-extra { padding-top: 7px !important; padding-bottom: 7px !important; }
+}
+@media (min-width: 640px) and (max-height: 720px) {
+  .barra-aluno { gap: 10px !important; padding-top: 12px !important; padding-bottom: 10px !important; }
+  .barra-aluno .barra-item { height: 34px !important; }
+  .barra-aluno nav { gap: 2px !important; }
+}
+
 /* Barras laterais azul-marinho: degradê e luz dourada no topo */
 .barra-lateral {
   background:
