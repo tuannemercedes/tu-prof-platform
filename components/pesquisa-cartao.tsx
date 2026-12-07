@@ -6,10 +6,20 @@ import { responderPesquisa } from "@/app/(aluno)/aluno/pesquisa-actions";
 // Pesquisa de 1 minuto no Início dos participantes de empresas.
 export default function PesquisaCartao({ id, titulo, previa = false }: { id: string; titulo: string; previa?: boolean }) {
   const [nota, setNota] = useState<number | null>(null);
-  const [feito, setFeito] = useState(false);
+  const [feito, setFeito] = useState<"" | "enviado" | "previa">("");
   const [erro, setErro] = useState<string | null>(null);
   const [pend, start] = useTransition();
 
+  if (feito === "previa") {
+    return (
+      <div className="rounded-2xl border border-[var(--gold)] bg-[var(--surface)] p-4 text-sm flex flex-col gap-1">
+        <strong>Isto é a prévia: a resposta não foi enviada.</strong>
+        <span className="text-[var(--text-secondary)]">
+          Na prévia você vê a tela como o aluno, mas nada é gravado. Para testar de verdade, entre com o login do aluno (de preferência numa janela anônima).
+        </span>
+      </div>
+    );
+  }
   if (feito) {
     return <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-4 text-sm">Obrigada pela resposta! Ela ajuda a deixar as aulas melhores.</div>;
   }
@@ -17,10 +27,10 @@ export default function PesquisaCartao({ id, titulo, previa = false }: { id: str
     <form
       action={(fd) =>
         start(async () => {
-          if (previa) return setFeito(true);
+          if (previa) return setFeito("previa");
           const r = await responderPesquisa(fd);
           if (r.error) setErro(r.error);
-          else setFeito(true);
+          else setFeito("enviado");
         })
       }
       className="rounded-2xl border border-[var(--gold)] bg-[var(--surface)] p-4 flex flex-col gap-3"

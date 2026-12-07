@@ -652,7 +652,7 @@ export default async function EmpresaPage({
             </p>
           ) : (
             <p className="m-0 text-sm text-[var(--text-secondary)]">
-              Aparece para {pessoas} {pessoas === 1 ? "participante" : "participantes"} dos grupos desta empresa. A prévia de outros alunos não mostra.
+              Aparece para {pessoas} {pessoas === 1 ? "participante" : "participantes"} dos grupos desta empresa. Na prévia do aluno dá para ver o cartão, mas a resposta não é gravada: só conta quando o próprio participante responde com o login dele.
             </p>
           )}
           <form action={abrirPesquisa} className={`${cartao} flex flex-wrap items-end gap-3`}>
