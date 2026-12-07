@@ -4,7 +4,7 @@ para criar os módulos, etapas e aulas no banco.
 
 Uso: python3 scripts/chave/gerar.py [--sem-audio]
 """
-import hashlib, html, json, os, subprocess, sys, wave
+import hashlib, html, json, os, re, subprocess, sys, wave
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(os.path.dirname(AQUI))
@@ -28,6 +28,43 @@ VOZES = {
 }
 PEDIDOS = {}  # caminho -> (voz, texto)
 
+# Voz neural da Azure para cada voz do Piper (mesmo papel, sotaque do país certo).
+AZURE = {
+    "mx": "es-MX-DaliaNeural", "mx2": "es-MX-JorgeNeural", "mx_f2": "es-MX-RenataNeural", "mx_m2": "es-MX-LibertoNeural",
+    "ar": "es-AR-ElenaNeural", "ar_m": "es-AR-TomasNeural", "cl": "es-CL-CatalinaNeural", "co": "es-CO-SalomeNeural",
+    "co_m": "es-CO-GonzaloNeural", "pe": "es-PE-CamilaNeural", "pe_m": "es-PE-AlexNeural",
+    "es": "es-ES-ElviraNeural", "es2": "es-ES-AlvaroNeural", "es3": "es-ES-AlvaroNeural", "br_m": "es-US-AlonsoNeural",
+}
+
+# Textos que não se leem como estão escritos (abreviações de chat etc.).
+FALA_ESPECIAL = {"q · xq · tb · bss · xfa": "que. porque. también. besos. por favor."}
+
+
+def para_falar(texto):
+    """O texto como deve ser dito: sem os sinais da página que a voz leria em voz alta
+    («·», parênteses, «-a», reticências de frase incompleta, lacunas)."""
+    if texto in FALA_ESPECIAL:
+        return FALA_ESPECIAL[texto]
+    t = texto
+    t = re.sub(r"\s*\([^)]*\)", "", t)                 # (México), (juntar)
+    t = re.sub(r",?\s*-a\b", "", t)                     # bienvenido, -a
+    t = t.replace("___", "").replace("«", "").replace("»", "").replace('"', "").replace("“", "").replace("”", "")
+    t = re.sub(r"\s*·\s*", ". ", t)                     # pon · ponga
+    t = re.sub(r"\s*…\s*:", ",", t)                     # Hola, …:
+    t = re.sub(r"…\s*([?!])", r"\1", t)                 # ¿te parece…?
+    t = re.sub(r"\s*…\s*$", "", t)                      # voy a…
+    t = t.replace("…", ", ")
+    t = re.sub(r"(\d)\s*%", r"\1 por ciento", t)
+    t = re.sub(r"\s*:\s*$", "", t)
+    t = re.sub(r"\s+([,.;:?!])", r"\1", t)
+    t = re.sub(r"[,;]\s*$", "", t)
+    t = re.sub(r"([?!,])\.", r"\1", t)
+    t = re.sub(r"[,;]\s*$", "", t)
+    t = re.sub(r"\s{2,}", " ", t).strip()
+    if t and t[-1] not in ".?!":
+        t += "."
+    return t
+
 
 def audio(texto, voz="mx"):
     h = hashlib.sha1(f"{voz}|{texto}".encode()).hexdigest()[:16]
@@ -41,11 +78,11 @@ def esc(s):
 
 
 TOPO = """<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{titulo}</title><link rel="stylesheet" href="/chave/assets/chave.css?v=5"></head><body><div class="w">
+<title>{titulo}</title><link rel="stylesheet" href="/chave/assets/chave.css?v=6"></head><body><div class="w">
 <div class="topo"><img src="/logo-tuprof-claro.png" alt="Tu Prof"><span>Espanhol Chave</span></div>
 <p class="k">{kicker}</p><h1>{titulo}</h1>{lead}"""
 FIM = """<div class="rodape"><span><b>TU PROF</b> · Comunicação profissional e internacional</span><span>{rodape}</span></div>
-</div><script id="dados" type="application/json">{dados}</script><script src="/chave/assets/chave.js?v=5"></script></body></html>"""
+</div><script id="dados" type="application/json">{dados}</script><script src="/chave/assets/chave.js?v=6"></script></body></html>"""
 
 
 def salvar(rel, conteudo):
@@ -125,12 +162,30 @@ def gerar_audios():
         nome, sid = VOZES[voz]
         if voz not in vozes:
             vozes[voz] = PiperVoice.load(f"/tmp/piper/vits-piper-{nome}/{nome}.onnx")
-        falar = texto.replace("…", ".").replace("___", "").replace("«", "").replace("»", "")
+        falar = para_falar(texto)
         with wave.open("/tmp/chave.wav", "wb") as w:
             vozes[voz].synthesize_wav(falar, w, syn_config=SynthesisConfig(speaker_id=sid, length_scale=1.1))
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", "/tmp/chave.wav", "-ac", "1", "-codec:a", "libmp3lame", "-b:a", "48k", destino], check=True)
         feitos += 1
     print("áudios novos:", feitos, "· total:", len(PEDIDOS))
+
+
+def pedidos_azure(cenas=None, saida=os.path.join(RAIZ, "scripts", "audio", "pedidos.json")):
+    """Lista para o gerador da Azure (GitHub Actions): os mesmos arquivos, com a voz neural
+    do país e o texto já limpo. As cenas são montadas lá juntando as falas."""
+    atual = []
+    if os.path.exists(saida):
+        atual = json.load(open(saida))
+    porArquivo = {p["arquivo"]: p for p in atual}
+    for caminho, (voz, texto) in PEDIDOS.items():
+        arq = "public" + caminho
+        porArquivo[arq] = {"arquivo": arq, "voz": AZURE.get(voz, "es-MX-DaliaNeural"), "texto": para_falar(texto), "velocidade": "-6%"}
+    for caminho, srcs in (cenas or {}).items():
+        arq = "public" + caminho
+        porArquivo[arq] = {"arquivo": arq, "juntar": ["public" + s for s in srcs]}
+    lista = sorted(porArquivo.values(), key=lambda p: ("juntar" in p, p["arquivo"]))
+    json.dump(lista, open(saida, "w"), ensure_ascii=False, indent=0)
+    print("pedidos para a Azure:", len(lista))
 
 
 if __name__ == "__main__":

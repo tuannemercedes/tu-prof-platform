@@ -15,16 +15,27 @@ import gerar as G  # motor do Chave: exercícios, páginas livres, áudios
 
 G.VOZES["es3"] = ("es_ES-sharvard-medium", 0)
 G.VOZES.setdefault("mx_m2", ("es_ES-davefx-medium", None))
+G.VOZES.setdefault("pe_m", ("es_MX-ald-medium", None))
 G.TOPO = G.TOPO.replace("<span>Espanhol Chave</span>", "<span>O Portal</span>")
 # (mesma versão de css/js do Chave)
 
 
 def salvar(rel, conteudo):
+    if idioma_da_pasta(rel) == "es":
+        # Interface em espanhol: o motor de exercícios lê data-ui; os textos fixos da página são trocados aqui.
+        conteudo = conteudo.replace('<html lang="es">', '<html lang="es" data-ui="es">', 1)
+        for pt, es in [("<p class=\"k\">Resultado</p>", "<p class=\"k\">Resultado</p>"),
+                       (">Refazer os que errei<", ">Rehacer las que fallé<"), (">Refazer tudo<", ">Rehacer todo<")]:
+            conteudo = conteudo.replace(pt, es)
     destino = os.path.join(G.PUB, "portal", rel)
     os.makedirs(os.path.dirname(destino), exist_ok=True)
     with open(destino, "w") as f:
         f.write(conteudo)
     return f"/portal/{rel}"
+
+
+def idioma_da_pasta(rel):
+    return "es" if rel.split("/")[0] in ("cap3", "cap4") else "pt"
 
 
 G.salvar = salvar
@@ -35,19 +46,38 @@ audio = G.audio
 VOZ = {
     "Ana": "mx", "Paulo": "es2", "Jorge": "mx2", "Sofía": "mx_f2", "Francisca": "cl", "Rosa": "pe",
     "Martín": "ar_m", "Camila": "ar", "Camilo": "co_m", "Lucía": "es", "Marcela": "co", "Ignacio": "co_m",
-    "Mesero": "mx_m2",
+    "Mesero": "mx_m2", "Ricardo": "es3", "Diego": "pe_m", "Ana · versión 1": "mx", "Ana · versión 2": "mx",
 }
 EMPRESA = {
     "Ana": "Vértice", "Paulo": "Vértice", "Jorge": "Grupo Altamira", "Sofía": "Grupo Altamira",
     "Francisca": "Logística Andes", "Rosa": "Distribuidora Pacífico", "Martín": "Banco Rioplata",
     "Camila": "Banco Rioplata", "Camilo": "Cafés del Sur", "Lucía": "Ibérica Consultores",
     "Marcela": "Transportes Paredes", "Ignacio": "Transportes Paredes",
-    "Mesero": "restaurante",
+    "Mesero": "restaurante", "Ricardo": "Vértice", "Diego": "Vértice Lima",
+    "Ana · versión 1": "Vértice", "Ana · versión 2": "Vértice",
 }
+
+# Do Capítulo III em diante, a página inteira fala espanhol (o português fica só nas notas de erros).
+TEXTOS = {
+    "pt": {"cena": "A cena-modelo", "cena_sub": "Ouça a cena inteira e depois fala por fala. Toque de novo para pausar.", "ouvir": "▶ Ouvir a cena inteira",
+           "trad": "Ver a tradução", "expr": "As seis expressões-chave", "expr_sub": "Toque para ouvir e repita em voz alta.", "erros": "Os erros do brasileiro",
+           "obj": "Objetivo da semana", "repare": "Repare", "encontro": "Para o encontro", "revisao": "Revisão e extra", "chave": "No Espanhol Chave:",
+           "extra": "Extra:", "lead_ex": "Antes do encontro: a cena, as expressões e os erros da semana. Leva uns 15 minutos.", "ex": "Exercícios",
+           "kit": "O Portal · Kit da situação"},
+    "es": {"cena": "La escena modelo", "cena_sub": "Escucha la escena completa y después frase por frase. Toca otra vez para pausar.", "ouvir": "▶ Escuchar la escena completa",
+           "trad": "Ver la traducción al portugués", "expr": "Las seis expresiones clave", "expr_sub": "Toca para escuchar y repite en voz alta.", "erros": "Los errores del brasileño",
+           "obj": "Objetivo de la semana", "repare": "Fíjate", "encontro": "Para el encuentro", "revisao": "Repaso y extra", "chave": "En el Espanhol Chave:",
+           "extra": "Extra:", "lead_ex": "Antes del encuentro: la escena, las expresiones y los errores de la semana. Unos 20 minutos.", "ex": "Ejercicios",
+           "kit": "O Portal · Kit de la situación"},
+}
+
+
+def idioma(n):
+    return "es" if n >= 27 else "pt"
 CENAS = {}  # caminho do áudio da cena inteira -> lista de áudios das falas
 
 
-def cena_html(rel_base, contexto, falas, traducao):
+def cena_html(rel_base, contexto, falas, traducao, L=TEXTOS["pt"]):
     """falas: [(personagem, texto)]. traducao: [texto em PT], na mesma ordem."""
     srcs = [audio(t, VOZ[p]) for p, t in falas]
     inteira = f"/audio/chave/cena-portal-{rel_base.replace('/', '-')}.mp3"
@@ -59,28 +89,28 @@ def cena_html(rel_base, contexto, falas, traducao):
     )
     trad = "".join(f"<li><b>{esc(p)}:</b> {esc(pt)}</li>" for (p, _), pt in zip(falas, traducao))
     return (
-        '<h2>A cena-modelo<small>Ouça a cena inteira e depois fala por fala. Toque de novo para pausar.</small></h2>'
+        f'<h2>{L["cena"]}<small>{L["cena_sub"]}</small></h2>'
         f'<div class="card cena"><p class="ctx">{contexto}</p>'
-        f'<button type="button" class="bt ouro" data-ouvir="{inteira}">▶ Ouvir a cena inteira</button>'
+        f'<button type="button" class="bt ouro" data-ouvir="{inteira}">{L["ouvir"]}</button>'
         f'<div class="falas">{linhas}</div>'
-        f'<details><summary>Ver a tradução</summary><ul class="lista">{trad}</ul></details></div>'
+        f'<details><summary>{L["trad"]}</summary><ul class="lista">{trad}</ul></details></div>'
     )
 
 
-def expressoes_html(itens):
+def expressoes_html(itens, L=TEXTOS["pt"]):
     """itens: [(expressão, explicação em PT)]."""
     li = "".join(
         f'<div class="expr"><button type="button" class="ouvir" data-ouvir="{audio(e)}" aria-label="Ouvir">▶</button>'
         f'<div><span class="es">{esc(e)}</span><span class="pt">{x}</span></div></div>'
         for e, x in itens
     )
-    return f'<h2>As seis expressões-chave<small>Toque para ouvir e repita em voz alta.</small></h2><div class="card">{li}</div>'
+    return f'<h2>{L["expr"]}<small>{L["expr_sub"]}</small></h2><div class="card">{li}</div>'
 
 
-def erros_html(itens):
+def erros_html(itens, L=TEXTOS["pt"]):
     """itens: [(errado, certo, por quê)]."""
     li = "".join(f"<li><s>{esc(a)}</s> → <b>{esc(b)}</b><br><span class=\"pt\">{x}</span></li>" for a, b, x in itens)
-    return f'<h2>Os erros do brasileiro</h2><div class="card"><ul class="lista erros">{li}</ul></div>'
+    return f'<h2>{L["erros"]}</h2><div class="card"><ul class="lista erros">{li}</ul></div>'
 
 
 def capitulo(n):
@@ -96,19 +126,20 @@ def kit(sem):
     """Página do kit da situação de uma semana."""
     n = sem["n"]
     pasta, rotulo = capitulo(n)
+    L = TEXTOS[idioma(n)]
     if sem.get("cena"):
-        cena = cena_html(f"s{n:02d}", sem["contexto"], sem["cena"], sem["traducao"])
+        cena = cena_html(f"s{n:02d}", sem["contexto"], sem["cena"], sem["traducao"], L)
     else:  # semanas sem cena falada (e-mails, chats): o material aparece na tela
         cena = sem["cena_html"].replace("</h2>", f'</h2><div class="card cena"><p class="ctx" style="margin:0">{sem["contexto"]}</p></div>', 1)
     corpo = (
-        f'<div class="card dark"><p class="k">Objetivo da semana</p><p style="margin:0">{sem["obj"]}</p></div>'
+        f'<div class="card dark"><p class="k">{L["obj"]}</p><p style="margin:0">{sem["obj"]}</p></div>'
         + cena
-        + (f'<div class="card"><p class="k">Repare</p>{"".join(f"<p>{x}</p>" for x in sem["repare"])}</div>' if sem.get("repare") else "")
-        + expressoes_html(sem["expr"])
-        + erros_html(sem["erros"])
+        + (f'<div class="card"><p class="k">{L["repare"]}</p>{"".join(f"<p>{x}</p>" for x in sem["repare"])}</div>' if sem.get("repare") else "")
+        + expressoes_html(sem["expr"], L)
+        + erros_html(sem["erros"], L)
         + '<div class="grid2">'
-        + f'<div class="missao"><p class="k">Para o encontro</p><p style="margin:0">{sem["encontro"]}</p></div>'
-        + f'<div class="card"><p class="k">Revisão e extra</p><p><b>No Espanhol Chave:</b> {sem["chave"]}</p><p style="margin:0"><b>Extra:</b> {sem["extra"]}</p></div>'
+        + f'<div class="missao"><p class="k">{L["encontro"]}</p><p style="margin:0">{sem["encontro"]}</p></div>'
+        + f'<div class="card"><p class="k">{L["revisao"]}</p><p><b>{L["chave"]}</b> {sem["chave"]}</p><p style="margin:0"><b>{L["extra"]}</b> {sem["extra"]}</p></div>'
         + "</div>"
     )
     return G.pagina_livre(
@@ -117,17 +148,18 @@ def kit(sem):
         f'{sem["es"]}',
         sem["pt"],
         corpo,
-        "O Portal · Kit da situação",
+        L["kit"],
     )
 
 
 def exercicios(sem):
     n = sem["n"]
+    L = TEXTOS[idioma(n)]
     url, total = G.pagina_exercicios(
         f"{capitulo(n)[0]}/s{n:02d}-exercicios.html",
-        f"Semana {n} · Exercícios",
+        f"Semana {n} · {L['ex']}",
         sem["es"],
-        "Antes do encontro: a cena, as expressões e os erros da semana. Leva uns 15 minutos.",
+        L["lead_ex"],
         sem["ex"],
         "O Portal · Exercícios",
     )
@@ -158,9 +190,9 @@ def gerar_cenas():
 
 
 if __name__ == "__main__":
-    import atrio, cap1, cap2
+    import atrio, cap1, cap2, cap3
 
-    estrutura = [atrio.gerar(), cap1.gerar(), cap2.gerar()]
+    estrutura = [atrio.gerar(), cap1.gerar(), cap2.gerar(), cap3.gerar()]
     json.dump(estrutura, open(os.path.join(AQUI, "estrutura.json"), "w"), ensure_ascii=False, indent=1)
     n_ex = sum(it.get("exercicios", 0) for m in estrutura for f in m["fases"] for it in f["itens"])
     n_it = sum(len(f["itens"]) for m in estrutura for f in m["fases"])
@@ -170,3 +202,7 @@ if __name__ == "__main__":
 
         G.gerar_audios()
         C.gerar_cenas()
+    if "--azure" in sys.argv:
+        import construir as C
+
+        G.pedidos_azure(C.CENAS)
