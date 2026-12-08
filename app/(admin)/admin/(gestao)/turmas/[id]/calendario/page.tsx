@@ -84,7 +84,7 @@ export default async function CalendarioPortalPage({ params }: { params: Promise
           <h2 className="m-0 font-serif text-[24px] font-semibold">Módulos em sequência</h2>
           <p className="m-0 text-sm text-[var(--text-secondary)] max-w-3xl">
             O primeiro módulo está sempre aberto. Cada um dos seguintes abre quando o aluno entrega a missão que fecha o anterior (o Checkpoint; no
-            &quot;Comece aqui&quot;, as gravações). Marcar como concluída não basta: precisa da entrega. Para uma exceção, libere o módulo à mão.
+            &quot;Comece aqui&quot;, as gravações). Marcar como concluída não basta: precisa da entrega. Para uma exceção, libere o módulo à mão. Quem recebe este programa por estar em outro que o inclui (ex.: mentoria) tem tudo aberto.
           </p>
           {alunos.map((a) => {
             const travas = sequenciaPorAluno.get(a.id) ?? new Map();

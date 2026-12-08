@@ -120,13 +120,23 @@ async function calendario(supabase: Supa, alunoId: string): Promise<AcessoPortal
  * Programas em sequência (ex.: Espanhol Chave): o primeiro módulo está sempre aberto; cada um dos seguintes abre
  * quando o anterior é concluído. Concluir = entregar o item que fecha o módulo (o Checkpoint); se o módulo não tem esse item,
  * entregar todas as suas missões (ex.: as gravações do "Comece aqui"). A equipe pode liberar um módulo à mão.
+ * Não vale para quem recebeu o programa por estar em outro que o inclui (mentoria, Portal…).
  */
 async function sequencia(supabase: Supa, alunoId: string) {
   const vazio = { modulos: new Map<string, Trava>(), materiais: new Map<string, Trava>() };
   const { data: membros } = await supabase.from("turma_membros").select("turma_id, turmas(sequencial)").eq("aluno_id", alunoId);
-  const progs = ((membros ?? []) as unknown as { turma_id: string; turmas: { sequencial: boolean } | null }[])
-    .filter((m) => m.turmas?.sequencial)
-    .map((m) => m.turma_id);
+  const lista = (membros ?? []) as unknown as { turma_id: string; turmas: { sequencial: boolean } | null }[];
+  let progs = lista.filter((m) => m.turmas?.sequencial).map((m) => m.turma_id);
+  if (!progs.length) return vazio;
+  // Quem ganhou o programa por estar em outro (ex.: a mentoria inclui o Espanhol Chave) tem tudo aberto:
+  // ali o programa é material de apoio, e quem conduz o caminho é a professora.
+  const { data: inclusoes } = await supabase
+    .from("turma_inclui")
+    .select("turma_id, inclui_id")
+    .in("inclui_id", progs)
+    .in("turma_id", lista.map((m) => m.turma_id));
+  const incluidos = new Set((inclusoes ?? []).map((i) => i.inclui_id as string));
+  progs = progs.filter((p) => !incluidos.has(p));
   if (!progs.length) return vazio;
 
   const { data: pms } = await supabase.from("programa_materias").select("turma_id, materia_id, ordem, materias(titulo)").in("turma_id", progs).order("ordem");
