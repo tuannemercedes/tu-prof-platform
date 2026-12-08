@@ -1716,5 +1716,395 @@
     ]
    }
   ]
+ },
+ {
+  "titulo": "Módulo 5 · Contar o que aconteceu",
+  "descricao": "Abre a Ampliação. A volta de Oaxaca e um cliente em Madri: o indefinido, os irregulares, o pretérito perfecto, Espanha × América, experiências, viagens, marcar o tempo, sequenciar e reagir a uma história.",
+  "capa": "/capas-prontas/presenting.jpg",
+  "fases": [
+   {
+    "titulo": "Boas-vindas à Ampliação",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 0A · Abertura da Ampliação",
+      "url": null
+     },
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 0B · A volta de Oaxaca",
+      "url": null
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 1 · Ayer trabajé: o passado mais usado",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ayer trabajé: o passado mais usado",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m5/a01-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m5/a01-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O meu dia de ontem",
+      "url": null,
+      "enunciado": "Escreva seis frases sobre o seu dia de ontem com verbos regulares: a que horas chegou, com quem falou, o que comeu, o que comprou, quando voltou para casa. Marque o acento em todas.\n\nVersão profissional: A minha semana de trabalho. Escreva o resumo da sua última semana de trabalho para um gestor da Colômbia: «El lunes presenté…, el miércoles terminamos…, el viernes enviamos…».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 2 · Fui, tuve, hice: os irregulares essenciais",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Fui, tuve, hice: os irregulares essenciais",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m5/a02-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m5/a02-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O último lugar que visitei",
+      "url": null,
+      "enunciado": "Grave um áudio de um minuto sobre o último lugar que você visitou: onde foi, como foi, o tempo que fez, o que você teve que fazer e o que não pôde fazer. Pelo menos cinco irregulares.\n\nVersão profissional: A última viagem de trabalho. Grave como foi a sua última viagem de trabalho ou o último evento da sua área: «Fui a…, estuve dos días, tuve tres reuniones, hice una presentación…».",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 3 · Hoy he trabajado: o pretérito perfecto",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Hoy he trabajado: o pretérito perfecto",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m5/a03-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m5/a03-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O balanço de hoje",
+      "url": null,
+      "enunciado": "No fim do dia, escreva o seu «balanço de hoje» com cinco frases no pretérito perfecto: o que você fez, o que leu, com quem falou, o que resolveu e o que ainda não fez.\n\nVersão profissional: O resumo semanal para a Espanha. Escreva o resumo semanal para um cliente da Espanha: «Esta semana hemos terminado…, hemos tenido…, todavía no hemos recibido…».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Pronúncia em Foco · D suave, B e V",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · D suave, B e V",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios de escuta (10)",
+      "url": "/chave/m5/pronuncia-exercicios.html",
+      "exercicios": 10
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 4 · Espanha e América: qual passado escolher",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Espanha e América: qual passado escolher",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m5/a04-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m5/a04-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O meu dia, duas versões",
+      "url": null,
+      "enunciado": "Escreva o seu dia de hoje duas vezes: uma versão como diria o Javier, em Madri, e outra como diria o Diego, na Cidade do México. Depois escolha qual vai ser a sua.\n\nVersão profissional: O mesmo update, dois lados do oceano. Escreva o mesmo update curto de projeto para uma equipe em Madri e para outra em Bogotá, ajustando o passado e o tratamento (vosotros × ustedes).",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 5 · Contar o fim de semana: os ajustes do passado",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Contar o fim de semana: os ajustes do passado",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m5/a05-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m5/a05-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O meu último fim de semana",
+      "url": null,
+      "enunciado": "Escreva o seu último fim de semana em oito frases, usando pelo menos dois verbos de cada grupo da aula. Poste na comunidade e responda a um colega com uma pergunta no passado.\n\nVersão profissional: A reunião difícil. Escreva o resumo de uma reunião difícil: o que o cliente pidió, o que a equipe explicó, quem prefirió outra opção e como ela empezó e terminó.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 6 · Ya, todavía, alguna vez: experiências",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ya, todavía, alguna vez: experiências",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m5/a06-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m5/a06-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · ¿Alguna vez has…?",
+      "url": null,
+      "enunciado": "Escreva cinco perguntas «¿Alguna vez has…?» e poste na comunidade. Responda às de dois colegas, sempre com o detalhe no indefinido.\n\nVersão profissional: A pergunta da entrevista. Prepare a resposta para «¿Ha trabajado alguna vez con equipos internacionales?»: uma frase de experiência no perfecto e duas de detalhe no indefinido.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aprender a Aprender · O platô e a falta de tempo",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · O platô do intermediário",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "O platô e a falta de tempo",
+      "url": "/chave/m5/aprender-a-aprender.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 7 · Narrar uma viagem: do voo à volta",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Narrar uma viagem: do voo à volta",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m5/a07-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m5/a07-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Uma viagem em quatro partes",
+      "url": null,
+      "enunciado": "Grave um áudio de um minuto contando uma viagem que você fez, com as quatro partes: ida, hospedagem, passeio e volta. Use pelo menos quedarse, conocer e tardar.\n\nVersão profissional: A última viagem de trabalho. Conte a sua última viagem de trabalho para um colega da Argentina: o voo, onde ficou, quem conheceu, o que aproveitou para fazer e como foi a volta.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 8 · Hace, desde, durante: marcar o tempo",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Hace, desde, durante: marcar o tempo",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m5/a08-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m5/a08-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · A minha linha do tempo",
+      "url": null,
+      "enunciado": "Escreva a sua linha do tempo em seis frases: quando nasceu, desde quando mora onde mora, há quanto tempo trabalha onde trabalha, um lugar onde viveu ou estudou durante um tempo e há quanto tempo estuda espanhol.\n\nVersão profissional: A minha trajetória. Escreva o resumo da sua trajetória para um perfil em espanhol ou para responder «Cuénteme de su experiencia»: «Trabajo en… desde hace…; antes, trabajé durante… en…».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 9 · Primero, luego, al final: sequenciar uma história",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Primero, luego, al final: sequenciar uma história",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m5/a09-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m5/a09-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Um imprevisto",
+      "url": null,
+      "enunciado": "Grave um áudio de até dois minutos contando um imprevisto que você viveu: um voo perdido, uma chave esquecida, um susto. Use pelo menos seis conectores e nenhum «aí».\n\nVersão profissional: O relato de incidente. Conte um problema que aconteceu num projeto e como a equipe resolveu: «Al principio…, de repente…, entonces…, al final…». É o formato de relato de incidente que gestores pedem em reuniões.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 10 · ¿En serio?, ¡qué bien!: reagir a uma história",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · ¿En serio?, ¡qué bien!: reagir a uma história",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m5/a10-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m5/a10-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Reagir aos colegas",
+      "url": null,
+      "enunciado": "Na comunidade, ouça os áudios de imprevistos que os colegas gravaram na Aula 9. Responda a três deles com uma reação e uma pergunta diferente em cada um.\n\nVersão profissional: Escuta ativa na reunião. Escreva como você reagiria a três notícias de um colega estrangeiro (um cliente novo, um atraso, uma promoção) com uma reação adequada ao trabalho e uma pergunta de acompanhamento.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Imersão Cultural · Espanha",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Espanha e o espanhol de Madri (8)",
+      "url": "/chave/m5/imersao.html",
+      "exercicios": 8
+     }
+    ]
+   },
+   {
+    "titulo": "Revisão Inteligente",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · O diário de viagem da Camila",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Caça aos erros e quiz (16)",
+      "url": "/chave/m5/revisao-quiz.html",
+      "exercicios": 16
+     },
+     {
+      "tipo": "html",
+      "titulo": "Semáforo: o que rever",
+      "url": "/chave/m5/revisao-semaforo.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Checkpoint · Meu último fim de semana",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Checkpoint: meu último fim de semana",
+      "url": "/chave/m5/checkpoint.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Entregar o Checkpoint do Módulo 5",
+      "url": null,
+      "enunciado": "Escreva aqui o relato de cerca de 100 palavras sobre o seu último fim de semana, nas cinco partes (abertura, sábado, domingo, experiência e fechamento com uma pergunta). Se quiser, grave também a versão em áudio, de até dois minutos, sem ler.\n\nVersão profissional: Na sua semana de trabalho. Se preferir, conte a sua última semana de trabalho para um colega estrangeiro: o que fez, um imprevisto, uma experiência e uma pergunta no fim.",
+      "entrega": "audio_texto",
+      "conclui_modulo": true
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão de destaque · A melhor viagem da minha vida",
+      "url": null,
+      "enunciado": "Grave um áudio de dois minutos sobre a melhor viagem da sua vida: para onde, com quem, o que aconteceu de inesperado e como terminou. Os áudios escolhidos pela equipe aparecem no boletim da comunidade, com a sua autorização.",
+      "entrega": "audio"
+     }
+    ]
+   }
+  ]
  }
 ]

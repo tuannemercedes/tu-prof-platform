@@ -22,6 +22,7 @@ p{margin:0 0 12px}
 .card{background:#fff;border:1px solid var(--linha);border-radius:16px;padding:18px 20px;margin:12px 0}
 .card.dark{background:linear-gradient(155deg,var(--noite2),var(--noite));border:0;color:#e9eef6}
 .card.dark h3{color:#fff}.card.dark .k{color:var(--ouro2)}
+.card.dark .es{color:var(--ouro2)}
 .card.ouro{background:linear-gradient(135deg,#f3e2b8,#e3c78c);border:0}
 .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 @media(max-width:620px){.grid2{grid-template-columns:1fr}}
