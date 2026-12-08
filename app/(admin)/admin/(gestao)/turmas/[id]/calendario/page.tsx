@@ -3,8 +3,8 @@ import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import SubmitButton from "@/components/submit-button";
 import BotaoConfirmar from "@/components/botao-confirmar";
-import { aberturaDaSemana, MESES_CONSULTA, SEMANA_FIM_SEMESTRAL } from "@/lib/portal-acesso";
-import { excluirCoorte, salvarAcessoPortal, salvarCoorte } from "./actions";
+import { aberturaDaSemana, getAcessoPortal, MESES_CONSULTA, SEMANA_FIM_SEMESTRAL } from "@/lib/portal-acesso";
+import { alternarLiberacaoModulo, excluirCoorte, salvarAcessoPortal, salvarCoorte } from "./actions";
 
 const campo = "h-[40px] rounded-[10px] border border-[var(--border-strong)] bg-[var(--surface)] px-3 text-[14px]";
 const botaoLinha = "h-10 px-3.5 rounded-xl border border-[var(--border-strong)] text-sm font-medium hover:bg-[var(--surface-2)] whitespace-nowrap";
@@ -27,14 +27,28 @@ type Acesso = { aluno_id: string; coorte_id: string | null; plano: string; liber
 export default async function CalendarioPortalPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const supabase = await createClient();
-  const [{ data: turma }, { data: coortes }, { data: membros }, { data: acessos }] = await Promise.all([
-    supabase.from("turmas").select("id, nome").eq("id", id).single(),
+  const [{ data: turma }, { data: coortes }, { data: membros }, { data: acessos }, { data: pms }, { data: manuais }] = await Promise.all([
+    supabase.from("turmas").select("id, nome, sequencial").eq("id", id).single(),
     supabase.from("portal_coortes").select("id, nome, inicio").order("inicio"),
     supabase.from("turma_membros").select("aluno_id, profiles(nome)").eq("turma_id", id),
     supabase.from("portal_acessos").select("aluno_id, coorte_id, plano, liberar_ate, fim"),
+    supabase.from("programa_materias").select("materia_id, ordem, materias(titulo)").eq("turma_id", id).order("ordem"),
+    supabase.from("modulo_liberacoes").select("aluno_id, materia_id"),
   ]);
   if (!turma) notFound();
+  const modulosPrograma = (pms ?? []).map((p) => ({ id: p.materia_id as string, titulo: (p.materias as unknown as { titulo: string } | null)?.titulo ?? "Módulo" }));
+  const { data: fasesCal } = modulosPrograma.length
+    ? await supabase.from("fases").select("id").in("materia_id", modulosPrograma.map((m) => m.id)).not("semana", "is", null).limit(1)
+    : { data: [] };
+  const temCalendario = !!fasesCal?.length;
+  const manual = new Set((manuais ?? []).map((m) => `${m.aluno_id}:${m.materia_id}`));
 
+  const sequenciaPorAluno = new Map<string, Map<string, unknown>>();
+  if (turma.sequencial) {
+    const ids = ((membros ?? []) as { aluno_id: string }[]).map((m) => m.aluno_id);
+    const res = await Promise.all(ids.map((a) => getAcessoPortal(supabase, a)));
+    ids.forEach((a, i) => sequenciaPorAluno.set(a, res[i]?.modulos ?? new Map()));
+  }
   const porAluno = new Map(((acessos ?? []) as Acesso[]).map((a) => [a.aluno_id, a]));
   const alunos = ((membros ?? []) as unknown as { aluno_id: string; profiles: { nome: string | null } | null }[])
     .map((m) => ({ id: m.aluno_id, nome: m.profiles?.nome ?? "Aluno", acesso: porAluno.get(m.aluno_id) }))
@@ -56,15 +70,62 @@ export default async function CalendarioPortalPage({ params }: { params: Promise
         <Link href={`/admin/turmas?p=${turma.id}`} className="text-sm font-semibold text-[var(--gold-text)]">
           ← {turma.nome}
         </Link>
-        <h1 className="m-0 font-serif font-semibold text-[38px] leading-[1.05]">Calendário e acesso</h1>
-        <p className="m-0 text-[15px] text-[var(--text-secondary)] max-w-3xl">
+        <h1 className="m-0 font-serif font-semibold text-[38px] leading-[1.05]">{temCalendario ? "Calendário e acesso" : "Acesso dos alunos"}</h1>
+        {temCalendario && <p className="m-0 text-[15px] text-[var(--text-secondary)] max-w-3xl">
           Cada semana abre na data da turma (a semana 1 abre no dia de início; a semana 2, sete dias depois…). As semanas passadas ficam abertas e as
           próximas aparecem com a data. O semestral vai até a semana {SEMANA_FIM_SEMESTRAL} (Marco II); o anual vai até o encerramento. Quando o plano
           termina, o que o aluno cursou fica para consulta por {MESES_CONSULTA} meses, com as missões fechadas; o histórico dele (entregas, Diário de
           Bordo, certificados) fica para sempre.
-        </p>
+        </p>}
       </div>
 
+      {turma.sequencial && (
+        <section className="flex flex-col gap-3">
+          <h2 className="m-0 font-serif text-[24px] font-semibold">Módulos em sequência</h2>
+          <p className="m-0 text-sm text-[var(--text-secondary)] max-w-3xl">
+            O primeiro módulo está sempre aberto. Cada um dos seguintes abre quando o aluno entrega a missão que fecha o anterior (o Checkpoint; no
+            &quot;Comece aqui&quot;, as gravações). Marcar como concluída não basta: precisa da entrega. Para uma exceção, libere o módulo à mão.
+          </p>
+          {alunos.map((a) => {
+            const travas = sequenciaPorAluno.get(a.id) ?? new Map();
+            return (
+              <div key={a.id} className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-4 flex flex-col gap-3">
+                <span className="font-semibold">{a.nome}</span>
+                <div className="flex flex-wrap gap-2">
+                  {modulosPrograma.map((m, i) => {
+                    const aMao = manual.has(`${a.id}:${m.id}`);
+                    const fechado = travas.has(m.id);
+                    return (
+                      <form key={m.id} action={alternarLiberacaoModulo}>
+                        <input type="hidden" name="turma_id" value={turma.id} />
+                        <input type="hidden" name="aluno_id" value={a.id} />
+                        <input type="hidden" name="materia_id" value={m.id} />
+                        <input type="hidden" name="liberar" value={aMao ? "0" : "1"} />
+                        <button
+                          type="submit"
+                          disabled={i === 0}
+                          title={i === 0 ? "Sempre aberto" : aMao ? "Liberado à mão: clique para voltar à sequência" : fechado ? "Fechado: clique para liberar" : "Aberto pela sequência: clique para garantir a liberação"}
+                          className={`h-9 px-3 rounded-full text-xs font-semibold border ${
+                            fechado
+                              ? "border-[var(--border-strong)] text-[var(--text-secondary)]"
+                              : "border-transparent bg-[var(--success-bg)] text-[var(--success-text)]"
+                          }`}
+                        >
+                          {fechado ? "🔒 " : "✓ "}
+                          {m.titulo.split(" · ")[0]}
+                          {aMao ? " · à mão" : ""}
+                        </button>
+                      </form>
+                    );
+                  })}
+                </div>
+              </div>
+            );
+          })}
+        </section>
+      )}
+
+      {temCalendario && <>
       <section className="flex flex-col gap-3">
         <h2 className="m-0 font-serif text-[24px] font-semibold">Turmas</h2>
         <p className="m-0 text-sm text-[var(--text-secondary)]">O início é a segunda-feira em que a semana 1 abre (a semana anterior ao primeiro encontro).</p>
@@ -144,6 +205,7 @@ export default async function CalendarioPortalPage({ params }: { params: Promise
           </form>
         ))}
       </section>
+      </>}
     </div>
   );
 }

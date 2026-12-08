@@ -79,7 +79,8 @@ export default async function TelaModulo({ v, id }: { v: Visao; id: string }) {
   const travadas = (fases ?? [])
     .map((f) => ({ titulo: f.titulo as string, trava: acesso?.fases.get(f.id) }))
     .filter((f): f is { titulo: string; trava: NonNullable<typeof f.trava> } => !!f.trava);
-  if (!materiaisComUrl.length && !travadas.length && (materiais ?? []).some((m) => liberado(lib, m.id))) redirect(rota(v, "/trilha"));
+  const travaModulo = acesso?.modulos.get(id);
+  if (!materiaisComUrl.length && !travadas.length && !travaModulo && (materiais ?? []).some((m) => liberado(lib, m.id))) redirect(rota(v, "/trilha"));
 
   const semFase = materiaisComUrl.filter((m) => !m.fase_id);
   const totalConcluidos = materiaisComUrl.filter((m) => m.concluido).length;
@@ -141,7 +142,17 @@ export default async function TelaModulo({ v, id }: { v: Visao; id: string }) {
           );
         })()}
 
-        {(materiaisComUrl.length > 0 || !travadas.length) && <PlayerModulo
+        {travaModulo?.tipo === "sequencia" && (
+          <div className="rounded-[20px] border border-dashed border-[var(--gold)] bg-[var(--surface)] p-6 flex flex-col gap-2 max-w-2xl">
+            <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--gold-text)]">Ainda fechado</span>
+            <p className="m-0 text-[16px] font-semibold">Este módulo abre quando você concluir {travaModulo.depois}.</p>
+            <p className="m-0 text-sm text-[var(--text-secondary)]">
+              Para concluir, entregue a missão que fecha o módulo (o Checkpoint). Assim você chega aqui com a base pronta.
+            </p>
+          </div>
+        )}
+
+        {!travaModulo && (materiaisComUrl.length > 0 || !travadas.length) && <PlayerModulo
           readOnly={v.previa}
           alunoId={v.alunoId}
           grupos={[

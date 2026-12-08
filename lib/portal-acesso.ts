@@ -10,7 +10,8 @@ export const MESES_CONSULTA = 6;
 export type Trava =
   | { tipo: "em_breve"; abre: string | null } // ainda não chegou no calendário (abre = data ISO, se a turma já tem início)
   | { tipo: "plano" } // fora do plano do aluno (semestral)
-  | { tipo: "encerrado" }; // plano terminou
+  | { tipo: "encerrado" } // plano terminou
+  | { tipo: "sequencia"; depois: string }; // programa em sequência: abre quando o módulo anterior for concluído
 
 export type AcessoPortal = {
   /** Trava de cada fase do calendário (fases abertas não aparecem). */
@@ -20,6 +21,8 @@ export type AcessoPortal = {
   /** Material -> trava (via fase), para filtrar listas. */
   materiais: Map<string, Trava>;
   materiaisConsulta: Set<string>;
+  /** Módulos inteiros travados pela sequência do programa. */
+  modulos: Map<string, Trava>;
 };
 
 type AcessoRow = {
@@ -66,6 +69,15 @@ function semanaNoDia(inicio: string | null, dia: string) {
  * Só vale para fases com semana definida. Retorna null quando o aluno não tem nenhuma fase do calendário.
  */
 export async function getAcessoPortal(supabase: Supa, alunoId: string): Promise<AcessoPortal | null> {
+  const [cal, seq] = await Promise.all([calendario(supabase, alunoId), sequencia(supabase, alunoId)]);
+  if (!cal && !seq.modulos.size) return null;
+  const r = cal ?? { fases: new Map(), consulta: new Set<string>(), materiais: new Map(), materiaisConsulta: new Set<string>(), modulos: new Map() };
+  for (const [id, t] of seq.materiais) if (!r.materiais.has(id)) r.materiais.set(id, t);
+  r.modulos = seq.modulos;
+  return r;
+}
+
+async function calendario(supabase: Supa, alunoId: string): Promise<AcessoPortal | null> {
   const [{ data: fases }, { data: acesso }] = await Promise.all([
     supabase.from("fases").select("id, semana").not("semana", "is", null),
     supabase.from("portal_acessos").select("plano, liberar_ate, fim, portal_coortes(inicio)").eq("aluno_id", alunoId).maybeSingle(),
@@ -101,7 +113,59 @@ export async function getAcessoPortal(supabase: Supa, alunoId: string): Promise<
     if (t) materiais.set(m.id, t);
     else materiaisConsulta.add(m.id);
   }
-  return { fases: travas, consulta, materiais, materiaisConsulta };
+  return { fases: travas, consulta, materiais, materiaisConsulta, modulos: new Map() };
+}
+
+/**
+ * Programas em sequência (ex.: Espanhol Chave): o primeiro módulo está sempre aberto; cada um dos seguintes abre
+ * quando o anterior é concluído. Concluir = entregar o item que fecha o módulo (o Checkpoint); se o módulo não tem esse item,
+ * entregar todas as suas missões (ex.: as gravações do "Comece aqui"). A equipe pode liberar um módulo à mão.
+ */
+async function sequencia(supabase: Supa, alunoId: string) {
+  const vazio = { modulos: new Map<string, Trava>(), materiais: new Map<string, Trava>() };
+  const { data: membros } = await supabase.from("turma_membros").select("turma_id, turmas(sequencial)").eq("aluno_id", alunoId);
+  const progs = ((membros ?? []) as unknown as { turma_id: string; turmas: { sequencial: boolean } | null }[])
+    .filter((m) => m.turmas?.sequencial)
+    .map((m) => m.turma_id);
+  if (!progs.length) return vazio;
+
+  const { data: pms } = await supabase.from("programa_materias").select("turma_id, materia_id, ordem, materias(titulo)").in("turma_id", progs).order("ordem");
+  const ids = [...new Set((pms ?? []).map((p) => p.materia_id as string))];
+  if (!ids.length) return vazio;
+  const [{ data: mats }, { data: feitos }, { data: entregas }, { data: manuais }] = await Promise.all([
+    supabase.from("materiais").select("id, materia_id, tipo, conclui_modulo").in("materia_id", ids),
+    supabase.from("progresso").select("material_id").eq("aluno_id", alunoId).eq("concluido", true),
+    supabase.from("missao_entregas").select("material_id").eq("aluno_id", alunoId),
+    supabase.from("modulo_liberacoes").select("materia_id").eq("aluno_id", alunoId),
+  ]);
+  const ok = new Set((feitos ?? []).map((f) => f.material_id as string));
+  // Missão só conta com entrega de verdade (marcar como concluída não basta).
+  const entregues = new Set((entregas ?? []).map((e) => e.material_id as string));
+  const liberadosMao = new Set((manuais ?? []).map((m) => m.materia_id as string));
+  const porModulo = new Map<string, { id: string; tipo: string; conclui_modulo: boolean }[]>();
+  for (const m of mats ?? []) porModulo.set(m.materia_id, [...(porModulo.get(m.materia_id) ?? []), m]);
+  const concluido = (materiaId: string) => {
+    const itens = porModulo.get(materiaId) ?? [];
+    const fecho = itens.filter((m) => m.conclui_modulo);
+    const exigidos = fecho.length ? fecho : itens.filter((m) => m.tipo === "missao");
+    return exigidos.length > 0 && exigidos.every((m) => (m.tipo === "missao" ? entregues.has(m.id) : ok.has(m.id)));
+  };
+
+  // Um módulo abre se a equipe o liberou, ou se o anterior está aberto e foi concluído.
+  const modulos = new Map<string, Trava>();
+  for (const prog of progs) {
+    const seq = (pms ?? []).filter((p) => p.turma_id === prog);
+    let anteriorAberto = true;
+    for (let i = 0; i < seq.length; i++) {
+      const id = seq[i].materia_id as string;
+      const aberto: boolean = i === 0 || liberadosMao.has(id) || (anteriorAberto && concluido(seq[i - 1].materia_id as string));
+      if (!aberto) modulos.set(id, { tipo: "sequencia", depois: (seq[i - 1].materias as unknown as { titulo: string } | null)?.titulo ?? "o módulo anterior" });
+      anteriorAberto = aberto;
+    }
+  }
+  const materiais = new Map<string, Trava>();
+  for (const [id, t] of modulos) for (const m of porModulo.get(id) ?? []) materiais.set(m.id, t);
+  return { modulos, materiais };
 }
 
 /** Material aberto para este aluno (sem trava do calendário). */
@@ -117,6 +181,7 @@ export function missaoAberta(acesso: AcessoPortal | null, materialId: string) {
 export function textoTrava(t: Trava) {
   if (t.tipo === "plano") return "Disponível no plano anual";
   if (t.tipo === "encerrado") return "Plano encerrado";
+  if (t.tipo === "sequencia") return `Abre ao concluir ${t.depois.split(" · ")[0]}`;
   if (!t.abre) return "Abre quando a sua turma começar";
   const [, m, d] = t.abre.split("-");
   return `Abre em ${d}/${m}`;

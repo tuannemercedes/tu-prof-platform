@@ -46,3 +46,14 @@ export async function salvarAcessoPortal(formData: FormData) {
   });
   revalidatePath(caminho(turmaId));
 }
+
+export async function alternarLiberacaoModulo(formData: FormData) {
+  const turmaId = String(formData.get("turma_id") || "");
+  const alunoId = String(formData.get("aluno_id") || "");
+  const materiaId = String(formData.get("materia_id") || "");
+  if (!alunoId || !materiaId) return;
+  const supabase = await createClient();
+  if (formData.get("liberar") === "1") await supabase.from("modulo_liberacoes").upsert({ aluno_id: alunoId, materia_id: materiaId });
+  else await supabase.from("modulo_liberacoes").delete().eq("aluno_id", alunoId).eq("materia_id", materiaId);
+  revalidatePath(caminho(turmaId));
+}

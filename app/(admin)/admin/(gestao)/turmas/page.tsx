@@ -37,7 +37,7 @@ export default async function ProgramasPage({ searchParams }: { searchParams: Pr
   ] = await Promise.all([
     supabase
       .from("turmas")
-      .select("id, nome, idioma, descricao, calendario_embed_url, selo_metal, selo_formacao, uzus, turma_membros(count), empresas(nome)")
+      .select("id, nome, idioma, descricao, calendario_embed_url, selo_metal, selo_formacao, uzus, sequencial, turma_membros(count), empresas(nome)")
       .order("ordem")
       .order("nome"),
     supabase.from("materias").select("id, titulo, categoria, materiais(count)").order("ordem"),
@@ -375,12 +375,12 @@ export default async function ProgramasPage({ searchParams }: { searchParams: Pr
               </form>
             </div>
 
-            {temCalendario && (
+            {(temCalendario || atual.sequencial) && (
               <Link
                 href={`/admin/turmas/${atual.id}/calendario`}
                 className="self-start inline-flex items-center gap-2 h-10 px-4 rounded-xl border border-[var(--gold)] text-sm font-semibold text-[var(--gold-text)] hover:bg-[var(--surface-2)]"
               >
-                Calendário e acesso dos alunos (turmas, plano, liberação) →
+                {temCalendario ? "Calendário e acesso dos alunos (turmas, plano, liberação) →" : "Acesso dos alunos (módulos em sequência, liberação) →"}
               </Link>
             )}
 
@@ -419,6 +419,10 @@ export default async function ProgramasPage({ searchParams }: { searchParams: Pr
                   <label className="flex items-center gap-2 text-[13px]">
                     <input type="checkbox" name="uzus" defaultChecked={!!atual.uzus} />
                     Acesso ao UZUS (o botão do simulador aparece para quem está neste programa)
+                  </label>
+                  <label className="flex items-center gap-2 text-[13px]">
+                    <input type="checkbox" name="sequencial" defaultChecked={!!atual.sequencial} />
+                    Módulos em sequência (cada módulo abre quando o aluno entrega o Checkpoint do anterior)
                   </label>
                   <fieldset className="flex flex-col gap-1.5 text-[13px]">
                     <legend className="font-semibold mb-1">Quem entra neste programa ganha também</legend>
