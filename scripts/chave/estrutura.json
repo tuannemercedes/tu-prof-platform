@@ -2484,5 +2484,383 @@
     ]
    }
   ]
+ },
+ {
+  "titulo": "Módulo 7 · Explicar como funciona",
+  "descricao": "A empresa do Javier abre operação no México e a Camila explica tudo à Renata: pronomes combinados, imperativo negativo, o se impessoal, processos, apps, regras, o futuro simples, causa e consequência, por e para e o tutorial.",
+  "capa": "/capas-prontas/pronta-ondas.jpg",
+  "fases": [
+   {
+    "titulo": "Boas-vindas",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 0 · A notícia do Javier",
+      "url": null
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 1 · Se lo explico: pronomes combinados",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Se lo explico: pronomes combinados",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m7/a01-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m7/a01-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Respostas com dois pronomes",
+      "url": null,
+      "enunciado": "Escreva oito perguntas e respostas curtas sobre o que você entregou, enviou ou explicou a alguém nesta semana, respondendo sempre com dois pronomes: «¿Le enviaste el contrato a tu jefe? Sí, se lo envié el martes».\n\nVersão profissional: O status do projeto. Responda a cinco perguntas de status de um gestor hispano sobre entregas do seu projeto, só com respostas curtas: «¿Ya le mandaste el presupuesto a Lima? Sí, se lo mandé esta mañana».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 2 · Haz, no hagas: instruções completas",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Haz, no hagas: instruções completas",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m7/a02-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m7/a02-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Dez dicas para a minha cidade",
+      "url": null,
+      "enunciado": "Escreva dez dicas para alguém que vai morar na sua cidade: cinco afirmativas e cinco negativas, com pelo menos três pronomes. «Visita el centro el domingo; no lo visites el lunes, porque los museos cierran».\n\nVersão profissional: O faça e não faça da reunião. Escreva o «faça e não faça» de uma reunião com o seu maior cliente, para um colega novo: cinco instruções com tú e as mesmas cinco com usted, como se fossem para um diretor.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Pronúncia em Foco · A sílaba forte",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · A sílaba forte",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios de escuta (10)",
+      "url": "/chave/m7/pronuncia-exercicios.html",
+      "exercicios": 10
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 3 · Se dice, se usa: o se impessoal",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Se dice, se usa: o se impessoal",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m7/a03-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m7/a03-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Um manual cultural do Brasil",
+      "url": null,
+      "enunciado": "Escreva um «manual cultural» do Brasil para um colega hispano, com oito frases com «se»: horários, cumprimentos, refeições, pontualidade, como se fala com o chefe.\n\nVersão profissional: Um processo interno. Explique, com «se», como funciona um processo interno da sua empresa: «Primero se abre una solicitud, se adjuntan los documentos y se espera la aprobación».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 4 · Explicar um processo passo a passo",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Explicar um processo passo a passo",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m7/a04-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m7/a04-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Um processo em seis etapas",
+      "url": null,
+      "enunciado": "Escolha um processo do seu dia a dia, como renovar um documento, organizar uma viagem ou fazer compras do mês, e explique em seis etapas, com seis conectores diferentes. Depois grave em áudio.\n\nVersão profissional: Um processo da minha área. Explique um processo da sua área para um colega novo de outro país: como se aprova um orçamento, como se contrata um fornecedor, como se publica um conteúdo. Até um minuto e meio.",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 5 · Como funciona: aparelhos, apps e serviços",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Como funciona: aparelhos, apps e serviços",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m7/a05-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m7/a05-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Um aplicativo que uso todo dia",
+      "url": null,
+      "enunciado": "Grave um áudio de um minuto explicando como usar um aplicativo que você usa todo dia, como o do banco, de transporte ou de entrega, para um amigo hispano que acabou de chegar ao Brasil.\n\nVersão profissional: Uma ferramenta da empresa. Explique a um colega de outro país como acessar e usar uma ferramenta da sua empresa (CRM, intranet, sistema de chamados): como entrar, onde clicar, o que não fazer e a quem pedir ajuda.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 6 · Regras e normas: se puede, está prohibido",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Regras e normas: se puede, está prohibido",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m7/a06-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m7/a06-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · As normas da casa",
+      "url": null,
+      "enunciado": "Escreva as «normas da casa» de um lugar que você conhece bem, como o seu prédio, a sua academia ou a sua casa para visitas: oito normas, com pelo menos uma de cada grau.\n\nVersão profissional: Três políticas da empresa. Explique a um colega estrangeiro três políticas reais da sua empresa (home office, viagens, reembolsos, segurança da informação), com o que se pode, o que é obrigatório e o que não é necessário.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 7 · Mañana lloverá: o futuro simples",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Mañana lloverá: o futuro simples",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m7/a07-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m7/a07-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Carta para daqui a um ano",
+      "url": null,
+      "enunciado": "Escreva a sua «carta para daqui a um ano»: oito frases no futuro simples sobre onde estará, o que fará e o que terá conseguido em espanhol. Use pelo menos quatro irregulares. Guarde para reler no fim da formação.\n\nVersão profissional: O slide de próximos passos. Escreva o slide «Próximos pasos» de um projeto seu: cinco frases no futuro simples, com datas e responsáveis. «En enero, el equipo de TI hará las pruebas…».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 8 · Porque, por eso, así que: causa e consequência",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Porque, por eso, así que: causa e consequência",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m7/a08-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m7/a08-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Uma decisão importante",
+      "url": null,
+      "enunciado": "Explique uma decisão importante que você tomou, como mudar de emprego, de cidade ou de curso: duas causas e duas consequências, com quatro conectores diferentes. Grave em áudio.\n\nVersão profissional: O prazo que mudou. Escreva um e-mail de até 100 palavras explicando a um cliente hispano por que um prazo mudou: causa com «debido a», consequência com «por lo tanto», e o próximo passo no futuro simples.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 9 · Por e para: o primeiro contraste",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Por e para: o primeiro contraste",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m7/a09-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m7/a09-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O plano de uma viagem",
+      "url": null,
+      "enunciado": "Escreva o plano de uma viagem real ou imaginária em oito frases, usando por e para pelo menos quatro vezes cada: para onde vai, para quê, por quanto pagou, por onde vai passar, para quando precisa voltar.\n\nVersão profissional: A organização de uma entrega. Escreva a mensagem de organização de uma entrega: para quem é o material, para quando é, por qual meio será enviado, por que houve mudança e o que é preciso para aprovar.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aprender a Aprender · Ensinar para aprender",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ensinar para aprender",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ensinar para aprender",
+      "url": "/chave/m7/aprender-a-aprender.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 10 · Ensinar algo que você sabe fazer: o tutorial",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ensinar algo que você sabe fazer: o tutorial",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m7/a10-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m7/a10-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O meu tutorial (destaque)",
+      "url": null,
+      "enunciado": "Missão de destaque do módulo, com prazo de 48 horas. Grave um tutorial em vídeo ou áudio, de até dois minutos, ensinando uma receita típica da sua família ou da sua região, nas cinco partes: anúncio, materiais, passos, cuidados e resultado. Mostre as mãos e os materiais, se quiser.\n\nVersão profissional: Um tutorial do trabalho. Grave o tutorial de uma tarefa do seu trabalho para um colega novo de outro país: como montar um relatório, como abrir um chamado, como preparar uma apresentação. Mesmas cinco partes, até dois minutos.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Imersão Cultural · Chile",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Chile e o espanhol de Santiago (8)",
+      "url": "/chave/m7/imersao.html",
+      "exercicios": 8
+     }
+    ]
+   },
+   {
+    "titulo": "Revisão Inteligente",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · O guia de boas-vindas da Renata",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Caça aos erros e quiz (16)",
+      "url": "/chave/m7/revisao-quiz.html",
+      "exercicios": 16
+     },
+     {
+      "tipo": "html",
+      "titulo": "Semáforo: o que rever",
+      "url": "/chave/m7/revisao-semaforo.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Checkpoint · Instruções para quem nunca usou",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Checkpoint: instruções para quem nunca usou",
+      "url": "/chave/m7/checkpoint.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Entregar o Checkpoint do Módulo 7",
+      "url": null,
+      "enunciado": "Escreva aqui as instruções, de cerca de 120 palavras, para alguém que vai usar algo pela primeira vez, nas cinco partes: para que serve, antes de começar, passo a passo, cuidados e resultado. Se quiser, grave também a versão em áudio.\n\nVersão profissional: Uma ferramenta do trabalho. Se preferir, escreva as instruções de uma ferramenta ou de um processo do seu trabalho para um colega novo de outro país, sem dados confidenciais.",
+      "entrega": "audio_texto",
+      "conclui_modulo": true
+     }
+    ]
+   }
+  ]
  }
 ]
