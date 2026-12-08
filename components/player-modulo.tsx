@@ -97,6 +97,7 @@ export default function PlayerModulo({ grupos, readOnly, alunoId }: { grupos: Gr
               conversa={atual.conversa ?? null}
               alunoId={alunoId}
               readOnly={readOnly}
+              fechada={atual.fechada}
               onEnviada={() => marcar(true, atual.id)}
             />
           ) : atual.tipo === "html" && (atual.conteudo_html || paginaEstatica(atual.url)) ? (

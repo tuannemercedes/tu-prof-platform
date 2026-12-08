@@ -61,6 +61,10 @@ export default async function ProgramasPage({ searchParams }: { searchParams: Pr
         .map((m) => (materias ?? []).find((x) => x.id === m.materia_id))
         .filter((m): m is NonNullable<typeof m> => !!m)
     : [];
+  const { data: fasesCalendario } = modulosAtual.length
+    ? await supabase.from("fases").select("materia_id").in("materia_id", modulosAtual.map((m) => m.id)).not("semana", "is", null).limit(1)
+    : { data: [] };
+  const temCalendario = !!fasesCalendario?.length;
   const etapasAtual = atual ? (etapas ?? []).filter((e) => e.turma_id === atual.id) : [];
   const disponiveis = (materias ?? []).filter((m) => m.categoria === "trilha" && !modulosAtual.some((x) => x.id === m.id));
   // Idioma de cada módulo = idioma dos programas em que ele já está.
@@ -370,6 +374,15 @@ export default async function ProgramasPage({ searchParams }: { searchParams: Pr
                 <SubmitButton className={botaoLinha}>Adicionar</SubmitButton>
               </form>
             </div>
+
+            {temCalendario && (
+              <Link
+                href={`/admin/turmas/${atual.id}/calendario`}
+                className="self-start inline-flex items-center gap-2 h-10 px-4 rounded-xl border border-[var(--gold)] text-sm font-semibold text-[var(--gold-text)] hover:bg-[var(--surface-2)]"
+              >
+                Calendário e acesso dos alunos (turmas, plano, liberação) →
+              </Link>
+            )}
 
             <details className="text-sm">
               <summary className="cursor-pointer text-[var(--text-secondary)]">Mais opções</summary>

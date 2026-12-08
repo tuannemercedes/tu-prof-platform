@@ -52,6 +52,7 @@ export default function MissaoEntrega({
   conversa,
   alunoId,
   readOnly,
+  fechada = false,
   onEnviada,
 }: {
   materialId: string;
@@ -62,6 +63,8 @@ export default function MissaoEntrega({
   conversa?: Conversa | null;
   alunoId: string;
   readOnly: boolean;
+  /** Plano encerrado: mostra as entregas, mas não aceita novas. */
+  fechada?: boolean;
   onEnviada: () => void;
 }) {
   const soMarcar = entrega === "feito";
@@ -82,7 +85,8 @@ export default function MissaoEntrega({
   const [livre, setLivre] = useState(!temConversa);
   const [texto, setTexto] = useState("");
   const [erro, setErro] = useState<string | null>(null);
-  const [aberto, setAberto] = useState(entregas.length === 0);
+  const [abertoEstado, setAberto] = useState(entregas.length === 0);
+  const aberto = abertoEstado && !fechada;
   // Na prévia, a entrega é simulada só na tela, para a equipe ver a experiência do aluno.
   const [simuladas, setSimuladas] = useState<EntregaMissao[]>([]);
   const lista = [...entregas, ...simuladas];
@@ -173,12 +177,18 @@ export default function MissaoEntrega({
               )}
             </div>
           ))}
-          {!aberto && !soMarcar && (
+          {!aberto && !soMarcar && !fechada && (
             <button type="button" onClick={() => setAberto(true)} className="self-start text-sm font-semibold text-[var(--gold-text)]">
               {registro ? "Guardar mais um registro" : "Enviar uma nova versão"}
             </button>
           )}
         </div>
+      )}
+
+      {fechada && (
+        <p className="m-0 text-sm text-[var(--text-secondary)]">
+          O seu plano terminou: este material fica disponível para consulta, mas as missões não recebem novas entregas.
+        </p>
       )}
 
       {aberto && (

@@ -5,6 +5,7 @@ import { diaISO, diaDoMes, diaSemanaCurto, hojePorExtenso, hora, quandoCompleto,
 import { rotuloIdioma } from "@/lib/programas";
 import { doIdioma, TEXTOS_IDIOMA } from "@/lib/idioma";
 import { lerPrevia, liberaEm, previaLiberada } from "@/lib/previa";
+import { abertoNoPortal, getAcessoPortal } from "@/lib/portal-acesso";
 import { getLiberados, liberado, nomeDoProfessor, rota, type Visao, filtroAulas } from "@/lib/visao";
 import TarefaItem from "@/components/tarefa-item";
 import PesquisaCartao from "@/components/pesquisa-cartao";
@@ -22,7 +23,7 @@ export default async function TelaInicio({ v }: { v: Visao }) {
   const hoje = diaISO(new Date());
 
   const idioma = v.idioma;
-  const lib = await getLiberados(supabase, v);
+  const [lib, acesso] = await Promise.all([getLiberados(supabase, v), getAcessoPortal(supabase, v.alunoId)]);
 
   const [
     todasTarefas,
@@ -62,7 +63,7 @@ export default async function TelaInicio({ v }: { v: Visao }) {
   const sequencia = sequenciaDeDias((diasCartas ?? []).map((d) => d.dia as string), hojeCartas());
 
   const tarefas = todasTarefas.filter((t) => doIdioma(t.idioma, idioma));
-  const materiais = (todosMateriais ?? []).filter((m) => doIdioma(m.idioma, idioma) && liberado(lib, m.id));
+  const materiais = (todosMateriais ?? []).filter((m) => doIdioma(m.idioma, idioma) && liberado(lib, m.id) && abertoNoPortal(acesso, m.id));
 
   // Tarefas da semana: pendentes + as feitas com prazo nesta semana
   const segunda = segundaDaSemana(hoje);

@@ -30,6 +30,8 @@ export type MaterialCardData = {
   entrega?: string | null;
   entregas?: EntregaMissao[];
   conversa?: Conversa | null;
+  /** Missão fechada (plano do Portal encerrado). */
+  fechada?: boolean;
 };
 
 // Página pronta guardada no site (ex.: /chave/m1/a01-exercicios.html).

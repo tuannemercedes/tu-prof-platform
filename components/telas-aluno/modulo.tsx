@@ -7,10 +7,11 @@ import { getLiberados, liberado, rota, type Visao } from "@/lib/visao";
 import { type MaterialCardData } from "@/components/material-card";
 import PlayerModulo from "@/components/player-modulo";
 import { TrilhaProgressProvider } from "@/components/trilha-progress-context";
+import { abertoNoPortal, getAcessoPortal, textoTrava } from "@/lib/portal-acesso";
 
 export default async function TelaModulo({ v, id }: { v: Visao; id: string }) {
   const supabase = await createClient();
-  const lib = await getLiberados(supabase, v);
+  const [lib, acesso] = await Promise.all([getLiberados(supabase, v), getAcessoPortal(supabase, v.alunoId)]);
 
   const [{ data: materia }, { data: materiais }, { data: progresso }, { data: fases }] = await Promise.all([
     supabase.from("materias").select("id, titulo, capa_path, descricao").eq("id", id).single(),
@@ -47,7 +48,7 @@ export default async function TelaModulo({ v, id }: { v: Visao; id: string }) {
 
   const materiaisComUrl: (MaterialCardData & { fase_id: string | null })[] = await Promise.all(
     (materiais ?? [])
-      .filter((m) => liberado(lib, m.id) && doIdioma(m.idioma, v.idioma))
+      .filter((m) => liberado(lib, m.id) && doIdioma(m.idioma, v.idioma) && abertoNoPortal(acesso, m.id))
       .map(async (m) => {
         let signedUrl: string | null = null;
         if (m.tipo === "pdf" && m.arquivo_path) {
@@ -67,13 +68,18 @@ export default async function TelaModulo({ v, id }: { v: Visao; id: string }) {
           fase_id: m.fase_id,
           entrega: m.entrega,
           conversa: m.tipo === "missao" ? (m.conversa as Conversa | null) : null,
+          fechada: m.tipo === "missao" && !!acesso?.materiaisConsulta.has(m.id),
           entregas: m.tipo === "missao" ? entregas.filter((e) => e.material_id === m.id) : undefined,
         };
       }),
   );
 
   // Módulo de outro idioma (ex.: trocou para inglês dentro de um módulo de espanhol): volta para a Trilha.
-  if (!materiaisComUrl.length && (materiais ?? []).some((m) => liberado(lib, m.id))) redirect(rota(v, "/trilha"));
+  // Fases do calendário do Portal que ainda não abriram (ou fora do plano), com a data.
+  const travadas = (fases ?? [])
+    .map((f) => ({ titulo: f.titulo as string, trava: acesso?.fases.get(f.id) }))
+    .filter((f): f is { titulo: string; trava: NonNullable<typeof f.trava> } => !!f.trava);
+  if (!materiaisComUrl.length && !travadas.length && (materiais ?? []).some((m) => liberado(lib, m.id))) redirect(rota(v, "/trilha"));
 
   const semFase = materiaisComUrl.filter((m) => !m.fase_id);
   const totalConcluidos = materiaisComUrl.filter((m) => m.concluido).length;
@@ -135,14 +141,34 @@ export default async function TelaModulo({ v, id }: { v: Visao; id: string }) {
           );
         })()}
 
-        <PlayerModulo
+        {(materiaisComUrl.length > 0 || !travadas.length) && <PlayerModulo
           readOnly={v.previa}
           alunoId={v.alunoId}
           grupos={[
             ...(fases ?? []).map((f) => ({ titulo: f.titulo as string | null, itens: materiaisComUrl.filter((m) => m.fase_id === f.id) })),
             { titulo: (fases?.length ?? 0) > 0 ? "Outros" : null, itens: semFase },
           ].filter((g) => g.itens.length)}
-        />
+        />}
+
+        {travadas.length > 0 && (
+          <section className="flex flex-col gap-3">
+            <h2 className="m-0 font-serif text-[22px] font-semibold">{materiaisComUrl.length ? "Próximas semanas" : "Este capítulo ainda não abriu"}</h2>
+            <ul className="m-0 p-0 list-none grid gap-2 sm:grid-cols-2">
+              {travadas.map((f) => (
+                <li key={f.titulo} className="flex items-center justify-between gap-3 rounded-2xl border border-[var(--border)] bg-[var(--surface)] px-4 py-3 opacity-80">
+                  <span className="flex items-center gap-2.5 min-w-0">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true" className="shrink-0 text-[var(--text-secondary)]">
+                      <rect x="4" y="11" width="16" height="10" rx="2" />
+                      <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+                    </svg>
+                    <span className="text-[15px] font-medium truncate">{f.titulo}</span>
+                  </span>
+                  <span className="shrink-0 text-xs font-semibold text-[var(--gold-text)]">{textoTrava(f.trava)}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
       </div>
     </TrilhaProgressProvider>
   );
