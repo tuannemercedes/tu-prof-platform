@@ -2862,5 +2862,424 @@
     ]
    }
   ]
+ },
+ {
+  "titulo": "Módulo 8 · Opinar e aconselhar",
+  "descricao": "Fecha a Ampliação. Três decisões no Casa Común: dar opinião, concordar e discordar, o subjuntivo sem medo, desejos, votos, dúvida, emoções, conselhos com condicional, pero e sino e o debate. Termina com o Desafio da Ampliação.",
+  "capa": "/capas-prontas/negociar.jpg",
+  "fases": [
+   {
+    "titulo": "Boas-vindas",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 0 · «¿Y tú qué opinas?»",
+      "url": null
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 1 · Creo que: dar opinião",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Creo que: dar opinião",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m8/a01-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m8/a01-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · A minha opinião",
+      "url": null,
+      "enunciado": "Escolha um tema atual da sua cidade ou do seu país e grave um áudio de um minuto com a sua opinião e dois motivos. Use três estruturas diferentes de opinião.\n\nVersão profissional: A opinião na reunião. Dê a sua opinião, como numa reunião, sobre uma decisão real da sua área: uma ferramenta nova, uma mudança de processo, um fornecedor. Comece com «a mi modo de ver» ou «desde mi punto de vista».",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 2 · Estoy de acuerdo, no del todo: concordar e discordar",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Estoy de acuerdo, no del todo: concordar e discordar",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m8/a02-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m8/a02-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Concordar e discordar dos colegas",
+      "url": null,
+      "enunciado": "Na comunidade, ouça a Missão da Aula 1 de dois colegas e responda em áudio: concorde em parte com um e discorde com educação do outro, sempre com um motivo.\n\nVersão profissional: Discordar do diretor. Escreva como você discordaria, com respeito, de um diretor que propõe cortar o orçamento do seu projeto pela metade: reconheça, discorde, dê dois motivos e proponha uma alternativa.",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Pronúncia em Foco · Ênfase e tom",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ênfase e tom",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios de escuta (10)",
+      "url": "/chave/m8/pronuncia-exercicios.html",
+      "exercicios": 10
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 3 · O subjuntivo sem medo: como se forma",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · O subjuntivo sem medo: como se forma",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m8/a03-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m8/a03-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O meu quadro do subjuntivo",
+      "url": null,
+      "enunciado": "Monte o seu quadro do subjuntivo: dez verbos que você mais usa no trabalho, com as cinco pessoas. Depois escreva cinco frases com «quiero que» sobre o que você quer que aconteça nesta semana.\n\nVersão profissional: Os subjuntivos de um e-mail. Releia um e-mail que você recebeu de um gestor ou cliente em português e marque os subjuntivos («peço que envie», «é importante que confirme»). Traduza três dessas frases para o espanhol.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 4 · Quiero que, es importante que: desejos e necessidades",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Quiero que, es importante que: desejos e necessidades",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m8/a04-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m8/a04-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O apartamento que eu quero",
+      "url": null,
+      "enunciado": "Imagine que você vai alugar um apartamento numa cidade hispana. Escreva para a imobiliária oito frases com o que você quer, prefere e precisa que o apartamento tenha e que o proprietário faça.\n\nVersão profissional: O briefing para um fornecedor. Escreva o briefing de um projeto para um fornecedor hispano, com seis frases: «Queremos que…, es importante que…, necesitamos que…, les pido que…».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 5 · Ojalá, espero que: esperanças e votos",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ojalá, espero que: esperanças e votos",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m8/a05-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m8/a05-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Os meus «ojalás»",
+      "url": null,
+      "enunciado": "Escreva a sua lista de «ojalás» para o próximo ano: oito frases com ojalá ou espero que, sobre você, a sua família, o seu trabalho e o seu espanhol.\n\nVersão profissional: A mensagem de fim de ano. Escreva a mensagem de fim de ano para um cliente hispano: agradecimento pelo ano, dois votos com «que» ou «espero que» e um desejo para o próximo projeto juntos.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 6 · No creo que: dúvida e negação",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · No creo que: dúvida e negação",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m8/a06-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m8/a06-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Verdades sobre aprender idiomas",
+      "url": null,
+      "enunciado": "Escolha cinco «verdades» que as pessoas repetem sobre aprender idiomas («adulto não aprende», «precisa morar fora») e responda a cada uma com a sua posição: «creo que…» ou «no creo que…», com um motivo.\n\nVersão profissional: Certezas e dúvidas da meta. Analise uma meta da sua área para o próximo trimestre: três frases de certeza («estoy seguro de que…») e três de dúvida («dudo que…», «no creo que…», «es posible que…»).",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 7 · Me alegra que, me preocupa que: emoções",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Me alegra que, me preocupa que: emoções",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m8/a07-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m8/a07-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Três notícias da semana",
+      "url": null,
+      "enunciado": "Grave um áudio de um minuto reagindo a três notícias reais da sua semana, do trabalho, da família ou do país, com três emoções diferentes.\n\nVersão profissional: O feedback em três frases. Escreva um feedback curto para um colega ou fornecedor hispano sobre uma entrega recente: o que alegra, o que preocupa e o que você propõe.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 8 · Yo que tú: conselhos com condicional",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Yo que tú: conselhos com condicional",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m8/a08-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m8/a08-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Três conselhos (destaque)",
+      "url": null,
+      "enunciado": "Missão de destaque do módulo, com prazo de 48 horas. Grave um áudio de até dois minutos dando três conselhos a um amigo que vai morar em outro país: um prático, um sobre trabalho e um sobre como se adaptar. Use três formas diferentes de aconselhar.\n\nVersão profissional: Os primeiros 90 dias. Um colega hispano vai assumir uma função nova na sua empresa. Grave três conselhos para os primeiros 90 dias dele: com quem conversar, o que evitar e o que fazer primeiro.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 9 · Aunque, sin embargo, pero, sino: contrastar ideias",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Aunque, sin embargo, pero, sino: contrastar ideias",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m8/a09-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m8/a09-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O balanço do meu ano",
+      "url": null,
+      "enunciado": "Faça o balanço do seu ano em oito frases, usando pelo menos seis conectores da aula: o que foi difícil, o que foi bom, o que você esperava e o que aconteceu de verdade.\n\nVersão profissional: O balanço do ano no relatório. Escreva o parágrafo «Balance del año» de um relatório para a sua liderança: resultados, um ponto de atenção com «sin embargo», uma correção com «no… sino…» e uma conquista com «a pesar de».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 10 · Debater um tema do dia a dia: a assembleia",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Debater um tema do dia a dia: a assembleia",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m8/a10-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m8/a10-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · A minha intervenção na assembleia",
+      "url": null,
+      "enunciado": "Você é membro do Casa Común. Grave a sua intervenção na assembleia sobre os cachorros, a favor ou contra, em até um minuto e meio, com as cinco partes. Depois responda ao áudio de um colega que escolheu o lado oposto, com uma concessão.\n\nVersão profissional: A intervenção na reunião. Grave a sua intervenção numa reunião sobre um tema real da sua empresa (trabalho híbrido, nova ferramenta, mudança de processo), com posição, dois argumentos, um dado, uma concessão e uma proposta.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aprender a Aprender · Errar na frente dos outros",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Errar na frente dos outros",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Errar na frente dos outros",
+      "url": "/chave/m8/aprender-a-aprender.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Imersão Cultural · O Caribe hispano",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "O espanhol do Caribe (8)",
+      "url": "/chave/m8/imersao.html",
+      "exercicios": 8
+     }
+    ]
+   },
+   {
+    "titulo": "Revisão Inteligente",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · A ata da assembleia",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Caça aos erros e quiz (16)",
+      "url": "/chave/m8/revisao-quiz.html",
+      "exercicios": 16
+     },
+     {
+      "tipo": "html",
+      "titulo": "Semáforo: o que rever",
+      "url": "/chave/m8/revisao-semaforo.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Checkpoint · Um texto de opinião",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Checkpoint: um texto de opinião",
+      "url": "/chave/m8/checkpoint.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Entregar o Checkpoint do Módulo 8",
+      "url": null,
+      "enunciado": "Escreva aqui o seu texto de opinião, de cerca de 120 palavras, nas cinco partes: o tema, um argumento a favor, um contra, a sua posição com uma concessão e uma recomendação. Se quiser, grave também a versão em áudio.\n\nVersão profissional: Um tema do seu trabalho. Se preferir, escreva sobre uma questão real da sua área: trabalho híbrido, uma ferramenta nova, uma mudança de processo.",
+      "entrega": "audio_texto",
+      "conclui_modulo": true
+     }
+    ]
+   },
+   {
+    "titulo": "Desafio da Ampliação",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Desafio da Ampliação: as três partes",
+      "url": "/chave/m8/desafio-da-ampliacao.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Desafio da Ampliação · Parte 1 · Oral",
+      "url": null,
+      "enunciado": "Grave um áudio de até 5 minutos, sem ler, em três blocos: conte uma experiência vivida (cenário e fatos), explique um processo passo a passo e dê a sua opinião sobre um tema, com argumento, concessão e recomendação.",
+      "entrega": "audio"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Desafio da Ampliação · Parte 2 · Escrita",
+      "url": null,
+      "enunciado": "Escreva um e-mail de cerca de 150 palavras a um colega ou gestor hispano recomendando uma entre duas opções reais do seu trabalho: contexto, o que aconteceu, as duas opções comparadas, uma concessão e a recomendação final.",
+      "entrega": "texto"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Desafio da Ampliação · Parte 3 · Espelho",
+      "url": null,
+      "enunciado": "Grave de novo, em até dois minutos, a resposta a «¿Quién eres?», incluindo o que você fez no último ano. Depois ouça as três gravações, uma depois da outra: a do Comece aqui, a do Desafio da Base e a de agora.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Fechamento da Ampliação",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Fechamento da Ampliação: tudo em espanhol a partir de agora",
+      "url": null
+     }
+    ]
+   }
+  ]
  }
 ]
