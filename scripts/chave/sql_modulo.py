@@ -12,7 +12,10 @@ m = {"t": mod["titulo"], "d": mod["descricao"], "c": mod["capa"], "f": [
     {"t": f["titulo"], "i": [[it["tipo"], it["titulo"], it.get("url"), it.get("enunciado"), it.get("entrega"), bool(it.get("conclui_modulo")), it.get("conversa")] for it in f["itens"]]}
     for f in mod["fases"]
 ]}
-lit = json.dumps(m, ensure_ascii=False, separators=(",", ":")).replace("'", "''")
+bruto = json.dumps(m, ensure_ascii=False, separators=(",", ":"))
+# O mesmo conteúdo em JSON, para o banco buscar direto do GitHub (public.inserir_modulo_chave).
+open(os.path.join(AQUI, "..", "..", "supabase", "exemplos", f"espanhol-chave-modulo{n}.json"), "w").write(bruto)
+lit = bruto.replace("'", "''")
 print(f"""-- Espanhol Chave · {mod['titulo']} (gerado por scripts/chave/sql_modulo.py)
 do $$
 declare

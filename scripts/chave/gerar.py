@@ -27,6 +27,8 @@ VOZES = {
     "mx_f2": ("es_AR-daniela-high", None),
     "us_f": ("es_MX-claude-high", None),
     "us_m": ("es_MX-ald-medium", None),
+    "mx_m2": ("es_MX-ald-medium", None),
+    "pe_m": ("es_ES-davefx-medium", None),
 }
 PEDIDOS = {}  # caminho -> (voz, texto)
 
