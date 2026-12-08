@@ -31,6 +31,7 @@ VOZES = {
     "pe_m": ("es_ES-davefx-medium", None),
     "do_f": ("es_MX-claude-high", None),
     "cu_f": ("es_MX-claude-high", None),
+    "mx_m3": ("es_MX-ald-medium", None),
 }
 PEDIDOS = {}  # caminho -> (voz, texto)
 
@@ -41,7 +42,7 @@ AZURE = {
     "co_m": "es-CO-GonzaloNeural", "pe": "es-PE-CamilaNeural", "pe_m": "es-PE-AlexNeural",
     "es": "es-ES-ElviraNeural", "es2": "es-ES-AlvaroNeural", "es3": "es-ES-AlvaroNeural", "br_m": "es-US-AlonsoNeural",
     "us_f": "es-US-PalomaNeural", "us_m": "es-US-AlonsoNeural",
-    "do_f": "es-DO-RamonaNeural", "cu_f": "es-CU-BelkysNeural",
+    "do_f": "es-DO-RamonaNeural", "cu_f": "es-CU-BelkysNeural", "mx_m3": "es-MX-GerardoNeural",
 }
 
 # Textos que não se leem como estão escritos (abreviações de chat etc.).

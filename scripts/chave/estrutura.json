@@ -3664,5 +3664,383 @@
     ]
    }
   ]
+ },
+ {
+  "titulo": "Módulo 10 · Hipóteses e relatos",
+  "descricao": "A Sofía embarca para Madri, o Andrés entra na equipe e a primeira reunião com um cliente dá errado. Passado do passado, hipóteses com «si», imperfecto de subjuntivo, «si hubiera… habría…», discurso indireto, «como si», «ojalá hubiera» e uma história completa com idas e vindas no tempo.",
+  "capa": "/capas-prontas/pronta-globo.jpg",
+  "fases": [
+   {
+    "titulo": "Boas-vindas",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 0 · «¿Y si…?»",
+      "url": null
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 1 · Había terminado: o passado do passado",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Había terminado: o passado do passado",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m10/a01-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m10/a01-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Llegué tarde",
+      "url": null,
+      "enunciado": "Cuenta por escrito una vez que llegaste tarde a algo importante, o que alguien llegó tarde por ti. Usa al menos cuatro verbos en pluscuamperfecto: qué ya había pasado, qué nunca te había pasado, qué te habían dicho.\n\nVersão profissional: El contexto del problema. Explica a tu jefe el contexto de un problema: «Cuando me incorporé al proyecto, el equipo ya había cambiado el alcance dos veces y el cliente no había aprobado el presupuesto…».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 2 · Si tuviera tiempo: hipóteses",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Si tuviera tiempo: hipóteses",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m10/a02-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m10/a02-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Si pudiera vivir en…",
+      "url": null,
+      "enunciado": "Misión destacada del módulo (48 horas). Graba un audio de dos minutos: «Si pudiera vivir en cualquier país hispano, ¿dónde viviría y por qué?». Explica en qué ciudad, qué harías allí, cómo sería tu día y qué extrañarías de Brasil.\n\nVersão profissional: Una propuesta con hipótesis. Graba una propuesta para tu jefe con hipótesis: «Si tuviéramos un equipo en México, podríamos…; si el presupuesto fuera mayor, haríamos…; si el cliente acepta, empezamos en enero».",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 3 · O imperfecto de subjuntivo: formas e usos",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · O imperfecto de subjuntivo: formas e usos",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m10/a03-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m10/a03-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Lo que querían de mí",
+      "url": null,
+      "enunciado": "Escribe ocho frases sobre lo que tus padres o profesores querían, esperaban o te pedían cuando eras niño o niña: «Mis padres querían que yo estudiara…, mi profesora me pedía que…».\n\nVersão profissional: Pedir con delicadeza. Escribe un correo pidiendo algo con delicadeza, usando «me gustaría que» y «te agradecería que» + imperfecto de subjuntivo, por ejemplo, para cambiar una fecha o pedir más información.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 4 · Si hubiera sabido: o que poderia ter sido",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Si hubiera sabido: o que poderia ter sido",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m10/a04-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m10/a04-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Tres decisiones",
+      "url": null,
+      "enunciado": "Piensa en tres decisiones de tu vida y escribe qué habría pasado si hubieras elegido diferente. Al menos una frase con consecuencia en el presente: «Si no me hubiera mudado, ahora…».\n\nVersão profissional: Lecciones aprendidas. Escribe el apartado «Lecciones aprendidas» de un proyecto real: tres frases con «si hubiéramos…, habríamos…» y una propuesta para la próxima vez.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 5 · Habría ido: condicional composto",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Habría ido: condicional composto",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m10/a05-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m10/a05-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Hoy actuaría diferente",
+      "url": null,
+      "enunciado": "Graba un audio de un minuto sobre una situación de tu vida en la que hoy actuarías diferente: qué hiciste, qué habrías hecho, qué deberías haber hecho y qué aprendiste.\n\nVersão profissional: El análisis sin culpables. Conduce, en un audio, el análisis de un proyecto que no salió bien, sin acusar a nadie: empieza por «yo debería haber…», sigue con «habría sido mejor…» y termina con una propuesta.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 6 · Me dijo que: contar o que alguém disse",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Me dijo que: contar o que alguém disse",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m10/a06-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m10/a06-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Una conversación de esta semana",
+      "url": null,
+      "enunciado": "Piensa en una conversación importante de esta semana, con tu familia, un amigo o un colega. Escribe seis frases contando lo que dijo la otra persona, con al menos tres verbos introductorios diferentes.\n\nVersão profissional: El resumen para quien no estuvo. Escribe el resumen de una reunión para alguien que no estuvo: lo que dijo el cliente o el jefe, con «comentó que», «aclaró que», «aseguró que», y lo que se decidió.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aprender a Aprender · Shadowing",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Shadowing",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Shadowing: hablar en sombra",
+      "url": "/chave/m10/aprender-a-aprender.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 7 · Me pidió que: pedidos e perguntas relatados",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Me pidió que: pedidos e perguntas relatados",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m10/a07-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m10/a07-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Mi primer día",
+      "url": null,
+      "enunciado": "Recuerda tu primer día en un trabajo o en un curso. Escribe cinco cosas que te pidieron o te recomendaron y tres preguntas que te hicieron, todo en estilo indirecto.\n\nVersão profissional: Los pedidos del cliente. Escribe a tu equipo el resumen de los pedidos de un cliente después de una reunión: «El cliente nos pidió que…, insistió en que…, preguntó si…, quería saber cuándo…». Termina con los próximos pasos.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 8 · Como si: comparações irreais",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Como si: comparações irreais",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m10/a08-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m10/a08-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Personajes que todos conocemos",
+      "url": null,
+      "enunciado": "Describe, con humor y sin nombres, cinco tipos de personas que todos conocemos: el que habla en las reuniones como si…, el que contesta los correos como si…, el que llega tarde como si… Usa también «como si nada» y «ni que fuera».\n\nVersão profissional: Ante un error. Escribe un párrafo sobre cómo te gustaría que tu equipo actuara ante un error: «Prefiero que hablemos del error como si fuera…, y no como si…».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 9 · Ojalá hubiera: arrependimentos e desejos",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ojalá hubiera: arrependimentos e desejos",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m10/a09-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m10/a09-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Carta a mí mismo",
+      "url": null,
+      "enunciado": "Escribe una carta corta a ti mismo de hace diez años: tres cosas que ojalá hubieras hecho, dos que te habría gustado vivir antes y tres deseos para los próximos años, con «ojalá» + presente.\n\nVersão profissional: El balance constructivo. Escribe un breve balance de un proyecto con un lamento constructivo: «Ojalá hubiéramos…; me habría gustado…; para el próximo proyecto, ojalá podamos…».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Pronúncia em Foco · Ritmo de narración",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ritmo de narración",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ejercicios de escucha (8)",
+      "url": "/chave/m10/pronuncia-exercicios.html",
+      "exercicios": 8
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 10 · Uma história completa, com idas e vindas no tempo",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Uma história completa, com idas e vindas no tempo",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m10/a10-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m10/a10-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · La historia de un cambio",
+      "url": null,
+      "enunciado": "Graba un audio de hasta tres minutos con la historia de un cambio importante en tu vida (una mudanza, un trabajo, una decisión), con las cinco capas y al menos cuatro marcadores de tiempo. Si quieres, empieza por el final. Tienes 48 horas.\n\nVersão profissional: Mi trayectoria. Cuenta tu trayectoria profesional como la contarías en una entrevista o al presentarte ante un equipo nuevo, con las cinco capas y una reflexión final.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Imersão Cultural · Uruguay",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Uruguay (8)",
+      "url": "/chave/m10/imersao.html",
+      "exercicios": 8
+     }
+    ]
+   },
+   {
+    "titulo": "Revisão Inteligente",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · El acta de la reunión",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Caza de errores y quiz (17)",
+      "url": "/chave/m10/revisao-quiz.html",
+      "exercicios": 17
+     },
+     {
+      "tipo": "html",
+      "titulo": "Semáforo: qué repasar",
+      "url": "/chave/m10/revisao-semaforo.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Checkpoint · Contar una conversación real",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Checkpoint: contar una conversación real",
+      "url": "/chave/m10/checkpoint.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Entregar o Checkpoint do Módulo 10",
+      "url": null,
+      "enunciado": "Escribe aquí tu relato de unas 150 palabras, con las cinco partes: contexto, lo que dijo la otra persona, lo que pidió o preguntó, lo que respondiste y una reflexión. Si quieres, graba también la versión en audio.\n\nVersão profissional: Una conversación de trabajo. Si prefieres, cuenta una reunión real con tu jefe, un cliente o un proveedor.",
+      "entrega": "audio_texto",
+      "conclui_modulo": true
+     }
+    ]
+   }
+  ]
  }
 ]
