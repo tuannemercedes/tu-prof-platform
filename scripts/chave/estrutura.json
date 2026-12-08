@@ -4042,5 +4042,383 @@
     ]
    }
   ]
+ },
+ {
+  "titulo": "Módulo 11 · Registro e situações formais",
+  "descricao": "A segunda chance com o senhor Herrera, uma reclamação ao fornecedor, a apresentação para Madri e a primeira reunião regional. Tú, usted e vos, vosotros e voseo, cortesia, e-mail formal, reclamação, perífrases, conectores formais, mudança de registro, cinco sotaques e ligações formais.",
+  "capa": "/capas-prontas/apresentar.jpg",
+  "fases": [
+   {
+    "titulo": "Boas-vindas",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 0 · «¿Cómo le escribo?»",
+      "url": null
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 1 · Tú, usted, vos: o tratamento pelo mundo hispânico",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Tú, usted, vos: o tratamento pelo mundo hispânico",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m11/a01-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m11/a01-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · ¿Tú o usted?",
+      "url": null,
+      "enunciado": "Haz una lista de cinco personas hispanohablantes con las que hablas o podrías hablar, reales o imaginarias, y decide el tratamiento para cada una, explicando por qué en una frase.\n\nVersão profissional: El primer mensaje al cliente. Escribe el primer mensaje a un cliente nuevo de otro país, en usted, y la respuesta que darías si él te pidiera que lo tutearas. Revisa la coherencia de pronombres y posesivos.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 2 · Vosotros e voseo: entender quem fala diferente",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Vosotros e voseo: entender quem fala diferente",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m11/a02-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m11/a02-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · A la caza del voseo",
+      "url": null,
+      "enunciado": "Busca un video corto de un creador de contenido argentino o uruguayo y otro de España. Anota cinco formas de voseo y cinco de vosotros que escuches, con su equivalente con tú o ustedes.\n\nVersão profissional: Dos respuestas. Escribe cómo responderías, en tu propio español, a dos mensajes: uno de una directora de Madrid («¿Podéis enviarme el informe hoy?») y otro de un colega de Buenos Aires («¿Vos tenés el contacto del proveedor?»).",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 3 · Suavizar um pedido: ¿le importaría…?",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Suavizar um pedido: ¿le importaría…?",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m11/a03-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m11/a03-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Dos versiones",
+      "url": null,
+      "enunciado": "Escribe tres pedidos reales que tienes que hacer esta semana, en el trabajo o en la vida, cada uno en dos versiones: una para un amigo y otra para alguien con más jerarquía.\n\nVersão profissional: Pedir más recursos. Graba un audio pidiendo a un director más presupuesto, más plazo o más personas para un proyecto: un recurso de cortesía, una razón clara con un número y una propuesta.",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 4 · E-mail formal: abrir, pedir e fechar",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · E-mail formal: abrir, pedir e fechar",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m11/a04-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m11/a04-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Un correo formal",
+      "url": null,
+      "enunciado": "Escribe un correo formal a una persona que no conoces, por ejemplo, la coordinadora de un curso o un posible proveedor, pidiendo información. Usa las seis partes de la tabla.\n\nVersão profissional: Pedir una reunión. Escribe a un cliente real o posible un correo pidiendo una reunión, con dos opciones de horario y un motivo concreto. Revísalo con las cuatro pasadas del Módulo 9.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 5 · Solicitar, reclamar e agradecer por escrito",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Solicitar, reclamar e agradecer por escrito",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m11/a05-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m11/a05-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Mi reclamación",
+      "url": null,
+      "enunciado": "Misión destacada del módulo (48 horas). Escribe un correo formal de reclamación a una empresa, sobre una situación real o inventada: un vuelo cancelado, un producto defectuoso, un cobro indebido. Usa las seis partes de la reclamación y cierra con «Atentamente».\n\nVersão profissional: Reclamar y agradecer. Escribe la reclamación de tu empresa a un proveedor por un incumplimiento, y después el correo de agradecimiento cuando lo resuelvan.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 6 · Acabo de, vuelvo a, llevo años: perífrases",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Acabo de, vuelvo a, llevo años: perífrases",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m11/a06-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m11/a06-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · La foto de mi vida",
+      "url": null,
+      "enunciado": "Graba un audio de un minuto con la «foto» de tu vida ahora: qué acabas de hacer, qué llevas tiempo haciendo, qué dejaste de hacer, qué volviste a hacer y qué estás a punto de empezar.\n\nVersão profissional: La diapositiva de estado. Prepara la primera diapositiva de un informe de estado de tu proyecto, con cinco frases con perífrasis: «Llevamos…, acabamos de…, seguimos…, estamos a punto de…, dejamos de…».",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 7 · No obstante, por lo tanto: conectores formais",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · No obstante, por lo tanto: conectores formais",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m11/a07-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m11/a07-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · El párrafo de informe",
+      "url": null,
+      "enunciado": "Escribe un párrafo de 100 palabras sobre un tema de tu ciudad o de tu país, como si fuera para un informe: un tema, dos datos, un contraste, una consecuencia y una conclusión, con cinco conectores formales.\n\nVersão profissional: El resumen ejecutivo. Escribe el resumen ejecutivo de un proyecto o de un trimestre de tu área, en un párrafo, con la estructura de la aula. Termina con «en definitiva» y una recomendación.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 8 · O mesmo recado para o amigo e para o diretor",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · O mesmo recado para o amigo e para o diretor",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m11/a08-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m11/a08-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Una noticia, cuatro personas",
+      "url": null,
+      "enunciado": "Elige una noticia de tu vida, por ejemplo, un cambio de casa o un viaje, y escríbela para cuatro personas: un amigo, un familiar mayor, un colega y una persona que no conoces bien.\n\nVersão profissional: Cuatro destinatarios. Elige una noticia real de tu trabajo y escríbela para cuatro destinatarios: chat del equipo, tu jefe directo, la dirección y un cliente. Compara la longitud y el vocabulario de cada versión.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aprender a Aprender · Tu banco de frases",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Tu banco de frases",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Tu banco de frases",
+      "url": "/chave/m11/aprender-a-aprender.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 9 · Ouvir sotaques: Espanha, Rio da Prata, Caribe, México, Andes",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ouvir sotaques: Espanha, Rio da Prata, Caribe, México, Andes",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m11/a09-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m11/a09-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · El acento que más me cuesta",
+      "url": null,
+      "enunciado": "Elige la variedad que más te cuesta entender. Escucha durante la semana tres contenidos cortos de esa región (pódcasts, entrevistas o noticias) y anota en la comunidad tres marcas que reconociste.\n\nVersão profissional: El acento de mi cliente. Elige el acento de tu cliente o colega principal y prepara una lista de diez palabras y expresiones típicas de ese país que te pueden aparecer en reuniones.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 10 · Ligações formais: marcar, confirmar, remarcar",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ligações formais: marcar, confirmar, remarcar",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m11/a10-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m11/a10-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Dos llamadas",
+      "url": null,
+      "enunciado": "Graba dos llamadas simuladas de un minuto cada una: en la primera, marcas una cita con un médico, un abogado o un servicio; en la segunda, la cambias por un imprevisto.\n\nVersão profissional: Marcar con un cliente. Graba la llamada en la que marcas una reunión con un cliente o proveedor real o posible, con presentación, propuesta, negociación de horario y confirmación final.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Pronúncia em Foco · Soletrear y dictar",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Soletrear, dictar y hablar por teléfono",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ejercicios de escucha (9)",
+      "url": "/chave/m11/pronuncia-exercicios.html",
+      "exercicios": 9
+     }
+    ]
+   },
+   {
+    "titulo": "Imersão Cultural · Costa Rica",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Costa Rica y Centroamérica (8)",
+      "url": "/chave/m11/imersao.html",
+      "exercicios": 8
+     }
+    ]
+   },
+   {
+    "titulo": "Revisão Inteligente",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · La bandeja de salida",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Bandeja de salida y quiz (16)",
+      "url": "/chave/m11/revisao-quiz.html",
+      "exercicios": 16
+     },
+     {
+      "tipo": "html",
+      "titulo": "Semáforo: qué repasar",
+      "url": "/chave/m11/revisao-semaforo.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Checkpoint · De lo informal a lo formal",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Checkpoint: de lo informal a lo formal",
+      "url": "/chave/m11/checkpoint.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Entregar o Checkpoint do Módulo 11",
+      "url": null,
+      "enunciado": "Escribe aquí las dos versiones: el mensaje a Laura en registro formal y el mensaje a Andrés en registro informal, sin perder ninguna información.\n\nVersão profissional: Versión ampliada. Si quieres, añade una tercera versión del mensaje a Laura, para el equipo interno.",
+      "entrega": "texto",
+      "conclui_modulo": true
+     }
+    ]
+   }
+  ]
  }
 ]
