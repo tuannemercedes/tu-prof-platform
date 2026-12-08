@@ -23,6 +23,8 @@ export type AcessoPortal = {
   materiaisConsulta: Set<string>;
   /** Módulos inteiros travados pela sequência do programa. */
   modulos: Map<string, Trava>;
+  /** Módulos concluídos nos programas em sequência (entrega do Checkpoint). */
+  concluidos: Set<string>;
 };
 
 type AcessoRow = {
@@ -70,10 +72,11 @@ function semanaNoDia(inicio: string | null, dia: string) {
  */
 export async function getAcessoPortal(supabase: Supa, alunoId: string): Promise<AcessoPortal | null> {
   const [cal, seq] = await Promise.all([calendario(supabase, alunoId), sequencia(supabase, alunoId)]);
-  if (!cal && !seq.modulos.size) return null;
-  const r = cal ?? { fases: new Map(), consulta: new Set<string>(), materiais: new Map(), materiaisConsulta: new Set<string>(), modulos: new Map() };
+  if (!cal && !seq.modulos.size && !seq.concluidos.size) return null;
+  const r = cal ?? { fases: new Map(), consulta: new Set<string>(), materiais: new Map(), materiaisConsulta: new Set<string>(), modulos: new Map(), concluidos: new Set<string>() };
   for (const [id, t] of seq.materiais) if (!r.materiais.has(id)) r.materiais.set(id, t);
   r.modulos = seq.modulos;
+  r.concluidos = seq.concluidos;
   return r;
 }
 
@@ -113,7 +116,7 @@ async function calendario(supabase: Supa, alunoId: string): Promise<AcessoPortal
     if (t) materiais.set(m.id, t);
     else materiaisConsulta.add(m.id);
   }
-  return { fases: travas, consulta, materiais, materiaisConsulta, modulos: new Map() };
+  return { fases: travas, consulta, materiais, materiaisConsulta, modulos: new Map(), concluidos: new Set<string>() };
 }
 
 /**
@@ -123,7 +126,7 @@ async function calendario(supabase: Supa, alunoId: string): Promise<AcessoPortal
  * Não vale para quem recebeu o programa por estar em outro que o inclui (mentoria, Portal…).
  */
 async function sequencia(supabase: Supa, alunoId: string) {
-  const vazio = { modulos: new Map<string, Trava>(), materiais: new Map<string, Trava>() };
+  const vazio = { modulos: new Map<string, Trava>(), materiais: new Map<string, Trava>(), concluidos: new Set<string>() };
   const { data: membros } = await supabase.from("turma_membros").select("turma_id, turmas(sequencial)").eq("aluno_id", alunoId);
   const lista = (membros ?? []) as unknown as { turma_id: string; turmas: { sequencial: boolean } | null }[];
   let progs = lista.filter((m) => m.turmas?.sequencial).map((m) => m.turma_id);
@@ -175,7 +178,7 @@ async function sequencia(supabase: Supa, alunoId: string) {
   }
   const materiais = new Map<string, Trava>();
   for (const [id, t] of modulos) for (const m of porModulo.get(id) ?? []) materiais.set(m.id, t);
-  return { modulos, materiais };
+  return { modulos, materiais, concluidos: new Set(ids.filter(concluido)) };
 }
 
 /** Material aberto para este aluno (sem trava do calendário). */

@@ -375,6 +375,11 @@ export default async function ProgramasPage({ searchParams }: { searchParams: Pr
               </form>
             </div>
 
+            {atual.nome === "Espanhol Chave" && (
+              <Link href="/admin/ponte" className="self-start text-sm font-semibold text-[var(--gold-text)]">
+                Alunos da Ponte (preparação para o Portal) →
+              </Link>
+            )}
             {(temCalendario || atual.sequencial) && (
               <Link
                 href={`/admin/turmas/${atual.id}/calendario`}

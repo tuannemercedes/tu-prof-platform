@@ -359,3 +359,13 @@ export async function resolverPedidoConta(formData: FormData) {
   await supabase.from("pedidos_conta").update({ resolvido_em: new Date().toISOString() }).eq("id", id);
   atualizar(aluno_id);
 }
+
+export async function resolverPedidoRenovacao(formData: FormData) {
+  await requireStaff();
+  const id = txt(formData, "id");
+  const aluno_id = String(formData.get("aluno_id"));
+  if (!id) return;
+  const supabase = await createClient();
+  await supabase.from("pedidos_renovacao").update({ resolvido_em: new Date().toISOString() }).eq("id", id);
+  atualizar(aluno_id);
+}

@@ -9,6 +9,8 @@ import { abertoNoPortal, getAcessoPortal } from "@/lib/portal-acesso";
 import { getLiberados, liberado, nomeDoProfessor, rota, type Visao, filtroAulas } from "@/lib/visao";
 import TarefaItem from "@/components/tarefa-item";
 import PesquisaCartao from "@/components/pesquisa-cartao";
+import AvisoRenovacao from "@/components/aviso-renovacao";
+import { MESES_CONSULTA } from "@/lib/portal-acesso";
 import ClubeCartao from "@/components/clube-cartao";
 import JornadaAluno from "@/components/jornada-aluno";
 import { getColecaoSelos } from "@/lib/selos";
@@ -146,6 +148,27 @@ export default async function TelaInicio({ v }: { v: Visao }) {
   // Só a aula do idioma em que a pessoa está agora (espanhol ou inglês).
   const proxima = (proximas ?? []).find((a) => doIdioma(a.idioma, idioma));
 
+  // Fim do plano: aviso a partir de 30 dias antes (e por um tempo depois que termina), com o pedido de renovação.
+  let renovacao: { fim: string; encerrado: boolean; consultaAte: string | null; pedido: boolean } | null = null;
+  if (!v.previa) {
+    const [{ data: fim }, { data: pedido }, { data: portal }] = await Promise.all([
+      supabase.rpc("meu_fim_de_plano"),
+      supabase.from("pedidos_renovacao").select("id").eq("aluno_id", v.alunoId).is("resolvido_em", null).limit(1),
+      supabase.from("portal_acessos").select("fim").eq("aluno_id", v.alunoId).maybeSingle(),
+    ]);
+    const hoje = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Bahia" }).format(new Date());
+    const dias = fim ? Math.round((Date.parse(fim as string) - Date.parse(hoje)) / 864e5) : null;
+    if (fim && dias !== null && dias <= 30 && dias >= -90) {
+      let consultaAte: string | null = null;
+      if (portal?.fim && portal.fim === fim) {
+        const d = new Date(fim + "T12:00:00Z");
+        d.setUTCMonth(d.getUTCMonth() + MESES_CONSULTA);
+        consultaAte = d.toISOString().slice(0, 10);
+      }
+      renovacao = { fim: fim as string, encerrado: dias < 0, consultaAte, pedido: !!pedido?.length };
+    }
+  }
+
   return (
     <div className="-mx-4 sm:-mx-10 -mt-6 sm:-mt-10">
       <header className="bg-[var(--navy)] text-[var(--on-navy)] px-6 sm:px-10 pt-7 pb-14 flex flex-col gap-1">
@@ -170,6 +193,7 @@ export default async function TelaInicio({ v }: { v: Visao }) {
             </span>
           </div>
         )}
+        {renovacao && <AvisoRenovacao {...renovacao} />}
       </header>
 
       <div className="px-5 sm:px-10">

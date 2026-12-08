@@ -36,6 +36,7 @@ import {
   salvarNotasAluno,
   salvarPrivadoAluno,
   resolverPedidoConta,
+  resolverPedidoRenovacao,
 } from "./actions";
 import Avatar from "@/components/avatar";
 
@@ -88,6 +89,7 @@ export default async function FichaAlunoPage({
     { data: todasNotas },
     { data: privado },
     { data: pedidoExclusao },
+    { data: pedidoRenovacao },
   ] = await Promise.all([
     supabase.from("turma_membros").select("turma_id, turmas(id, nome, idioma)").eq("aluno_id", id),
     supabase
@@ -126,6 +128,7 @@ export default async function FichaAlunoPage({
     // Só volta algo para a fundadora (RLS); para professores, fica vazio.
     supabase.from("aluno_privado").select("empresa, cargo, telefone, email_contato, endereco, observacoes, cidade, linkedin, aniversario").eq("aluno_id", id).maybeSingle(),
     supabase.from("pedidos_conta").select("id, mensagem, criado_em").eq("aluno_id", id).is("resolvido_em", null).maybeSingle(),
+    supabase.from("pedidos_renovacao").select("id, criado_em").eq("aluno_id", id).is("resolvido_em", null).limit(1).maybeSingle(),
   ]);
   const parceira = aluno.dupla_com ? (outrosAlunos ?? []).find((o) => o.id === aluno.dupla_com) : null;
   const nomeParceira = parceira ? (parceira.nome || parceira.email).split(" ")[0] : null;
@@ -237,6 +240,17 @@ export default async function FichaAlunoPage({
               <input type="hidden" name="aluno_id" value={id} />
               <b className="text-[var(--danger-text)]">Pediu a exclusão da conta</b>
               {pedidoExclusao.mensagem && <span className="text-[var(--text-secondary)]">“{pedidoExclusao.mensagem}”</span>}
+              <SubmitButton className="underline font-semibold" pendingText="..." savedText="✓">
+                Marcar como resolvido
+              </SubmitButton>
+            </form>
+          )}
+          {ehAdmin && pedidoRenovacao && (
+            <form action={resolverPedidoRenovacao} className="flex flex-wrap items-center gap-2 rounded-xl bg-[var(--warning-bg)] border border-[var(--gold)] px-3 py-2 text-sm">
+              <input type="hidden" name="id" value={pedidoRenovacao.id} />
+              <input type="hidden" name="aluno_id" value={id} />
+              <b>Quer renovar o plano</b>
+              <span className="text-[var(--text-secondary)]">pediu pelo Início da plataforma</span>
               <SubmitButton className="underline font-semibold" pendingText="..." savedText="✓">
                 Marcar como resolvido
               </SubmitButton>

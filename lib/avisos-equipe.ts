@@ -1,4 +1,5 @@
 import type { createClient } from "@/lib/supabase/server";
+import { fimDoPlano } from "@/lib/financeiro";
 
 // O sino da equipe: o que precisa de ação (fica até ser resolvido) e as
 // novidades desde a última vez que a pessoa abriu o sino. Tudo calculado
@@ -52,6 +53,37 @@ export async function getAvisosEquipe(supabase: Supa, eu: { id: string; role: st
   ((exclusoes ?? []) as unknown as ({ id: string; aluno_id: string; criado_em: string } & ComNome)[]).forEach((p) =>
     pendencias.push({ id: p.id, titulo: `${primeiro(p.profiles?.nome)} pediu a exclusão da conta`, href: `/admin/alunos/${p.aluno_id}`, criadoEm: p.criado_em })
   );
+
+  // Fim de plano (só a fundadora): pedidos de renovação e planos que terminam nos próximos 30 dias.
+  if (admin) {
+    const hoje = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Bahia" }).format(new Date());
+    const em30 = new Date(Date.parse(hoje) + 30 * 864e5).toISOString().slice(0, 10);
+    const [{ data: renovar }, { data: planos }, { data: portal }] = await Promise.all([
+      supabase.from("pedidos_renovacao").select("id, aluno_id, criado_em, profiles(nome)").is("resolvido_em", null).order("criado_em"),
+      supabase.from("planos_alunos").select("id, aluno_id, cliente, inicio, meses").is("encerrado_em", null).not("meses", "is", null),
+      supabase.from("portal_acessos").select("aluno_id, fim, profiles(nome)").gte("fim", hoje).lte("fim", em30),
+    ]);
+    ((renovar ?? []) as unknown as ({ id: string; aluno_id: string; criado_em: string } & ComNome)[]).forEach((p) =>
+      pendencias.push({ id: `r-${p.id}`, titulo: `${primeiro(p.profiles?.nome)} quer renovar o plano`, href: `/admin/alunos/${p.aluno_id}`, criadoEm: p.criado_em })
+    );
+    const dataBR = (iso: string) => iso.split("-").reverse().slice(0, 2).join("/");
+    const avisados = new Set<string>();
+    (planos ?? []).forEach((p) => {
+      const fim = fimDoPlano(p as { inicio: string; meses: number });
+      if (!fim || fim < hoje || fim > em30) return;
+      if (p.aluno_id) avisados.add(p.aluno_id as string);
+      pendencias.push({
+        id: `f-${p.id}`,
+        titulo: `O plano de ${primeiro(p.cliente as string)} termina em ${dataBR(fim)}`,
+        href: p.aluno_id ? `/admin/alunos/${p.aluno_id}` : "/admin/financeiro",
+        criadoEm: "",
+      });
+    });
+    ((portal ?? []) as unknown as ({ aluno_id: string; fim: string } & ComNome)[]).forEach((p) => {
+      if (avisados.has(p.aluno_id)) return;
+      pendencias.push({ id: `fp-${p.aluno_id}`, titulo: `O Portal de ${primeiro(p.profiles?.nome)} termina em ${dataBR(p.fim)}`, href: `/admin/alunos/${p.aluno_id}`, criadoEm: "" });
+    });
+  }
 
   const novidades: AvisoEquipe[] = [];
   ((entregas ?? []) as unknown as ({ tarefa_id: string; aluno_id: string; updated_at: string; tarefas: { texto: string } | null } & ComNome)[]).forEach((e) => {

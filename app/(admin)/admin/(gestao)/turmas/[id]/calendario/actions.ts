@@ -44,6 +44,15 @@ export async function salvarAcessoPortal(formData: FormData) {
     fim: /^\d{4}-\d{2}-\d{2}$/.test(fim) ? fim : null,
     updated_at: new Date().toISOString(),
   });
+  // Renovou depois de o plano acabar: devolve os programas que vêm com o Portal (o Espanhol Chave).
+  const hoje = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Bahia" }).format(new Date());
+  const { data: atual } = await supabase.from("portal_acessos").select("chave_encerrado_em").eq("aluno_id", alunoId).maybeSingle();
+  if (atual?.chave_encerrado_em && (!fim || fim >= hoje)) {
+    const { data: inclui } = await supabase.from("turma_inclui").select("inclui_id").eq("turma_id", turmaId);
+    if (inclui?.length)
+      await supabase.from("turma_membros").upsert(inclui.map((i) => ({ turma_id: i.inclui_id, aluno_id: alunoId })), { onConflict: "turma_id,aluno_id", ignoreDuplicates: true });
+    await supabase.from("portal_acessos").update({ chave_encerrado_em: null }).eq("aluno_id", alunoId);
+  }
   revalidatePath(caminho(turmaId));
 }
 
