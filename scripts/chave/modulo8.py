@@ -86,7 +86,7 @@ def imersao():
         mc("Na versão real, «lo muchachos» é:", ["«los muchachos» com o S mudo", "um erro de gramática", "uma palavra diferente"], 0),
     ]}]
     url, total = pagina_exercicios("m8/imersao.html", "Módulo 8 · Imersão Cultural", "O Caribe hispano",
-        f'Cuba, Porto Rico e República Dominicana: a música, o ritmo da fala e o S que desaparece. <button type="button" class="ouvir" data-ouvir="{audio(lento, "do_f")}">▶ Ouvir a versão lenta</button><br><small>Voz sintética, só para reconhecer o sotaque. Para reconhecer, não para usar: «asere» (amigo, Cuba) e «jevi» (legal, República Dominicana). Para o contato leve da semana: o filme <i>Fresa y chocolate</i> e o documentário <i>Buena Vista Social Club</i> (confira a disponibilidade no streaming) e as músicas de Celia Cruz, Juan Luis Guerra e Bad Bunny. Tarefa leve: ouça uma música com a letra na tela e marque onde o S final desaparece.</small>',
+        f'Cuba, Porto Rico e República Dominicana: a música, o ritmo da fala e o S que desaparece. <button type="button" class="ouvir" data-ouvir="{audio(lento, "do_f")}">▶ Ouvir a versão lenta</button><br><small>Voz sintética, só para reconhecer o sotaque. Para reconhecer, não para usar: «asere» (amigo, Cuba) e «jevi» (legal, República Dominicana). Para o contato leve da semana: o filme <i>Fresa y chocolate</i> e o documentário <i>Buena Vista Social Club</i> (a oferta no streaming muda e alguns títulos não estão no Brasil; se não encontrar, veja o trailer oficial e uma entrevista com quem dirigiu, no YouTube) e as músicas de Celia Cruz, Juan Luis Guerra e Bad Bunny. Tarefa leve: ouça uma música com a letra na tela e marque onde o S final desaparece.</small>',
         secoes, R)
     return {"titulo": "Imersão Cultural · O Caribe hispano", "itens": [{"tipo": "html", "titulo": f"O espanhol do Caribe ({total})", "url": url, "exercicios": total}]}
 
@@ -137,7 +137,7 @@ def checkpoint():
         + '<p class="nota">O monitor comenta em até 2 dias úteis; a correção completa vem no Desafio. Lembrete: a Missão de destaque está na Aula 8 (três conselhos).</p>', R)
     return {"titulo": "Checkpoint · Um texto de opinião", "itens": [
         {"tipo": "html", "titulo": "Checkpoint: um texto de opinião", "url": url},
-        dict(missao("Entregar o Checkpoint do Módulo 8", "Escreva aqui o seu texto de opinião, de cerca de 120 palavras, nas cinco partes: o tema, um argumento a favor, um contra, a sua posição com uma concessão e uma recomendação. Se quiser, grave também a versão em áudio.", ("Um tema do seu trabalho", "Se preferir, escreva sobre uma questão real da sua área: trabalho híbrido, uma ferramenta nova, uma mudança de processo."), "audio_texto"), conclui_modulo=True),
+        missao("Entregar o Checkpoint do Módulo 8", "Escreva aqui o seu texto de opinião, de cerca de 120 palavras, nas cinco partes: o tema, um argumento a favor, um contra, a sua posição com uma concessão e uma recomendação. Se quiser, grave também a versão em áudio.", ("Um tema do seu trabalho", "Se preferir, escreva sobre uma questão real da sua área: trabalho híbrido, uma ferramenta nova, uma mudança de processo."), "audio_texto"),
     ]}
 
 
@@ -156,10 +156,10 @@ def desafio():
             ["Adequação", "O e-mail tem registro profissional e a opinião soa respeitosa", "Registro oscila em alguns trechos", "Tom inadequado para o destinatário"],
         ])
         + '<div class="grid2"><div class="card"><p class="k">A devolutiva</p><p style="margin:0">Um áudio de 4 a 6 minutos, agora em espanhol, com um resumo escrito em português: o que você já faz bem, a comparação das três gravações e até três ajustes, com a aula, a ficha ou as cartas para treinar cada um.</p></div>'
-        + '<div class="card"><p class="k">O Desafio não reprova</p><p style="margin:0">A devolutiva chega em até 3 dias úteis. O Módulo 9 já abre com a entrega do Checkpoint, então você segue estudando enquanto espera. Se o seu objetivo é profissional, pode chegar também o convite para o diagnóstico do Portal.</p></div></div>', R)
+        + '<div class="card"><p class="k">O Desafio não reprova</p><p style="margin:0">A devolutiva chega em até 3 dias úteis. Com ela, abrem o vídeo de Fechamento da Ampliação e o Módulo 9. Se o seu objetivo é profissional, pode chegar também o convite para o diagnóstico do Portal.</p></div></div>', R)
     return {"titulo": "Desafio da Ampliação", "itens": [
         {"tipo": "html", "titulo": "Desafio da Ampliação: as três partes", "url": url},
-        missao("Desafio da Ampliação · Parte 1 · Oral", "Grave um áudio de até 5 minutos, sem ler, em três blocos: conte uma experiência vivida (cenário e fatos), explique um processo passo a passo e dê a sua opinião sobre um tema, com argumento, concessão e recomendação.", entrega="audio"),
+        dict(missao("Desafio da Ampliação · Parte 1 · Oral", "Grave um áudio de até 5 minutos, sem ler, em três blocos: conte uma experiência vivida (cenário e fatos), explique um processo passo a passo e dê a sua opinião sobre um tema, com argumento, concessão e recomendação.", entrega="audio"), conclui_modulo=True),
         missao("Desafio da Ampliação · Parte 2 · Escrita", "Escreva um e-mail de cerca de 150 palavras a um colega ou gestor hispano recomendando uma entre duas opções reais do seu trabalho: contexto, o que aconteceu, as duas opções comparadas, uma concessão e a recomendação final.", entrega="texto"),
         missao("Desafio da Ampliação · Parte 3 · Espelho", "Grave de novo, em até dois minutos, a resposta a «¿Quién eres?», incluindo o que você fez no último ano. Depois ouça as três gravações, uma depois da outra: a do Comece aqui, a do Desafio da Base e a de agora.", entrega="audio"),
     ]}

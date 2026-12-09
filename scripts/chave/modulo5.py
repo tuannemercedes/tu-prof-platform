@@ -53,7 +53,7 @@ def imersao():
         mc("No áudio, o Javier pergunta «¿Habéis estado…?». Ele fala com:", ["vosotros (um grupo, informal)", "usted", "ustedes"], 0),
     ]}]
     url, total = pagina_exercicios("m5/imersao.html", "Módulo 5 · Imersão Cultural", "Espanha: o país do Javier",
-        f'Madri, o ritmo do dia espanhol e a variante que você já reconheceu na Aula 4. <button type="button" class="ouvir" data-ouvir="{audio(trecho, "es2")}">▶ Ouvir o Javier</button><br><small>Voz sintética, usada só para reconhecer o sotaque de Madri. Para o contato leve da semana: o filme <i>Dolor y gloria</i>, de Pedro Almodóvar, com legenda em espanhol (confira a disponibilidade no streaming), e as músicas de Alejandro Sanz e Rosalía. Tarefa leve: anote três frases no perfecto que um personagem usa para falar de «hoy».</small>',
+        f'Madri, o ritmo do dia espanhol e a variante que você já reconheceu na Aula 4. <button type="button" class="ouvir" data-ouvir="{audio(trecho, "es2")}">▶ Ouvir o Javier</button><br><small>Voz sintética, usada só para reconhecer o sotaque de Madri. Para o contato leve da semana: o filme <i>Dolor y gloria</i>, de Pedro Almodóvar, com legenda em espanhol (a oferta no streaming muda e alguns títulos não estão no Brasil; se não encontrar, veja o trailer oficial e uma entrevista com quem dirigiu, no YouTube), e as músicas de Alejandro Sanz e Rosalía. Tarefa leve: anote três frases no perfecto que um personagem usa para falar de «hoy».</small>',
         secoes, R)
     return {"titulo": "Imersão Cultural · Espanha", "itens": [{"tipo": "html", "titulo": f"Espanha e o espanhol de Madri ({total})", "url": url, "exercicios": total}]}
 

@@ -8,8 +8,34 @@ PROGRAMA = "aea9d45a-fc5e-480c-9e40-c19119af054d"  # Espanhol Chave
 n = int(sys.argv[1])
 estrutura = json.load(open(os.path.join(AQUI, "estrutura.json")))
 mod = next(m for m in estrutura if m["titulo"].startswith(f"Módulo {n} ·"))
+
+
+def recursos(it):
+    """Comportamentos especiais da plataforma (materiais.recursos), pelos títulos do roteiro."""
+    t, e, r = it["titulo"], it.get("enunciado") or "", []
+    if it["tipo"] == "missao" and ("destaque" in t.lower() or "Missão de destaque" in e or "Misión destacada" in e):
+        r.append("destaque")
+    if "Parte 3 · Espelho" in t or "Parte 3 · Espejo" in t:
+        r += ["espelho", "quien_eres"]  # mostra as gravações anteriores de «¿Quién eres?» lado a lado
+    if t in ("Desafio da Ampliação · Parte 1 · Oral", "Desafio Final · Parte 1 · Oral"):
+        r.append("devolutiva")  # o comentário desta parte é a devolutiva: abre o que vem depois
+    if t == "Desafio Final · Parte 1 · Oral":
+        r.append("certificado")  # a devolutiva emite o certificado de conclusão
+    if it["tipo"] == "video" and (t.startswith("Vídeo · Fechamento da Ampliação") or t.startswith("Vídeo · Encerramento do Espanhol Chave")):
+        r.append("apos_devolutiva")
+    if t == "Entregar o Checkpoint do Módulo 5":
+        r.append("checkpoint_m5")  # o texto volta na Missão de destaque do Módulo 9
+    if it["tipo"] == "missao" and "Mi texto del Módulo 5" in t:
+        r.append("reescrever_m5")
+    if t == "Entregar o Checkpoint do Módulo 12":
+        r.append("plano_estudo")  # fica no perfil do aluno, para a equipe
+    if it["tipo"] == "video" and n >= 9:
+        r.append("legenda")  # vídeos do Aprofundamento: em espanhol, com legenda em português
+    return r
+
+
 m = {"t": mod["titulo"], "d": mod["descricao"], "c": mod["capa"], "f": [
-    {"t": f["titulo"], "i": [[it["tipo"], it["titulo"], it.get("url"), it.get("enunciado"), it.get("entrega"), bool(it.get("conclui_modulo")), it.get("conversa")] for it in f["itens"]]}
+    {"t": f["titulo"], "i": [[it["tipo"], it["titulo"], it.get("url"), it.get("enunciado"), it.get("entrega"), bool(it.get("conclui_modulo")), it.get("conversa"), recursos(it)] for it in f["itens"]]}
     for f in mod["fases"]
 ]}
 bruto = json.dumps(m, ensure_ascii=False, separators=(",", ":"))
@@ -32,9 +58,10 @@ begin
     ofa := ofa + 1;
     for it in select * from jsonb_array_elements(f->'i') loop
       oi := oi + 1;
-      insert into materiais(materia_id, fase_id, tipo, titulo, url, conteudo_html, entrega, conclui_modulo, ordem, idioma, visivel_todos, conversa)
+      insert into materiais(materia_id, fase_id, tipo, titulo, url, conteudo_html, entrega, conclui_modulo, ordem, idioma, visivel_todos, conversa, recursos)
       values (mid, fid, it->>0, it->>1, it->>2, it->>3, it->>4, (it->>5)::boolean, oi, 'espanhol', false,
-              case when jsonb_typeof(it->6) = 'object' then it->6 else null end) returning id into matid;
+              case when jsonb_typeof(it->6) = 'object' then it->6 else null end,
+              coalesce(array(select jsonb_array_elements_text(it->7)), '{{}}')) returning id into matid;
       insert into material_turmas(material_id, turma_id) values (matid, prog);
     end loop;
   end loop;

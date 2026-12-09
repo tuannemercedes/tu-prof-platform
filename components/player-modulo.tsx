@@ -98,6 +98,9 @@ export default function PlayerModulo({ grupos, readOnly, alunoId }: { grupos: Gr
               alunoId={alunoId}
               readOnly={readOnly}
               fechada={atual.fechada}
+              recursos={atual.recursos ?? []}
+              espelho={atual.espelho ?? []}
+              textoAnterior={atual.textoAnterior ?? null}
               onEnviada={() => marcar(true, atual.id)}
             />
           ) : atual.tipo === "html" && (atual.conteudo_html || paginaEstatica(atual.url)) ? (
@@ -155,6 +158,9 @@ export default function PlayerModulo({ grupos, readOnly, alunoId }: { grupos: Gr
             <p className="p-6 text-sm text-[var(--text-secondary)]">Conteúdo indisponível.</p>
           )}
         </div>
+        {atual.recursos?.includes("legenda") && (
+          <p className="-mt-2 text-sm text-[var(--text-secondary)]">Aula em espanhol, com legenda em português no vídeo.</p>
+        )}
 
         <div className="flex flex-wrap items-center justify-between gap-3">
           <button

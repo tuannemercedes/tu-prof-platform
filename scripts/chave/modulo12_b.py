@@ -107,7 +107,7 @@ AULAS_B = [
         "titulo": "Seu plano de estudo depois do Chave",
         "lead": "Un plan realista para los próximos seis meses: una meta principal concreta, metas intermedias, rutina, recursos y medición.",
         "historia": [
-            mc("La meta principal de Camila:", ["presentar a la dirección de Madrid sin leer", "llegar al C1", "aprender inglés"], 0),
+            mc("La meta principal de Camila:", ["presentar a la dirección de Madrid sin leer", "subir de nivel en un examen", "aprender inglés"], 0),
             mc("Su meta de dos meses:", ["dirigir las reuniones del equipo", "presentar a un cliente", "mudarse a Madrid"], 0),
             mc("¿Cómo mide su progreso?", ["se graba cada mes y compara", "hace un examen cada semana", "no lo mide"], 0),
             mc("«Dentro de seis meses» significa:", ["daqui a seis meses", "há seis meses", "durante seis meses"], 0),
@@ -127,7 +127,7 @@ AULAS_B = [
         "prof": ("Una meta profesional", "Basa tu meta principal en una situación profesional real que vas a vivir en los próximos seis meses: una presentación, una negociación, un viaje, una entrevista."),
         "entrega": "texto",
         "ficha": tabela(["Parte", "Pregunta", "Ejemplo"], [["1 · Meta principal", "¿Qué quiero poder hacer en seis meses?", "Presentar a la dirección sin leer."], ["2 · Metas intermedias", "¿Qué pasos me llevan ahí?", "Dirigir reuniones (2 meses), presentar a un cliente (4 meses)."], ["3 · Rutina", "¿Qué hago cada semana y cuándo?", "Dos pódcasts en el coche, una columna el domingo, el club el jueves."], ["4 · Recursos", "¿Con qué y con quién?", "Club Tu Prof, pódcasts, prensa, banco de frases, lista roja."], ["5 · Medición", "¿Cómo sé que avanzo?", "Una grabación mensual comparada con la anterior."]])
-        + tabela(["Después del Chave", "Para quién"], [["Club Tu Prof", "mantener la conversación cada semana"], ["Portal", "comunicación profesional en reuniones, presentaciones y negociaciones"], ["Mentoría individual", "objetivos muy específicos o puestos de liderazgo"], ["DELE B2", "quien quiere un certificado oficial"]])
+        + tabela(["Después del Chave", "Para quién"], [["Club Tu Prof", "mantener la conversación cada semana"], ["Portal", "comunicación profesional en reuniones, presentaciones y negociaciones"], ["Mentoría individual", "objetivos muy específicos o puestos de liderazgo"], ["DELE", "quien quiere un certificado oficial"]])
         + '<p class="nota">Un plan realista que cumples vale más que un plan ambicioso que abandonas en dos semanas.</p>',
         "banco": ["dentro de seis meses", "la meta principal", "las metas intermedias", "la rutina semanal", "medir el progreso", "lograr", "cumplir un plan", "abandonar", "sin leer", "el DELE"],
         "erros": [("mejorar mi español (meta vaga)", "una situación concreta"), ("en seis meses atrás", "hace seis meses / dentro de seis meses")],

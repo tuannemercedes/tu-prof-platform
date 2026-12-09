@@ -11,7 +11,8 @@ export type Trava =
   | { tipo: "em_breve"; abre: string | null } // ainda não chegou no calendário (abre = data ISO, se a turma já tem início)
   | { tipo: "plano" } // fora do plano do aluno (semestral)
   | { tipo: "encerrado" } // plano terminou
-  | { tipo: "sequencia"; depois: string }; // programa em sequência: abre quando o módulo anterior for concluído
+  | { tipo: "sequencia"; depois: string } // programa em sequência: abre quando o módulo anterior for concluído
+  | { tipo: "devolutiva"; de: string }; // abre com a devolutiva da equipe (Desafio da Ampliação, Desafio Final)
 
 export type AcessoPortal = {
   /** Trava de cada fase do calendário (fases abertas não aparecem). */
@@ -146,22 +147,28 @@ async function sequencia(supabase: Supa, alunoId: string) {
   const ids = [...new Set((pms ?? []).map((p) => p.materia_id as string))];
   if (!ids.length) return vazio;
   const [{ data: mats }, { data: feitos }, { data: entregas }, { data: manuais }] = await Promise.all([
-    supabase.from("materiais").select("id, materia_id, tipo, conclui_modulo").in("materia_id", ids),
+    supabase.from("materiais").select("id, materia_id, tipo, titulo, conclui_modulo, recursos").in("materia_id", ids),
     supabase.from("progresso").select("material_id").eq("aluno_id", alunoId).eq("concluido", true),
-    supabase.from("missao_entregas").select("material_id").eq("aluno_id", alunoId),
+    supabase.from("missao_entregas").select("material_id, comentario_em").eq("aluno_id", alunoId),
     supabase.from("modulo_liberacoes").select("materia_id").eq("aluno_id", alunoId),
   ]);
   const ok = new Set((feitos ?? []).map((f) => f.material_id as string));
   // Missão só conta com entrega de verdade (marcar como concluída não basta).
   const entregues = new Set((entregas ?? []).map((e) => e.material_id as string));
+  // Missão com devolutiva (Desafios): só conta depois do comentário da equipe.
+  const comentadas = new Set((entregas ?? []).filter((e) => e.comentario_em).map((e) => e.material_id as string));
+  type Mat = { id: string; tipo: string; titulo: string; conclui_modulo: boolean; recursos: string[] | null };
+  const comDevolutiva = (m: Mat) => (m.recursos ?? []).includes("devolutiva");
+  const feita = (m: Mat) => (m.tipo === "missao" ? (comDevolutiva(m) ? comentadas.has(m.id) : entregues.has(m.id)) : ok.has(m.id));
+  const nomeDesafio = (m: Mat) => m.titulo.split(" · ")[0];
   const liberadosMao = new Set((manuais ?? []).map((m) => m.materia_id as string));
-  const porModulo = new Map<string, { id: string; tipo: string; conclui_modulo: boolean }[]>();
-  for (const m of mats ?? []) porModulo.set(m.materia_id, [...(porModulo.get(m.materia_id) ?? []), m]);
+  const porModulo = new Map<string, Mat[]>();
+  for (const m of (mats ?? []) as (Mat & { materia_id: string })[]) porModulo.set(m.materia_id, [...(porModulo.get(m.materia_id) ?? []), m]);
   const concluido = (materiaId: string) => {
     const itens = porModulo.get(materiaId) ?? [];
     const fecho = itens.filter((m) => m.conclui_modulo);
     const exigidos = fecho.length ? fecho : itens.filter((m) => m.tipo === "missao");
-    return exigidos.length > 0 && exigidos.every((m) => (m.tipo === "missao" ? entregues.has(m.id) : ok.has(m.id)));
+    return exigidos.length > 0 && exigidos.every(feita);
   };
 
   // Um módulo abre se a equipe o liberou, ou se o anterior está aberto e foi concluído.
@@ -172,12 +179,28 @@ async function sequencia(supabase: Supa, alunoId: string) {
     for (let i = 0; i < seq.length; i++) {
       const id = seq[i].materia_id as string;
       const aberto: boolean = i === 0 || liberadosMao.has(id) || (anteriorAberto && concluido(seq[i - 1].materia_id as string));
-      if (!aberto) modulos.set(id, { tipo: "sequencia", depois: (seq[i - 1].materias as unknown as { titulo: string } | null)?.titulo ?? "o módulo anterior" });
+      if (!aberto) {
+        // Se o anterior já foi entregue e só falta a devolutiva da equipe, a trava diz isso.
+        const pendente = (porModulo.get(seq[i - 1].materia_id as string) ?? []).find((m) => comDevolutiva(m) && entregues.has(m.id) && !comentadas.has(m.id));
+        modulos.set(
+          id,
+          pendente
+            ? { tipo: "devolutiva", de: nomeDesafio(pendente) }
+            : { tipo: "sequencia", depois: (seq[i - 1].materias as unknown as { titulo: string } | null)?.titulo ?? "o módulo anterior" },
+        );
+      }
       anteriorAberto = aberto;
     }
   }
   const materiais = new Map<string, Trava>();
   for (const [id, t] of modulos) for (const m of porModulo.get(id) ?? []) materiais.set(m.id, t);
+  // Dentro de um módulo aberto: o que só abre com a devolutiva (vídeo de Fechamento, Encerramento).
+  for (const [id, itens] of porModulo) {
+    if (modulos.has(id)) continue;
+    const desafio = itens.find(comDevolutiva);
+    if (!desafio || comentadas.has(desafio.id)) continue;
+    for (const m of itens) if ((m.recursos ?? []).includes("apos_devolutiva")) materiais.set(m.id, { tipo: "devolutiva", de: nomeDesafio(desafio) });
+  }
   return { modulos, materiais, concluidos: new Set(ids.filter(concluido)) };
 }
 
@@ -195,6 +218,7 @@ export function textoTrava(t: Trava) {
   if (t.tipo === "plano") return "Disponível no plano anual";
   if (t.tipo === "encerrado") return "Plano encerrado";
   if (t.tipo === "sequencia") return `Abre ao concluir ${t.depois.split(" · ")[0]}`;
+  if (t.tipo === "devolutiva") return `Abre com a devolutiva do ${t.de}`;
   if (!t.abre) return "Abre quando a sua turma começar";
   const [, m, d] = t.abre.split("-");
   return `Abre em ${d}/${m}`;

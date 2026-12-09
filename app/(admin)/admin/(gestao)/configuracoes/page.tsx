@@ -72,8 +72,9 @@ export default async function ConfiguracoesPage({ searchParams }: { searchParams
               ["escola_instagram", "Instagram", "@somostuprof"],
               ["escola_endereco", "Endereço", ""],
               ["escola_assinatura", "Assinatura dos certificados", "Tuanne Mercedes · Fundadora"],
+              ["chave_carga_horaria", "Carga horária do certificado do Espanhol Chave (horas)", "Ainda não definida"],
             ].map(([k, l, ph]) => (
-              <label key={k} className={`flex flex-col gap-1.5 text-[13px] font-semibold ${k === "escola_endereco" || k === "escola_assinatura" ? "sm:col-span-2" : ""}`}>
+              <label key={k} className={`flex flex-col gap-1.5 text-[13px] font-semibold ${k === "escola_endereco" || k === "escola_assinatura" || k === "chave_carga_horaria" ? "sm:col-span-2" : ""}`}>
                 {l}
                 <input name={k} defaultValue={cfg(k)} placeholder={ph} className="h-11 rounded-xl border border-[var(--border-strong)] bg-[var(--surface)] px-3 text-[15px] font-normal" />
               </label>

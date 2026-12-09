@@ -1290,6 +1290,12 @@
 "velocidade": "-6%"
 },
 {
+"arquivo": "public/audio/chave/1a68f9052dbc22fb.mp3",
+"voz": "es-CL-CatalinaNeural",
+"texto": "Les habla Valeria. Para mi reportaje investigué un poco: según el Instituto Cervantes, cerca de seiscientos cuarenta millones de personas pueden comunicarse en español, y quinientos veinte millones lo tienen como lengua materna. Es lengua oficial en veinte países y en Puerto Rico, y convive con muchas otras: el guaraní en Paraguay, el catalán, el gallego y el vasco en España, el quechua en los Andes. Y Guinea Ecuatorial es el único país de África con el español como lengua oficial.",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/chave/1a8f1e3ea6523690.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "entre.",
@@ -9357,12 +9363,6 @@
 "arquivo": "public/audio/chave/b8f6056a52a5ba81.mp3",
 "voz": "es-MX-DaliaNeural",
 "texto": "Llegamos a Lima hace dos años.",
-"velocidade": "-6%"
-},
-{
-"arquivo": "public/audio/chave/b908ee5fe84ce53e.mp3",
-"voz": "es-CL-CatalinaNeural",
-"texto": "Les habla Valeria. Para mi reportaje investigué un poco: según el Instituto Cervantes, cerca de seiscientos millones de personas hablan español. Es lengua oficial en veinte países y en Puerto Rico, y convive con muchas otras: el guaraní en Paraguay, el catalán, el gallego y el vasco en España, el quechua en los Andes. Y Guinea Ecuatorial es el único país de África con el español como lengua oficial.",
 "velocidade": "-6%"
 },
 {

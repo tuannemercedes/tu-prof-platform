@@ -1,3 +1,5 @@
+import ListaRoja from "@/components/lista-roja";
+import { getAcessoPortal } from "@/lib/portal-acesso";
 import { createClient } from "@/lib/supabase/server";
 import { doIdioma, TEXTOS_IDIOMA } from "@/lib/idioma";
 import { getLiberados, liberado, rota, type Visao } from "@/lib/visao";
@@ -17,6 +19,17 @@ type Row = {
   materia_id: string;
   materias: { titulo: string; categoria: string } | null;
 };
+
+// A lista roja aparece no Acervo de quem já tem o Módulo 9 do Espanhol Chave aberto.
+async function dadosListaRoja(supabase: Awaited<ReturnType<typeof createClient>>, v: Visao, lib: Awaited<ReturnType<typeof getLiberados>>) {
+  const { data: m9 } = await supabase.from("materias").select("id, materiais(id)").eq("titulo", "Módulo 9 · Precisão").maybeSingle();
+  const ids = ((m9?.materiais ?? []) as { id: string }[]).map((x) => x.id);
+  if (!m9 || !ids.some((id) => liberado(lib, id))) return null;
+  const acesso = await getAcessoPortal(supabase, v.alunoId);
+  if (acesso?.modulos.has(m9.id)) return null;
+  const { data } = await supabase.from("lista_roja").select("id, erro, correcao").eq("aluno_id", v.alunoId).order("created_at");
+  return data ?? [];
+}
 
 export default async function TelaAcervo({ v, aba }: { v: Visao; aba?: string }) {
   const supabase = await createClient();
@@ -73,6 +86,8 @@ export default async function TelaAcervo({ v, aba }: { v: Visao; aba?: string })
     });
   });
 
+  const listaRoja = idioma === "espanhol" ? await dadosListaRoja(supabase, v, lib) : null;
+
   return (
     <div>
       <div className="space-y-1.5 mb-5">
@@ -81,6 +96,7 @@ export default async function TelaAcervo({ v, aba }: { v: Visao; aba?: string })
           {TEXTOS_IDIOMA[idioma].foraDaAula}
         </h1>
       </div>
+      {listaRoja && <ListaRoja proprios={listaRoja} readOnly={v.previa} />}
       <AcervoGaleria itens={itens} abaInicial={aba === "biblioteca" ? "biblioteca" : "fia"} />
     </div>
   );

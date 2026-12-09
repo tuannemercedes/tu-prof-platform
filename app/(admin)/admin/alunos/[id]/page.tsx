@@ -130,6 +130,18 @@ export default async function FichaAlunoPage({
     supabase.from("pedidos_conta").select("id, mensagem, criado_em").eq("aluno_id", id).is("resolvido_em", null).maybeSingle(),
     supabase.from("pedidos_renovacao").select("id, criado_em").eq("aluno_id", id).is("resolvido_em", null).limit(1).maybeSingle(),
   ]);
+  // Plano de estudo do Checkpoint do Módulo 12 do Espanhol Chave (base da devolutiva final).
+  const { data: fontePlano } = await supabase.from("materiais").select("id").contains("recursos", ["plano_estudo"]).limit(1).maybeSingle();
+  const { data: planoEstudo } = fontePlano
+    ? await supabase
+        .from("missao_entregas")
+        .select("texto, created_at")
+        .eq("aluno_id", id)
+        .eq("material_id", fontePlano.id)
+        .order("created_at", { ascending: false })
+        .limit(1)
+        .maybeSingle()
+    : { data: null };
   const parceira = aluno.dupla_com ? (outrosAlunos ?? []).find((o) => o.id === aluno.dupla_com) : null;
   const nomeParceira = parceira ? (parceira.nome || parceira.email).split(" ")[0] : null;
 
@@ -265,6 +277,18 @@ export default async function FichaAlunoPage({
               </Link>
               <span className="text-[var(--text-secondary)]"> · aulas, remarcações e registros valem para as duas</span>
             </span>
+          )}
+          {planoEstudo?.texto && (
+            <details className="rounded-xl border border-[var(--border)] px-3 py-2 text-sm">
+              <summary className="cursor-pointer font-semibold">
+                Plano de estudo para depois do Chave{" "}
+                <span className="font-normal text-[var(--text-secondary)]">
+                  · Checkpoint do Módulo 12, {new Date(planoEstudo.created_at).toLocaleDateString("pt-BR", { timeZone: "America/Bahia" })}
+                </span>
+              </summary>
+              <p className="m-0 mt-2 whitespace-pre-wrap text-[15px]">{planoEstudo.texto}</p>
+              <p className="m-0 mt-2 text-[var(--text-secondary)]">Use na devolutiva final para indicar Club Tu Prof, Portal, mentoria ou DELE.</p>
+            </details>
           )}
           {eu?.role === "admin" && aluno.email.endsWith(".invalid") && !aluno.email.startsWith("demonstracao@") && (
             <form action={alterarEmail} className="flex flex-wrap items-center gap-2 text-sm">

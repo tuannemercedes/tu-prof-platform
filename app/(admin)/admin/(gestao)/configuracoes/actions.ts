@@ -43,7 +43,7 @@ export async function salvarCompetencias(formData: FormData) {
   revalidatePath("/admin/configuracoes");
 }
 
-const CHAVES_ESCOLA = ["escola_nome", "escola_cnpj", "escola_email", "escola_whatsapp", "escola_site", "escola_instagram", "escola_endereco", "escola_assinatura"];
+const CHAVES_ESCOLA = ["escola_nome", "escola_cnpj", "escola_email", "escola_whatsapp", "escola_site", "escola_instagram", "escola_endereco", "escola_assinatura", "chave_carga_horaria"];
 
 export async function salvarEscola(formData: FormData) {
   await requireAdmin();

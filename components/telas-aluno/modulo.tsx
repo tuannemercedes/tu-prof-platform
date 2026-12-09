@@ -17,7 +17,7 @@ export default async function TelaModulo({ v, id }: { v: Visao; id: string }) {
     supabase.from("materias").select("id, titulo, capa_path, descricao").eq("id", id).single(),
     supabase
       .from("materiais")
-      .select("id, titulo, tipo, conteudo_html, arquivo_path, capa_path, url, ordem, fase_id, idioma, entrega, conversa")
+      .select("id, titulo, tipo, conteudo_html, arquivo_path, capa_path, url, ordem, fase_id, idioma, entrega, conversa, recursos")
       .eq("materia_id", id)
       .order("ordem")
       .order("created_at"),
@@ -43,6 +43,63 @@ export default async function TelaModulo({ v, id }: { v: Visao; id: string }) {
       audioUrl: e.audio_path ? ((await supabase.storage.from("entregas").createSignedUrl(e.audio_path, 3600)).data?.signedUrl ?? null) : null,
     })),
   );
+
+  // Recursos especiais do Espanhol Chave: o espelho de «¿Quién eres?» e a reescrita do Checkpoint do Módulo 5.
+  const recursosDe = (m: { recursos?: string[] | null }) => m.recursos ?? [];
+  const assinar = async (path: string | null) =>
+    path ? ((await supabase.storage.from("entregas").createSignedUrl(path, 3600)).data?.signedUrl ?? null) : null;
+  const rotuloEspelho = (titulo: string) =>
+    titulo.startsWith("Gravação de partida")
+      ? "Comece aqui"
+      : titulo.startsWith("Desafio da Base")
+        ? "Desafio da Base"
+        : titulo.startsWith("Desafio da Ampliação")
+          ? "Desafio da Ampliação"
+          : titulo.startsWith("Desafio Final")
+            ? "Desafio Final"
+            : titulo;
+  async function gravacoesEspelho(materialAtual: string) {
+    const { data: fontes } = await supabase.from("materiais").select("id, titulo").contains("recursos", ["quien_eres"]);
+    const ids = (fontes ?? []).map((f) => f.id).filter((x) => x !== materialAtual);
+    if (!ids.length) return [];
+    const { data: es } = await supabase
+      .from("missao_entregas")
+      .select("material_id, created_at, audio_path")
+      .eq("aluno_id", v.alunoId)
+      .in("material_id", ids)
+      .order("created_at", { ascending: false });
+    // A última entrega de cada gravação, da mais antiga para a mais recente.
+    const ultima = new Map<string, { material_id: string; created_at: string; audio_path: string | null }>();
+    for (const e of es ?? []) if (!ultima.has(e.material_id)) ultima.set(e.material_id, e);
+    const lista = [...ultima.values()].sort((a, b) => a.created_at.localeCompare(b.created_at));
+    return Promise.all(
+      lista.map(async (e) => ({
+        titulo: rotuloEspelho((fontes ?? []).find((f) => f.id === e.material_id)?.titulo ?? ""),
+        data: e.created_at,
+        audioUrl: await assinar(e.audio_path),
+      })),
+    );
+  }
+  async function textoCheckpointM5() {
+    const { data: fonte } = await supabase.from("materiais").select("id, titulo").contains("recursos", ["checkpoint_m5"]).limit(1).maybeSingle();
+    if (!fonte) return null;
+    const { data: e } = await supabase
+      .from("missao_entregas")
+      .select("texto, created_at")
+      .eq("aluno_id", v.alunoId)
+      .eq("material_id", fonte.id)
+      .not("texto", "is", null)
+      .order("created_at", { ascending: false })
+      .limit(1)
+      .maybeSingle();
+    return e?.texto ? { titulo: "Checkpoint del Módulo 5", texto: e.texto as string, data: e.created_at as string } : null;
+  }
+  const precisaEspelho = (materiais ?? []).find((m) => recursosDe(m).includes("espelho"));
+  const precisaTexto = (materiais ?? []).some((m) => recursosDe(m).includes("reescrever_m5"));
+  const [espelho, textoAnterior] = await Promise.all([
+    precisaEspelho ? gravacoesEspelho(precisaEspelho.id) : Promise.resolve([]),
+    precisaTexto ? textoCheckpointM5() : Promise.resolve(null),
+  ]);
 
   const progressoMap = new Map((progresso ?? []).map((p) => [p.material_id, p.concluido]));
 
@@ -70,6 +127,9 @@ export default async function TelaModulo({ v, id }: { v: Visao; id: string }) {
           conversa: m.tipo === "missao" ? (m.conversa as Conversa | null) : null,
           fechada: m.tipo === "missao" && !!acesso?.materiaisConsulta.has(m.id),
           entregas: m.tipo === "missao" ? entregas.filter((e) => e.material_id === m.id) : undefined,
+          recursos: recursosDe(m),
+          espelho: recursosDe(m).includes("espelho") ? espelho : undefined,
+          textoAnterior: recursosDe(m).includes("reescrever_m5") ? textoAnterior : null,
         };
       }),
   );

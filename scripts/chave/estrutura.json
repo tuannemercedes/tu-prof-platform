@@ -3234,8 +3234,7 @@
       "titulo": "Entregar o Checkpoint do Módulo 8",
       "url": null,
       "enunciado": "Escreva aqui o seu texto de opinião, de cerca de 120 palavras, nas cinco partes: o tema, um argumento a favor, um contra, a sua posição com uma concessão e uma recomendação. Se quiser, grave também a versão em áudio.\n\nVersão profissional: Um tema do seu trabalho. Se preferir, escreva sobre uma questão real da sua área: trabalho híbrido, uma ferramenta nova, uma mudança de processo.",
-      "entrega": "audio_texto",
-      "conclui_modulo": true
+      "entrega": "audio_texto"
      }
     ]
    },
@@ -3252,7 +3251,8 @@
       "titulo": "Desafio da Ampliação · Parte 1 · Oral",
       "url": null,
       "enunciado": "Grave um áudio de até 5 minutos, sem ler, em três blocos: conte uma experiência vivida (cenário e fatos), explique um processo passo a passo e dê a sua opinião sobre um tema, com argumento, concessão e recomendação.",
-      "entrega": "audio"
+      "entrega": "audio",
+      "conclui_modulo": true
      },
      {
       "tipo": "missao",

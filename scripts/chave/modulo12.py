@@ -70,11 +70,11 @@ def aprender():
 
 
 def imersao():
-    lento = ("Les habla Valeria. Para mi reportaje investigué un poco: según el Instituto Cervantes, cerca de seiscientos millones de personas hablan español. "
+    lento = ("Les habla Valeria. Para mi reportaje investigué un poco: según el Instituto Cervantes, cerca de seiscientos cuarenta millones de personas pueden comunicarse en español, y quinientos veinte millones lo tienen como lengua materna. "
              "Es lengua oficial en veinte países y en Puerto Rico, y convive con muchas otras: el guaraní en Paraguay, el catalán, el gallego y el vasco en España, el quechua en los Andes. "
              "Y Guinea Ecuatorial es el único país de África con el español como lengua oficial.")
     secoes = [{"titulo": "El español en el mundo", "sub": "Escucha a Valeria, arriba, y responde.", "itens": [
-        mc("Según el Instituto Cervantes, hablan español cerca de:", ["600 millones de personas", "60 millones", "2.000 millones"], 0),
+        mc("Según el Instituto Cervantes (anuario 2026), pueden comunicarse en español cerca de:", ["640 millones de personas", "60 millones", "2.000 millones"], 0, "De ellas, unos 520 millones lo tienen como lengua materna."),
         mc("El español es lengua oficial en:", ["20 países y Puerto Rico", "5 países", "50 países"], 0),
         mc("En Paraguay, la lengua cooficial que habla gran parte de la población es:", ["el guaraní", "el portugués", "el quechua"], 0),
         mc("El único país de África con el español como lengua oficial:", ["Guinea Ecuatorial", "Marruecos", "Angola"], 0),
