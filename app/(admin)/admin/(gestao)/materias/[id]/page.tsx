@@ -147,7 +147,7 @@ export default async function MateriaDetailPage({
           <form action={excluirModulo}>
             <input type="hidden" name="id" value={id} />
             <BotaoConfirmar
-              mensagem={`Excluir o módulo “${materia.titulo}” com todas as ${total} aulas? Isso não pode ser desfeito.`}
+              mensagem={`Excluir o módulo “${materia.titulo}” com todos os ${total} itens? Isso não pode ser desfeito.`}
               className={`${botaoLinha} text-[var(--danger-text)]`}
             >
               Excluir
@@ -166,7 +166,7 @@ export default async function MateriaDetailPage({
       <form action={salvarDadosModulo} className="flex flex-col gap-3">
         <input type="hidden" name="id" value={id} />
         <span className="text-xs tracking-[0.1em] uppercase text-[var(--gold-text)] font-semibold">
-          Módulo · {total} {total === 1 ? "aula" : "aulas"}
+          Módulo · {total} {total === 1 ? "item" : "itens"}
         </span>
         <input
           name="titulo"
@@ -304,7 +304,7 @@ export default async function MateriaDetailPage({
                   <SubmitButton className="h-8 px-3 rounded-lg border border-[var(--border-strong)] text-xs font-semibold">Renomear</SubmitButton>
                 </form>
                 <span className="text-xs text-[var(--text-secondary)]">
-                  {materiaisDaFase.length} {materiaisDaFase.length === 1 ? "aula" : "aulas"}
+                  {materiaisDaFase.length} {materiaisDaFase.length === 1 ? "item" : "itens"}
                 </span>
                 <form action={deleteFase}>
                   <input type="hidden" name="id" value={fase.id} />

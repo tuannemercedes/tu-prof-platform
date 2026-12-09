@@ -108,6 +108,8 @@ export default async function TelaTrilha({ v, programa }: { v: Visao; programa?:
   const total = trilhas.reduce((a, t) => a + t.total, 0);
   const feitos = trilhas.reduce((a, t) => a + t.concluidos, 0);
   const geral = pct(feitos, total);
+  const aulas = trilhas.reduce((a, t) => a + t.aulas, 0);
+  const aulasFeitas = trilhas.reduce((a, t) => a + t.aulasConcluidas, 0);
 
   return (
     <div>
@@ -148,7 +150,9 @@ export default async function TelaTrilha({ v, programa }: { v: Visao; programa?:
             </div>
             <div>
               <p className="text-[15px] font-semibold">
-                {feitos} de {total} aulas concluídas
+                {aulas
+                  ? `${aulasFeitas} de ${aulas} aulas · ${feitos} de ${total} atividades`
+                  : `${feitos} de ${total} atividades concluídas`}
               </p>
               <p className="text-sm text-[var(--on-navy-muted)]">
                 {v.objetivo ? `Meta: ${v.objetivo}` : "Continue no seu ritmo."}

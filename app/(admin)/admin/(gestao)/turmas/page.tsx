@@ -291,7 +291,7 @@ export default async function ProgramasPage({ searchParams }: { searchParams: Pr
                     {m.titulo}
                   </Link>
                   <span className="text-[13px] text-[var(--text-secondary)]">
-                    {nMateriais(m)} {nMateriais(m) === 1 ? "aula" : "aulas"}
+                    {nMateriais(m)} {nMateriais(m) === 1 ? "item" : "itens"}
                   </span>
                   <form action={removerModulo}>
                     <input type="hidden" name="turma_id" value={atual.id} />
