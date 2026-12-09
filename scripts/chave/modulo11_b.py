@@ -137,7 +137,7 @@ AULAS_B = [
         ],
         "missao": ("El acento que más me cuesta", "Elige la variedad que más te cuesta entender. Escucha durante la semana tres contenidos cortos de esa región (pódcasts, entrevistas o noticias) y anota en la comunidad tres marcas que reconociste."),
         "prof": ("El acento de mi cliente", "Elige el acento de tu cliente o colega principal y prepara una lista de diez palabras y expresiones típicas de ese país que te pueden aparecer en reuniones."),
-        "entrega": "texto",
+        "entrega": "feito",
         "ficha": tabela(["Variedad", "Sonidos", "Gramática y palabras"], [
             ["España (centro y norte)", "«z» y «ce, ci» como «th»; jota fuerte; a veces «-ado» suena «-ao»", "vosotros; perfecto para «hoy»; vale, ordenador, coche"],
             ["Río de la Plata", "«ll» e «y» como «sh» (sho, cashe); entonación parecida al italiano", "vos; che; dale; bárbaro; acá"],

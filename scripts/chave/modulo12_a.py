@@ -160,7 +160,7 @@ AULAS_A = [
         ],
         "missao": ("Humor en español", "Mira diez minutos de un monólogo de comedia o de una serie de humor en español, con subtítulos en español. Anota tres momentos de ironía o exageración y explica en la comunidad por qué son graciosos."),
         "prof": ("El brindis", "Escribe un brindis o unas palabras de agradecimiento de un minuto para el fin de un proyecto, con una broma ligera sobre una dificultad que el equipo superó y una vuelta a lo serio."),
-        "entrega": "audio_texto",
+        "entrega": "feito",
         "ficha": tabela(["Recurso", "Cómo se reconoce", "Ejemplo"], [
             ["ironía", "se dice lo contrario, con tono exagerado o seco", "«Un comienzo brillante.» · «¡Qué bien, otra reunión!»"],
             ["exageración", "números o comparaciones imposibles", "«Te lo dije mil veces.» · «Tardó un siglo.»"],

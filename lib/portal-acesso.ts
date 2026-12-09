@@ -73,7 +73,7 @@ function semanaNoDia(inicio: string | null, dia: string) {
  */
 export async function getAcessoPortal(supabase: Supa, alunoId: string): Promise<AcessoPortal | null> {
   const [cal, seq] = await Promise.all([calendario(supabase, alunoId), sequencia(supabase, alunoId)]);
-  if (!cal && !seq.modulos.size && !seq.concluidos.size) return null;
+  if (!cal && !seq.modulos.size && !seq.concluidos.size && !seq.materiais.size) return null;
   const r = cal ?? { fases: new Map(), consulta: new Set<string>(), materiais: new Map(), materiaisConsulta: new Set<string>(), modulos: new Map(), concluidos: new Set<string>() };
   for (const [id, t] of seq.materiais) if (!r.materiais.has(id)) r.materiais.set(id, t);
   r.modulos = seq.modulos;

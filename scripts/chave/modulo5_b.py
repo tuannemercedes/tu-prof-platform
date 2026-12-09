@@ -122,7 +122,7 @@ AULAS_B = [
         ],
         "missao": ("Reagir aos colegas", "Na comunidade, ouça os áudios de imprevistos que os colegas gravaram na Aula 9. Responda a três deles com uma reação e uma pergunta diferente em cada um."),
         "prof": ("Escuta ativa na reunião", "Escreva como você reagiria a três notícias de um colega estrangeiro (um cliente novo, um atraso, uma promoção) com uma reação adequada ao trabalho e uma pergunta de acompanhamento."),
-        "entrega": "texto",
+        "entrega": "feito",
         "ficha": tabela(["Reação", "Expressões"], [["surpresa", "¿En serio? · ¡No me digas! · ¿De verdad? · ¡No puede ser!"], ["alegria", "¡Qué bien! · ¡Qué buena noticia! · ¡Qué suerte! · ¡Me alegro mucho!"], ["pena", "¡Qué pena! · ¡Qué lástima! · ¡Qué mala suerte! · Lo siento mucho."], ["preocupação", "¡Uf! · ¡Ay, no! · ¡Vaya!"], ["continuar", "¿Y qué pasó? · ¿Y entonces? · ¿Y después? · ¿Y qué te dijeron?"]])
         + '<div class="grid2"><div class="card"><p class="k">«Que legal!» por país</p><p style="margin:0"><span class="es">¡Qué padre!</span> (México) · <span class="es">¡Qué chévere!</span> (Colômbia) · <span class="es">¡Qué bacán!</span> (Chile e Peru) · <span class="es">¡Qué bien!</span> (em todo lugar)</p></div>'
         + '<div class="card dark"><p class="k">A fórmula</p><p style="margin:0">Reação + pergunta: <span class="es">¡Qué suerte! ¿Y cuándo empiezan?</span></p></div></div>',

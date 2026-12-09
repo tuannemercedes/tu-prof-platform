@@ -58,7 +58,7 @@ AULAS_A = [
         ],
         "missao": ("Concordar e discordar dos colegas", "Na comunidade, ouça a Missão da Aula 1 de dois colegas e responda em áudio: concorde em parte com um e discorde com educação do outro, sempre com um motivo."),
         "prof": ("Discordar do diretor", "Escreva como você discordaria, com respeito, de um diretor que propõe cortar o orçamento do seu projeto pela metade: reconheça, discorde, dê dois motivos e proponha uma alternativa."),
-        "entrega": "audio_texto",
+        "entrega": "feito",
         "ficha": tabela(["Grau", "Estruturas"], [["concordar", "estoy de acuerdo (contigo, con usted) · tienes razón · exacto · eso es · claro"], ["concordar em parte", "en parte sí · no del todo · depende · sí, pero… · en eso tienes razón, pero…"], ["discordar com suavidade", "entiendo tu punto, pero… · yo no lo veo así · no estoy muy seguro · yo lo veo de otra manera"], ["discordar com firmeza", "no estoy de acuerdo · no tiene sentido · para nada"]])
         + '<div class="grid2"><div class="card dark"><p class="k">A ordem que evita atrito</p><p style="margin:0">Reconheça, discorde, dê um motivo: <span class="es">Entiendo tu punto, pero yo no lo veo así, porque…</span></p></div>'
         + '<div class="card"><p class="k">O tom</p><p style="margin:0">Em geral, na América Latina um «no» seco soa mais duro do que no Brasil; com a Espanha, a conversa tende a ser mais direta.</p></div></div>',
