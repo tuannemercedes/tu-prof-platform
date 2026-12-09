@@ -1,0 +1,2714 @@
+[
+{
+"arquivo": "public/audio/cartas/c6fe17555e5a9bc5.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¡Buen fin de semana!",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/5178d6951cdccb3f.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¡Qué gusto verte!",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/c9179aadfb22f4be.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¡Qué lástima!",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/4d641374c51d8fe7.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¡Trato hecho!",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/169a32bcacaf113e.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿A qué hora sale el autobús?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/26b8d8f9ffae4543.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Aceptan pago en cuotas?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/78880edf86ff7c05.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Agendamos una reunión de seguimiento?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/450ee3b58bcce56c.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Alguien quiere añadir algo?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/c5337445b804f8a0.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Cerramos el trato?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/b6a1c851bdf6fd7c.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Cuál es el margen bruto?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/87a56c52bcc82f2b.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Cuál es el orden del día?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/ed379e6c404d3dfd.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Cuál fue el retorno de la inversión?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/2698ef828a1f3d5f.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Cuáles son los próximos pasos?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/cdb3a88287991a73.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Cuánto cuesta el pasaje?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/fd1fd1f1250b9e8d.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Dónde está la puerta de embarque?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/23e20ec741903e62.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Dónde puedo cambiar dinero?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/9dbb739321edcfc6.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Dónde queda el metro?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/4432a123c583c9b7.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿El cliente está contento con el servicio?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/ff73f1d275723124.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿El desayuno está incluido?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/9a7875986813ce85.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Empezamos?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/f1de6838bb38a713.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿En qué te puedo ayudar?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/4b759aaa5cf2e659.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿La propina está incluida?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/eeab62efd564d461.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Me echas una mano con esto?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/48e033e1a63f89b9.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Me puede pedir un taxi?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/331dbd694f9600ef.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Me trae la cuenta, por favor?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/4e9915d57dea894d.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Nos alineamos sobre esto?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/50edd8f9510f0185.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Nos vemos un día de estos?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/717200a899272f8a.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Podemos pagarlo en cuotas?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/a07193e1ac4247d7.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Podrías repetirlo, por favor?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/d1ed3e0cb2432b9d.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Puede confirmar la recepción del pago?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/0886db9df5d039e7.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Qué hora es?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/d20edda569984331.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Qué les parece?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/e68488f3a34010fd.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Qué margen tenemos?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/a1d8f85d04e71691.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Quién va a revisar el código?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/3c9f965ea49a5a2d.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Tienen habitaciones disponibles para hoy?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/9008de4247adffac.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "¿Ya está funcionando?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/d4a46905e26167a7.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Abrimos una vacante de analista.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/16e54c835e0d418d.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Aumentó la morosidad.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/42351f7f06ef90e8.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Ayer corregimos el error.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/a2381f2df9a2cf37.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Ayer fui al cine y comí palomitas.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/f33582a56a4415ee.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Bajó la tasa de conversión.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/63cbee43705029b3.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Cualquier cosa, me escribes.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/e71edc15a97bdc6f.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Cuentas por pagar y por cobrar",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/638243776670a025.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Cumplimos el objetivo del trimestre.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/33eb791008955bd5.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Déjalo, yo me encargo.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/e6f6b12fd5d0e6c6.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Dejemos este tema para otra reunión.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/6ed6495ec99ec62b.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Disculpa las molestias.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/5b144fdded3db8a0.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Disculpe las molestias.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/4bd6ea677e829845.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El candidato se puso nervioso.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/7cfe13b19c48befb.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El cliente está atrasado con los pagos.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/82294718ac9b0b19.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El cliente está muy molesto.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/5ac5f1bd78ba824d.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El cliente pidió un cambio en el logo.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/6894d68bab6106c2.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El currículum del candidato es muy bueno.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/a92e7f3a08896603.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Él es el responsable del proyecto.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/ffba83cae0ee6031.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El estado de resultados del trimestre",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/9b0200039c52da0f.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El flujo de caja está ajustado.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/ecb69a44a6fc833b.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El gerente me ofreció una inversión.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/677ce60d7d8b4d01.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El guía es muy listo.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/1d82e16029c4fe04.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El horario es de ocho a cinco.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/7aed64ff62b387b8.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El importe de la factura es incorrecto.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/982c712a9f689970.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El onboarding dura dos semanas.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/109aefc2040b86f1.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El pago se acredita el viernes.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/bb06404a1148e433.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El paseo en barco fue precioso.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/093e93ec5d26a68d.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El plazo es corto, me da miedo no lograrlo.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/82f42697fc20cd93.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El proceso de selección tiene tres etapas.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/0b5167a374fd7c8e.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El programa se colgó.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/b7cef899f89f83a1.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El proveedor me hizo un descuento.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/746b20976701663e.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El público objetivo son los jóvenes.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/5615eb0c2960a51a.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El servidor va lento.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/13d0dcbbdef5e5de.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El sistema está caído.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/1258a2f633367eff.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El sueldo está acorde con el mercado.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/7a4215b06628b452.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El texto tiene muchas erratas.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/24a3e750c2be0295.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El video se hizo viral.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/67e70ef834949350.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "El vuelo tiene retraso.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/a178a045aa3bba60.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Ella es muy quisquillosa con la comida.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/ab161dc0e61e4089.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Ella renunció.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/69323f3d513bdaba.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Embudo de ventas",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/40c80a5e8053ea2a.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "En resumen.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/7eb25a27e40bc6f5.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Entiendo su frustración.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/91bdcb9aa41c9e9c.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Es nuestra mejor oferta.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/84618b59b0b190ec.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Es nuestra oferta final.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/cfd78a4cfd53d972.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Esa campaña fue un éxito.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/dc8acee5ab44b07e.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Ese precio es muy alto.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/98998bcae414ada8.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Ese video se hizo viral.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/012287046effb9ba.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Eso no es de mi área, pero te pongo en contacto con quien lo lleva.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/31a1eff442be95f2.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Eso se sale de nuestro presupuesto.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/2f33f219d08cf7b2.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Está en período de prueba.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/e65d9d5f9ddca947.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Está en pruebas.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/ccf696db091d903e.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Estamos abiertos a sugerencias.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/7c02afb6d96fb950.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Estamos en el cierre de mes.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/a2e3bd977c9383c3.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Estoy con muchísimo trabajo.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/616704640f8f0384.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Estoy de acuerdo, pero quiero hacer una observación.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/089fdcd7bee56d77.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Estoy trabajando desde casa.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/b69e2ee8853f57b8.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Firmé la carta de renuncia.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/6101663ce1006534.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Fuimos en avión hasta Lima.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/20d12023c59128bd.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Gracias por su tiempo.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/b74b5472c4190fe0.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Hagamos una pausa de diez minutos.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/b0932967c0326c87.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Hay que pagar las cuentas antes del día diez.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/984e5e064c7f47a2.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Hay un error en la pantalla de inicio de sesión.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/3450c1d8327e8a38.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Haz una copia de seguridad antes.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/2886da9d4946aeea.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Hicimos la inducción de los nuevos empleados.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/557b6752fb833d72.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Hoy cumplo 30 años.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/d0a10ed62b498b0a.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Hoy no voy a poder con todo.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/1d255b5025ac1e61.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Hoy pasamos a producción.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/f908ffefc9b36881.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "La aplicación está muy lenta, voy a apagarla.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/f8d6071cfede9196.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "La auditoría empieza el lunes.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/82eea60e4417ddf1.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "La azafata nos ayudó con las maletas.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/ca1d79dfa9998da8.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "La empresa ofrece seguro médico.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/d389f7eb7ea0caf5.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "La empresa tiene muchos empleados.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/a385c25ccbed280e.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "La empresa tuvo pérdidas este año.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/292c072b8b9c0230.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "La encuesta de satisfacción salió bien.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/67c3fa78eda3313d.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "La evaluación de desempeño es en marzo.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/cc43e75fc64f5526.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "La habitación tiene vista al mar.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/3db72596c12d31f3.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "La leche está en la nevera.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/006eb01f95a04371.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "La publicación tuvo mucha interacción.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/bad838432a0e7954.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "La publicación tuvo muchos me gusta.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/d891fe37970d5c0c.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "La utilidad neta creció un 8 %.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/3c1d28abca3fbf05.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Lanzamos la campaña el lunes.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/cf34de05cc022f6b.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Las ganancias de la empresa crecieron.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/783a9231033f9597.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Le paso la palabra a María.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/95b16f60eb1c5795.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Le voy a dar seguimiento de cerca.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/9e8f4263a461806e.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Le voy a hacer una pregunta a Juan.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/59c58a0d0baf86ae.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Llegué a casa tarde.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/0cd65350ce8505dc.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Llevo tres años en la empresa.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/3c67b45d8638ec22.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Llevo un año aprendiendo español.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/c6abf05e32644689.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Lo dejamos para la próxima.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/2c06f8f6217ea173.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Lo despidieron.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/473de8ca131a9046.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Lo reviso y te aviso.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/a66ffa0fa0789bfd.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Los intereses están muy altos.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/b4d880ced1e81696.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Mañana tengo el día libre.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/f9f4c3300534943e.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Mañana voy al gimnasio.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/5c6f60d3e1e91496.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Mandé mi currículum a varias empresas.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/d3cc77b83c3c5e7c.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Me alegró la noticia.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/fbbdc1d102c02182.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Me da igual.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/3b732a23199fcfae.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Me da vergüenza el error.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/5c6af320e795c173.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Me desperté temprano.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/e706b16dbd4f9494.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Me gusta mucho la playa.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/4790b06e2080b035.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Me muero de hambre.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/94d8e23c64683463.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Me voy de vacaciones en enero.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/02869d685cad650a.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Mejoró el clima laboral.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/586eeacba096c9cd.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Mi vuelo tiene retraso.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/7681ff91245ab59a.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Mientras tanto, le propongo una solución provisional.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/459c3f024bc23df9.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Necesitamos aumentar la interacción.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/bc06ceb80e81272d.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Necesitamos cubrir la vacante de analista.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/1cb9e87f7d35b52a.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Necesitamos una respuesta a más tardar mañana.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/d62a6d31203834a3.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Necesito descargar el archivo.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/9ee460e02b437725.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Necesito facturar la maleta.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/98468cc5c7a3d891.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Necesito hacer un informe para el director.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/afa91c965383cdf3.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Necesito la factura.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/1eeb00fe51119e06.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Necesito pedir un préstamo.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/58ed2a97f9262500.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Necesito pensarlo, luego te respondo.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/7f7d3265fd017558.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Necesito renovar el contrato.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/a47e4182959beb0c.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "No pasa nada.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/53edafa9b1aaa26b.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "No podemos bajar más el precio.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/bc9944df12f7c515.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "No podemos bajarlo más.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/2a62ccc028091589.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Nuestra meta es duplicar las ventas.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/36e9baa48e903141.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Nuestro público objetivo son jóvenes profesionales.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/c3b3735ba29bed3d.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Olvidé mi contraseña.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/9af15cd88e22b064.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Perdí el vuelo de conexión.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/b24758e4bd00d684.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Perdón por el retraso.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/56bd8bdfe77f2971.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Perdón que interrumpa.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/90c0465c7df4238c.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Perdón, ¿puedes repetir? Se me cortó la llamada.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/f19ab4aa9e08e6f6.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Podemos hacerles un descuento.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/b12ec6e1fbfa7355.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Podemos incluir eso en el acta.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/590ac95ecaa2fb78.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Podemos llegar a un punto intermedio.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/dbbab7a603a9694c.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Pongámoslo por escrito.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/45c3fa40d9b23113.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Quedo a su disposición para cualquier duda.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/3be21c340ff9c548.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Quedo a su disposición.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/80f2d48258f47872.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Quedo atento.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/1c91e9463eac4be0.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Queremos un plazo más largo para el pago.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/22470075eb15bb0b.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Quería hablar sobre la renovación del contrato.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/d763247f86ab3ff3.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Quiero alquilar un coche.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/7266963b0283f5c2.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Quisiera hacer una reserva para dos.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/e9987f3ad3876231.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Recarga la página.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/ce5ac9f43cfa37e2.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Recuerdo que el cliente pidió eso.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/9df41fd0bdd21245.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Renunció.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/32d544bacfc66f5b.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Se aprobó el presupuesto anual.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/a5cab0aed1276231.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Se cayó el sistema.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/3366053691faee89.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Si cierran este mes, podemos hacerles un descuento.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/bc6d4ce2292c5acd.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Siempre y cuando el pago sea al contado.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/4de43f0973230096.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Solo estoy mirando, gracias.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/d41f18b49fdbb0e5.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Te adjunto el informe.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/9adebed320e62407.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Te envío el brief de la campaña.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/31f674c4f828b6b9.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Te envío un resumen de la llamada.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/a7da70d479627ad5.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Te envío un resumen por correo.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/1c36b64bf29df6f9.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Te escucho entrecortado.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/ea6334fa2cbc8ca7.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Te mando el informe antes del viernes.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/e7bc265eba0d57c2.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Te pongo en copia.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/1b0414401b9f5ad3.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Tenemos muchos seguidores en Instagram.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/7b0175ac9a502143.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Tenemos que consultarlo con la dirección.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/bce7279e81719772.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Tenemos que generar más leads.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/c8dba79cf9ebbcc2.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Tenemos que reforzar la marca.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/7a03d0bebaf40a2e.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Tenemos que tener en cuenta el presupuesto.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/86d30ff48b0f813b.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Tenemos un plan de carrera claro.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/cf7abe23268ef82d.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Tenemos un plazo muy ajustado.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/94e6842f5eefc609.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Tengo derecho a treinta días de vacaciones.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/e2e1b611f3d14c86.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Tengo hambre.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/a85afd23426b4d5e.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Tengo prisa.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/bf79a0d0e965f4e5.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Tienes el micrófono apagado.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/ababb3d4ae34c8c1.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Tuvimos que despedir a dos personas.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/46a09b9c68e16226.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Un pasaje de ida y vuelta, por favor.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/e05a901f657bbafa.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Vamos a contratar a una influencer.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/bcb15adc52f2c70c.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Vamos a darle feedback al equipo.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/70015c26449ad2b2.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Vamos a emitir la factura.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/8f8ea2e514e82394.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Vamos a hacer un anuncio en la tele.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/0f17cde83d34d0ec.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Vamos a hacer una entrevista de trabajo.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/e21595ee7fd1516d.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Vamos a hacer una prueba A B.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/d5d321595216ae92.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Vamos a invertir en pauta.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/a20b29cd9879ac2f.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Vamos a levantar los requisitos con el cliente.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/c176a94c1cdc2ed8.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Vamos a pagar al contado.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/6bf7ca8fe6cee607.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Vamos a programar una reunión para el lunes.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/baf38474857af021.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Vamos a provisionar los impuestos.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/44d063b6c9075d70.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Volviendo al tema principal.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/40031916e8a7a6e4.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Voy a abrir un ticket con soporte.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/5e488802403c8243.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Voy a abrir un ticket.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/42259447573673b8.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Voy a borrar el archivo.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/0cc3dd7b3b444bd4.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Voy a compartir mi pantalla.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/1cba6c07e6305d4d.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Voy a darle seguimiento al cliente.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/bf5d41a072c63e5a.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Voy a guardar el documento.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/b307a62e08d92d82.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Voy a llamar al cliente.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/64965d141d7b6b45.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Voy a probar la nueva versión.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/5e58027a32f82048.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Voy a reenviar el correo al equipo.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/38554d50954f95c0.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Voy a reiniciar el router.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/b909b55c3a2710ce.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Voy a sacar dinero del cajero automático.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/3fe4c339796fe43e.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Ya hice la declaración de la renta.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/45e9ef5a61f4b40e.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Ya se lo pasé al equipo responsable.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/07a90b258653a1a4.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "A round-trip ticket, please.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/37aaa0d3054947b1.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Accounts payable and receivable",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/eec072f1da125827.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "As long as payment is made upfront.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/2be5301266769827.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Back everything up first.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/3629f1a8020b3bbf.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Can I check in now?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/452639a264d3fe20.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Can we get aligned on this?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/870056503c0cdf59.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Can we have the check, please?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/891e834c10eafcb9.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Can we pay in installments?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/dbee36b41b04b755.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Can we schedule a follow-up meeting?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/172fd4ff9255d592.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Can you give us a discount?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/ca65c1939bc7f74d.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Cash flow is tight.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/e22f36b96350d7d2.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Could you call me a cab?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/f611e4e123f07753.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Could you give me a hand with this?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/bebc58e81584ffcb.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Delinquencies have gone up.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/beb142842a22ddad.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Did you back up the files?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/326da3f7652dfa8d.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Do we have a deal?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/9d2ec795895008ec.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Do you accept payment in installments?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/4f1463f6b2898eae.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Do you have any rooms available tonight?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/fad3a1d4d2435644.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Does anyone have anything to add?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/70b4e0213a284981.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Does that make sense?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/5823a9a8f2035e1b.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Don't worry, I'll take care of it.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/8cd34737e15e2bc4.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Employee morale has improved.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/6510af6bfdb484e2.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Feel free to reach out anytime.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/a48c9f349f1d3a83.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Getting back to the main point.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/2f8068e077cab2ca.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Have a great weekend!",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/3acc9d919aec8d19.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "He resigned.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/d6eb766e63e69880.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "He was let go.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/24fdf3ff568bf701.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "He's responsible for the project.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/7fbdb3d8240c3025.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "His résumé is very good.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/76fe748a1f6a09dc.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "How can I help?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/cc5bc0daed5c3c15.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "How does that sound?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/9ed4855db34b631f.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "How much flexibility do we have?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/f9ab8c42f1e4a24e.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "How much is the ticket?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/bbdc72107df86677.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I agree with you.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/4b8b65b44263ce9a.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I can't log in.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/6900b30cb8d6928a.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I can't see anything.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/ac6a1c70a0c979f9.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I don't mind.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/f3ac1f0140bbf62f.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I forgot my password.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/b452ca69d4742fb6.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I have a question about the contract.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/f677b6548f115bd2.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I haven't heard back from the client.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/c60111ab7185ea61.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I missed my connecting flight.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/695ba8c29c37e541.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I missed my flight.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/7b31375f4d3aa98b.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I missed the bus.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/0469bdee2630ce7e.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I need the invoice.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/00e1d1151a024cee.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I need to check a bag.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/0476d7167136b67e.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I need to check my bag.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/5100749bc167ff59.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I need to do my homework.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/92c6bf24360708d9.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I need to download the file.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/cb68bbbab1dfbcc6.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I need to have a meeting with the team.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/f02c8468305f96c4.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I need to think it over. I'll get back to you.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/28c92d5357488b32.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I need to update the system.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/d6468710acb62631.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I prefer to stay at home.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/d76fa0f082e6ba22.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I sent my résumé to many companies.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/0fcc378f3e093990.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I understand your frustration.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/6ff8d77abfc1b193.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I won't be able to get everything done today.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/344447eb69cc14b7.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'd like to ask a question.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/08ce82b305671899.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'd like to make a reservation for two.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/302d204aeaa1b760.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'd like to talk about the contract renewal.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/52d2530476966f5d.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'll cc you.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/3b261c03ece4b012.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'll follow up with the client.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/337f6c1b87c30b5c.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'll hand it over to Maria.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/e165f190d1d4ec17.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'll keep a close eye on it.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/e1283ef03b72beed.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'll look into it and get back to you.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/bc88635bcddb54b8.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'll open a ticket with support.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/a1a890103bd6e117.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'll open a ticket.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/64f100419cdec4e8.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'll send a recap of the call.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/50c79dc46af974ad.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'll send you a recap by email.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/490641d73d52f71b.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'll send you the campaign brief.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/3696876502f78e48.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'll take a shower and then call you.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/5456d4aa4b5e2bf8.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'll withdraw cash from the ATM.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/5811d1a6e9b8a7d2.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'm 30.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/2050294eeb07908e.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'm entitled to 30 days of vacation.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/b1dd10f2c6d6dd86.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'm going to file my tax return.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/f2e680909fac465e.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'm going to invest my money in funds.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/ec19705e3630cdf9.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'm hungry.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/d2f1a90f7620f6c0.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'm in a hurry.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/9b1515566b42639a.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'm just looking, thanks.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/488557115b9569cb.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'm off tomorrow.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/44442be4adccaa3a.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'm starving.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/e447f75bd68572d3.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'm swamped.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/6fc38afdeaa6fb50.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'm taking time off in January.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/24878a99e3099999.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'm very excited about the trip.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/354c369fb37eac99.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'm working from home today.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/67ba5769c62e138b.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I've already passed it on to the right team.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/24dc06dd1edfa873.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I've been working here for five years.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/8a3e8ce5736e9458.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I've been working on this feature since Monday.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/b9674f683ce70d2c.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I've lived here since 2020.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/f8f7b8d3f5c4bb05.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I've worked at this company since 2019.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/699b388d005a2f96.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "If you sign this month, we can offer a discount.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/fe51ccc480e292e9.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "In my opinion, the plan is good.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/f659c413619d2cef.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "In the meantime, here's a workaround.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/88b5544024a636ab.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Interest rates are very high.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/a148de468b83eaac.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Is breakfast included?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/d35d0f7170b9191c.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Is it up and running?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/ce02747a80ef4a27.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Is my mic on?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/29afea7d0e345a46.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Is the client happy with the service?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/1fc5af1dd7cc126a.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Is the tip included?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/fd97cbd85694b603.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "It's a deal!",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/8f0c44e2fcd5bce5.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "It's in testing.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/939454ab60365d3d.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "It's so good to see you!",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/fd74a3eae65cd19d.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Let me know if you need anything else.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/cb5e234ceb9b5b94.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Let me share my screen.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/9cc2bc6fbb102c16.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Let's deploy today.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/700472f9d13bac40.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Let's gather the requirements with the client.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/73d27f2e37c0dc06.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Let's get together sometime.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/a76317dd6d588e1a.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Let's give the team some feedback.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/3bfbb5c631a7e227.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Let's go to the mall.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/d878702146eedd88.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Let's invest in paid media.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/f82027ce93a7cec4.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Let's meet halfway.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/05404c7561c96a5a.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Let's put it in writing.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/245a924615efe623.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Let's run a giveaway on Instagram.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/81dd26c6be1051bd.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Let's run an A B test.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/9471e4e58ab8cbeb.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Let's schedule another meeting for next week.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/97014dda5ce3468f.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Let's set aside money for taxes.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/972e08ff68ee9c82.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Let's take a ten-minute break.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/311d82d0fdaa3936.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Let's take this offline.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/7ae7a28f58ab1073.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Looking forward to hearing from you.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/7be3f5e63b2e2372.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Maybe next time.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/1e19094cde6b6b0a.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "My birthday is on June 10.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/79dbccc81ca5185d.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "My flight is delayed.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/b2de350fba220faf.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Net income grew 8%.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/daf497fe75865640.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "New hires have onboarding on Monday.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/b21f1b0dae79cc1d.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "No worries.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/bb1a8627e32061d3.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Onboarding takes two weeks.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/53b97dc632a2d052.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Our conversion rate dropped.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/5991c5d0fc773312.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Our goal is to double sales.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/b5d186f1a0233915.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Our target audience is young professionals.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/f1048520e195c10e.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Performance reviews are in March.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/45c1945f5195520a.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Please confirm receipt of the payment.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/70ce89b437292a88.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Please find the report attached.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/5c736d540aa61282.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Refresh the page.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/815e269ba7f61203.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Sales funnel",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/8c5d0c71bb405bc6.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Send me the report by Friday.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/4206b51f51bc25e3.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Shall we get started?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/5b4539c9b3b917e2.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Shall we set up a follow-up call?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/b9aa74f8835fb203.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Shall we start? Is everybody here?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/03618085fec33696.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "She explained the problem to me.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/39d2f3371e57db51.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "She resigned.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/32459973b4089979.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "She's on probation.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/b8be719b2b156c79.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Sorry for the inconvenience.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/22636ba249f51920.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Sorry to interrupt.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/2d05d0908a8ecc84.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Sorry, could you repeat that? I got cut off.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/c102b448e74def5d.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Sorry, could you say that again?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/0ebbe777be16b43c.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Sorry, I got stuck in traffic.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/86d07874345bf597.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Thanks for your time, everyone.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/0eeb15bf3065c453.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "That's not my area, but I'll put you in touch with the right person.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/8961c0518e4207d1.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "That's outside our budget.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/7af1f74006e89595.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The annual budget was approved.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/9d70fb4f33f89d9a.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The app is very slow.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/cd50755f358e9cfa.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The audit starts on Monday.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/0889322ad14f5bb3.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The brand is very well known.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/67c8cc7310ab78fe.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The candidate got nervous in the interview.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/72d31adfda1f36fb.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The client asked for a change to the logo.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/6071890949a8f7f4.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The client is behind on payments.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/baada481c9d549a3.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The client is really upset.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/83cc5fcbb1c0dc44.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The company has many employees.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/bb90af0fb0ef9fae.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The company made a loss this year.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/df7505e6c0656d99.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The company offers health insurance.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/10f7ef411b544452.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The company's profit increased.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/262192f29f413f8f.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The copy has a lot of typos.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/fba15dcfcd98d06f.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The data is in the spreadsheet.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/e1dd0af6dabfaace.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The deadline is tight.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/4622959609fb4d57.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The flight is delayed.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/ff7caedf58e3f908.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The hiring process has three stages.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/67ba08e020670936.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The invoice amount is wrong.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/31bf47e121d001d1.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The luggage is heavy.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/a64df647e85e7bde.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The payment will clear on Friday.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/24b92e9c511aa4d8.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The people are nice here.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/7ea911abe90859db.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The post got a lot of engagement.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/788874592d1f545b.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The program froze.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/c21a04af3cd9ea3c.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The quarterly income statement",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/f654fe8e386f8ebd.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The room has a sea view.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/8f815864aba5af03.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The salary is competitive.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/28e9ce09a84386e9.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The satisfaction survey results were good.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/be78454a0e816c79.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The server is slow.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/285c4425a7df5f12.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The supplier extended the deadline.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/78a05b7a36ed58bd.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The system is down.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/bc76b479c4d38988.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The target audience is young people.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/e3789b6013765c71.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The video went viral.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/1387fbbb93df5ef2.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The year's results were positive.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/620d400273777e24.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "This is our best offer.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/e8e4f80c86aa98a3.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "This is our final offer.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/ca38f204852d00a6.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "This price is very high.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/362a25dc541e03ac.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "To sum up.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/182350bdffd45bdd.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We agree to pay half now.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/733da1a735e46133.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We can make a counteroffer.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/e95f005914b32daf.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We can't go any lower.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/dfbab3a5008c0d9c.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We can't lower the price any further.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/6cad9f4f4a250f53.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We fixed the bug yesterday.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/f53c37c6ad8cb39b.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We had to let two people go.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/915ae63c64ff0739.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We have a clear career path.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/cd93d59bf73ed0a3.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We have a lot of followers on Instagram.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/e620285e1c04cc5e.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We have to take the budget into account.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/bd4cc10ea566037c.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We hit our target for the quarter.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/e0b837b3bcf52b52.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We need an answer by tomorrow.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/cff7bad957574182.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We need to build brand awareness.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/eef24686e72a1861.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We need to discuss the results.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/5b9e6077d763ef79.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We need to fill the analyst position.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/7f05407bc65d99fe.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We need to generate more leads.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/3268c53c8a8a6cbd.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We need to increase audience engagement.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/96ea25becb8b9de1.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We need to issue the invoice.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/c1f23bcda245bff8.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We need to pay the bills by the 10th.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/0e2acfef03b91f4a.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We need to run it by our leadership.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/d2ddf3c47a6d128c.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We ran an ad on TV.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/9efe6643c3edc026.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We stayed at a very nice hotel.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/f630bb24ebfd5b7f.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We walked to the museum.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/47690895107dd036.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We'll hire an influencer to promote the product.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/238b875b5597b53e.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We'll interview the candidate.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/8ef351c343236d1f.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We'll pay upfront.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/4612068be562c770.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We're closing the books for the month.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/428005e2daaa98b1.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We're going live today.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/00ef265fc8c52ab5.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We're launching the campaign on Monday.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/13b931b885ae8fc1.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "We've opened an analyst position.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/3329279d02d58ec2.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "What a shame!",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/5e51cd62a2cbdd9c.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "What are the next steps?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/620d866b5d5c35e8.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "What time does the bus leave?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/e6d156cfda034b60.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "What time is it?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/1df00c2c5ae7e640.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "What was the ROI?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/a72b42d8c4fbce11.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "What's on today's agenda?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/fe9899d19ce2da2b.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "What's the gross margin?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/6eeceaf315debe0a.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Where can I exchange money?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/c439c37f345e0bf2.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Where's the boarding gate?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/30dbd625bfbc66cd.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Where's the subway?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/9fa8f9fcd97f4785.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Who's doing the code review?",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/936357f03d13db0f.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "You're breaking up.",
+"velocidade": "-8%"
+},
+{
+"arquivo": "public/audio/cartas/90db20fcabfe9fff.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "You're on mute.",
+"velocidade": "-8%"
+}
+]
