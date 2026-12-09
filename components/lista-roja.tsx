@@ -20,19 +20,20 @@ export const LISTA_ROJA_BASE: [string, string][] = [
 
 type Proprio = { id: string; erro: string; correcao: string };
 
-export default function ListaRoja({ proprios, readOnly }: { proprios: Proprio[]; readOnly: boolean }) {
+export default function ListaRoja({ proprios, readOnly, nota }: { proprios: Proprio[]; readOnly: boolean; nota?: string }) {
   const [erro, setErro] = useState<string | null>(null);
   const [pendente, start] = useTransition();
   const form = useRef<HTMLFormElement>(null);
   const linha = "grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)] gap-3 py-2.5 border-b border-[var(--border)] text-[15px]";
 
   return (
-    <section className="mb-8 rounded-[20px] border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-7">
+    <section className="rounded-[20px] border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-7">
       <p className="m-0 text-xs font-semibold uppercase tracking-[0.1em] text-[var(--gold-text)]">Espanhol Chave · ficha permanente</p>
       <h2 className="m-0 mt-1 font-serif font-semibold text-[26px]">La lista roja</h2>
       <p className="m-0 mt-2 text-sm text-[var(--text-secondary)]">
         Los errores que todavía delatan el portugués. Consúltala antes de enviar cualquier texto importante y añade los tuyos.
       </p>
+      {nota && <p className="m-0 mt-2 text-[13px] rounded-lg bg-[var(--surface-2)] border border-[var(--border)] px-3 py-2">{nota}</p>}
       <div className="mt-4">
         <div className={`${linha} text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--gold-text)]`}>
           <span>Delata el portugués</span>

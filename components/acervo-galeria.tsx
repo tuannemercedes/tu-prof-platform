@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useMemo, useState, type ReactNode } from "react";
 
 export type ItemAcervo = {
   id: string;
@@ -14,7 +14,14 @@ export type ItemAcervo = {
   href: string;
   quantidade?: number;
   busca?: string;
+  externo?: boolean; // abre em outra aba (link do item, na área da equipe)
+  rodape?: ReactNode; // linha extra embaixo do cartão (ex.: quem vê e Excluir, na equipe)
 };
+
+// Aba extra ao lado de FIA e Biblioteca (ex.: a lista roja do Espanhol Chave).
+export type AbaExtra = { label: string; sub: string; conteudo: ReactNode };
+
+type Aba = "fia" | "biblioteca" | "extra";
 
 const ABAS = {
   fia: {
@@ -72,8 +79,16 @@ function CapaPadrao({ item }: { item: ItemAcervo }) {
   );
 }
 
-export default function AcervoGaleria({ itens, abaInicial }: { itens: ItemAcervo[]; abaInicial: "fia" | "biblioteca" }) {
-  const [aba, setAba] = useState<"fia" | "biblioteca">(abaInicial);
+export default function AcervoGaleria({
+  itens,
+  abaInicial,
+  extra,
+}: {
+  itens: ItemAcervo[];
+  abaInicial: Aba;
+  extra?: AbaExtra | null;
+}) {
+  const [aba, setAba] = useState<Aba>(abaInicial === "extra" && !extra ? "fia" : abaInicial);
   const [filtro, setFiltro] = useState("tudo");
   const [busca, setBusca] = useState("");
 
@@ -87,12 +102,21 @@ export default function AcervoGaleria({ itens, abaInicial }: { itens: ItemAcervo
     });
   }, [itens, aba, filtro, busca]);
 
-  const conf = ABAS[aba];
+  const conf = aba === "extra" ? null : ABAS[aba];
+  const abas: { v: Aba; label: string; sub: string }[] = [
+    { v: "fia", label: ABAS.fia.label, sub: ABAS.fia.sub },
+    { v: "biblioteca", label: ABAS.biblioteca.label, sub: ABAS.biblioteca.sub },
+    ...(extra ? [{ v: "extra" as const, label: extra.label, sub: extra.sub }] : []),
+  ];
 
   return (
     <div className="flex flex-col gap-[18px]">
-      <div role="tablist" aria-label="Áreas do acervo" className="grid grid-cols-2 gap-1.5 bg-[var(--surface)] border border-[var(--border)] rounded-2xl p-1.5">
-        {(["fia", "biblioteca"] as const).map((a) => {
+      <div
+        role="tablist"
+        aria-label="Áreas do acervo"
+        className={`grid ${abas.length === 3 ? "grid-cols-3" : "grid-cols-2"} gap-1.5 bg-[var(--surface)] border border-[var(--border)] rounded-2xl p-1.5`}
+      >
+        {abas.map(({ v: a, label, sub }) => {
           const on = a === aba;
           return (
             <button
@@ -108,12 +132,19 @@ export default function AcervoGaleria({ itens, abaInicial }: { itens: ItemAcervo
                 on ? "bg-[var(--navy)] text-[var(--on-navy)]" : "text-[var(--text-secondary)]"
               }`}
             >
-              <span className="text-[15px] font-semibold">{ABAS[a].label}</span>
-              <span className={`text-[11px] ${on ? "text-[var(--gold-light)]" : ""}`}>{ABAS[a].sub.split(":")[0]}</span>
+              <span className="text-[15px] font-semibold">{label}</span>
+              <span className={`text-[11px] ${on ? "text-[var(--gold-light)]" : ""}`}>{sub.split(":")[0]}</span>
             </button>
           );
         })}
       </div>
+      {!conf ? (
+        <>
+          <p className="m-0 -mt-1.5 text-[13px] text-[var(--text-secondary)]">{extra?.sub}</p>
+          {extra?.conteudo}
+        </>
+      ) : (
+      <>
       <p className="m-0 -mt-1.5 text-[13px] text-[var(--text-secondary)]">{conf.sub}</p>
 
       <label className="flex items-center gap-2.5 h-[50px] rounded-[14px] bg-[var(--surface)] border border-[var(--border)] px-3.5">
@@ -153,7 +184,13 @@ export default function AcervoGaleria({ itens, abaInicial }: { itens: ItemAcervo
       {visiveis.length ? (
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3.5">
           {visiveis.map((it) => (
-            <Link key={`${it.tipo}-${it.id}`} href={it.href} className="group flex flex-col gap-2">
+            <div key={`${it.tipo}-${it.id}`} className="flex flex-col gap-1">
+            <Link
+              href={it.href}
+              target={it.externo ? "_blank" : undefined}
+              rel={it.externo ? "noopener noreferrer" : undefined}
+              className="group flex flex-col gap-2"
+            >
               <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-[var(--border)] bg-[var(--surface-3)]">
                 {it.capa ? (
                   // eslint-disable-next-line @next/next/no-img-element
@@ -170,12 +207,16 @@ export default function AcervoGaleria({ itens, abaInicial }: { itens: ItemAcervo
                 {it.colecao && <span className="text-xs text-[var(--text-secondary)] line-clamp-1">{it.colecao}</span>}
               </span>
             </Link>
+            {it.rodape}
+            </div>
           ))}
         </div>
       ) : (
         <p className="text-sm text-[var(--text-secondary)]">
           {itens.some((i) => i.area === aba) ? "Nada encontrado com esse filtro." : `Ainda não há itens na ${conf.label}.`}
         </p>
+      )}
+      </>
       )}
     </div>
   );

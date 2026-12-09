@@ -96,8 +96,11 @@ export default async function TelaAcervo({ v, aba }: { v: Visao; aba?: string })
           {TEXTOS_IDIOMA[idioma].foraDaAula}
         </h1>
       </div>
-      {listaRoja && <ListaRoja proprios={listaRoja} readOnly={v.previa} />}
-      <AcervoGaleria itens={itens} abaInicial={aba === "biblioteca" ? "biblioteca" : "fia"} />
+      <AcervoGaleria
+        itens={itens}
+        abaInicial={aba === "biblioteca" ? "biblioteca" : aba === "lista-roja" && listaRoja ? "extra" : "fia"}
+        extra={listaRoja ? { label: "Lista roja", sub: "Revisar: os erros que ainda delatam o português", conteudo: <ListaRoja proprios={listaRoja} readOnly={v.previa} /> } : null}
+      />
     </div>
   );
 }
