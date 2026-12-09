@@ -1,7 +1,7 @@
 import { createClient } from "@/lib/supabase/server";
 import Link from "next/link";
 import { salvarCompetencias, updateConfiguracoes } from "./actions";
-import { lerCompetencias, lerNiveis } from "@/lib/evolucao";
+import { lerCompetencias, lerNiveis, lerRegua } from "@/lib/evolucao";
 import SubmitButton from "@/components/submit-button";
 import BotaoTesteEmail from "@/components/botao-teste-email";
 import { ROTULO_TIPO } from "@/lib/avisos";
@@ -16,7 +16,7 @@ import { salvarEscola, salvarProfessor } from "./actions";
 export default async function ConfiguracoesPage({ searchParams }: { searchParams: Promise<{ aba?: string }> }) {
   const { aba = "escola" } = await searchParams;
   const supabase = await createClient();
-  const [{ data: config }, profile, { data: historico }] = await Promise.all([
+  const [{ data: config }, profile, { data: historico }, { data: turmasRegua }] = await Promise.all([
     supabase.from("configuracoes").select("chave, valor"),
     getProfile(),
     supabase
@@ -24,7 +24,12 @@ export default async function ConfiguracoesPage({ searchParams }: { searchParams
       .select("id, tipo, status, erro, criado_em, enviado_em, profiles(nome, email)")
       .order("criado_em", { ascending: false })
       .limit(15),
+    supabase.from("turmas").select("id, nome, regua").not("regua", "is", null).order("ordem"),
   ]);
+  // Programas com régua própria (O Portal): competências e níveis fixos do programa.
+  const reguasProprias = (turmasRegua ?? [])
+    .map((t) => ({ nome: t.nome as string, r: lerRegua(t.regua as Parameters<typeof lerRegua>[0]) }))
+    .filter((t) => t.r);
   let emailStatus: { chave?: boolean; remetente?: string; ultima_execucao?: string } = {};
   try {
     emailStatus = JSON.parse(config?.find((c) => c.chave === "email_status")?.valor ?? "{}");
@@ -295,7 +300,10 @@ export default async function ConfiguracoesPage({ searchParams }: { searchParams
         </SubmitButton>
       </form>
       <form action={salvarCompetencias} className="bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-5 space-y-3">
-        <h2 className="m-0 font-serif font-semibold text-2xl">Checkpoint: competências e níveis</h2>
+        <h2 className="m-0 font-serif font-semibold text-2xl">Checkpoint: régua padrão</h2>
+        <p className="text-[13px] text-[var(--text-secondary)]">
+          Vale para a mentoria individual, o Corporate e qualquer programa sem régua própria.
+        </p>
         <p className="text-[13px] text-[var(--text-secondary)]">
           Competências: uma por linha. São as categorias avaliadas em cada checkpoint, no relatório do aluno e no do RH.
           Se você renomear uma competência, os checkpoints antigos com o nome anterior deixam de aparecer na comparação.
@@ -331,6 +339,27 @@ export default async function ConfiguracoesPage({ searchParams }: { searchParams
           Salvar
         </SubmitButton>
       </form>
+
+      {reguasProprias.map(({ nome, r }) => (
+        <section key={nome} className="bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-5 space-y-3">
+          <h2 className="m-0 font-serif font-semibold text-2xl">Checkpoint: régua de {nome}</h2>
+          <p className="m-0 text-[13px] text-[var(--text-secondary)]">
+            Régua própria do programa, a mesma do material dos alunos. Os checkpoints de quem está em {nome} usam esta régua; para mudar,
+            peça ajuste no sistema (não muda por aqui, para não desencontrar do material).
+          </p>
+          <p className="m-0 text-sm">
+            <strong>Dimensões:</strong> {r!.competencias.join(" · ")}
+          </p>
+          <div className="grid gap-2 sm:grid-cols-4">
+            {r!.niveis.map((n) => (
+              <span key={n.valor} className="flex items-center gap-2 text-sm rounded-[10px] border border-[var(--border)] px-3 py-2">
+                <span className="w-2.5 h-2.5 rounded-full shrink-0" style={{ background: n.barra }} aria-hidden="true" />
+                {n.valor} · {n.rotulo}
+              </span>
+            ))}
+          </div>
+        </section>
+      ))}
 
         </>
       )}

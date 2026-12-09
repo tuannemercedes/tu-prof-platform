@@ -51,15 +51,21 @@ export default function CheckpointForm({ alunoId, competencias, iniciais, numero
       <p className="m-0 text-sm text-[var(--text-secondary)] leading-relaxed">
         Quem preenche é a professora, mais ou menos a cada 4 aulas (o Início avisa quando chega a hora). Em cada competência, marque como o
         aluno está hoje e escreva um comentário curto. O primeiro checkpoint é o diagnóstico: é o ponto de partida para mostrar a evolução.
-        Clicar de novo num nível marcado desmarca. Para mudar as competências ou o nome dos níveis, vá em{" "}
-        <Link href="/admin/configuracoes?aba=ferramentas" className="font-semibold underline">
-          Configurações → Ferramentas
-        </Link>
-        .
+        Clicar de novo num nível marcado desmarca.
+        {!programa && (
+          <>
+            {" "}Para mudar as competências ou o nome dos níveis, vá em{" "}
+            <Link href="/admin/configuracoes?aba=ferramentas" className="font-semibold underline">
+              Configurações → Ferramentas
+            </Link>
+            .
+          </>
+        )}
       </p>
       {programa && (
         <p className="m-0 text-[13px] rounded-xl bg-[var(--surface-2)] border border-[var(--border)] px-3.5 py-2.5">
-          Régua de <strong>{programa}</strong>: {competencias.length} dimensões e escala de {(rotulos ?? NIVEIS).length} níveis, a mesma do material do aluno.
+          Régua de <strong>{programa}</strong>: {competencias.length} dimensões e escala de {(rotulos ?? NIVEIS).length} níveis, a mesma do material
+          do aluno. Ela é fixa do programa (não muda em Configurações) e vale para todos os alunos dele.
         </p>
       )}
       <label className="flex flex-col gap-1.5 text-[13px] font-semibold max-w-sm">
