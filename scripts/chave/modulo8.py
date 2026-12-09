@@ -156,7 +156,7 @@ def desafio():
             ["Adequação", "O e-mail tem registro profissional e a opinião soa respeitosa", "Registro oscila em alguns trechos", "Tom inadequado para o destinatário"],
         ])
         + '<div class="grid2"><div class="card"><p class="k">A devolutiva</p><p style="margin:0">Um áudio de 4 a 6 minutos, agora em espanhol, com um resumo escrito em português: o que você já faz bem, a comparação das três gravações e até três ajustes, com a aula, a ficha ou as cartas para treinar cada um.</p></div>'
-        + '<div class="card"><p class="k">O Desafio não reprova</p><p style="margin:0">A devolutiva chega em até 3 dias úteis. Com ela, abrem o vídeo de Fechamento da Ampliação e o Módulo 9. Se o seu objetivo é profissional, pode chegar também o convite para o diagnóstico do Portal.</p></div></div>', R)
+        + '<div class="card"><p class="k">O Desafio não reprova</p><p style="margin:0">Ao entregar o Desafio, já abrem a abertura do Aprofundamento e a primeira aula do Módulo 9. A devolutiva chega em até 3 dias úteis e, com ela, abrem o vídeo de Fechamento da Ampliação e o restante do Módulo 9. Se o seu objetivo é profissional, pode chegar também o convite para o diagnóstico do Portal.</p></div></div>', R)
     return {"titulo": "Desafio da Ampliação", "itens": [
         {"tipo": "html", "titulo": "Desafio da Ampliação: as três partes", "url": url},
         dict(missao("Desafio da Ampliação · Parte 1 · Oral", "Grave um áudio de até 5 minutos, sem ler, em três blocos: conte uma experiência vivida (cenário e fatos), explique um processo passo a passo e dê a sua opinião sobre um tema, com argumento, concessão e recomendação.", entrega="audio"), conclui_modulo=True),

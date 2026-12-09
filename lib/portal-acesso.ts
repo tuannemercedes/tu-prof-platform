@@ -172,7 +172,10 @@ async function sequencia(supabase: Supa, alunoId: string) {
   };
 
   // Um módulo abre se a equipe o liberou, ou se o anterior está aberto e foi concluído.
+  // Exceção: se o anterior só espera a devolutiva da equipe (Desafio entregue), abre o começo
+  // do módulo (itens «abre_na_entrega») e o resto fica travado até a devolutiva.
   const modulos = new Map<string, Trava>();
+  const parciais = new Map<string, Trava>();
   for (const prog of progs) {
     const seq = (pms ?? []).filter((p) => p.turma_id === prog);
     let anteriorAberto = true;
@@ -180,20 +183,25 @@ async function sequencia(supabase: Supa, alunoId: string) {
       const id = seq[i].materia_id as string;
       const aberto: boolean = i === 0 || liberadosMao.has(id) || (anteriorAberto && concluido(seq[i - 1].materia_id as string));
       if (!aberto) {
-        // Se o anterior já foi entregue e só falta a devolutiva da equipe, a trava diz isso.
-        const pendente = (porModulo.get(seq[i - 1].materia_id as string) ?? []).find((m) => comDevolutiva(m) && entregues.has(m.id) && !comentadas.has(m.id));
-        modulos.set(
-          id,
-          pendente
-            ? { tipo: "devolutiva", de: nomeDesafio(pendente) }
-            : { tipo: "sequencia", depois: (seq[i - 1].materias as unknown as { titulo: string } | null)?.titulo ?? "o módulo anterior" },
-        );
+        const pendente = anteriorAberto
+          ? (porModulo.get(seq[i - 1].materia_id as string) ?? []).find((m) => comDevolutiva(m) && entregues.has(m.id) && !comentadas.has(m.id))
+          : undefined;
+        const temComeco = (porModulo.get(id) ?? []).some((m) => (m.recursos ?? []).includes("abre_na_entrega"));
+        if (pendente && temComeco) parciais.set(id, { tipo: "devolutiva", de: nomeDesafio(pendente) });
+        else
+          modulos.set(
+            id,
+            pendente
+              ? { tipo: "devolutiva", de: nomeDesafio(pendente) }
+              : { tipo: "sequencia", depois: (seq[i - 1].materias as unknown as { titulo: string } | null)?.titulo ?? "o módulo anterior" },
+          );
       }
       anteriorAberto = aberto;
     }
   }
   const materiais = new Map<string, Trava>();
   for (const [id, t] of modulos) for (const m of porModulo.get(id) ?? []) materiais.set(m.id, t);
+  for (const [id, t] of parciais) for (const m of porModulo.get(id) ?? []) if (!(m.recursos ?? []).includes("abre_na_entrega")) materiais.set(m.id, t);
   // Dentro de um módulo aberto: o que só abre com a devolutiva (vídeo de Fechamento, Encerramento).
   for (const [id, itens] of porModulo) {
     if (modulos.has(id)) continue;

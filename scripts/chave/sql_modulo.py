@@ -10,7 +10,7 @@ estrutura = json.load(open(os.path.join(AQUI, "estrutura.json")))
 mod = next(m for m in estrutura if m["titulo"].startswith(f"Módulo {n} ·"))
 
 
-def recursos(it):
+def recursos(it, fase=0):
     """Comportamentos especiais da plataforma (materiais.recursos), pelos títulos do roteiro."""
     t, e, r = it["titulo"], it.get("enunciado") or "", []
     if it["tipo"] == "missao" and ("destaque" in t.lower() or "Missão de destaque" in e or "Misión destacada" in e):
@@ -29,14 +29,16 @@ def recursos(it):
         r.append("reescrever_m5")
     if t == "Entregar o Checkpoint do Módulo 12":
         r.append("plano_estudo")  # fica no perfil do aluno, para a equipe
+    if n == 9 and fase <= 1:
+        r.append("abre_na_entrega")  # abertura do Aprofundamento e Aula 1 abrem com a entrega do Desafio da Ampliação
     if it["tipo"] == "video" and n >= 9:
         r.append("legenda")  # vídeos do Aprofundamento: em espanhol, com legenda em português
     return r
 
 
 m = {"t": mod["titulo"], "d": mod["descricao"], "c": mod["capa"], "f": [
-    {"t": f["titulo"], "i": [[it["tipo"], it["titulo"], it.get("url"), it.get("enunciado"), it.get("entrega"), bool(it.get("conclui_modulo")), it.get("conversa"), recursos(it)] for it in f["itens"]]}
-    for f in mod["fases"]
+    {"t": f["titulo"], "i": [[it["tipo"], it["titulo"], it.get("url"), it.get("enunciado"), it.get("entrega"), bool(it.get("conclui_modulo")), it.get("conversa"), recursos(it, fi)] for it in f["itens"]]}
+    for fi, f in enumerate(mod["fases"])
 ]}
 bruto = json.dumps(m, ensure_ascii=False, separators=(",", ":"))
 # O mesmo conteúdo em JSON, para o banco buscar direto do GitHub (public.inserir_modulo_chave).

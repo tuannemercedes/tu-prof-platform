@@ -140,6 +140,10 @@ export default async function TelaModulo({ v, id }: { v: Visao; id: string }) {
     .map((f) => ({ titulo: f.titulo as string, trava: acesso?.fases.get(f.id) }))
     .filter((f): f is { titulo: string; trava: NonNullable<typeof f.trava> } => !!f.trava);
   const travaModulo = acesso?.modulos.get(id);
+  // Módulo aberto em parte (o resto espera a devolutiva de um Desafio).
+  const travaParcial = (materiais ?? []).some((m) => recursosDe(m).includes("abre_na_entrega"))
+    ? (materiais ?? []).map((m) => acesso?.materiais.get(m.id)).find((t) => t?.tipo === "devolutiva")
+    : undefined;
   if (!materiaisComUrl.length && !travadas.length && !travaModulo && (materiais ?? []).some((m) => liberado(lib, m.id))) redirect(rota(v, "/trilha"));
 
   const semFase = materiaisComUrl.filter((m) => !m.fase_id);
@@ -202,6 +206,21 @@ export default async function TelaModulo({ v, id }: { v: Visao; id: string }) {
           );
         })()}
 
+        {travaModulo?.tipo === "devolutiva" && (
+          <div className="rounded-[20px] border border-dashed border-[var(--gold)] bg-[var(--surface)] p-6 flex flex-col gap-2 max-w-2xl">
+            <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--gold-text)]">Quase lá</span>
+            <p className="m-0 text-[16px] font-semibold">Este módulo abre com a devolutiva do {travaModulo.de}.</p>
+            <p className="m-0 text-sm text-[var(--text-secondary)]">A nossa equipe responde em até 3 dias úteis.</p>
+          </div>
+        )}
+        {!travaModulo && travaParcial?.tipo === "devolutiva" && (
+          <div className="rounded-[20px] border border-dashed border-[var(--gold)] bg-[var(--surface)] p-5 flex flex-col gap-1 max-w-2xl">
+            <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--gold-text)]">Começo liberado</span>
+            <p className="m-0 text-[15px]">
+              A abertura e a primeira aula já estão abertas. O restante abre com a devolutiva do {travaParcial.de}, em até 3 dias úteis.
+            </p>
+          </div>
+        )}
         {travaModulo?.tipo === "sequencia" && (
           <div className="rounded-[20px] border border-dashed border-[var(--gold)] bg-[var(--surface)] p-6 flex flex-col gap-2 max-w-2xl">
             <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--gold-text)]">Ainda fechado</span>
