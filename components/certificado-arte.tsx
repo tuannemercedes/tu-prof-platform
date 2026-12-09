@@ -101,10 +101,11 @@ export default function CertificadoArte({ c, verificacao, variante }: { c: Certi
           <div style={{ marginTop: u(4), fontSize: u(15.5), color: k.suave }}>Fundadora e coordenadora pedagógica</div>
         </div>
 
-        <div style={{ position: "absolute", right: u(214), top: u(906), textAlign: "right", fontSize: u(16), lineHeight: 1.75, color: k.suave }}>
+        <div style={{ position: "absolute", right: u(214), top: u(906), width: u(560), textAlign: "right", fontSize: u(16), lineHeight: 1.75, color: k.suave }}>
           <div>Emitido em {dataExtenso(c.emitido_em)}</div>
           <div style={{ fontWeight: 700, color: k.destaque === k.texto ? k.texto : "#E3C77D" }}>tuprof.com.br</div>
-          <div style={{ fontSize: u(11.5), opacity: 0.75 }}>
+          {/* Endereço longo quebra à direita, sem invadir o selo no centro. */}
+          <div style={{ fontSize: u(11.5), lineHeight: 1.5, opacity: 0.75, overflowWrap: "anywhere" }}>
             Código {c.codigo} · verifique em {verificacao.replace(/^https?:\/\//, "")}
           </div>
         </div>
@@ -177,7 +178,7 @@ export function CertificadoVerso({ c, verificacao }: { c: Certificado; verificac
           <div>Avaliação contínua em cinco dimensões: confiança, estrutura, clareza, impacto e técnica</div>
         </div>
 
-        <div style={{ position: "absolute", right: u(214), top: u(960), textAlign: "right", fontSize: u(11.5), lineHeight: 1.6, color: k.suave, opacity: 0.75 }}>
+        <div style={{ position: "absolute", right: u(214), top: u(950), width: u(560), textAlign: "right", fontSize: u(11.5), lineHeight: 1.5, color: k.suave, opacity: 0.75, overflowWrap: "anywhere" }}>
           Código {c.codigo} · verifique em {verificacao.replace(/^https?:\/\//, "")}
         </div>
       </div>
