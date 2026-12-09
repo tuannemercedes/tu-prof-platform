@@ -140,7 +140,7 @@ AULAS = [
             mc("Para perguntar o nome de um cliente que você acaba de conhecer:", ["¿Cómo se llama?", "¿Cómo te llamas?", "¿Cuál es tu nombre?"], 0, "Com usted: ¿Cómo se llama? Também é comum ¿Me recuerda su nombre?"),
             order("Monte a sua primeira frase numa call:", "Hola, me llamo Paula y soy de São Paulo.", "Nome e origem numa frase só."),
         ],
-        "missao": ("30 segundos sobre você", "Grave um áudio de 30 segundos: cumprimento, nome, de onde é, onde mora e «mucho gusto». Envie aqui."),
+        "missao": ("30 segundos sobre você", "Grave um áudio de 30 segundos: cumprimento, nome, de onde é, onde mora e «mucho gusto». Envie aqui. É a Missão de destaque do módulo; ela volta no Checkpoint."),
         "prof": ("A sua linha de abertura", "Escreva como você se apresentaria no início de uma call com um cliente novo: cumprimento, nome, cidade e «encantado/encantada». Depois, a versão com usted para perguntar o nome dele."),
         "ficha": tabela(["", "llamarse", "ser", "vivir"], [["yo", "me llamo", "soy", "vivo"], ["tú", "te llamas", "eres", "vives"], ["usted, él, ella", "se llama", "es", "vive"]])
         + '<div class="card"><p class="k">Perguntas</p><table><tr><th>tú</th><th>usted</th></tr><tr><td>¿Cómo te llamas?</td><td>¿Cómo se llama?</td></tr><tr><td>¿De dónde eres?</td><td>¿De dónde es?</td></tr><tr><td>¿Dónde vives?</td><td>¿Dónde vive?</td></tr></table></div>',

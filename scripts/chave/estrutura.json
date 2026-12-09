@@ -236,7 +236,7 @@
       "tipo": "missao",
       "titulo": "Missão Chave · 30 segundos sobre você",
       "url": null,
-      "enunciado": "Grave um áudio de 30 segundos: cumprimento, nome, de onde é, onde mora e «mucho gusto». Envie aqui.\n\nVersão profissional: A sua linha de abertura. Escreva como você se apresentaria no início de uma call com um cliente novo: cumprimento, nome, cidade e «encantado/encantada». Depois, a versão com usted para perguntar o nome dele.",
+      "enunciado": "Grave um áudio de 30 segundos: cumprimento, nome, de onde é, onde mora e «mucho gusto». Envie aqui. É a Missão de destaque do módulo; ela volta no Checkpoint.\n\nVersão profissional: A sua linha de abertura. Escreva como você se apresentaria no início de uma call com um cliente novo: cumprimento, nome, cidade e «encantado/encantada». Depois, a versão com usted para perguntar o nome dele.",
       "entrega": "audio_texto"
      }
     ]
