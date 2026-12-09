@@ -87,7 +87,10 @@ export default function MissaoEntrega({
       ? "Missão da Semana"
       : titulo && !titulo.startsWith("Missão Chave") && !titulo.startsWith("Entregar o Checkpoint")
         ? "Missão"
-        : "Missão Chave · 24 horas";
+        : // O prazo segue o roteiro: 48 horas nas missões de destaque e nas produções longas.
+          /48 (horas|h\b)/i.test(enunciado)
+          ? "Missão Chave · 48 horas"
+          : "Missão Chave · 24 horas";
   const router = useRouter();
   const [audio, setAudio] = useState<AudioGravado | null>(null);
   const [chaveGravador, setChaveGravador] = useState(0);
