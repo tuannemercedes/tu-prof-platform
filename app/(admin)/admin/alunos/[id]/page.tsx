@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { getProfile } from "@/lib/dal";
 import { diaISO, quandoCompleto, diaCurtoComMes } from "@/lib/datas";
-import { lerCompetencias, nivel, configEvolucao } from "@/lib/evolucao";
+import { nivel, configEvolucao, configEvolucaoAluno, daRegua, ROTULO_CONTINUIDADE, type DetalhesPortal } from "@/lib/evolucao";
 import { idiomasDosProgramas, ROTULO_IDIOMA, type Idioma } from "@/lib/idioma";
 import PreviaForm from "@/components/previa-form";
 import AulaMudar from "@/components/aula-mudar";
@@ -98,7 +98,7 @@ export default async function FichaAlunoPage({
       .eq("aluno_id", id)
       .order("data", { ascending: false }),
     supabase.from("plano_etapas").select("id, periodo, tema, entrega, idioma").eq("aluno_id", id).order("ordem"),
-    supabase.from("checkpoints").select("id, data, titulo, niveis, comentario, idioma").eq("aluno_id", id).order("data", { ascending: false }),
+    supabase.from("checkpoints").select("id, data, titulo, niveis, comentario, idioma, turma_id, detalhes").eq("aluno_id", id).order("data", { ascending: false }),
     configEvolucao(supabase),
     supabase
       .from("tarefas")
@@ -179,8 +179,12 @@ export default async function FichaAlunoPage({
   const voltarFicha = `/admin/alunos/${id}`;
   const fimContrato = planosFin?.[0] ? fimDoPlano(planosFin[0]) : null;
 
-  const competencias = lerCompetencias(cfg?.valor);
-  const ultimo = checkpoints[0];
+  // Régua do aluno no idioma da ficha: a do programa (O Portal) ou a padrão.
+  const { data: reguaCfg } = await configEvolucaoAluno(supabase, id, idioma);
+  const regua = reguaCfg.regua;
+  const competencias = regua.competencias;
+  const naRegua = checkpoints.filter((c) => daRegua(c, regua));
+  const ultimo = naRegua[0];
   const entregaDe = new Map((entregas ?? []).map((e) => [e.tarefa_id, e]));
   const audios = new Map<string, string>();
   await Promise.all(
@@ -770,9 +774,12 @@ export default async function FichaAlunoPage({
             alunoId={id}
             competencias={competencias}
             iniciais={(ultimo?.niveis ?? {}) as Record<string, number>}
-            numero={checkpoints.length + 1}
+            numero={naRegua.length + 1}
             idioma={idioma}
-            niveis={cfg?.niveis ?? []}
+            niveis={regua.niveis}
+            turmaId={regua.turmaId}
+            programa={regua.programa}
+            ficha={regua.ficha}
           />
           <section className={card}>
             <h2 className={h2}>Histórico</h2>
@@ -782,6 +789,9 @@ export default async function FichaAlunoPage({
             {checkpoints.length ? (
               checkpoints.map((c) => {
                 const n = (c.niveis ?? {}) as Record<string, number>;
+                // Checkpoints antigos (sem programa) são lidos na régua padrão.
+                const rotulos = c.turma_id && c.turma_id === regua.turmaId ? regua.niveis : cfg?.niveis;
+                const dt = (c.detalhes ?? {}) as DetalhesPortal;
                 return (
                   <div key={c.id} className="py-3 border-b border-[var(--border-soft)] flex flex-col gap-1.5">
                     <span className="flex justify-between text-[15px] font-semibold">
@@ -790,9 +800,10 @@ export default async function FichaAlunoPage({
                     </span>
                     <span className="text-[13px] text-[var(--text-secondary)]">
                       {Object.entries(n)
-                        .map(([k, v]) => `${k}: ${nivel(v, cfg?.niveis)?.rotulo ?? "—"}`)
+                        .map(([k, v]) => `${k}: ${nivel(v, rotulos)?.rotulo ?? "—"}`)
                         .join(" · ")}
                     </span>
+                    <DetalhesCheckpoint d={dt} />
                     {c.comentario && <span className="text-[13px]">{c.comentario}</span>}
                   </div>
                 );
@@ -807,6 +818,7 @@ export default async function FichaAlunoPage({
             nome={aluno.nome || aluno.email}
             programaSugerido={programas[0]?.nome ?? ""}
             podeEmitir={eu?.role === "admin"}
+            portal={programas.some((p) => /o portal/i.test(p.nome))}
           />
         </div>
       )}
@@ -1073,5 +1085,32 @@ export default async function FichaAlunoPage({
         </>
       )}
     </div>
+  );
+}
+
+// Ficha do checkpoint do Portal no histórico (só o que foi preenchido).
+function DetalhesCheckpoint({ d }: { d: DetalhesPortal }) {
+  const linhas: [string, string][] = [];
+  for (const [k, v] of Object.entries(d.evidencias ?? {})) linhas.push([`Evidência · ${k}`, v]);
+  if (d.ponto_forte) linhas.push(["Ponto forte", d.ponto_forte]);
+  if (d.focos?.length) linhas.push([d.focos.length > 1 ? "Focos" : "Foco", d.focos.join(" · ")]);
+  if (d.meta) linhas.push(["Meta no trabalho real", d.meta]);
+  if (d.habito) linhas.push(["Hábito fora da aula", d.habito]);
+  if (d.continuidade)
+    linhas.push([
+      "Continuidade",
+      `${ROTULO_CONTINUIDADE[d.continuidade]}${d.continuidade_data ? ` · ${d.continuidade_data.split("-").reverse().join("/")}` : ""}`,
+    ]);
+  if (d.travessia_candidata) linhas.push(["Travessia candidata", d.travessia_candidata]);
+  if (!linhas.length) return null;
+  return (
+    <dl className="m-0 grid gap-1 text-[13px]">
+      {linhas.map(([k, v]) => (
+        <div key={k}>
+          <dt className="inline font-semibold">{k}: </dt>
+          <dd className="inline m-0">{v}</dd>
+        </div>
+      ))}
+    </dl>
   );
 }

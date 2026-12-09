@@ -1,6 +1,6 @@
 import { createClient } from "@/lib/supabase/server";
 import { diaCurtoComMes } from "@/lib/datas";
-import { lerCompetencias, nivel, configEvolucao } from "@/lib/evolucao";
+import { nivel, configEvolucaoAluno, checkpointsNaRegua, type DetalhesPortal } from "@/lib/evolucao";
 import { nomeDoProfessor, type Visao } from "@/lib/visao";
 import { dataExtenso, tituloDoTipo } from "@/lib/certificados";
 import { nomeDoMes } from "@/lib/relatorio-aluno";
@@ -15,12 +15,12 @@ export default async function TelaEvolucao({ v }: { v: Visao }) {
   const [{ data: checkpoints }, { data: cfg }, professor, { data: certificados }, { data: relatorios }, colecao] = await Promise.all([
     supabase
       .from("checkpoints")
-      .select("id, data, titulo, niveis, comentario")
+      .select("id, data, titulo, niveis, comentario, turma_id, detalhes")
       .eq("aluno_id", v.alunoId)
       .or(`idioma.is.null,idioma.eq.${idioma}`)
       .order("data", { ascending: false })
       .order("created_at", { ascending: false }),
-    configEvolucao(supabase),
+    configEvolucaoAluno(supabase, v.alunoId, idioma),
     nomeDoProfessor(supabase, v),
     supabase
       .from("certificados")
@@ -36,10 +36,12 @@ export default async function TelaEvolucao({ v }: { v: Visao }) {
     getColecaoSelos(supabase, v.alunoId, idioma),
   ]);
 
-  const lista = checkpoints ?? [];
+  // Régua do programa do aluno (O Portal) ou a padrão; checkpoints antigos seguem na régua deles.
+  const { lista, regua } = checkpointsNaRegua(checkpoints ?? [], cfg.regua, cfg.padrao);
   const ultimo = lista[0];
   const niveis = (ultimo?.niveis ?? {}) as Record<string, number>;
-  const competencias = [...new Set([...lerCompetencias(cfg?.valor), ...Object.keys(niveis)])];
+  const competencias = [...new Set([...regua.competencias, ...Object.keys(niveis)])];
+  const det = (ultimo?.detalhes ?? {}) as DetalhesPortal;
   const avancos = (c: (typeof lista)[number], antes?: (typeof lista)[number]) => {
     if (!antes) return 0;
     const a = (antes.niveis ?? {}) as Record<string, number>;
@@ -108,7 +110,7 @@ export default async function TelaEvolucao({ v }: { v: Visao }) {
               <span className="text-xs text-[var(--text-secondary)]">{diaCurtoComMes(ultimo.data)}</span>
             </div>
             {competencias.map((nome) => {
-              const n = nivel(niveis[nome], cfg?.niveis);
+              const n = nivel(niveis[nome], regua.niveis);
               const v = n?.valor ?? 0;
               return (
                 <div key={nome} className="flex flex-col gap-2">
@@ -118,8 +120,8 @@ export default async function TelaEvolucao({ v }: { v: Visao }) {
                       {n?.rotulo ?? "Sem avaliação"}
                     </span>
                   </div>
-                  <div className="grid grid-cols-3 gap-1" aria-hidden="true">
-                    {[1, 2, 3].map((i) => (
+                  <div className="grid gap-1" style={{ gridTemplateColumns: `repeat(${regua.niveis.length}, 1fr)` }} aria-hidden="true">
+                    {regua.niveis.map(({ valor: i }) => (
                       <span
                         key={i}
                         className="h-2 rounded"
@@ -127,10 +129,31 @@ export default async function TelaEvolucao({ v }: { v: Visao }) {
                       />
                     ))}
                   </div>
+                  {det.evidencias?.[nome] && <p className="m-0 text-[13px] text-[var(--text-secondary)] leading-relaxed">{det.evidencias[nome]}</p>}
                 </div>
               );
             })}
           </div>
+
+          {(det.ponto_forte || det.focos?.length || det.meta || det.habito) && (
+            <div className="bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-[18px] grid gap-3 [grid-template-columns:repeat(auto-fit,minmax(200px,1fr))]">
+              {(
+                [
+                  ["Ponto forte", det.ponto_forte],
+                  [det.focos && det.focos.length > 1 ? "Próximos focos" : "Próximo foco", det.focos?.join(" · ")],
+                  ["Meta no trabalho real", det.meta],
+                  ["Hábito fora da aula", det.habito],
+                ] as const
+              )
+                .filter(([, v]) => v)
+                .map(([k, v]) => (
+                  <div key={k} className="flex flex-col gap-1">
+                    <span className="text-xs tracking-[0.1em] uppercase text-[var(--gold-text)] font-semibold">{k}</span>
+                    <span className="text-[14px] leading-relaxed">{v}</span>
+                  </div>
+                ))}
+            </div>
+          )}
 
           {ultimo.comentario && (
             <div className="bg-[var(--navy)] text-[var(--on-navy)] rounded-[18px] p-[18px] flex flex-col gap-2.5">

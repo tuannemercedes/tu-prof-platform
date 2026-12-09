@@ -1,5 +1,5 @@
 import type { createClient } from "@/lib/supabase/server";
-import { lerCompetencias, configEvolucao } from "@/lib/evolucao";
+import { configEvolucaoAluno, checkpointsNaRegua } from "@/lib/evolucao";
 
 type Supa = Awaited<ReturnType<typeof createClient>>;
 
@@ -52,8 +52,8 @@ export async function getRelatorioAluno(supabase: Supa, alunoId: string, mes: st
       supabase.from("presencas").select("aula_id, presente").eq("aluno_id", alunoId),
       supabase.from("tarefas").select("id, texto, prazo, created_at").or(filtro).or(`and(prazo.gte.${diaIni},prazo.lt.${diaFim}),and(prazo.is.null,created_at.gte.${ini},created_at.lt.${fim})`).order("prazo"),
       supabase.from("tarefa_entregas").select("tarefa_id, concluida, resposta, arquivo_path, comentario").eq("aluno_id", alunoId),
-      supabase.from("checkpoints").select("data, titulo, niveis, comentario").eq("aluno_id", alunoId).lt("data", diaFim).order("data"),
-      configEvolucao(supabase),
+      supabase.from("checkpoints").select("data, titulo, niveis, comentario, turma_id").eq("aluno_id", alunoId).lt("data", diaFim).order("data"),
+      configEvolucaoAluno(supabase, alunoId),
       supabase.from("relatorios_mensais").select("id, comentario, publicado_em").eq("aluno_id", alunoId).eq("mes", diaIni).maybeSingle(),
       supabase.from("certificados").select("codigo, titulo").eq("aluno_id", alunoId).gte("emitido_em", diaIni).lt("emitido_em", diaFim),
     ]);
@@ -70,10 +70,11 @@ export async function getRelatorioAluno(supabase: Supa, alunoId: string, mes: st
     return { id: t.id, texto: t.texto, prazo: t.prazo, feita: !!e?.concluida, comentario: e?.comentario ?? null };
   });
 
-  const cps = checkpoints ?? [];
+  // Régua do programa do aluno (O Portal) ou a padrão.
+  const { lista: cps, regua } = checkpointsNaRegua(checkpoints ?? [], cfg.regua, cfg.padrao);
   const primeiro = cps[0];
   const ultimo = cps[cps.length - 1];
-  const competencias = lerCompetencias(cfg?.valor);
+  const competencias = regua.competencias;
   const evolucao =
     primeiro && ultimo
       ? competencias.map((c) => ({
@@ -96,7 +97,8 @@ export async function getRelatorioAluno(supabase: Supa, alunoId: string, mes: st
     agendadas: (aulas ?? []).filter((a) => a.status === "agendada").length,
     tarefas: listaTarefas,
     evolucao,
-    niveis: cfg?.niveis ?? [],
+    niveis: regua.niveis,
+    rotuloCompetencia: regua.turmaId ? "Dimensão" : "Competência",
     desdeCheckpoint: primeiro?.data ?? null,
     checkpointDoMes,
     relatorio: relatorio ?? null,

@@ -29,6 +29,7 @@ export async function emitirCertificado(formData: FormData) {
     carga_horaria: inteiro(formData, "carga_horaria"),
     inicio: txt(formData, "inicio"),
     fim: txt(formData, "fim"),
+    travessia: txt(formData, "travessia"),
     created_by: profile.id,
   });
   if (error) throw new Error("Não foi possível emitir o certificado.");

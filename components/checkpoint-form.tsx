@@ -3,7 +3,7 @@
 import { useState, useTransition } from "react";
 import { salvarCheckpoint } from "@/app/(admin)/admin/alunos/[id]/actions";
 import Link from "next/link";
-import { NIVEIS, type Nivel } from "@/lib/evolucao";
+import { NIVEIS, type Nivel, type DetalhesPortal } from "@/lib/evolucao";
 
 type Props = {
   alunoId: string;
@@ -12,9 +12,18 @@ type Props = {
   numero: number;
   idioma: "espanhol" | "ingles" | null;
   niveis?: readonly Nivel[];
+  turmaId?: string | null; // régua de um programa (O Portal); sem isso, régua padrão
+  programa?: string | null;
+  ficha?: string | null; // "portal" = ficha completa
 };
 
-export default function CheckpointForm({ alunoId, competencias, iniciais, numero, idioma, niveis: rotulos }: Props) {
+const campoTexto = "rounded-[10px] border border-[var(--border-strong)] bg-[var(--surface)] px-3 py-2.5 text-[14px] font-normal";
+const rotuloCampo = "flex flex-col gap-1.5 text-[13px] font-semibold";
+
+export default function CheckpointForm({ alunoId, competencias, iniciais, numero, idioma, niveis: rotulos, turmaId = null, programa, ficha }: Props) {
+  const portal = ficha === "portal";
+  const [d, setD] = useState<DetalhesPortal>({ momento: "regular", evidencias: {}, focos: ["", ""] });
+  const mudar = (p: Partial<DetalhesPortal>) => setD((x) => ({ ...x, ...p }));
   const [niveis, setNiveis] = useState<Record<string, number>>(iniciais);
   const [comentario, setComentario] = useState("");
   const [titulo, setTitulo] = useState(numero === 1 ? "Diagnóstico inicial" : `Checkpoint ${numero - 1}`);
@@ -24,10 +33,11 @@ export default function CheckpointForm({ alunoId, competencias, iniciais, numero
   function salvar() {
     setMsg(null);
     startTransition(async () => {
-      const r = await salvarCheckpoint(alunoId, niveis, comentario, titulo, idioma);
+      const r = await salvarCheckpoint(alunoId, niveis, comentario, titulo, idioma, turmaId, portal ? limpar(d) : {});
       if (r?.error) setMsg({ ok: false, texto: r.error });
       else {
         setComentario("");
+        if (portal) setD({ momento: "regular", evidencias: {}, focos: ["", ""] });
         setMsg({ ok: true, texto: "Checkpoint salvo. O aluno já vê em Evolução." });
       }
     });
@@ -45,6 +55,11 @@ export default function CheckpointForm({ alunoId, competencias, iniciais, numero
         </Link>
         .
       </p>
+      {programa && (
+        <p className="m-0 text-[13px] rounded-xl bg-[var(--surface-2)] border border-[var(--border)] px-3.5 py-2.5">
+          Régua de <strong>{programa}</strong>: {competencias.length} dimensões e escala de {(rotulos ?? NIVEIS).length} níveis, a mesma do material do aluno.
+        </p>
+      )}
       <label className="flex flex-col gap-1.5 text-[13px] font-semibold max-w-sm">
         Nome
         <input
@@ -83,8 +98,95 @@ export default function CheckpointForm({ alunoId, competencias, iniciais, numero
               );
             })}
           </div>
+          {portal && (
+            <input
+              aria-label={`Evidência · ${c}`}
+              value={d.evidencias?.[c] ?? ""}
+              onChange={(e) => mudar({ evidencias: { ...d.evidencias, [c]: e.target.value } })}
+              placeholder="Evidência: uma frase sobre o que você observou"
+              className={`${campoTexto} w-full`}
+            />
+          )}
         </div>
       ))}
+      {portal && (
+        <div className="flex flex-col gap-3">
+          <label className={rotuloCampo}>
+            Momento
+            <select value={d.momento} onChange={(e) => mudar({ momento: e.target.value as DetalhesPortal["momento"] })} className={`${campoTexto} max-w-sm`}>
+              <option value="regular">Checkpoint</option>
+              <option value="semana26">Semana 26 (continuidade)</option>
+              <option value="semana39">Semana 39 (Travessia)</option>
+            </select>
+          </label>
+          <label className={rotuloCampo}>
+            Ponto forte
+            <input value={d.ponto_forte ?? ""} onChange={(e) => mudar({ ponto_forte: e.target.value })} className={campoTexto} />
+          </label>
+          <div className="grid gap-2 sm:grid-cols-2">
+            {[0, 1].map((i) => (
+              <label key={i} className={rotuloCampo}>
+                Foco {i + 1}
+                <input
+                  value={d.focos?.[i] ?? ""}
+                  onChange={(e) => {
+                    const f = [...(d.focos ?? ["", ""])];
+                    f[i] = e.target.value;
+                    mudar({ focos: f });
+                  }}
+                  placeholder={i ? "Opcional" : ""}
+                  className={campoTexto}
+                />
+              </label>
+            ))}
+          </div>
+          <label className={rotuloCampo}>
+            Meta no trabalho real
+            <input value={d.meta ?? ""} onChange={(e) => mudar({ meta: e.target.value })} className={campoTexto} />
+          </label>
+          <label className={rotuloCampo}>
+            Hábito fora da aula
+            <input
+              value={d.habito ?? ""}
+              onChange={(e) => mudar({ habito: e.target.value })}
+              placeholder="Club Tu Prof, FIA ou UZUS: o quê e com que frequência"
+              className={campoTexto}
+            />
+          </label>
+          {d.momento === "semana26" && (
+            <div className="grid gap-2 sm:grid-cols-2">
+              <label className={rotuloCampo}>
+                Continuidade
+                <select
+                  value={d.continuidade ?? ""}
+                  onChange={(e) => mudar({ continuidade: (e.target.value || undefined) as DetalhesPortal["continuidade"] })}
+                  className={campoTexto}
+                >
+                  <option value="">—</option>
+                  <option value="segue">Segue</option>
+                  <option value="nao_segue">Não segue</option>
+                  <option value="vai_pensar">Vai pensar</option>
+                </select>
+              </label>
+              <label className={rotuloCampo}>
+                Data
+                <input type="date" value={d.continuidade_data ?? ""} onChange={(e) => mudar({ continuidade_data: e.target.value })} className={campoTexto} />
+              </label>
+            </div>
+          )}
+          {d.momento === "semana39" && (
+            <label className={rotuloCampo}>
+              Travessia candidata
+              <input
+                value={d.travessia_candidata ?? ""}
+                onChange={(e) => mudar({ travessia_candidata: e.target.value })}
+                placeholder="Situação real que o aluno vai conduzir na Travessia Final"
+                className={campoTexto}
+              />
+            </label>
+          )}
+        </div>
+      )}
       <label className="flex flex-col gap-1.5 text-[13px] font-semibold">
         Comentário para o aluno
         <textarea
@@ -115,4 +217,25 @@ export default function CheckpointForm({ alunoId, competencias, iniciais, numero
       </div>
     </section>
   );
+}
+
+// Só guarda o que foi preenchido; continuidade e Travessia só no momento certo.
+function limpar(d: DetalhesPortal): DetalhesPortal {
+  const t = (x?: string) => x?.trim() || undefined;
+  const evidencias = Object.fromEntries(Object.entries(d.evidencias ?? {}).map(([k, v]) => [k, v.trim()]).filter(([, v]) => v));
+  const focos = (d.focos ?? []).map((f) => f.trim()).filter(Boolean).slice(0, 2);
+  const out: DetalhesPortal = {
+    momento: d.momento,
+    evidencias: Object.keys(evidencias).length ? evidencias : undefined,
+    ponto_forte: t(d.ponto_forte),
+    focos: focos.length ? focos : undefined,
+    meta: t(d.meta),
+    habito: t(d.habito),
+  };
+  if (d.momento === "semana26") {
+    out.continuidade = d.continuidade;
+    out.continuidade_data = t(d.continuidade_data);
+  }
+  if (d.momento === "semana39") out.travessia_candidata = t(d.travessia_candidata);
+  return JSON.parse(JSON.stringify(out));
 }

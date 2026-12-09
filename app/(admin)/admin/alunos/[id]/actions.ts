@@ -227,7 +227,9 @@ export async function salvarCheckpoint(
   niveis: Record<string, number>,
   comentario: string,
   titulo: string,
-  idioma: "espanhol" | "ingles" | null
+  idioma: "espanhol" | "ingles" | null,
+  turmaId: string | null = null,
+  detalhes: Record<string, unknown> = {}
 ) {
   const profile = await requireStaff();
   const supabase = await createClient();
@@ -237,6 +239,9 @@ export async function salvarCheckpoint(
     comentario: comentario.trim() || null,
     titulo: titulo.trim() || null,
     idioma,
+    // Régua do programa (O Portal); null = régua padrão.
+    turma_id: turmaId,
+    detalhes,
     created_by: profile.id,
   });
   if (error) return { error: "Não foi possível salvar o checkpoint." };
