@@ -22,6 +22,8 @@ const rotuloCampo = "flex flex-col gap-1.5 text-[13px] font-semibold";
 
 export default function CheckpointForm({ alunoId, competencias, iniciais, numero, idioma, niveis: rotulos, turmaId = null, programa, ficha }: Props) {
   const portal = ficha === "portal";
+  const escala = rotulos?.length ? rotulos : NIVEIS;
+  const longa = escala.length > 3 || escala.some((n) => n.rotulo.length > 14);
   const [d, setD] = useState<DetalhesPortal>({ momento: "regular", evidencias: {}, focos: ["", ""] });
   const mudar = (p: Partial<DetalhesPortal>) => setD((x) => ({ ...x, ...p }));
   const [niveis, setNiveis] = useState<Record<string, number>>(iniciais);
@@ -71,8 +73,14 @@ export default function CheckpointForm({ alunoId, competencias, iniciais, numero
       {competencias.map((c) => (
         <div key={c} className="flex flex-wrap gap-3 items-center justify-between py-2 border-b border-[var(--border-soft)]">
           <span className="text-[15px] font-semibold">{c}</span>
-          <div className="flex gap-1.5" role="group" aria-label={c}>
-            {(rotulos?.length ? rotulos : NIVEIS).map((n) => {
+          {/* Escalas com rótulos longos (O Portal) ocupam a linha inteira, um botão por nível. */}
+          <div
+            className={longa ? "grid gap-1.5 w-full" : "flex gap-1.5"}
+            style={longa ? { gridTemplateColumns: `repeat(${escala.length}, minmax(0, 1fr))` } : undefined}
+            role="group"
+            aria-label={c}
+          >
+            {escala.map((n) => {
               const on = niveis[c] === n.valor;
               return (
                 <button
@@ -87,7 +95,7 @@ export default function CheckpointForm({ alunoId, competencias, iniciais, numero
                     setNiveis(novo);
                   }}
                   title={on ? "Clique de novo para desmarcar" : undefined}
-                  className={`h-[38px] px-3 rounded-full text-[13px] font-medium border ${
+                  className={`${longa ? "min-h-[44px] py-1.5 px-2 rounded-[12px] leading-tight" : "h-[38px] px-3 rounded-full"} text-[13px] font-medium border ${
                     on
                       ? "bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)]"
                       : "bg-[var(--surface)] text-[var(--text-secondary)] border-[var(--border-strong)]"
