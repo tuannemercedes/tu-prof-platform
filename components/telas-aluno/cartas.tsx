@@ -9,8 +9,8 @@ import audiosGerados from "@/lib/cartas-audio.json";
 
 const GERADOS = new Set(audiosGerados as string[]);
 // Vozes atuais: espanhol = Claude (México, nativa), inglês = Heart.
-const VOZ_ES = "mx1";
-const VOZ_EN = "1";
+const VOZ_ES = "az1";
+const VOZ_EN = "az1";
 
 // Áudio da forma correta: o gravado pela professora (Storage) ou o gerado com voz neural.
 function audioDaCarta(supabase: Awaited<ReturnType<typeof createClient>>, idioma: string, correta: string, audioPath: string | null) {
