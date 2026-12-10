@@ -43,7 +43,7 @@ export async function salvarCompetencias(formData: FormData) {
   revalidatePath("/admin/configuracoes");
 }
 
-const CHAVES_ESCOLA = ["escola_nome", "escola_cnpj", "escola_email", "escola_whatsapp", "escola_site", "escola_instagram", "escola_endereco", "escola_assinatura", "chave_carga_horaria"];
+const CHAVES_ESCOLA = ["escola_nome", "escola_cnpj", "escola_email", "escola_whatsapp", "escola_site", "escola_instagram", "escola_endereco", "escola_assinatura"];
 
 export async function salvarEscola(formData: FormData) {
   await requireAdmin();
@@ -51,6 +51,18 @@ export async function salvarEscola(formData: FormData) {
   await supabase
     .from("configuracoes")
     .upsert(CHAVES_ESCOLA.map((chave) => ({ chave, valor: String(formData.get(chave) || "").trim() || null })));
+  revalidatePath("/admin/configuracoes");
+}
+
+// Carga horária do certificado de cada formação em sequência (Espanhol Chave, Inglês Chave).
+export async function salvarCargas(formData: FormData) {
+  await requireAdmin();
+  const supabase = await createClient();
+  for (const [k, v] of formData.entries()) {
+    if (!k.startsWith("carga_")) continue;
+    const n = parseInt(String(v).replace(/\D/g, ""), 10);
+    await supabase.from("turmas").update({ carga_horaria: Number.isFinite(n) && n > 0 ? n : null }).eq("id", k.slice(6)).eq("sequencial", true);
+  }
   revalidatePath("/admin/configuracoes");
 }
 

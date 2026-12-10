@@ -11,12 +11,12 @@ import AbasConfig from "@/components/abas-config";
 import Avatar from "@/components/avatar";
 import AddAlunoForm from "@/components/add-aluno-form";
 import ResetPasswordButton from "@/components/reset-password-button";
-import { salvarEscola, salvarProfessor } from "./actions";
+import { salvarCargas, salvarEscola, salvarProfessor } from "./actions";
 
 export default async function ConfiguracoesPage({ searchParams }: { searchParams: Promise<{ aba?: string }> }) {
   const { aba = "escola" } = await searchParams;
   const supabase = await createClient();
-  const [{ data: config }, profile, { data: historico }, { data: turmasRegua }] = await Promise.all([
+  const [{ data: config }, profile, { data: historico }, { data: turmasRegua }, { data: formacoes }] = await Promise.all([
     supabase.from("configuracoes").select("chave, valor"),
     getProfile(),
     supabase
@@ -25,6 +25,7 @@ export default async function ConfiguracoesPage({ searchParams }: { searchParams
       .order("criado_em", { ascending: false })
       .limit(15),
     supabase.from("turmas").select("id, nome, regua").not("regua", "is", null).order("ordem"),
+    supabase.from("turmas").select("id, nome, carga_horaria").eq("sequencial", true).order("ordem"),
   ]);
   // Programas com régua própria (O Portal): competências e níveis fixos do programa.
   const reguasProprias = (turmasRegua ?? [])
@@ -77,11 +78,40 @@ export default async function ConfiguracoesPage({ searchParams }: { searchParams
               ["escola_instagram", "Instagram", "@somostuprof"],
               ["escola_endereco", "Endereço", ""],
               ["escola_assinatura", "Assinatura dos certificados", "Tuanne Mercedes · Fundadora"],
-              ["chave_carga_horaria", "Carga horária do certificado do Espanhol Chave (horas)", "Ainda não definida"],
             ].map(([k, l, ph]) => (
-              <label key={k} className={`flex flex-col gap-1.5 text-[13px] font-semibold ${k === "escola_endereco" || k === "escola_assinatura" || k === "chave_carga_horaria" ? "sm:col-span-2" : ""}`}>
+              <label key={k} className={`flex flex-col gap-1.5 text-[13px] font-semibold ${k === "escola_endereco" || k === "escola_assinatura" ? "sm:col-span-2" : ""}`}>
                 {l}
                 <input name={k} defaultValue={cfg(k)} placeholder={ph} className="h-11 rounded-xl border border-[var(--border-strong)] bg-[var(--surface)] px-3 text-[15px] font-normal" />
+              </label>
+            ))}
+          </div>
+          <div>
+            <SubmitButton className="h-11 px-5 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-sm font-semibold" savedText="✓ Salvo">
+              Salvar
+            </SubmitButton>
+          </div>
+        </form>
+      )}
+
+      {aba === "escola" && (
+        <form action={salvarCargas} className="bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-5 flex flex-col gap-4">
+          <div className="space-y-1">
+            <h2 className="m-0 font-serif font-semibold text-2xl">Carga horária dos certificados</h2>
+            <p className="m-0 text-[13px] text-[var(--text-secondary)]">
+              Vai no certificado que a formação emite sozinha com a devolutiva do Desafio Final. Vale para os certificados emitidos depois de salvar.
+            </p>
+          </div>
+          <div className="grid gap-3 sm:grid-cols-2">
+            {(formacoes ?? []).map((f) => (
+              <label key={f.id} className="flex flex-col gap-1.5 text-[13px] font-semibold">
+                {f.nome} (horas)
+                <input
+                  name={`carga_${f.id}`}
+                  inputMode="numeric"
+                  defaultValue={f.carga_horaria ?? ""}
+                  placeholder="Ainda não definida"
+                  className="h-11 rounded-xl border border-[var(--border-strong)] bg-[var(--surface)] px-3 text-[15px] font-normal"
+                />
               </label>
             ))}
           </div>
