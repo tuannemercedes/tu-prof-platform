@@ -6,9 +6,27 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/0325d71d599544bd.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Bruno, do you work on Saturdays?",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/0463f835c108dac2.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "Can you check the link?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/056cdcfbd8e40868.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Do you work on Saturdays?",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/ingles-chave/0a6e708eeb6167fd.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "Oh, you have a meeting with them at 11? Then let's talk after lunch.",
 "velocidade": "-4%"
 },
 {
@@ -24,9 +42,39 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/0b4b22608fc88f79.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "early Saturday morning for me!",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/0b61848ea7c84844.mp3",
+"voz": "en-US-EmmaNeural",
+"texto": "Same here! I hate waiting at airports.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/0d1f34fb857de22f.mp3",
 "voz": "en-AU-NatashaNeural",
 "texto": "I'm here. You're on mute. What's your name? It's late. We're a team. That's right.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/112235750f910614.mp3",
+"voz": "en-AU-NatashaNeural",
+"texto": "In the afternoon for you, early Saturday morning for me!",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/117497fd9db9307d.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "She doesn't sleep much in our calls!",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/11f5278ec874e271.mp3",
+"voz": "en-US-EmmaNeural",
+"texto": "Do you work on Saturdays? What do you do? Does he travel? Where do you live?",
 "velocidade": "-4%"
 },
 {
@@ -48,6 +96,24 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/ingles-chave/1600d454f2e1b623.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Never? Not even sometimes?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/161d9ed3ab4ea82c.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I report to Fernanda, our CEO.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/172552072b2ffc1d.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Does she travel a lot?",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/ingles-chave/176abca217304e38.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Did you get my email?",
@@ -60,10 +126,40 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/19da26aba539e676.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "He fixes the problems.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/1b52dd4fffc147c8.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "But my team works on Saturday mornings, in the harvest season.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/1c45932dbeb33c42.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "communication.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/1c506cdd54160d00.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Does Rafael work on weekends? Yes, he does.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/1d471594d0aba8a3.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I have lunch at 12:30.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/1e90869786f484cf.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Do you work on Saturdays? What do you do? Does he travel? Where do you live?",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/ingles-chave/22ceb369166b8dbf.mp3",
@@ -75,6 +171,12 @@
 "arquivo": "public/audio/ingles-chave/238fdf8f2930a6d8.mp3",
 "voz": "en-AU-NatashaNeural",
 "texto": "It's late.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/2444f19fe628d4c7.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "the delays in the South.",
 "velocidade": "-4%"
 },
 {
@@ -96,6 +198,18 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/ingles-chave/25b396d06ddd4f2d.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Andrea and her team.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/260acabd2c194785.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "manages.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/27fee3d4ba445174.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Does she work in Toronto?",
@@ -108,9 +222,27 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/2972c8885aa4ae97.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "You really like running?",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/29ea4d48df53f776.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "I am here. You are on mute. What is your name? It is late. We are a team. That is right.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/2a42829ef1a40283.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "I organize the sprint with the developers.",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/ingles-chave/2b17d35e1dda9763.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "Do you have any questions for me?",
 "velocidade": "-4%"
 },
 {
@@ -126,10 +258,22 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/2e08ec11120df591.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I'm always online at midnight.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/2f7db5a7e319930d.mp3",
 "voz": "en-US-BrianNeural",
 "texto": "So, Bruno, how's the weather in Curitiba?",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/ingles-chave/2fdc21b28587b062.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "OK, quick round. What do you do every week?",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/ingles-chave/3034f37c4b6070f7.mp3",
@@ -153,6 +297,24 @@
 "arquivo": "public/audio/ingles-chave/3487a9c3ac601137.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "nine nine eight oh seven.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/3563596927a6309c.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I always work from home.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/3609e16df6915ebc.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "So Caio manages the data. Great.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/3caaeaa4cca04d8e.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "This is Sarah's team in Toronto.",
 "velocidade": "-4%"
 },
 {
@@ -180,6 +342,30 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/ingles-chave/4032dc9becbdbc9d.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "The system update. ... The system updates.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/40faf2da96288edf.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "He manage the team. ... He manages the team.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/45b6884b11157492.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I enjoy cooking.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/46f08cd06ccb23ab.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "He fixes the problems.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/479b22d7b964d262.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Who is on your team?",
@@ -192,9 +378,33 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/48d51664e6a6f524.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "Rafael fixes the problems.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/49332dc02494adc8.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "the integration of the two companies.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/4a66a6f851a0af95.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I travel a lot.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/4a6b8da43ca645dd.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "I usually work from home on Mondays.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/4c49ae7fc4e8caf5.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Tell me about your job. What does a normal day look like?",
 "velocidade": "-4%"
 },
 {
@@ -202,6 +412,12 @@
 "voz": "en-US-BrianNeural",
 "texto": "We're a team.",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/ingles-chave/4cb3a2f4d4720014.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I organize the sprint.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/ingles-chave/4f1c959932aa299e.mp3",
@@ -219,6 +435,36 @@
 "arquivo": "public/audio/ingles-chave/570ca8f1310cf9c2.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "So, Bruno, what do you do at AgroRota?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/57d3a9dfc4405132.mp3",
+"voz": "en-AU-NatashaNeural",
+"texto": "I don't mind running, but I love surfing.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/59afddeda7eff2bf.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "How often do you travel for work?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/5f8116af6350a1d0.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "And your family? Do you have kids?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/5f8d073613c7ef2e.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "on Monday at 10 your time.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/60608bcf1331dfc6.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Yes, I do. I really like visiting the farms. But I don't like airports! And you?",
 "velocidade": "-4%"
 },
 {
@@ -240,15 +486,45 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/71900ea82221ba42.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I don't mind running.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/73b232656c76266c.mp3",
 "voz": "en-US-BrianNeural",
 "texto": "What time is it there?",
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/ingles-chave/744e9dc5bb063ae3.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "Great. And have a break before, it's a long day!",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/756c79b967da8595.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Where do you live?",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/ingles-chave/768db54bcd530b7a.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "in the harvest season.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/784137a55dfc99c5.mp3",
 "voz": "en-IN-NeerjaNeural",
 "texto": "We need to discuss the budget before we contact the client.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/7961badd8371f964.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "client. ... clients.",
 "velocidade": "-4%"
 },
 {
@@ -261,6 +537,18 @@
 "arquivo": "public/audio/ingles-chave/7b9cffa505434f60.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I didn't see it.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/7e749a78deecb54f.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "Who do you report to?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/8013ea8a3e7327cf.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "So, Bruno, tell me about your job. What does a normal day look like?",
 "velocidade": "-4%"
 },
 {
@@ -279,6 +567,12 @@
 "arquivo": "public/audio/ingles-chave/83939dd0812bc72e.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "LinkedIn. ... Linkedini.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/8643afce16d59122.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I handle problems with drivers.",
 "velocidade": "-4%"
 },
 {
@@ -306,6 +600,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/8d80bdec335ec151.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Rafael checks the trucks.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/8de1f838557e44ef.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I'm responsible for the routes.",
@@ -330,15 +630,39 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/93c3e99419f39907.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "What do you do every week?",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/93c8fd376e625e0e.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Oh, you're Brazilian!",
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/9538db57f06b53b4.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Our office is in Curitiba.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/97a253fbe20f1580.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Have a break before, it's a long day!",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/9885f8077daef2cf.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Pretty good, but busy!",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/9a6aeba7aa117d7c.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Do you work from home?",
 "velocidade": "-4%"
 },
 {
@@ -351,6 +675,12 @@
 "arquivo": "public/audio/ingles-chave/9e0f1acf3724bef0.mp3",
 "voz": "en-NG-AbeoNeural",
 "texto": "We should've tested the integration before the launch.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/9f3fa116643611e7.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "And I analyze the delays every Friday.",
 "velocidade": "-4%"
 },
 {
@@ -378,15 +708,51 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/aa1b40bb4f27b171.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "So, what do you guys do in your free time?",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/aa5e8bea49fdb7b9.mp3",
 "voz": "en-IN-NeerjaNeural",
 "texto": "I've worked with logistics data for six years.",
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/ab1e24c11fd8debc.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Oh, you really like running? Me too! I love running by the lake.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/ingles-chave/ad102cfd57f204f0.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Oh, you're 35?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/ad38fe4f6c184bff.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "I handle problems with drivers, and I prepare a report every Friday.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/ae59a054cda6af0c.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "You're in charge of the South, great. What else?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/ae6fc3ddbaa24f94.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "When are you free on Wednesday?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/aec354571a8e57cc.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "Who is on your team, and what do they do?",
 "velocidade": "-4%"
 },
 {
@@ -402,15 +768,45 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/af9d5e0b170b4f06.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "Do you work on Saturdays? What do you do? Does he travel? Where do you live?",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/b106fe1973552cb1.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Yes, that's right.",
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/b135abd42d244e55.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "What do you do?",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/ingles-chave/b1d730027862df37.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "Do you work from home?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/b26f9e4502cf0ba5.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I analyze the delays every Friday.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/b2a3ed8f547bb4dd.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Location: Curitiba, Brazil.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/b2e63c2af1cfc73f.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "The report is due on Fridays.",
 "velocidade": "-4%"
 },
 {
@@ -438,9 +834,21 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/beb20637461632ed.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "My team is four analysts. Our office is in Curitiba.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/c03f5377ff8f237d.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Freezing! It's minus ten.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/c0a51b1d28040ab7.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "My wife's name is Júlia, and our daughter is Alice.",
 "velocidade": "-4%"
 },
 {
@@ -450,10 +858,22 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/c4f894727720e4ff.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "mostly to Texas.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/c52fd4a602bda361.mp3",
 "voz": "en-US-BrianNeural",
 "texto": "My email is dan dot brooks at northline dot com.",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/ingles-chave/c5bdae1d959e1e34.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "Perfect. And in March, we all meet in Toronto.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/ingles-chave/c61548542ec791ee.mp3",
@@ -462,10 +882,22 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/c67ebf2fe8cb942f.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Do you have a sec?",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/ingles-chave/c69322bcb3b7f08f.mp3",
 "voz": "en-US-BrianNeural",
 "texto": "What's your name?",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/ingles-chave/c6ea4003cce1301b.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I have a call with the drivers at 8.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/ingles-chave/c827df46f4737c07.mp3",
@@ -474,9 +906,33 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/c8743ff86f00698e.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I usually go to farms. What about you?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/c8fca4d1f28be1db.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "So, what do you guys do in your free time?",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/ingles-chave/c9bc89875595f0ac.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "Slacky. ... Slack.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/cac36c3201869667.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "What do you do in your free time?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/cc022a2f3b0640ee.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Caio manages the data.",
 "velocidade": "-4%"
 },
 {
@@ -504,15 +960,33 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/d44f3c86db40f45f.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Does Rafael work on weekends too?",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/d59498b0576de13f.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "How's the weather in Curitiba?",
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/d81cfe76d5b2299f.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Do you work from home?",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/ingles-chave/da3c8ac4822bbead.mp3",
 "voz": "en-GB-RyanNeural",
 "texto": "Sales rose by fifteen percent, to two million.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/db34809d97900b36.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Tell me about your team. Who does what?",
 "velocidade": "-4%"
 },
 {
@@ -540,6 +1014,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/eb0e19c9320147c9.mp3",
+"voz": "en-AU-NatashaNeural",
+"texto": "Well, I sometimes work from a café.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/ebf495b6c995ed67.mp3",
 "voz": "en-US-BrianNeural",
 "texto": "Can't complain.",
@@ -549,6 +1029,30 @@
 "arquivo": "public/audio/ingles-chave/ef69d31835c3227c.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Can't complain.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/f41e8c3d6498bae1.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Do you live here?",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/ingles-chave/f687a20b75d47c16.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Same here! I hate waiting at airports.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/f97a9b56703b32ae.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "What does a normal Monday look like?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/fa0a60ff1a3308fd.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "on Fridays, in the afternoon.",
 "velocidade": "-4%"
 },
 {
@@ -568,5 +1072,11 @@
 "voz": "en-AU-NatashaNeural",
 "texto": "It's late in Sydney, but I'm awake!",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/fee9fd95a05b2cfa.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Does he travel?",
+"velocidade": "0%"
 }
 ]

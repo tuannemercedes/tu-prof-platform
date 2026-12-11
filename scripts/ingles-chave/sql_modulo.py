@@ -21,7 +21,7 @@ def recursos(it):
 
 
 m = {"t": mod["titulo"], "d": mod["descricao"], "c": mod["capa"], "f": [
-    {"t": f["titulo"], "i": [[it["tipo"], it["titulo"], it.get("url"), it.get("enunciado"), it.get("entrega"), bool(it.get("conclui_modulo")), recursos(it)] for it in f["itens"]]}
+    {"t": f["titulo"], "i": [[it["tipo"], it["titulo"], it.get("url"), it.get("enunciado"), it.get("entrega"), bool(it.get("conclui_modulo")), recursos(it), it.get("conversa")] for it in f["itens"]]}
     for f in mod["fases"]
 ]}
 lit = json.dumps(m, ensure_ascii=False, separators=(",", ":")).replace("'", "''")
@@ -42,9 +42,10 @@ begin
     ofa := ofa + 1;
     for it in select * from jsonb_array_elements(f->'i') loop
       oi := oi + 1;
-      insert into materiais(materia_id, fase_id, tipo, titulo, url, conteudo_html, entrega, conclui_modulo, ordem, idioma, visivel_todos, recursos)
+      insert into materiais(materia_id, fase_id, tipo, titulo, url, conteudo_html, entrega, conclui_modulo, ordem, idioma, visivel_todos, recursos, conversa)
       values (mid, fid, it->>0, it->>1, it->>2, it->>3, it->>4, (it->>5)::boolean, oi, 'ingles', false,
-              coalesce(array(select jsonb_array_elements_text(it->6)), '{{}}')) returning id into matid;
+              coalesce(array(select jsonb_array_elements_text(it->6)), '{{}}'),
+              case when jsonb_typeof(it->7) = 'object' then it->7 else null end) returning id into matid;
       insert into material_turmas(material_id, turma_id) values (matid, prog);
     end loop;
   end loop;
