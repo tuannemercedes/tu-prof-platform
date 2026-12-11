@@ -4,12 +4,12 @@ import { periodo, tituloDoTipo, dataExtenso, ehConclusaoPortal, type Certificado
 // fundo com o mapa iluminado, moldura dourada dupla e selo de cera já na imagem;
 // logo original, textos e assinatura por cima. Medidas relativas à largura
 // (desenho de 1600 px), então cabe no celular e sai em A4 deitado no PDF.
-// Espanhol Chave usa a versão areia; os demais, a azul-marinho.
+// As formações Chave (espanhol e inglês) usam a versão areia; os demais, a azul-marinho.
 const u = (px: number) => `${(px / 16).toFixed(3)}cqw`;
 
 export type VarianteCertificado = "marinho" | "areia";
 
-export const varianteDo = (c: Pick<Certificado, "titulo">): VarianteCertificado => (/espa(nh|ñ|n)ol\s+chave/i.test(c.titulo) ? "areia" : "marinho");
+export const varianteDo = (c: Pick<Certificado, "titulo">): VarianteCertificado => (/\bchave\b/i.test(c.titulo) ? "areia" : "marinho");
 
 const CORES = {
   marinho: {

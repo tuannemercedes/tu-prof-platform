@@ -14,6 +14,7 @@ on:
       - "scripts/audio/amostras.json"
       - "scripts/audio/cartas.json"
       - "scripts/audio/tutorial.json"
+      - "scripts/audio/ingles-chave.json"
 
 permissions:
   contents: write
@@ -31,7 +32,7 @@ jobs:
           if [ -n "${{ github.event.inputs.lista }}" ]; then
             python3 scripts/audio/azure_tts.py "${{ github.event.inputs.lista }}"
           else
-            for l in scripts/audio/amostras.json scripts/audio/pedidos.json scripts/audio/cartas.json scripts/audio/tutorial.json; do
+            for l in scripts/audio/amostras.json scripts/audio/pedidos.json scripts/audio/cartas.json scripts/audio/tutorial.json scripts/audio/ingles-chave.json; do
               if [ -f "$l" ]; then python3 scripts/audio/azure_tts.py "$l"; fi
             done
           fi

@@ -59,7 +59,11 @@ export default async function TelaModulo({ v, id }: { v: Visao; id: string }) {
             ? "Desafio Final"
             : titulo;
   async function gravacoesEspelho(materialAtual: string) {
-    const { data: fontes } = await supabase.from("materiais").select("id, titulo").contains("recursos", ["quien_eres"]);
+    // Só as gravações do mesmo idioma: quem faz o Espanhol Chave e o Inglês Chave tem dois espelhos separados.
+    const { data: atual } = await supabase.from("materiais").select("idioma").eq("id", materialAtual).maybeSingle();
+    let q = supabase.from("materiais").select("id, titulo").contains("recursos", ["quien_eres"]);
+    if (atual?.idioma) q = q.eq("idioma", atual.idioma);
+    const { data: fontes } = await q;
     const ids = (fontes ?? []).map((f) => f.id).filter((x) => x !== materialAtual);
     if (!ids.length) return [];
     const { data: es } = await supabase

@@ -1,0 +1,91 @@
+[
+ {
+  "titulo": "Comece aqui",
+  "descricao": "O primeiro dia no Inglês Chave: como a formação funciona, o primeiro atalho, quem está com você, onde você começa e a sua semana marcada. Cerca de 20 minutos, mais o teste.",
+  "capa": "/capas-prontas/pronta-mapa.jpg",
+  "fases": [
+   {
+    "titulo": "Os quatro vídeos",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 1 · Boas-vindas ao Inglês Chave",
+      "url": null
+     },
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 2 · Como funciona a plataforma e a aula",
+      "url": null
+     },
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 3 · Os 4 motores",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Os 4 motores: o mapa",
+      "url": "/ingles-chave/comece/os-4-motores.html"
+     },
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 4 · Você não está só: monitor, comunidade, Club e Portal",
+      "url": null
+     }
+    ]
+   },
+   {
+    "titulo": "Ponto de partida",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Ponto de partida: Tell me about yourself",
+      "url": "/ingles-chave/comece/ponto-de-partida.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Gravação de partida · Tell me about yourself",
+      "url": null,
+      "enunciado": "Grave um áudio de até um minuto respondendo: «Tell me about yourself.» (fale sobre você). Fale como conseguir, sem preparar. Pode travar, pode misturar português.\n\nEsta gravação não recebe nota. Ela fica guardada e volta no fim de cada etapa, para você ouvir o quanto mudou.",
+      "entrega": "audio"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Teste de Ponto de Partida (36)",
+      "url": "/ingles-chave/comece/teste-ponto-de-partida.html",
+      "exercicios": 36
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Teste de Ponto de Partida · Resultado e gravações",
+      "url": null,
+      "enunciado": "Escreva o resultado que apareceu no fim do teste (acertos em cada bloco).\n\nSe você abriu o Bloco 2, grave em até 1 minuto: «Tell me about a recent project: what happened and what was the result?»\nSe abriu também o Bloco 3, responda no mesmo áudio, em até mais 1 minuto: «If you could change one thing about your job, what would it be and why?»\n\nO monitor ouve e confirma o seu ponto de início em até 1 dia útil.",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Antes da primeira aula",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Monte sua semana",
+      "url": "/ingles-chave/comece/monte-sua-semana.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Monte sua semana · Feito",
+      "url": null,
+      "enunciado": "Marque como feito depois de escolher o ritmo, marcar os dias e horários no Plano e entrar na comunidade.",
+      "entrega": "feito"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Combinados",
+      "url": "/ingles-chave/comece/combinados.html"
+     }
+    ]
+   }
+  ]
+ }
+]
