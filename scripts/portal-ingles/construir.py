@@ -46,6 +46,7 @@ VOZES = {
     "valentina": ("en-US-NancyNeural", "-2%", None),
     "olivia": ("en-GB-LibbyNeural", "-2%", None),
     "dana": ("en-US-AriaNeural", "+3%", None),
+    "vikram": ("en-IN-AaravNeural", "-2%", None),
 }
 RITMO = {"moderada": "-14%", "natural": "0%", "rápida": "+6%"}
 PEDIDOS = {}  # caminho -> pedido da Azure
@@ -142,7 +143,9 @@ def cap(id_):
         return "atrium", "The Atrium", 0
     if n <= 12:
         return "express", "Capítulo I · Express", n
-    return "connect", "Capítulo II · Connect", n
+    if n <= 26:
+        return "connect", "Capítulo II · Connect", n
+    return "position", "Capítulo III · Position", n
 
 
 # ---------------------------------------------------------------- partes da semana
@@ -297,7 +300,7 @@ def m(titulo, texto, entrega="audio_texto", recursos=()):
 def semana(id_):
     s = SEM[id_]
     pasta, rotulo, n = cap(id_)
-    n_cap = 0 if pasta == "atrium" else 1 if pasta == "express" else 2
+    n_cap = {"atrium": 0, "express": 1, "connect": 2, "position": 3}[pasta]
     url_ll, total = listening(s, pasta, rotulo, id_)
     itens = [
         video(f"Preparação · {s['en']}"),
@@ -317,6 +320,10 @@ def semana(id_):
         ]
     else:
         itens.append(m(f"Missão da semana · {s['en']}", s["missao"], ENTREGA.get(id_, "audio_texto")))
+    if id_ == "34":
+        itens.append(m("Milestone III · O meu tema",
+                       "Escolha a proposta do seu trabalho que você vai defender no Milestone III e escreva, em duas ou três frases, a recomendação e o pedido. "
+                       "Na semana 35, o roteiro em tópicos é a sua devolutiva de escrita; na 36, um ensaio gravado de 7 minutos é a devolutiva de fala.", "texto"))
     if id_ == "8":
         itens.append(m("First Voice · O meu tema",
                        "Escreva o tema da sua First Voice e, em duas ou três frases, por que você o escolheu. "
@@ -368,6 +375,18 @@ def abertura(n_cap):
         rito = ('<div class="missao"><p class="k">First Voice · semanas 11 e 12</p><p style="margin:0">O capítulo termina com o primeiro rito do ano: uma apresentação '
                 "de 5 minutos, tema livre, ao vivo e gravada. O tema é escolhido até a semana 8.</p></div>")
         titulo, lead = "Sair do silêncio", "Dez situações de trabalho e o primeiro rito do ano."
+    elif n_cap == 3:
+        ids = [str(x) for x in range(27, 37)]
+        topo = ('<div class="card dark"><p class="k">Position · ser ouvido</p><p style="margin:0">O capítulo das apresentações, dos resultados, das recomendações, '
+                "das negociações e do feedback. Você passa a comunicar o que pensa com estrutura e argumentos, e os condicionais e modais viram ferramenta de propor, ceder e convencer.</p></div>"
+                '<div class="card"><p class="k">O que muda no Capítulo III</p><ul class="lista">'
+                "<li>Nas semanas 30 e 31, dois cartões culturais na mesma sala: quem apoia e quem questiona.</li>"
+                "<li>Semana 31: hot seat. Cada um responde a perguntas difíceis do grupo sobre o próprio trabalho.</li>"
+                "<li>O roteiro de apresentação (27), as perguntas difíceis (31), o resumo de acordo (33) e o one-pager (36) vão para a devolutiva de escrita.</li>"
+                "<li>A tradução das leituras continua abrindo depois das tarefas.</li></ul></div>")
+        rito = ('<div class="missao"><p class="k">Milestone III · semanas 37 e 38</p><p style="margin:0">Uma proposta do seu trabalho, de 7 a 10 minutos, com recomendação e pedido, '
+                "seguida de 5 minutos de perguntas da turma. O tema é escolhido na semana 34.</p></div>")
+        titulo, lead = "Ser ouvido", "Dez situações de trabalho e o Milestone III."
     else:
         ids = [str(x) for x in range(14, 24)]
         topo = ('<div class="card dark"><p class="k">Connect · construir relações</p><p style="margin:0">O foco sai da própria fala e vai para o outro: opinar, discordar, '
@@ -382,8 +401,8 @@ def abertura(n_cap):
         titulo, lead = "Construir relações", "Dez situações de trabalho e o Milestone II."
     linhas = [[f"Semana {i}", f'<span class="es">{esc(SEM[i]["en"])}</span>', esc(SEM[i]["pt"])] for i in ids]
     corpo = topo + "<h2>As dez situações</h2>" + G.tabela(["Quando", "Situação", "O que você treina"], linhas) + rito
-    pasta = "express" if n_cap == 1 else "connect"
-    return G.pagina_livre(f"{pasta}/abertura.html", "Capítulo I · Express" if n_cap == 1 else "Capítulo II · Connect", titulo, lead, corpo, "O Portal · Inglês")
+    pasta, rot = {1: ("express", "Capítulo I · Express"), 2: ("connect", "Capítulo II · Connect"), 3: ("position", "Capítulo III · Position")}[n_cap]
+    return G.pagina_livre(f"{pasta}/abertura.html", rot, titulo, lead, corpo, "O Portal · Inglês")
 
 
 def first_voice():
@@ -423,6 +442,22 @@ def milestone():
         + '<p class="nota">Semana 26 (recesso): checkpoint individual e, para quem está no plano semestral, a conversa sobre seguir.</p>'
     )
     return G.pagina_livre("connect/milestone-ii.html", "Rito · semanas 24 e 25", "Milestone II", "Uma conversa real com quem é diferente de você.", corpo, "O Portal · Inglês")
+
+
+def milestone_iii():
+    corpo = (
+        '<div class="card dark"><p class="k">Uma proposta do seu trabalho, defendida diante da turma</p><p style="margin:0">Metade da turma apresenta em cada semana: '
+        "uma proposta real, de 7 a 10 minutos, com recomendação e pedido, e depois 5 minutos de perguntas da turma, que usa os cartões The Direct One e The Understater.</p></div>"
+        + "<h2>A estrutura esperada<small>Tudo o que você treinou no capítulo.</small></h2>"
+        + G.tabela(["Parte", "De onde vem"], [["Abertura com a conclusão e a estrutura", "Semana 27"], ["Dados com comparação e causa", "Semana 28"],
+                                              ["Recomendação, benefício e pedido de decisão", "Semana 30"], ["Respostas às perguntas com compostura", "Semana 31"]])
+        + '<div class="grid2"><div class="card"><p class="k">A preparação</p><ul class="lista"><li>Semana 34: o tema, no Logbook.</li>'
+        "<li>Semana 35: o roteiro em tópicos, como devolutiva de escrita.</li><li>Semana 36: um ensaio gravado de 7 minutos, como devolutiva de fala.</li></ul></div>"
+        + '<div class="card"><p class="k">O critério</p><p style="margin:0">Defender uma ideia em público: você convenceu, ou deixou a turma pronta para decidir, sendo em inglês o profissional que é em português? '
+        "Retorno ao vivo em 3 minutos e ficha individual nas cinco dimensões, comparando com a First Voice e com o espelho em português.</p></div></div>"
+        + '<p class="nota">Semana 39 (recesso): checkpoint individual e o começo da escolha da situação real do Crossing.</p>'
+    )
+    return G.pagina_livre("position/milestone-iii.html", "Rito · semanas 37 e 38", "Milestone III", "Uma proposta do seu trabalho, defendida diante da turma.", corpo, "O Portal · Inglês")
 
 
 # ---------------------------------------------------------------- capítulos
@@ -471,8 +506,23 @@ def connect():
             "capa": "/capas-prontas/smalltalk.jpg", "fases": fases}
 
 
+def position():
+    fases = [{"titulo": "Abertura do capítulo", "itens": [video("Vídeo · Capítulo III, Position"), {"tipo": "html", "titulo": "O Capítulo III: as dez situações", "url": abertura(3)}]}]
+    fases += [semana(str(i)) for i in range(27, 37)]
+    fases.append({"titulo": "Milestone III · semanas 37 e 38", "itens": [
+        video("Vídeo · Como preparar o seu Milestone III"),
+        {"tipo": "html", "titulo": "Milestone III: estrutura e critério", "url": milestone_iii()},
+        dict(m("Logbook · Do Milestone II ao Milestone III",
+               "Depois do Milestone III, ouça a gravação ao lado da First Voice, do Milestone II e do espelho em português. Escreva (ou grave): você convenceu? "
+               "Que resposta às perguntas da turma saiu mais forte?\n\nQuando você guardar este registro, o Capítulo III se fecha.", "registro", ["espelho"]), conclui_modulo=True),
+    ]})
+    return {"titulo": "Capítulo III · Position",
+            "descricao": "Ser ouvido: estruturar apresentações, comunicar resultados e dados, apresentar um roadmap, recomendar e defender propostas, responder objeções, negociar escopo, prazos e preço, dar e receber feedback e escrever para convencer. Termina no Milestone III.",
+            "capa": "/capas-prontas/negociar.jpg", "fases": fases}
+
+
 if __name__ == "__main__":
-    estrutura = [atrium(), express(), connect()]
+    estrutura = [atrium(), express(), connect(), position()]
     json.dump(estrutura, open(os.path.join(AQUI, "estrutura.json"), "w"), ensure_ascii=False, indent=1)
     n_it = sum(len(f["itens"]) for c in estrutura for f in c["fases"])
     n_ex = sum(it.get("exercicios", 0) for c in estrutura for f in c["fases"] for it in f["itens"])

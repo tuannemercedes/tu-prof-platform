@@ -6015,6 +6015,2742 @@
    ],
    "encontro": "Situação: as cinco partes e os tempos narrativos. Preparo: cada aluno escolhe um caso real de trabalho e marca a virada. Simulação: roda de histórias em grupos de 4, com 2 minutos por pessoa e uma pergunta do grupo depois. Feedback: houve virada? o aprendizado estava no fim?",
    "missao": "Contar o caso numa sala do Club e registrar no Logbook a pergunta que o grupo fez."
+  },
+  {
+   "id": "27",
+   "kicker": "Position · semana 27",
+   "en": "Structuring a presentation",
+   "pt": "Abertura, transições e fechamento",
+   "habilidade": "Estrutura e síntese",
+   "armadilha": "Now I will pass to the next slide",
+   "intro": "Profissionais experientes sabem o que dizer, mas em inglês a apresentação vira uma sequência de slides lidos. Estrutura é o que faz o público seguir você, mesmo quando o inglês tropeça.",
+   "prep": [
+    [
+     "1 · ABERTURA",
+     "«If your audience knows where you're going, they'll forgive almost anything on the way.»"
+    ],
+    [
+     "2 · CENA",
+     "Revisão trimestral do hub. A Paula tem cinco minutos. Versão 1 lê os slides; versão 2 anuncia a estrutura e conclui primeiro."
+    ],
+    [
+     "3 · HABILIDADE E MODELO",
+     "Princípio da pirâmide: a conclusão primeiro, depois os argumentos, depois os detalhes. Signposting: dizer onde você está. Base: Minto, The Pyramid Principle; Duarte, Resonate."
+    ],
+    [
+     "4 · ESCADA",
+     "Abrir anunciando a estrutura; fazer a transição; fechar."
+    ],
+    [
+     "5 · ARMADILHA",
+     "Now I will pass to the next slide. «Move on to the next point; and don't narrate the slides.»"
+    ],
+    [
+     "6 · CLAREZA E MISSÃO",
+     "Pausa antes da ideia principal. Missão: roteiro de uma apresentação real."
+    ]
+   ],
+   "cena": [
+    [
+     "Paula (versão 1)",
+     "Good morning. I will talk about logistics. First slide. Here we have the volumes. Now I will pass to the next slide…"
+    ],
+    [
+     "",
+     "corte · versão 2"
+    ],
+    [
+     "Paula (versão 2)",
+     "Good morning. Bottom line first: we delivered peak on time, and we can cut freight cost by eight percent next year. I'll walk you through three things: what happened in peak, what it cost, and what I'm proposing for 2027."
+    ],
+    [
+     "Paula",
+     "Let's start with peak. Ninety-four percent of orders arrived on time, against a target of ninety-two."
+    ],
+    [
+     "Paula",
+     "That brings me to cost…"
+    ],
+    [
+     "Paula",
+     "So, to sum up: on time in peak, eight percent savings available, and one decision I need from you today."
+    ],
+    [
+     "Pieter",
+     "Clear. What's the decision?"
+    ]
+   ],
+   "escadas": [
+    {
+     "funcao": "Abrir anunciando a estrutura",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "I'll walk you through three things: …",
+       "ctx": "Qualquer apresentação",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "So, three things from me today.",
+       "ctx": "Reunião de time",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "I'd like to take you through our quarter in three parts.",
+       "ctx": "Liderança, cliente",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "Good morning. I will talk about logistics. First slide.",
+       "ctx": "Sem estrutura, lendo slides",
+       "ruim": true
+      }
+     ]
+    },
+    {
+     "funcao": "Fazer a transição",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "Moving on to cost.",
+       "ctx": "Entre partes",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "Next up: cost.",
+       "ctx": "Informal",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "That brings me to cost.",
+       "ctx": "Liga uma parte à outra",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "Now I will pass to the next slide.",
+       "ctx": "«Passar para» traduzido; narra o slide",
+       "ruim": true
+      }
+     ]
+    },
+    {
+     "funcao": "Fechar",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "To sum up: …",
+       "ctx": "Qualquer apresentação",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "So, bottom line: …",
+       "ctx": "Reunião de time",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "If there's one thing to take away, it's…",
+       "ctx": "Liderança, evento",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "That's it. Questions?",
+       "ctx": "Fim sem conclusão",
+       "ruim": true
+      }
+     ]
+    }
+   ],
+   "clareza": "Pausa antes da conclusão: «Bottom line first… we delivered peak on time.»",
+   "listening": {
+    "vozes": "Voz 1: Paula (moderada) · Voz 2: Pieter (natural) · Voz 3: Haruka (voz neutra)",
+    "qa": [
+     [
+      "What is Paula's bottom line?",
+      "Peak was on time and freight can be cut by 8%."
+     ],
+     [
+      "How many parts does the presentation have?",
+      "Three."
+     ],
+     [
+      "What was the on-time rate in peak?",
+      "Ninety-four percent."
+     ],
+     [
+      "Which phrase connects the first and second parts?",
+      "That brings me to cost."
+     ],
+     [
+      "Why does Pieter say «Clear»?",
+      "The structure made the message easy to follow."
+     ]
+    ]
+   },
+   "kits": [
+    [
+     "Tecnologia, Produto e UX",
+     "A Lívia abre a revisão do produto no trimestre.",
+     "agenda, outcomes, shipped, metrics, learnings, next quarter, roadmap, ask"
+    ],
+    [
+     "Marketing, Publicidade e Agência",
+     "O Rodrigo abre o balanço da Black Friday.",
+     "results, channels, learnings, budget, next year, highlights, ask, recap"
+    ],
+    [
+     "Logística e Supply Chain",
+     "A Paula (cena principal).",
+     "peak, on time, cost, savings, proposal, decision, volumes, network"
+    ],
+    [
+     "Finanças",
+     "O Henrique abre a revisão do 2º semestre.",
+     "results, variances, outlook, risks, budget, decision, highlights, summary"
+    ]
+   ],
+   "leituras": [
+    {
+     "area": "Tecnologia",
+     "genero": "G23 · Notas do apresentador · Lívia · revisão do produto no trimestre",
+     "texto": "Speaker notes · Q4 product review · Lívia\n\nSlide 1 · Bottom line\n\"Bottom line first: Pix is now 31% of Brazilian payments, and installments are live. I'll cover three things: what we shipped, what we learned, and one ask for Q1.\"\n\nSlide 2 · What we shipped\nPix to 100%, installments, new error messages. Pause after the 31%.\n\nSlide 3 · What we learned\n\"That brings me to what surprised us\": installments mattered more than speed.\n\nSlide 4 · The ask\n\"If there's one thing to take away: we need one more engineer from April to start Mexico on time.\" Stop. Wait for questions.",
+     "traducao": "Notas do apresentador · Revisão do produto do 4º trimestre · Lívia\n\nSlide 1 · A conclusão\n«A conclusão primeiro: o Pix já é 31% dos pagamentos no Brasil, e o parcelamento está no ar. Vou falar de três coisas: o que lançamos, o que aprendemos e um pedido para o 1º trimestre.»\n\nSlide 2 · O que lançamos\nPix para 100%, parcelamento, novas mensagens de erro. Pausa depois dos 31%.\n\nSlide 3 · O que aprendemos\n«Isso me leva ao que nos surpreendeu»: o parcelamento importou mais que a velocidade.\n\nSlide 4 · O pedido\n«Se tiver uma coisa para levar daqui: precisamos de mais um engenheiro a partir de abril para começar o México no prazo.» Parar. Esperar perguntas.",
+     "notas": [
+      "Bottom line first → a conclusão primeiro",
+      "That brings me to → isso me leva a"
+     ],
+     "tarefas": [
+      "Encontre as frases de abertura, transição e fechamento.",
+      "Por que as notas dizem «pause» e «stop»?",
+      "Escreva as notas do primeiro slide de uma apresentação sua.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Minto, The Pyramid Principle; Duarte, Resonate. Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Marketing",
+     "genero": "G23 · Notas do apresentador · Rodrigo · balanço da Black Friday",
+     "texto": "Speaker notes · Black Friday Brazil · Rodrigo\n\nOpening\n\"Three things from me: the results, the two decisions that made the difference, and what I'd do differently next year.\"\n\nResults\nRevenue +38% vs last year. Say it once, slowly. Then the comparison: market grew 12%.\n\nDecisions\n\"Moving on to what made the difference.\" Search at 55%, and the influencer plan B.\n\nNext year\n\"So, bottom line: we were right on search, late on influencers.\" Ask: approve the in-house social pilot.",
+     "traducao": "Notas do apresentador · Black Friday Brasil · Rodrigo\n\nAbertura\n«Três coisas da minha parte: os resultados, as duas decisões que fizeram a diferença e o que eu faria diferente no ano que vem.»\n\nResultados\nReceita +38% sobre o ano passado. Dizer uma vez, devagar. Depois a comparação: o mercado cresceu 12%.\n\nDecisões\n«Passando para o que fez a diferença.» Busca em 55% e o plano B dos influenciadores.\n\nAno que vem\n«Então, resumindo: acertamos na busca e atrasamos nos influenciadores.» Pedido: aprovar o piloto de social interno.",
+     "notas": [
+      "Moving on to → passando para",
+      "we were right on…, late on… → acertamos em…, atrasamos em…"
+     ],
+     "tarefas": [
+      "Encontre o pedido no fim. Por que ele vem depois do «bottom line»?",
+      "O Rodrigo admite um erro na apresentação. Isso tira ou dá credibilidade?",
+      "Escreva o fechamento de uma apresentação sua com um pedido.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Minto; Duarte. Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Logística",
+     "genero": "G23 · Notas do apresentador · Paula · revisão trimestral (cena)",
+     "texto": "Speaker notes · Q4 review · Paula\n\n1. \"Good morning. Bottom line first: we delivered peak on time, and we can cut freight cost by 8% next year.\"\n2. \"I'll walk you through three things: what happened in peak, what it cost, and what I'm proposing for 2027.\"\n3. Peak: 94% on time (target 92). Look at Pieter, not at the screen.\n4. \"That brings me to cost.\" Surcharge + extra carrier = BRL 410k.\n5. Proposal: new contract with Elbline (+40% peak, confirmed in August).\n6. \"So, to sum up: on time in peak, 8% savings available, and one decision I need from you today.\"",
+     "traducao": "Notas do apresentador · Revisão do 4º trimestre · Paula\n\n1. «Bom dia. A conclusão primeiro: entregamos o pico no prazo e podemos cortar 8% do custo de frete no ano que vem.»\n2. «Vou passar por três coisas: o que aconteceu no pico, quanto custou e o que proponho para 2027.»\n3. Pico: 94% no prazo (meta 92). Olhar para o Pieter, não para a tela.\n4. «Isso me leva ao custo.» Sobretaxa + transportadora extra = R$ 410 mil.\n5. Proposta: novo contrato com a Elbline (+40% no pico, confirmado em agosto).\n6. «Então, resumindo: no prazo no pico, 8% de economia disponível e uma decisão que preciso de vocês hoje.»",
+     "notas": [
+      "Look at Pieter, not at the screen → olhe para o Pieter, não para a tela",
+      "one decision I need from you → uma decisão que preciso de vocês"
+     ],
+     "tarefas": [
+      "Encontre as instruções que a Paula dá a si mesma (não são para falar).",
+      "Como essas notas ajudam alguém que trava ao falar?",
+      "Escreva notas de apresentador para 3 slides seus.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Minto; Duarte. Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Finanças",
+     "genero": "G23 · Notas do apresentador · Henrique · revisão do 2º semestre",
+     "texto": "Speaker notes · H2 review · Henrique\n\nSlide 1 · \"I'd like to take you through the second half in three parts: results, margin, and outlook. The short version: growth ahead of plan, margin slightly down, Q1 in line.\"\n\nSlide 2 · Results. Revenue BRL 52m, +18% vs H1. Driver: Black Friday.\n\nSlide 3 · Margin. 34% → 32%. Driver: peak surcharge. Excluding it: flat.\n\nSlide 4 · Outlook. Q1 in line with budget. One risk: FX.\n\nClose · \"If there's one thing to take away: the growth is real, and the margin dip is temporary.\"",
+     "traducao": "Notas do apresentador · Revisão do 2º semestre · Henrique\n\nSlide 1 · «Gostaria de passar pelo segundo semestre em três partes: resultados, margem e perspectivas. A versão curta: crescimento acima do plano, margem um pouco menor, 1º trimestre em linha.»\n\nSlide 2 · Resultados. Receita de R$ 52 mi, +18% sobre o 1º semestre. Motivo: Black Friday.\n\nSlide 3 · Margem. 34% → 32%. Motivo: sobretaxa de pico. Sem ela: estável.\n\nSlide 4 · Perspectivas. 1º trimestre em linha com o orçamento. Um risco: câmbio.\n\nFechamento · «Se tiver uma coisa para levar daqui: o crescimento é real, e a queda de margem é temporária.»",
+     "notas": [
+      "The short version → a versão curta",
+      "the margin dip is temporary → a queda de margem é temporária"
+     ],
+     "tarefas": [
+      "Encontre a «versão curta» e o fechamento. Eles dizem a mesma coisa?",
+      "Por que repetir a conclusão no começo e no fim?",
+      "Escreva a «versão curta» de uma apresentação sua.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Minto; AFP. Texto autoral; nenhuma frase copiada."
+    }
+   ],
+   "encontro": "Cartão: The Direct One (quer a conclusão primeiro). Situação: pirâmide e signposting. Preparo: cada aluno estrutura uma apresentação real em três partes. Simulação: cada um apresenta só a abertura e o fechamento (90 s) para o grupo, com o Pieter interrompendo se a conclusão não vier logo. Feedback: a conclusão veio no começo?",
+   "missao": "Escrever o roteiro de uma apresentação real: abertura com estrutura, duas transições e fechamento. Vai para a devolutiva de escrita."
+  },
+  {
+   "id": "28",
+   "kicker": "Position · semana 28",
+   "en": "Presenting results and data",
+   "pt": "Números que contam uma história",
+   "habilidade": "História com dados",
+   "armadilha": "Sales grew in 20%",
+   "intro": "Números sozinhos não convencem; comparação e causa, sim. Em inglês, o aluno costuma ler o número, errar a preposição («grew in 20%») e não dizer por quê.",
+   "prep": [
+    [
+     "1 · ABERTURA",
+     "«A number without a comparison is just a number. With a cause, it's a story.»"
+    ],
+    [
+     "2 · CENA",
+     "O Henrique apresenta o 2º semestre ao James, que faz perguntas curtas."
+    ],
+    [
+     "3 · HABILIDADE E MODELO",
+     "Para cada número: o valor · a comparação · a causa · o que significa. Verbos de tendência com a preposição certa: grew by, fell to, reached, peaked at. Base: Duarte, DataStory."
+    ],
+    [
+     "4 · ESCADA",
+     "Descrever subida e queda; comparar; explicar a causa."
+    ],
+    [
+     "5 · ARMADILHA",
+     "Sales grew in 20%. «Grew by 20% (a variação); grew to BRL 50m (o valor final).»"
+    ],
+    [
+     "6 · CLAREZA E MISSÃO",
+     "-teen × -ty, porcentagens e milhões. Missão: gravar 2 minutos sobre um resultado."
+    ]
+   ],
+   "cena": [
+    [
+     "Henrique",
+     "Revenue for the second half was BRL 52 million, up eighteen percent compared to the first half."
+    ],
+    [
+     "James",
+     "Eighteen. Not eighty, I assume."
+    ],
+    [
+     "Henrique",
+     "Eigh-TEEN, yes. The main driver was Black Friday: orders grew by thirty-one percent year over year."
+    ],
+    [
+     "James",
+     "And margin?"
+    ],
+    [
+     "Henrique",
+     "Gross margin fell slightly, from thirty-four to thirty-two percent, mainly because of the peak freight surcharge. Excluding that, margin was flat."
+    ],
+    [
+     "James",
+     "Rather good, then."
+    ],
+    [
+     "Henrique",
+     "Rather good. And the outlook for Q1 is in line with budget."
+    ]
+   ],
+   "escadas": [
+    {
+     "funcao": "Descrever subida e queda",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "Revenue grew by 18%.",
+       "ctx": "Qualquer apresentação",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "Revenue was up 18%.",
+       "ctx": "Reunião de time",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "Revenue increased by 18%, well ahead of plan.",
+       "ctx": "Liderança, conselho",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "The revenue grew in 18%.",
+       "ctx": "Preposição errada e artigo desnecessário",
+       "ruim": true
+      }
+     ]
+    },
+    {
+     "funcao": "Comparar",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "compared to the first half",
+       "ctx": "Qualquer contexto",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "vs. last quarter",
+       "ctx": "Slides, conversa",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "year over year, that's an increase of 31%",
+       "ctx": "Liderança, relatório",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "comparing with the last quarter we had…",
+       "ctx": "Estrutura do português",
+       "ruim": true
+      }
+     ]
+    },
+    {
+     "funcao": "Explicar a causa",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "The main driver was Black Friday.",
+       "ctx": "Depois do número",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "Mainly thanks to Black Friday.",
+       "ctx": "Informal",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "This was largely driven by Black Friday volumes.",
+       "ctx": "Relatório, conselho",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "This happened because of many factors.",
+       "ctx": "Vago; não explica nada",
+       "ruim": true
+      }
+     ]
+    }
+   ],
+   "clareza": "eigh-TEEN × EIGH-ty; thirty-ONE percent; fifty-TWO million.",
+   "listening": {
+    "vozes": "Voz 1: Henrique (moderada) · Voz 2: James (britânico) · Voz 3: Megan (rápida)",
+    "qa": [
+     [
+      "What was revenue in the second half?",
+      "BRL 52 million."
+     ],
+     [
+      "By how much did it grow vs the first half?",
+      "Eighteen percent."
+     ],
+     [
+      "What drove the growth?",
+      "Black Friday: orders up 31% year over year."
+     ],
+     [
+      "Why did gross margin fall?",
+      "The peak freight surcharge."
+     ],
+     [
+      "What does James mean by «Rather good, then»?",
+      "He's satisfied; British understatement."
+     ]
+    ]
+   },
+   "kits": [
+    [
+     "Tecnologia, Produto e UX",
+     "A Lívia apresenta os resultados do Pix.",
+     "conversion, uplift, adoption, drop-off, baseline, A/B, share of payments, driver"
+    ],
+    [
+     "Marketing, Publicidade e Agência",
+     "O Rodrigo apresenta o resultado da Black Friday.",
+     "ROAS, CAC, revenue, channel mix, outperformed, underdelivered, uplift, driver"
+    ],
+    [
+     "Logística e Supply Chain",
+     "A Paula apresenta os indicadores de entrega.",
+     "on-time rate, OTIF, lead time, cost per order, peak, trend, improved, driver"
+    ],
+    [
+     "Finanças",
+     "O Henrique (cena principal).",
+     "revenue, gross margin, EBITDA, year over year, half, outlook, driver, flat"
+    ]
+   ],
+   "leituras": [
+    {
+     "area": "Tecnologia",
+     "genero": "G24 · Resumo executivo de resultados · Lívia · resultados do Pix",
+     "texto": "Pix · results summary (Q4)\n\n• Pix reached 31% of Brazilian payments in December, up from 12% in September.\n• Checkout conversion grew by 2.4 points compared to card-only checkout. This was driven mainly by customers without credit cards.\n• Installments: 22% of orders above BRL 300 used them in their first month.\n• Refund time fell from 5 days to under 24 hours after automation.\n\nWhat it means: Pix and installments together are now our main conversion lever in Brazil.",
+     "traducao": "Pix · resumo de resultados (4º trimestre)\n\n• O Pix chegou a 31% dos pagamentos no Brasil em dezembro, contra 12% em setembro.\n• A conversão do checkout cresceu 2,4 pontos em relação ao checkout só com cartão. O principal motivo foram os clientes sem cartão de crédito.\n• Parcelamento: 22% dos pedidos acima de R$ 300 usaram a opção no primeiro mês.\n• O tempo de reembolso caiu de 5 dias para menos de 24 horas depois da automação.\n\nO que significa: Pix e parcelamento juntos são agora a nossa principal alavanca de conversão no Brasil.",
+     "notas": [
+      "up from 12% → contra 12% (antes)",
+      "conversion lever → alavanca de conversão"
+     ],
+     "tarefas": [
+      "Encontre os verbos de tendência com as preposições (reached, grew by, fell from… to).",
+      "Cada número tem comparação? Qual não tem?",
+      "Escreva um bullet de resultado seu com número, comparação e causa.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Duarte, DataStory; transcrições de calls de resultados (eBay, Wayfair). Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Marketing",
+     "genero": "G24 · Resumo executivo de resultados · Rodrigo · Black Friday",
+     "texto": "Black Friday Brazil · results\n\n• Revenue was up 38% year over year, against market growth of 12%.\n• Search drove 58% of sales, with a ROAS of 4.6, well ahead of the 4.0 target.\n• Paid social underdelivered on sales (ROAS 1.6) but increased branded searches by 27% in the two weeks before.\n• CAC fell by 9%, mainly thanks to marketplace traffic.\n\nWhat it means: the channel mix worked; next year, social should start earlier and be judged on awareness, not sales.",
+     "traducao": "Black Friday Brasil · resultados\n\n• A receita subiu 38% sobre o ano anterior, contra um crescimento de mercado de 12%.\n• A busca gerou 58% das vendas, com ROAS de 4,6, bem acima da meta de 4,0.\n• O social pago ficou abaixo em vendas (ROAS de 1,6), mas aumentou as buscas pela marca em 27% nas duas semanas anteriores.\n• O CAC caiu 9%, principalmente por causa do tráfego dos marketplaces.\n\nO que significa: o mix de canais funcionou; no ano que vem, o social deve começar antes e ser avaliado por reconhecimento, não por vendas.",
+     "notas": [
+      "underdelivered → ficou abaixo do esperado",
+      "well ahead of → bem acima de"
+     ],
+     "tarefas": [
+      "Encontre a frase que explica um resultado ruim sem esconder.",
+      "O Rodrigo culpa alguém pelo social? Que palavra ele escolhe?",
+      "Escreva um bullet sobre um resultado abaixo do esperado no seu trabalho.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Think with Google (cases); Duarte, DataStory. Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Logística",
+     "genero": "G24 · Resumo executivo de resultados · Paula · indicadores de entrega",
+     "texto": "Delivery KPIs · Q4\n\n• On-time delivery reached 94% in peak (target 92%), our best result this year.\n• Average lead time fell from 3.6 to 3.1 days, driven by the Curitiba buffer stock.\n• Cost per order rose by 11% in November because of the peak surcharge, and returned to budget in December.\n• Damage rate stayed below 0.5% despite volumes 2.8 times a normal month.\n\nWhat it means: service held under pressure; cost is now the priority for 2027.",
+     "traducao": "Indicadores de entrega · 4º trimestre\n\n• A entrega no prazo chegou a 94% no pico (meta de 92%), o nosso melhor resultado no ano.\n• O prazo médio caiu de 3,6 para 3,1 dias, graças ao estoque avançado em Curitiba.\n• O custo por pedido subiu 11% em novembro por causa da sobretaxa de pico e voltou ao orçamento em dezembro.\n• A taxa de avarias ficou abaixo de 0,5%, apesar de volumes 2,8 vezes maiores que um mês normal.\n\nO que significa: o serviço aguentou a pressão; o custo é a prioridade para 2027.",
+     "notas": [
+      "held under pressure → aguentou a pressão",
+      "2.8 times a normal month → 2,8 vezes um mês normal"
+     ],
+     "tarefas": [
+      "Encontre os quatro verbos de tendência.",
+      "Qual número a Paula mostraria primeiro ao Pieter? Por quê?",
+      "Escreva o «What it means» de um relatório seu.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Duarte, DataStory; Maersk (vocabulário operacional). Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Finanças",
+     "genero": "G24 · Resumo executivo de resultados · Henrique · 2º semestre",
+     "texto": "H2 results · São Paulo hub\n\n• Revenue: BRL 52.0m, up 18% vs H1, driven by Black Friday (orders +31% year over year).\n• Gross margin: 32%, down from 34%, mainly because of the peak freight surcharge. Excluding it, margin was flat.\n• EBITDA: BRL 4.1m, 6% ahead of budget.\n• Cash: BRL 9.3m at year-end, in line with forecast.\n\nOutlook: Q1 in line with budget. Main risk: a weaker real would raise our euro-denominated costs.",
+     "traducao": "Resultados do 2º semestre · hub de São Paulo\n\n• Receita: R$ 52,0 mi, alta de 18% sobre o 1º semestre, puxada pela Black Friday (pedidos +31% sobre o ano anterior).\n• Margem bruta: 32%, contra 34%, principalmente por causa da sobretaxa de frete do pico. Sem ela, a margem ficou estável.\n• EBITDA: R$ 4,1 mi, 6% acima do orçamento.\n• Caixa: R$ 9,3 mi no fim do ano, em linha com o forecast.\n\nPerspectivas: 1º trimestre em linha com o orçamento. Principal risco: um real mais fraco aumentaria os nossos custos em euro.",
+     "notas": [
+      "euro-denominated costs → custos em euro",
+      "in line with → em linha com"
+     ],
+     "tarefas": [
+      "Encontre a frase que explica a queda de margem e como ela é relativizada.",
+      "O texto é otimista, pessimista ou equilibrado?",
+      "Escreva o «Outlook» do seu trabalho em duas frases.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: AFP; NetSuite; transcrições de calls de resultados. Texto autoral; nenhuma frase copiada."
+    }
+   ],
+   "encontro": "Cartão: The Understater (perguntas curtas, aprovação discreta). Preparo: cada aluno traz três números reais (pode mascarar valores). Simulação: 2 minutos por pessoa, com o «James» fazendo uma pergunta curta. Drill de números em dupla antes. Feedback: cada número teve comparação e causa?",
+   "missao": "Gravar 2 minutos sobre um resultado do seu trabalho: número, comparação, causa e significado."
+  },
+  {
+   "id": "29",
+   "kicker": "Position · semana 29",
+   "en": "Presenting a project or roadmap",
+   "pt": "Objetivo, etapas e riscos",
+   "habilidade": "Visão e rumo",
+   "armadilha": "We pretend to launch / In a first moment",
+   "intro": "Apresentar um roadmap é mostrar que você enxerga além do próximo passo. Em inglês, o brasileiro costuma listar tarefas e esconder riscos, ou traduzir «num primeiro momento».",
+   "prep": [
+    [
+     "1 · ABERTURA",
+     "«Leaders don't just show the plan. They show what could break it.»"
+    ],
+    [
+     "2 · CENA",
+     "A Lívia apresenta o roadmap do checkout latino-americano para a Megan e a Haruka."
+    ],
+    [
+     "3 · HABILIDADE E MODELO",
+     "Estrutura: objetivo · fases com datas · dependências · riscos e o que faremos · o que precisamos. Formas de futuro: will, going to, presente contínuo para o que já está marcado."
+    ],
+    [
+     "4 · ESCADA",
+     "Dizer o objetivo; apresentar as fases; apontar riscos."
+    ],
+    [
+     "5 · ARMADILHA",
+     "We pretend to launch / In a first moment. «Plan to, intend to; first, in phase one.»"
+    ],
+    [
+     "6 · CLAREZA E MISSÃO",
+     "Acento em palavras longas: deVElopment, inteGRAtion, dePENdency. Missão: UZUS, apresentação de projeto."
+    ]
+   ],
+   "cena": [
+    [
+     "Lívia",
+     "Our objective for 2027 is to make checkout feel local in every Latin American market we enter. We'll roll this out in three phases."
+    ],
+    [
+     "Lívia",
+     "Phase one, March: Mexico, with cards and OXXO cash payments. Phase two, June: Colombia, with PSE bank transfers. Phase three, the second half: Chile and Peru."
+    ],
+    [
+     "Megan",
+     "Love it. What could slow us down?"
+    ],
+    [
+     "Lívia",
+     "The main risk is local payment partners. In Colombia, contracts can take three months. To manage that, we're starting conversations in January, before the build."
+    ],
+    [
+     "Haruka",
+     "May I ask… how many people do you need?"
+    ],
+    [
+     "Lívia",
+     "Good point. We need one more engineer from Arjun's team from April. That's my ask today."
+    ]
+   ],
+   "escadas": [
+    {
+     "funcao": "Dizer o objetivo",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "The goal is to make checkout feel local.",
+       "ctx": "Qualquer apresentação",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "What we want is a local-feeling checkout.",
+       "ctx": "Time",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "Our objective for 2027 is to make checkout feel local in every market we enter.",
+       "ctx": "Liderança",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "The objective is launch in all countries.",
+       "ctx": "Falta to; vago",
+       "ruim": true
+      }
+     ]
+    },
+    {
+     "funcao": "Apresentar as fases",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "First, Mexico; then Colombia; finally, Chile and Peru.",
+       "ctx": "Qualquer contexto",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "Phase one is Mexico.",
+       "ctx": "Time",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "We'll roll this out in three phases.",
+       "ctx": "Liderança",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "In a first moment, Mexico.",
+       "ctx": "«Num primeiro momento» traduzido",
+       "ruim": true
+      }
+     ]
+    },
+    {
+     "funcao": "Apontar riscos",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "The main risk is local payment partners.",
+       "ctx": "Depois do plano",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "The thing that worries me is contracts.",
+       "ctx": "Time",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "The key dependency we need to manage is partner contracts.",
+       "ctx": "Liderança",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "We pretend to launch in March but maybe have problems.",
+       "ctx": "Pretend = fingir; risco vago",
+       "ruim": true
+      }
+     ]
+    }
+   ],
+   "clareza": "deVElopment, inteGRAtion, dePENdency, LAtin aMErican.",
+   "listening": {
+    "vozes": "Voz 1: Lívia (moderada) · Voz 2: Haruka (voz neutra) · Voz 3: Valentina (natural)",
+    "qa": [
+     [
+      "What is the objective for 2027?",
+      "To make checkout feel local in every Latin American market."
+     ],
+     [
+      "Which market comes first, and when?",
+      "Mexico, in March."
+     ],
+     [
+      "What is the main risk?",
+      "Local payment partner contracts."
+     ],
+     [
+      "How will Lívia manage it?",
+      "Start conversations in January."
+     ],
+     [
+      "What is Lívia's ask?",
+      "One more engineer from April."
+     ]
+    ]
+   },
+   "kits": [
+    [
+     "Tecnologia, Produto e UX",
+     "A Lívia (cena principal).",
+     "roadmap, phase, rollout, dependency, risk, milestone, headcount, ask"
+    ],
+    [
+     "Marketing, Publicidade e Agência",
+     "O Rodrigo apresenta o plano de marca para o México.",
+     "launch plan, phase, awareness, partners, budget, risk, KPI, ask"
+    ],
+    [
+     "Logística e Supply Chain",
+     "A Paula apresenta o plano da rede latino-americana.",
+     "network, lane, hub, carrier, customs, milestone, risk, ask"
+    ],
+    [
+     "Finanças",
+     "O Henrique apresenta o plano financeiro do lançamento.",
+     "investment, break-even, phase, funding, payback, scenario, risk, ask"
+    ]
+   ],
+   "leituras": [
+    {
+     "area": "Tecnologia",
+     "genero": "G25 · Roadmap one-pager · Lívia · checkout América Latina",
+     "texto": "Checkout LATAM · 2027 roadmap\n\nObjective: make checkout feel local in every Latin American market we enter.\n\nPhase 1 · March · Mexico: cards, OXXO cash payments.\nPhase 2 · June · Colombia: PSE bank transfers.\nPhase 3 · H2 · Chile and Peru: local cards and wallets.\n\nDependencies: payment partner contracts (Colombia can take 3 months); Arjun's team for integrations.\n\nMain risk: partner contracts. Mitigation: start conversations in January.\n\nAsk: one more engineer from April.",
+     "traducao": "Checkout América Latina · roadmap 2027\n\nObjetivo: fazer o checkout parecer local em todos os mercados latino-americanos em que entrarmos.\n\nFase 1 · março · México: cartões e pagamento em dinheiro no OXXO.\nFase 2 · junho · Colômbia: transferências bancárias PSE.\nFase 3 · 2º semestre · Chile e Peru: cartões e carteiras locais.\n\nDependências: contratos com parceiros de pagamento (na Colômbia pode levar 3 meses); o time do Arjun para as integrações.\n\nPrincipal risco: os contratos com parceiros. Mitigação: começar as conversas em janeiro.\n\nPedido: mais um engenheiro a partir de abril.",
+     "notas": [
+      "Mitigation → mitigação: o que fazemos para reduzir o risco",
+      "wallets → carteiras digitais"
+     ],
+     "tarefas": [
+      "Encontre objetivo, fases, risco e pedido.",
+      "O roadmap esconde algum problema? Como você sabe?",
+      "Escreva o roadmap de um projeto seu em cinco linhas.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Linear (changelog e planejamento de produto); Duarte, Resonate. Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Marketing",
+     "genero": "G25 · Roadmap one-pager · Rodrigo · lançamento da marca no México",
+     "texto": "Brand launch Mexico · 2027\n\nObjective: make Corvana known among small home and wellness brands in Mexico City and Guadalajara.\n\nPhase 1 · Feb–Mar: partnerships with 20 local brands (Valentina leads).\nPhase 2 · Apr–Jun: \"Made by small brands\" campaign, adapted for Mexico.\nPhase 3 · Jul–Dec: performance marketing and marketplaces.\n\nMain risk: brand awareness is close to zero. Mitigation: brands as ambassadors in phase 1.\n\nKPI: 60 active brands by December.",
+     "traducao": "Lançamento da marca no México · 2027\n\nObjetivo: tornar a Corvana conhecida entre pequenas marcas de casa e bem-estar na Cidade do México e em Guadalajara.\n\nFase 1 · fev–mar: parcerias com 20 marcas locais (liderança da Valentina).\nFase 2 · abr–jun: campanha «Made by small brands», adaptada para o México.\nFase 3 · jul–dez: marketing de performance e marketplaces.\n\nPrincipal risco: o reconhecimento da marca é quase zero. Mitigação: as marcas como embaixadoras na fase 1.\n\nKPI: 60 marcas ativas até dezembro.",
+     "notas": [
+      "brand awareness → reconhecimento de marca",
+      "ambassadors → embaixadoras"
+     ],
+     "tarefas": [
+      "Encontre a mitigação do risco.",
+      "Por que o KPI é de marcas, não de receita?",
+      "Escreva o objetivo de um projeto seu em uma frase.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Think with Google; HubSpot (brief). Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Logística",
+     "genero": "G25 · Roadmap one-pager · Paula · rede latino-americana",
+     "texto": "LATAM network · 2027\n\nObjective: deliver to Mexico City in 4 days and to Bogotá in 6, from São Paulo.\n\nPhase 1 · Q1: São Paulo–Mexico City lane by air, consolidated weekly.\nPhase 2 · Q2: customs broker in Colombia; first Bogotá shipments.\nPhase 3 · H2: regional hub study (Panama or Mexico).\n\nDependencies: customs brokers; Elbline for European inbound.\n\nMain risk: customs times in Colombia (average 5 days). Mitigation: pre-clearance pilot.\n\nAsk: budget for the hub study (BRL 180k).",
+     "traducao": "Rede América Latina · 2027\n\nObjetivo: entregar na Cidade do México em 4 dias e em Bogotá em 6, a partir de São Paulo.\n\nFase 1 · 1º tri: rota São Paulo–Cidade do México por via aérea, consolidada semanalmente.\nFase 2 · 2º tri: despachante aduaneiro na Colômbia; primeiros envios para Bogotá.\nFase 3 · 2º semestre: estudo de um hub regional (Panamá ou México).\n\nDependências: despachantes; a Elbline para as entradas da Europa.\n\nPrincipal risco: os prazos de alfândega na Colômbia (média de 5 dias). Mitigação: piloto de pré-desembaraço.\n\nPedido: orçamento para o estudo do hub (R$ 180 mil).",
+     "notas": [
+      "customs broker → despachante aduaneiro",
+      "pre-clearance → pré-desembaraço aduaneiro"
+     ],
+     "tarefas": [
+      "Encontre a dependência externa e o risco.",
+      "Que frase mostra visão de longo prazo?",
+      "Escreva as fases de um projeto seu com datas.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Maersk (advisories e alfândega). Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Finanças",
+     "genero": "G25 · Roadmap one-pager · Henrique · plano financeiro do lançamento",
+     "texto": "LATAM launch · financial plan 2027\n\nObjective: reach break-even in Mexico by month 18.\n\nPhase 1 · Q1: investment of EUR 1.2m (team, marketing, logistics).\nPhase 2 · Q2–Q3: monthly review of CAC and contribution margin per order.\nPhase 3 · Q4: go / no-go for Colombia, based on Mexico's unit economics.\n\nMain risk: FX volatility in the peso and the real. Mitigation: hedge 50% of committed costs.\n\nDecision needed: approval of the hedge policy by the end of January.",
+     "traducao": "Lançamento na América Latina · plano financeiro 2027\n\nObjetivo: atingir o ponto de equilíbrio no México até o 18º mês.\n\nFase 1 · 1º tri: investimento de 1,2 milhão de euros (equipe, marketing, logística).\nFase 2 · 2º e 3º tri: revisão mensal do CAC e da margem de contribuição por pedido.\nFase 3 · 4º tri: decisão de seguir ou não para a Colômbia, com base na economia unitária do México.\n\nPrincipal risco: a volatilidade cambial do peso e do real. Mitigação: proteger 50% dos custos já comprometidos.\n\nDecisão necessária: aprovação da política de proteção cambial até o fim de janeiro.",
+     "notas": [
+      "break-even → ponto de equilíbrio",
+      "go / no-go → seguir ou não"
+     ],
+     "tarefas": [
+      "Encontre o critério para decidir a Colômbia.",
+      "O plano do Henrique protege a empresa de quê?",
+      "Escreva o risco e a mitigação de um projeto seu.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: AFP; NetSuite (análise financeira). Texto autoral; nenhuma frase copiada."
+    }
+   ],
+   "encontro": "Cartão: The Quiet Listener (faz uma pergunta importante, baixinho, no fim). Preparo: roadmap real em três fases. Simulação: 3 minutos por aluno, com uma pergunta da «Haruka». Feedback: o risco apareceu? o pedido ficou claro?",
+   "missao": "UZUS: apresentação de projeto. Meta: objetivo, três fases, um risco com plano e um pedido."
+  },
+  {
+   "id": "30",
+   "kicker": "Position · semana 30",
+   "en": "Recommending and defending a proposal",
+   "pt": "Recomendar, justificar e pedir a decisão",
+   "habilidade": "Persuasão",
+   "armadilha": "I suggest you to…",
+   "intro": "O brasileiro costuma apresentar as opções e esperar que alguém decida. Persuadir é recomendar, justificar com o que importa para o outro e pedir a decisão.",
+   "prep": [
+    [
+     "1 · ABERTURA",
+     "«Don't bring options. Bring a recommendation, and ask for a decision.»"
+    ],
+    [
+     "2 · CENA",
+     "O Rodrigo recomenda trazer parte da criação para dentro de casa, diante da Megan e do James."
+    ],
+    [
+     "3 · HABILIDADE E MODELO",
+     "Ethos (por que confiar em você), logos (os números), pathos (o que importa para quem decide). Estrutura: recomendação · por quê · o que muda · o pedido. Base: Aristóteles; Cialdini."
+    ],
+    [
+     "4 · ESCADA",
+     "Recomendar; mostrar o benefício; pedir a decisão."
+    ],
+    [
+     "5 · ARMADILHA",
+     "I suggest you to… «I suggest (that) you…, or I'd suggest -ing.»"
+    ],
+    [
+     "6 · CLAREZA E MISSÃO",
+     "Ênfase na recomendação. Missão: defender uma ideia numa reunião real."
+    ]
+   ],
+   "cena": [
+    [
+     "Rodrigo",
+     "I'd recommend that we bring social content in-house, and keep Halyard for campaigns."
+    ],
+    [
+     "Rodrigo",
+     "Here's why. We produce around forty social posts a month. With the agency, each costs about six hundred euros and takes five days. In-house, with two designers, it would cost around a third and take a day."
+    ],
+    [
+     "Megan",
+     "I love the speed!"
+    ],
+    [
+     "James",
+     "And the risk?"
+    ],
+    [
+     "Rodrigo",
+     "Quality in the first months. That's why I'd keep Halyard for the big campaigns, and review in six months."
+    ],
+    [
+     "Rodrigo",
+     "This would allow us to react to trends the same day. I'd like to ask for your approval to hire two designers in Q1."
+    ]
+   ],
+   "escadas": [
+    {
+     "funcao": "Recomendar",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "I'd recommend that we bring social content in-house.",
+       "ctx": "Qualquer contexto",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "My suggestion is to do social in-house.",
+       "ctx": "Time",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "Our recommendation is to bring social in-house, and here's why.",
+       "ctx": "Liderança",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "I suggest you to bring the social to inside.",
+       "ctx": "Suggest + to e tradução literal",
+       "ruim": true
+      }
+     ]
+    },
+    {
+     "funcao": "Mostrar o benefício",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "This would allow us to react the same day.",
+       "ctx": "Depois dos números",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "That way, we can move faster.",
+       "ctx": "Time",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "This would put us in a position to react to trends in real time.",
+       "ctx": "Liderança",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "This will make that we save money.",
+       "ctx": "«Fazer com que» traduzido",
+       "ruim": true
+      }
+     ]
+    },
+    {
+     "funcao": "Pedir a decisão",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "Can we agree to go ahead?",
+       "ctx": "Fim da proposta",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "Are we good to go?",
+       "ctx": "Time",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "I'd like to ask for your approval to hire two designers in Q1.",
+       "ctx": "Liderança",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "So, what do you think? (e silêncio)",
+       "ctx": "Deixa a decisão no ar",
+       "ruim": true
+      }
+     ]
+    }
+   ],
+   "clareza": "Ênfase: «I'd reCOMmend that we bring SOcial in-house.»",
+   "listening": {
+    "vozes": "Voz 1: Rodrigo (moderada) · Voz 2: James (britânico) · Voz 3: Megan (rápida)",
+    "qa": [
+     [
+      "What does Rodrigo recommend?",
+      "Bringing social content in-house and keeping Halyard for campaigns."
+     ],
+     [
+      "How many social posts a month?",
+      "Around forty."
+     ],
+     [
+      "How much cheaper would in-house be?",
+      "About a third of the cost."
+     ],
+     [
+      "What risk does James ask about, and what is the answer?",
+      "Quality; keep Halyard for big campaigns and review in six months."
+     ],
+     [
+      "What exactly is Rodrigo asking for?",
+      "Approval to hire two designers in Q1."
+     ]
+    ]
+   },
+   "kits": [
+    [
+     "Tecnologia, Produto e UX",
+     "A Lívia recomenda trocar o fornecedor antifraude.",
+     "vendor, fraud rate, false positives, cost, integration, risk, approval, switch"
+    ],
+    [
+     "Marketing, Publicidade e Agência",
+     "O Rodrigo (cena principal).",
+     "in-house, agency, cost per post, speed, quality, review, approval, hire"
+    ],
+    [
+     "Logística e Supply Chain",
+     "A Paula recomenda um novo operador logístico no Sul.",
+     "3PL, cost per order, service level, contract, risk, pilot, approval, switch"
+    ],
+    [
+     "Finanças",
+     "O Henrique recomenda proteger o câmbio do orçamento de 2027.",
+     "FX exposure, hedge, volatility, cost, policy, risk, approval, budget"
+    ]
+   ],
+   "leituras": [
+    {
+     "area": "Tecnologia",
+     "genero": "G26 · E-mail de recomendação · Lívia recomenda trocar o fornecedor antifraude",
+     "texto": "Subject: Recommendation · switch fraud vendor in Q2\n\nHi Megan,\n\nI'd recommend that we switch our fraud vendor to Sentra in Q2.\n\nHere's why: our current vendor blocks 3.1% of legitimate orders in Brazil. Sentra's pilot blocked 0.9%, with the same fraud rate. On our volume, that's around 1,800 more good orders a month.\n\nThe main risk is integration: four weeks of Arjun's team. That's why I'd start after the Mexico launch.\n\nCan we agree to go ahead? If yes, I'll start the contract with procurement this week.\n\nLívia",
+     "traducao": "Assunto: Recomendação · trocar o fornecedor antifraude no 2º trimestre\n\nOi, Megan,\n\nEu recomendaria trocar o nosso fornecedor antifraude pela Sentra no 2º trimestre.\n\nO motivo: o fornecedor atual bloqueia 3,1% dos pedidos legítimos no Brasil. O piloto da Sentra bloqueou 0,9%, com a mesma taxa de fraude. No nosso volume, são cerca de 1.800 pedidos bons a mais por mês.\n\nO principal risco é a integração: quatro semanas do time do Arjun. Por isso eu começaria depois do lançamento no México.\n\nPodemos combinar de seguir? Se sim, começo o contrato com compras esta semana.\n\nLívia",
+     "notas": [
+      "legitimate orders → pedidos legítimos",
+      "procurement → compras (área)"
+     ],
+     "tarefas": [
+      "Encontre a recomendação, o benefício e o pedido de decisão.",
+      "Por que a Lívia menciona o risco numa recomendação?",
+      "Escreva uma recomendação sua em quatro frases.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Cialdini (influência); Garner. Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Marketing",
+     "genero": "G26 · E-mail de recomendação · Rodrigo (cena por escrito)",
+     "texto": "Subject: Recommendation · in-house social content from Q1\n\nHi Megan, hi James,\n\nOur recommendation is to bring social content in-house from Q1, and keep Halyard for campaigns.\n\n• We produce around 40 posts a month. Agency cost: ~EUR 600 each, 5 days. In-house: about a third of the cost, 1 day.\n• Risk: quality in the first months. Mitigation: keep Halyard for big campaigns and review in six months.\n• This would allow us to react to trends the same day.\n\nI'd like to ask for your approval to hire two designers in Q1.\n\nBest,\nRodrigo",
+     "traducao": "Assunto: Recomendação · conteúdo de social interno a partir do 1º trimestre\n\nOi, Megan; oi, James,\n\nA nossa recomendação é trazer o conteúdo de social para dentro de casa a partir do 1º trimestre e manter a Halyard para as campanhas.\n\n• Produzimos cerca de 40 posts por mês. Custo da agência: ~600 euros cada, 5 dias. Interno: cerca de um terço do custo, 1 dia.\n• Risco: a qualidade nos primeiros meses. Mitigação: manter a Halyard nas grandes campanhas e revisar em seis meses.\n• Isso nos permitiria reagir às tendências no mesmo dia.\n\nGostaria de pedir a aprovação de vocês para contratar dois designers no 1º trimestre.\n\nAbraço,\nRodrigo",
+     "notas": [
+      "react to trends → reagir às tendências",
+      "I'd like to ask for your approval → gostaria de pedir a aprovação de vocês"
+     ],
+     "tarefas": [
+      "Compare com a cena: o que muda do oral para o escrito?",
+      "O e-mail fala com a Megan e com o James. Que parte é para cada um?",
+      "Desça um degrau: escreva a mesma recomendação em duas linhas no Slack.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Cialdini; Garner. Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Logística",
+     "genero": "G26 · E-mail de recomendação · Paula recomenda um novo operador no Sul",
+     "texto": "Subject: Recommendation · new 3PL for the South\n\nHi Pieter,\n\nI recommend we move southern orders to Sulmar Logística, starting with a three-month pilot on 1 March.\n\n• Service: our current operator delivered 86% on time in 2026; Sulmar delivers 96% for similar clients.\n• Cost: 5% lower per order.\n• Risk: transition in the first weeks. Mitigation: run both operators in parallel for four weeks.\n\nThat way we fix the South before the LATAM launch takes our attention.\n\nAre we good to go with the pilot?\n\nPaula",
+     "traducao": "Assunto: Recomendação · novo operador logístico para o Sul\n\nOi, Pieter,\n\nRecomendo passar os pedidos do Sul para a Sulmar Logística, começando com um piloto de três meses em 1º de março.\n\n• Serviço: o operador atual entregou 86% no prazo em 2026; a Sulmar entrega 96% para clientes parecidos.\n• Custo: 5% menor por pedido.\n• Risco: a transição nas primeiras semanas. Mitigação: operar com os dois em paralelo por quatro semanas.\n\nAssim resolvemos o Sul antes que o lançamento na América Latina tome a nossa atenção.\n\nPodemos seguir com o piloto?\n\nPaula",
+     "notas": [
+      "in parallel → em paralelo",
+      "Are we good to go → podemos seguir?"
+     ],
+     "tarefas": [
+      "Encontre o argumento que fala do interesse do Pieter (não só da Paula).",
+      "O e-mail é curto demais para uma decisão dessas? Por quê?",
+      "Escreva o argumento de «interesse do outro» para uma recomendação sua.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Cialdini; Fisher e Ury (interesses). Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Finanças",
+     "genero": "G26 · E-mail de recomendação · Henrique recomenda proteção cambial",
+     "texto": "Subject: Recommendation · FX hedge for 2027 euro costs\n\nHi James,\n\nOur recommendation is to hedge 50% of the São Paulo hub's committed euro costs for 2027.\n\nHere's why: around EUR 6m of our costs are in euros, while revenue is in reais. A 10% move in the real would cost us about BRL 3.5m, close to our full EBITDA for one half.\n\nCost of the hedge: around 1.2% of the hedged amount. The policy would be reviewed every quarter.\n\nI'd like to ask for your approval by 29 January, so we can hedge before the Q1 payments.\n\nBest,\nHenrique",
+     "traducao": "Assunto: Recomendação · proteção cambial para os custos em euro de 2027\n\nOi, James,\n\nA nossa recomendação é proteger 50% dos custos em euro já comprometidos do hub de São Paulo para 2027.\n\nO motivo: cerca de 6 milhões de euros dos nossos custos são em euro, enquanto a receita é em reais. Uma variação de 10% no real nos custaria cerca de R$ 3,5 milhões, perto de todo o nosso EBITDA de um semestre.\n\nCusto da proteção: cerca de 1,2% do valor protegido. A política seria revista a cada trimestre.\n\nGostaria de pedir a sua aprovação até 29 de janeiro, para protegermos antes dos pagamentos do 1º trimestre.\n\nAbraço,\nHenrique",
+     "notas": [
+      "hedge → proteger (contra variação cambial)",
+      "committed → já comprometidos"
+     ],
+     "tarefas": [
+      "Encontre a frase que torna o risco concreto para o CFO.",
+      "O argumento é mais logos, ethos ou pathos?",
+      "Escreva o «Here's why» de uma recomendação sua com um número.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: AFP; Cialdini. Texto autoral; nenhuma frase copiada."
+    }
+   ],
+   "encontro": "Cartões: The Enthusiast e The Understater na mesma sala (um apoia rápido, o outro pergunta pelo risco). Preparo: cada aluno traz uma recomendação real. Simulação: 3 minutos por aluno, terminando com o pedido explícito. Feedback: apareceram ethos, logos e pathos? houve pedido?",
+   "missao": "Defender uma ideia numa reunião real, terminando com um pedido de decisão. Registrar no Logbook a resposta."
+  },
+  {
+   "id": "31",
+   "kicker": "Position · semana 31",
+   "en": "Handling objections and tough questions",
+   "pt": "Ganhar tempo, reconhecer e responder",
+   "habilidade": "Compostura sob pressão",
+   "armadilha": "«Good question» como muleta / «I don't know» seco",
+   "intro": "Perguntas difíceis em outra língua parecem ataques. O aluno ou se defende demais, ou responde «I don't know» e trava. Compostura é técnica: ganhar tempo, reconhecer, responder curto ou prometer com data.",
+   "prep": [
+    [
+     "1 · ABERTURA",
+     "«A tough question isn't an attack. It's a chance to show you know your numbers.»"
+    ],
+    [
+     "2 · CENA",
+     "O James desafia os números do hub com três perguntas difíceis."
+    ],
+    [
+     "3 · HABILIDADE E MODELO",
+     "Para cada pergunta: ganhar tempo · reconhecer o que é verdade · responder curto (bridging) ou comprometer-se com data. Concessivas: although, even though, that said."
+    ],
+    [
+     "4 · ESCADA",
+     "Ganhar tempo; reconhecer; responder ou comprometer-se."
+    ],
+    [
+     "5 · ARMADILHA",
+     "«Good question» como muleta / «I don't know» seco. «Use it once, mean it; and never leave 'I don't know' alone.»"
+    ],
+    [
+     "6 · CLAREZA E MISSÃO",
+     "Ritmo sob pressão: devagar. Missão: as 5 perguntas mais difíceis da sua área, com respostas."
+    ]
+   ],
+   "cena": [
+    [
+     "James",
+     "Henrique, your forecast assumes twenty percent growth in 2027. Last year the market grew eight. Why should I believe twenty?"
+    ],
+    [
+     "Henrique",
+     "That's a fair question. Let me take it in two parts."
+    ],
+    [
+     "Henrique",
+     "You're right that the market grew eight percent. That said, we're starting from a small base, and half of our growth comes from brands we've already signed."
+    ],
+    [
+     "James",
+     "Which brands?"
+    ],
+    [
+     "Henrique",
+     "I don't have the full list to hand. I'll send it to you by end of day."
+    ],
+    [
+     "Pieter",
+     "And if those brands don't perform?"
+    ],
+    [
+     "Henrique",
+     "Then we'd be closer to twelve percent. That scenario is on slide nine, and I'm happy to walk you through it."
+    ]
+   ],
+   "escadas": [
+    {
+     "funcao": "Ganhar tempo",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "That's a fair question. Let me take it in two parts.",
+       "ctx": "Pergunta difícil",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "Good question. Let me think for a second.",
+       "ctx": "Informal",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "I'm glad you asked that; it goes to the heart of the forecast.",
+       "ctx": "Liderança",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "Hmm… I don't know… (silêncio)",
+       "ctx": "Parece despreparo",
+       "ruim": true
+      }
+     ]
+    },
+    {
+     "funcao": "Reconhecer",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "You're right that the market grew eight percent.",
+       "ctx": "Antes do argumento",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "Fair point.",
+       "ctx": "Informal",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "That's a valid concern, and it's one we've looked at closely.",
+       "ctx": "Liderança",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "No, no, that's not true.",
+       "ctx": "Defensivo",
+       "ruim": true
+      }
+     ]
+    },
+    {
+     "funcao": "Responder ou comprometer-se",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "The short answer is: half of our growth is already signed.",
+       "ctx": "Resposta curta",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "Let me get back to you on that by Friday.",
+       "ctx": "Sem a resposta agora",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "I don't have that figure to hand; I'll send it to you by end of day.",
+       "ctx": "Liderança",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "I don't know.",
+       "ctx": "Sozinho, encerra a conversa",
+       "ruim": true
+      }
+     ]
+    }
+   ],
+   "clareza": "Devagar sob pressão; pausa depois de «That's a fair question.»",
+   "listening": {
+    "vozes": "Voz 1: James (britânico) · Voz 2: Henrique (moderada) · Voz 3: Pieter (natural)",
+    "qa": [
+     [
+      "What growth does the forecast assume?",
+      "Twenty percent."
+     ],
+     [
+      "How much did the market grow?",
+      "Eight percent."
+     ],
+     [
+      "What is Henrique's main argument?",
+      "Small base and half of the growth from brands already signed."
+     ],
+     [
+      "What does Henrique do when he doesn't have the list?",
+      "Promises to send it by end of day."
+     ],
+     [
+      "What happens if the brands don't perform?",
+      "Growth closer to twelve percent (scenario on slide nine)."
+     ]
+    ]
+   },
+   "kits": [
+    [
+     "Tecnologia, Produto e UX",
+     "A Lívia responde ao CTO sobre o atraso do roadmap.",
+     "delay, estimate, scope, trade-off, capacity, risk, mitigation, date"
+    ],
+    [
+     "Marketing, Publicidade e Agência",
+     "O Rodrigo responde por que o CAC subiu.",
+     "CAC, competition, CPM, seasonality, mix, efficiency, test, payback"
+    ],
+    [
+     "Logística e Supply Chain",
+     "A Paula responde sobre o custo de frete acima do orçamento.",
+     "surcharge, volume, peak, contract, renegotiate, forecast, accuracy, savings"
+    ],
+    [
+     "Finanças",
+     "O Henrique (cena principal).",
+     "assumption, growth, base, scenario, sensitivity, pipeline, signed, downside"
+    ]
+   ],
+   "leituras": [
+    {
+     "area": "Tecnologia",
+     "genero": "G27 · Preparação de perguntas difíceis · Lívia antes da revisão com o CTO",
+     "texto": "Tough questions prep · roadmap review\n\nQ: Why is Mexico three weeks late?\nA: Short answer: the OXXO contract took longer than planned. We've used the time to finish testing, so the launch risk is lower.\n\nQ: Why should we believe the new date?\nA: Fair question. The contract is now signed, and the remaining work is internal and estimated by Arjun's team.\n\nQ: What's the cost of the delay?\nA: Around 1,200 orders. I'll have the exact number by end of day.",
+     "traducao": "Preparação para perguntas difíceis · revisão do roadmap\n\nP: Por que o México está três semanas atrasado?\nR: Resposta curta: o contrato com o OXXO demorou mais que o planejado. Usamos o tempo para terminar os testes, então o risco do lançamento é menor.\n\nP: Por que deveríamos acreditar na nova data?\nR: Pergunta justa. O contrato agora está assinado, e o trabalho que falta é interno e foi estimado pelo time do Arjun.\n\nP: Qual o custo do atraso?\nR: Cerca de 1.200 pedidos. Terei o número exato até o fim do dia.",
+     "notas": [
+      "Short answer → resposta curta",
+      "I'll have the exact number by end of day → terei o número exato até o fim do dia"
+     ],
+     "tarefas": [
+      "Encontre as três técnicas: resposta curta, reconhecer, comprometer-se.",
+      "Por que preparar as respostas por escrito antes?",
+      "Escreva duas perguntas difíceis sobre o seu trabalho, com respostas curtas.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Garner; prática de Q&A de calls de resultados. Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Marketing",
+     "genero": "G27 · Preparação de perguntas difíceis · Rodrigo antes da revisão do CAC",
+     "texto": "Tough questions prep · Q1 marketing review\n\nQ: CAC went up 14% in January. Why?\nA: You're right, it did. Two reasons: post-Black Friday, ad prices stay high for three weeks, and we tested a new channel. Excluding the test, CAC was up 5%.\n\nQ: Was the test a mistake?\nA: It was a planned test with a capped budget. We learned it doesn't work for us, and we've stopped it.\n\nQ: When will CAC be back on target?\nA: By March. I'll send the weekly tracking every Monday.",
+     "traducao": "Preparação para perguntas difíceis · revisão de marketing do 1º trimestre\n\nP: O CAC subiu 14% em janeiro. Por quê?\nR: Você tem razão, subiu. Dois motivos: depois da Black Friday, os preços de anúncio ficam altos por três semanas, e testamos um canal novo. Sem o teste, o CAC subiu 5%.\n\nP: O teste foi um erro?\nR: Foi um teste planejado, com orçamento limitado. Aprendemos que não funciona para nós e paramos.\n\nP: Quando o CAC volta à meta?\nR: Até março. Vou enviar o acompanhamento semanal toda segunda.",
+     "notas": [
+      "You're right, it did → você tem razão, subiu",
+      "capped budget → orçamento limitado, com teto"
+     ],
+     "tarefas": [
+      "Encontre onde o Rodrigo reconhece antes de explicar.",
+      "A resposta sobre o teste é defensiva? Por quê?",
+      "Escreva a resposta para «Was it a mistake?» sobre algo seu.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Garner; Think with Google (testes de canal). Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Logística",
+     "genero": "G27 · Preparação de perguntas difíceis · Paula antes da revisão de custos",
+     "texto": "Tough questions prep · freight cost review\n\nQ: Freight was 11% over budget in November. Why didn't you see it coming?\nA: That's a valid concern. We saw the volume coming; the surcharge was announced by Elbline only two weeks before.\n\nQ: Will it happen again?\nA: Not on the same terms. The new contract fixes peak capacity and price from August.\n\nQ: How much will we save in 2027?\nA: Around 8%, or BRL 1.1m. The detailed model is in the appendix, slide 14.",
+     "traducao": "Preparação para perguntas difíceis · revisão de custo de frete\n\nP: O frete ficou 11% acima do orçamento em novembro. Por que vocês não previram?\nR: É uma preocupação válida. Previmos o volume; a sobretaxa foi anunciada pela Elbline só duas semanas antes.\n\nP: Vai acontecer de novo?\nR: Não nas mesmas condições. O novo contrato fixa a capacidade e o preço do pico desde agosto.\n\nP: Quanto vamos economizar em 2027?\nR: Cerca de 8%, ou R$ 1,1 milhão. O modelo detalhado está no anexo, slide 14.",
+     "notas": [
+      "That's a valid concern → é uma preocupação válida",
+      "Not on the same terms → não nas mesmas condições"
+     ],
+     "tarefas": [
+      "Encontre a resposta que aponta para o anexo. Por que isso ajuda?",
+      "A primeira resposta culpa a Elbline? Como a Paula evita isso?",
+      "Escreva a resposta para «Why didn't you see it coming?» sobre algo seu.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Garner. Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Finanças",
+     "genero": "G27 · Preparação de perguntas difíceis · Henrique antes do conselho",
+     "texto": "Tough questions prep · 2027 budget\n\nQ: Why 20% growth when the market grew 8%?\nA: Fair question. We start from a small base, and half of our growth comes from brands already signed. List available today.\n\nQ: What if those brands underperform?\nA: Then growth is closer to 12%. That scenario is on slide 9, and the cost plan has a trigger to slow hiring.\n\nQ: Why not present the downside as the base?\nA: Because the signed brands give us visibility we didn't have last year. That said, I'd show the downside next to it.",
+     "traducao": "Preparação para perguntas difíceis · orçamento de 2027\n\nP: Por que 20% de crescimento se o mercado cresceu 8%?\nR: Pergunta justa. Partimos de uma base pequena, e metade do crescimento vem de marcas já assinadas. Lista disponível hoje.\n\nP: E se essas marcas tiverem desempenho abaixo do esperado?\nR: Então o crescimento fica mais perto de 12%. Esse cenário está no slide 9, e o plano de custos tem um gatilho para desacelerar as contratações.\n\nP: Por que não apresentar o cenário pessimista como base?\nR: Porque as marcas assinadas nos dão uma visibilidade que não tínhamos no ano passado. Dito isso, eu mostraria o pessimista ao lado.",
+     "notas": [
+      "a trigger to slow hiring → um gatilho para desacelerar as contratações",
+      "That said → dito isso"
+     ],
+     "tarefas": [
+      "Encontre o «That said» e explique o que ele faz na resposta.",
+      "Compare com a cena. O que o Henrique preparou que ajudou?",
+      "Escreva as três perguntas que mais teme sobre um plano seu.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: AFP; prática de Q&A. Texto autoral; nenhuma frase copiada."
+    }
+   ],
+   "encontro": "Cartões: The Direct One e The Understater fazem as perguntas. Preparo: cada aluno lista as 3 perguntas que mais teme sobre o próprio trabalho. Simulação: «hot seat» de 3 minutos, com o grupo fazendo perguntas difíceis. Feedback: reconheceu antes de responder? houve «I don't know» sozinho?",
+   "missao": "Escrever as 5 perguntas mais difíceis da sua área, com respostas curtas. Vai para a devolutiva de escrita."
+  },
+  {
+   "id": "32",
+   "kicker": "Position · semana 32",
+   "en": "Negotiation I: scope and timelines",
+   "pt": "Propor, condicionar e recusar com alternativa",
+   "habilidade": "Negociação por interesses",
+   "armadilha": "If you will confirm…",
+   "intro": "O brasileiro negocia bem em português, com relação e flexibilidade. Em inglês, tende a aceitar rápido demais ou a dizer «no» seco. A negociação de escopo e prazo é o primeiro treino.",
+   "prep": [
+    [
+     "1 · ABERTURA",
+     "«Every 'no' in a negotiation should come with a 'but we could'.»"
+    ],
+    [
+     "2 · CENA",
+     "A Paula negocia com o Lukas o contrato de 2027: ele quer compromisso de 12 meses; ela quer capacidade flexível no pico."
+    ],
+    [
+     "3 · HABILIDADE E MODELO",
+     "Separar posição (o que pedem) de interesse (por que pedem). Condicionais 1 e 2: If you…, we'll… / If you could…, we would… Base: Fisher e Ury, Getting to Yes."
+    ],
+    [
+     "4 · ESCADA",
+     "Propor; condicionar; recusar com alternativa."
+    ],
+    [
+     "5 · ARMADILHA",
+     "If you will confirm… «If you confirm, we'll…; no 'will' after 'if' here.»"
+    ],
+    [
+     "6 · CLAREZA E MISSÃO",
+     "Entonação de condição: sobe no if, desce no resultado. Missão: UZUS, negociação de prazo."
+    ]
+   ],
+   "cena": [
+    [
+     "Lukas",
+     "For 2027 we need a twelve-month commitment at fixed volume. That's how we plan trucks."
+    ],
+    [
+     "Paula",
+     "I understand you need predictability. Our challenge is that November is three times a normal month."
+    ],
+    [
+     "Paula",
+     "What we can offer is a twelve-month contract with a base volume, if you can add a flexible peak capacity of plus fifty percent in November."
+    ],
+    [
+     "Lukas",
+     "Plus fifty is too much. We can't hold trucks empty all year."
+    ],
+    [
+     "Paula",
+     "I'm afraid we can't commit to a fixed volume without peak cover. But we could confirm our November forecast by the end of August. Would that help you plan?"
+    ],
+    [
+     "Lukas",
+     "With confirmation by August… plus forty percent is possible."
+    ],
+    [
+     "Paula",
+     "If we confirm by the fifteenth of August, would you agree to plus forty?"
+    ],
+    [
+     "Lukas",
+     "Yes. Let's put that in writing."
+    ]
+   ],
+   "escadas": [
+    {
+     "funcao": "Propor",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "What we can offer is a twelve-month contract with a base volume.",
+       "ctx": "Abertura da proposta",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "How about twelve months with a base volume?",
+       "ctx": "Relação próxima",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "We'd like to propose a twelve-month agreement with a flexible peak component.",
+       "ctx": "Formal",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "You must give us more capacity.",
+       "ctx": "Ordem, não proposta",
+       "ruim": true
+      }
+     ]
+    },
+    {
+     "funcao": "Condicionar",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "If you add peak capacity, we'll sign for twelve months.",
+       "ctx": "Troca clara",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "If you can do plus forty, we're in.",
+       "ctx": "Informal",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "Provided that we confirm by August, would you be prepared to offer plus forty?",
+       "ctx": "Formal",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "If you will confirm, we sign.",
+       "ctx": "Will depois de if",
+       "ruim": true
+      }
+     ]
+    },
+    {
+     "funcao": "Recusar com alternativa",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "I'm afraid we can't do that, but we could confirm by August.",
+       "ctx": "Qualquer negociação",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "That doesn't work for us. What about…?",
+       "ctx": "Relação próxima",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "That would be difficult for us; an alternative might be an earlier forecast.",
+       "ctx": "Formal",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "No. Impossible.",
+       "ctx": "Fecha a negociação",
+       "ruim": true
+      }
+     ]
+    }
+   ],
+   "clareza": "«If we confirm by AUgust ↗, would you agree to plus FORty? ↘»",
+   "listening": {
+    "vozes": "Voz 1: Lukas (voz neutra) · Voz 2: Paula (moderada) · Voz 3: Olivia (britânica)",
+    "qa": [
+     [
+      "What does Lukas want?",
+      "A twelve-month commitment at fixed volume."
+     ],
+     [
+      "Why is that difficult for Paula?",
+      "November is three times a normal month."
+     ],
+     [
+      "What does Paula first ask for?",
+      "Plus fifty percent capacity in November."
+     ],
+     [
+      "What does Lukas need to accept a compromise?",
+      "The November forecast confirmed by August."
+     ],
+     [
+      "What is the final agreement?",
+      "Plus forty percent, with confirmation by 15 August."
+     ]
+    ]
+   },
+   "kits": [
+    [
+     "Tecnologia, Produto e UX",
+     "A Lívia negocia escopo e prazo com um fornecedor de pagamentos.",
+     "scope, deliverables, timeline, phase, change request, priority, trade-off, sign"
+    ],
+    [
+     "Marketing, Publicidade e Agência",
+     "O Rodrigo negocia o escopo anual com a Halyard.",
+     "retainer, scope, deliverables, rounds of revision, timeline, rate card, flexibility, renewal"
+    ],
+    [
+     "Logística e Supply Chain",
+     "A Paula (cena principal).",
+     "commitment, base volume, peak capacity, forecast, flexibility, lane, contract, in writing"
+    ],
+    [
+     "Finanças",
+     "O Henrique negocia prazos de fechamento com os times do grupo.",
+     "close calendar, deadline, WD, dependency, reporting, flexibility, trade-off, agreement"
+    ]
+   ],
+   "leituras": [
+    {
+     "area": "Tecnologia",
+     "genero": "G28 · Resumo de termos propostos · Lívia · contrato com fornecedor de pagamentos",
+     "texto": "Proposed terms · OXXO integration partner\n\nScope: integration of OXXO cash payments for Mexico, including refunds.\nTimeline: live by 2 March. If the partner delivers the sandbox by 15 January, we commit to testing within two weeks.\nChanges: any new requirement after 1 February will be handled as a change request, with a new date.\nNot included: Colombia (separate proposal).\n\nOpen point: the partner asked for exclusivity in Mexico. We proposed exclusivity for cash payments only, for 12 months.",
+     "traducao": "Termos propostos · parceiro de integração OXXO\n\nEscopo: integração do pagamento em dinheiro no OXXO para o México, incluindo reembolsos.\nPrazo: no ar até 2 de março. Se o parceiro entregar o ambiente de testes até 15 de janeiro, nos comprometemos a testar em até duas semanas.\nMudanças: qualquer requisito novo depois de 1º de fevereiro será tratado como pedido de mudança, com nova data.\nFora do escopo: Colômbia (proposta separada).\n\nPonto em aberto: o parceiro pediu exclusividade no México. Propusemos exclusividade só para pagamentos em dinheiro, por 12 meses.",
+     "notas": [
+      "change request → pedido de mudança",
+      "sandbox → ambiente de testes"
+     ],
+     "tarefas": [
+      "Encontre a condição (If…, we commit to…).",
+      "Como a contraproposta de exclusividade protege a Corvana?",
+      "Escreva um termo condicional para uma negociação sua.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Fisher e Ury, Getting to Yes. Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Marketing",
+     "genero": "G28 · Resumo de termos propostos · Rodrigo · escopo anual com a Halyard",
+     "texto": "Proposed terms · Halyard retainer 2027\n\nScope: four campaigns a year (Brazil and Mexico), plus quarterly creative reviews.\nRevisions: two rounds per deliverable. Additional rounds at the rate card.\nSocial content: out of scope from Q1 (moving in-house).\nFee: EUR 38k per month, down from EUR 45k, reflecting the reduced scope.\nFlexibility: if we add a market, Halyard will quote within five working days.\n\nOpen point: Halyard asked for a 12-month minimum. We proposed 12 months with a review after six.",
+     "traducao": "Termos propostos · contrato anual com a Halyard 2027\n\nEscopo: quatro campanhas por ano (Brasil e México), mais revisões criativas trimestrais.\nRevisões: duas rodadas por entrega. Rodadas extras pela tabela de preços.\nConteúdo de social: fora do escopo a partir do 1º trimestre (vai para dentro de casa).\nValor: 38 mil euros por mês, contra 45 mil, refletindo o escopo menor.\nFlexibilidade: se acrescentarmos um mercado, a Halyard envia orçamento em até cinco dias úteis.\n\nPonto em aberto: a Halyard pediu no mínimo 12 meses. Propusemos 12 meses com revisão depois de seis.",
+     "notas": [
+      "retainer → contrato fixo mensal com agência",
+      "rate card → tabela de preços"
+     ],
+     "tarefas": [
+      "Encontre o que a Halyard pediu e o que a Corvana contrapropôs.",
+      "Os termos protegem a relação com a agência? Como?",
+      "Escreva o «open point» de uma negociação sua.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Fisher e Ury; HubSpot. Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Logística",
+     "genero": "G28 · Resumo de termos propostos · Paula · contrato com a Elbline (cena)",
+     "texto": "Proposed terms · Elbline 2027\n\nTerm: 12 months from 1 January 2027.\nBase volume: 1,600 parcels per day, Hamburg hub.\nPeak capacity: +40% from 16 November to 6 December, provided that Corvana confirms the November forecast by 15 August.\nPrice: fixed for the year, including peak. No surcharge if the forecast is confirmed on time.\nReview: quarterly, with volumes and on-time data.\n\nAgreed in principle on the call of 8 December. To be confirmed in writing.",
+     "traducao": "Termos propostos · Elbline 2027\n\nVigência: 12 meses a partir de 1º de janeiro de 2027.\nVolume base: 1.600 pacotes por dia, hub de Hamburgo.\nCapacidade de pico: +40% de 16 de novembro a 6 de dezembro, desde que a Corvana confirme a previsão de novembro até 15 de agosto.\nPreço: fixo no ano, incluindo o pico. Sem sobretaxa se a previsão for confirmada no prazo.\nRevisão: trimestral, com dados de volume e de entrega no prazo.\n\nCombinado em princípio na call de 8 de dezembro. A confirmar por escrito.",
+     "notas": [
+      "provided that → desde que",
+      "Agreed in principle → combinado em princípio"
+     ],
+     "tarefas": [
+      "Encontre o «provided that» e o que ele condiciona.",
+      "O que cada lado ganhou na negociação?",
+      "Escreva os termos de um acordo seu em cinco linhas.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Fisher e Ury; Maersk (vocabulário de contrato e capacidade). Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Finanças",
+     "genero": "G28 · Resumo de termos propostos · Henrique · calendário de fechamento com o grupo",
+     "texto": "Proposed terms · 2027 close calendar (São Paulo)\n\nDraft P&L: WD3. Final: WD5 (no change).\nIntercompany: Amsterdam to confirm balances by WD2; if not confirmed, São Paulo books its own figures and adjusts the following month.\nPeak months (November, December): one extra day for the draft (WD4), provided that the flash revenue is shared on WD2.\nReview: after Q1, based on on-time delivery of the packs.\n\nAgreed with James on 10 December.",
+     "traducao": "Termos propostos · calendário de fechamento 2027 (São Paulo)\n\nDRE preliminar: 3º dia útil. Final: 5º dia útil (sem mudança).\nIntercompany: Amsterdã confirma os saldos até o 2º dia útil; se não confirmar, São Paulo lança os próprios números e ajusta no mês seguinte.\nMeses de pico (novembro e dezembro): um dia a mais para a DRE preliminar (4º dia útil), desde que a receita prévia seja enviada no 2º dia útil.\nRevisão: depois do 1º trimestre, com base na entrega dos pacotes no prazo.\n\nCombinado com o James em 10 de dezembro.",
+     "notas": [
+      "flash revenue → receita prévia, estimativa rápida",
+      "books its own figures → lança os próprios números"
+     ],
+     "tarefas": [
+      "Encontre a regra que protege o Henrique se Amsterdã atrasar.",
+      "Isso é uma negociação? Com quem e sobre o quê?",
+      "Escreva uma regra condicional para um processo do seu time.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Fisher e Ury; AFP. Texto autoral; nenhuma frase copiada."
+    }
+   ],
+   "encontro": "Cartão: The Timekeeper. Preparo: cada aluno identifica posição e interesse numa negociação real. Simulação: duplas com cartões de negociação (cada lado tem um interesse escondido); meta: um acordo com ao menos uma condição. Feedback: descobriu o interesse do outro? recusou com alternativa?",
+   "missao": "UZUS: negociação de prazo. Meta: uma proposta, uma condição e uma recusa com alternativa."
+  },
+  {
+   "id": "33",
+   "kicker": "Position · semana 33",
+   "en": "Negotiation II: price and terms",
+   "pt": "Ancorar, ceder em troca e fechar",
+   "habilidade": "Negociação por interesses (preço)",
+   "armadilha": "It's too expensive, we can't / Ok, we give the discount",
+   "intro": "Falar de dinheiro em outra língua deixa qualquer um desconfortável. O risco é ceder rápido para acabar logo. A semana treina a calma: ancorar, perguntar, trocar e resumir.",
+   "prep": [
+    [
+     "1 · ABERTURA",
+     "«Never give a discount. Trade it.»"
+    ],
+    [
+     "2 · CENA",
+     "A Dana, do varejista de Chicago, pede 15% de desconto para 2027. O Rodrigo negocia."
+    ],
+    [
+     "3 · HABILIDADE E MODELO",
+     "Ancorar primeiro · perguntas calibradas («How am I supposed to do that?») · ceder só em troca · resumir. Base: Voss, Never Split the Difference; Fisher e Ury."
+    ],
+    [
+     "4 · ESCADA",
+     "Ancorar; ceder em troca; fechar o acordo."
+    ],
+    [
+     "5 · ARMADILHA",
+     "It's too expensive. We can't. / Ok, ok, we give the discount. «Ask how; and only move in exchange for something.»"
+    ],
+    [
+     "6 · CLAREZA E MISSÃO",
+     "Valores e moedas: «twelve point five percent», «USD 1.2 million». Missão: simulação gravada em dupla."
+    ]
+   ],
+   "cena": [
+    [
+     "Dana",
+     "We want fifteen percent off for 2027. Other platforms are cheaper."
+    ],
+    [
+     "Rodrigo",
+     "I understand. Our proposal is to keep the current rate, because our return rate is half the market's."
+    ],
+    [
+     "Dana",
+     "Fifteen percent, Rodrigo, or we move part of the volume."
+    ],
+    [
+     "Rodrigo",
+     "How am I supposed to justify fifteen percent with the same volume?"
+    ],
+    [
+     "Dana",
+     "Okay. What would work for you?"
+    ],
+    [
+     "Rodrigo",
+     "We'd be prepared to offer eight percent, in exchange for a two-year contract and exclusive launches in Brazil for your new line."
+    ],
+    [
+     "Dana",
+     "Ten, and two years. No exclusivity."
+    ],
+    [
+     "Rodrigo",
+     "Ten and two years, with exclusivity for the first three months of each launch. Do we have a deal?"
+    ],
+    [
+     "Dana",
+     "Deal."
+    ],
+    [
+     "Rodrigo",
+     "Great. Let me summarize what we've agreed, and I'll send it in writing today."
+    ]
+   ],
+   "escadas": [
+    {
+     "funcao": "Ancorar",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "Our proposal is to keep the current rate.",
+       "ctx": "Abertura",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "We were thinking around five percent.",
+       "ctx": "Relação próxima",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "Based on volume, we'd propose a rate of…",
+       "ctx": "Formal",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "How much do you want to pay?",
+       "ctx": "Entrega a âncora ao outro",
+       "ruim": true
+      }
+     ]
+    },
+    {
+     "funcao": "Ceder em troca",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "We could do eight percent if you could commit to two years.",
+       "ctx": "Troca clara",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "Meet halfway?",
+       "ctx": "Informal, no fim",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "We'd be prepared to move on price in exchange for a longer commitment.",
+       "ctx": "Formal",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "Ok, ok, we give the discount.",
+       "ctx": "Cede sem troca",
+       "ruim": true
+      }
+     ]
+    },
+    {
+     "funcao": "Fechar o acordo",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "Do we have a deal?",
+       "ctx": "Fechamento",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "Deal.",
+       "ctx": "Informal",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "Let me summarize what we've agreed, and I'll send it in writing today.",
+       "ctx": "Sempre, no fim",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "Ok, finished.",
+       "ctx": "Sem resumo",
+       "ruim": true
+      }
+     ]
+    }
+   ],
+   "clareza": "Números: eight percent, ten percent, twenty twenty-seven.",
+   "listening": {
+    "vozes": "Voz 1: Dana (rápida, americana) · Voz 2: Rodrigo (moderada) · Voz 3: James (natural)",
+    "qa": [
+     [
+      "What does Dana ask for?",
+      "Fifteen percent off for 2027."
+     ],
+     [
+      "What is Rodrigo's anchor argument?",
+      "Their return rate is half the market's."
+     ],
+     [
+      "What is the purpose of «How am I supposed to…?»",
+      "A calibrated question: makes Dana propose a solution."
+     ],
+     [
+      "What does Rodrigo get in exchange for the discount?",
+      "Two years and three-month exclusivity on launches."
+     ],
+     [
+      "What does Rodrigo do after «Deal»?",
+      "Summarizes and promises it in writing."
+     ]
+    ]
+   },
+   "kits": [
+    [
+     "Tecnologia, Produto e UX",
+     "A Lívia negocia o preço por transação com um provedor de pagamentos.",
+     "fee, per transaction, volume tier, basis points, contract length, SLA, discount, terms"
+    ],
+    [
+     "Marketing, Publicidade e Agência",
+     "O Rodrigo (cena principal).",
+     "rate, discount, exclusivity, contract length, volume, launch, terms, deal"
+    ],
+    [
+     "Logística e Supply Chain",
+     "A Paula negocia a tarifa de frete de 2027.",
+     "rate per parcel, fuel surcharge, volume tier, payment terms, index, contract, discount, deal"
+    ],
+    [
+     "Finanças",
+     "O Henrique negocia prazos de pagamento com um fornecedor grande.",
+     "payment terms, net 60, early payment discount, cash flow, invoice, terms, trade-off, agreement"
+    ]
+   ],
+   "leituras": [
+    {
+     "area": "Tecnologia",
+     "genero": "G29 · Proposta comercial / contraproposta · Lívia · taxa do provedor de pagamentos",
+     "texto": "Subject: Counterproposal · 2027 transaction fees\n\nHi Diego,\n\nThanks for your proposal of 2.9% per card transaction.\n\nBased on our 2027 volume (around 450,000 transactions), we'd propose 2.4%, with a volume tier: 2.2% above 600,000.\n\nWe'd be prepared to sign for two years in exchange, and to make you our default provider for installments.\n\nCould we agree on this by 20 January? Happy to discuss on a call.\n\nBest,\nLívia",
+     "traducao": "Assunto: Contraproposta · tarifas por transação de 2027\n\nOi, Diego,\n\nObrigada pela proposta de 2,9% por transação com cartão.\n\nCom base no nosso volume de 2027 (cerca de 450 mil transações), propomos 2,4%, com uma faixa por volume: 2,2% acima de 600 mil.\n\nEm troca, estamos dispostos a assinar por dois anos e a tornar vocês o nosso fornecedor padrão para parcelamento.\n\nPodemos fechar isso até 20 de janeiro? Topo conversar numa call.\n\nAbraço,\nLívia",
+     "notas": [
+      "volume tier → faixa por volume",
+      "in exchange → em troca"
+     ],
+     "tarefas": [
+      "Encontre a âncora e o que a Lívia oferece em troca.",
+      "O e-mail é agressivo, neutro ou cordial?",
+      "Escreva uma contraproposta com algo em troca.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Voss, Never Split the Difference; Fisher e Ury. Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Marketing",
+     "genero": "G29 · Proposta comercial / contraproposta · Rodrigo · resumo do acordo com a Dana (cena)",
+     "texto": "Subject: Summary of our agreement · 2027\n\nHi Dana,\n\nThanks for the conversation today. Here's what we agreed:\n\n• Rate: 10% discount on the current commission for 2027 and 2028.\n• Term: two years, from 1 January 2027.\n• Exclusivity: new product lines launch on Corvana Brazil first, for three months.\n• Review: volumes and returns reviewed every six months.\n\nIf this reflects our conversation, I'll send the contract by Friday.\n\nBest regards,\nRodrigo",
+     "traducao": "Assunto: Resumo do nosso acordo · 2027\n\nOi, Dana,\n\nObrigado pela conversa de hoje. Seguem os combinados:\n\n• Taxa: 10% de desconto sobre a comissão atual em 2027 e 2028.\n• Prazo: dois anos, a partir de 1º de janeiro de 2027.\n• Exclusividade: novas linhas de produto são lançadas primeiro na Corvana Brasil, por três meses.\n• Revisão: volumes e devoluções revisados a cada seis meses.\n\nSe isso reflete a nossa conversa, envio o contrato até sexta.\n\nAtenciosamente,\nRodrigo",
+     "notas": [
+      "If this reflects our conversation → se isso reflete a nossa conversa",
+      "commission → comissão"
+     ],
+     "tarefas": [
+      "Encontre a frase que pede confirmação sem pressionar.",
+      "Por que mandar o resumo no mesmo dia?",
+      "Escreva o resumo de um acordo seu em quatro bullets.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Voss; Grammarly (recap). Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Logística",
+     "genero": "G29 · Proposta comercial / contraproposta · Paula · tarifa de frete 2027",
+     "texto": "Subject: 2027 rate · our counterproposal\n\nHi Lukas,\n\nThank you for the 2027 rate proposal (EUR 4.10 per parcel, plus fuel surcharge).\n\nOur proposal is EUR 3.85, fuel included, for a base volume of 1,600 parcels a day. In exchange, we'd commit to the August forecast confirmation you asked for and pay within 30 days instead of 45.\n\nI'm afraid we can't accept a separate fuel surcharge; it makes budgeting very difficult on our side. What we could do is review the rate if fuel moves more than 10%.\n\nKind regards,\nPaula",
+     "traducao": "Assunto: Tarifa de 2027 · a nossa contraproposta\n\nOi, Lukas,\n\nObrigada pela proposta de tarifa de 2027 (4,10 euros por pacote, mais sobretaxa de combustível).\n\nA nossa proposta é de 3,85 euros, com combustível incluído, para um volume base de 1.600 pacotes por dia. Em troca, nos comprometemos a confirmar a previsão em agosto, como vocês pediram, e a pagar em 30 dias em vez de 45.\n\nInfelizmente não podemos aceitar uma sobretaxa de combustível separada; ela dificulta muito o nosso orçamento. O que podemos fazer é revisar a tarifa se o combustível variar mais de 10%.\n\nAtenciosamente,\nPaula",
+     "notas": [
+      "I'm afraid we can't accept → infelizmente não podemos aceitar",
+      "What we could do is → o que podemos fazer é"
+     ],
+     "tarefas": [
+      "Encontre a recusa com alternativa.",
+      "O que a Paula oferece que não custa dinheiro à Corvana?",
+      "Escreva uma recusa com alternativa para uma negociação sua.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Voss; Fisher e Ury. Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Finanças",
+     "genero": "G29 · Proposta comercial / contraproposta · Henrique · prazo de pagamento com fornecedor",
+     "texto": "Subject: Payment terms · proposal\n\nHi Marta,\n\nFollowing our call, we'd like to propose moving our payment terms from 30 to 60 days.\n\nIn exchange, we'd be happy to confirm our 2027 order volume upfront and to move all invoicing to your portal, which your team mentioned would reduce your admin.\n\nIf 60 days is difficult, we could also consider 45 days with a 1% early-payment discount for invoices paid within 10 days.\n\nWould either option work for you?\n\nBest regards,\nHenrique",
+     "traducao": "Assunto: Prazo de pagamento · proposta\n\nOi, Marta,\n\nDepois da nossa call, gostaríamos de propor mudar o nosso prazo de pagamento de 30 para 60 dias.\n\nEm troca, podemos confirmar antecipadamente o volume de pedidos de 2027 e passar todo o faturamento para o portal de vocês, o que o seu time disse que reduziria o trabalho administrativo.\n\nSe 60 dias for difícil, também podemos considerar 45 dias com 1% de desconto para notas pagas em até 10 dias.\n\nAlguma das duas opções funciona para vocês?\n\nAtenciosamente,\nHenrique",
+     "notas": [
+      "upfront → antecipadamente",
+      "early-payment discount → desconto por pagamento antecipado"
+     ],
+     "tarefas": [
+      "Encontre o interesse da Marta que o Henrique usou a favor da proposta.",
+      "Oferecer duas opções ajuda ou atrapalha a negociação?",
+      "Escreva uma proposta sua com duas opções.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Fisher e Ury (interesses); AFP (capital de giro). Texto autoral; nenhuma frase copiada."
+    }
+   ],
+   "encontro": "Cartão: The Busy Client. Preparo: cada aluno define âncora, limite e o que pode pedir em troca. Simulação: duplas, gravadas, com cartões de preço; pelo menos uma pergunta calibrada. Feedback: cedeu sem troca? fechou com resumo?",
+   "missao": "Simulação gravada em dupla (no Club ou com o professor). Enviar o resumo do acordo por escrito como devolutiva de escrita."
+  },
+  {
+   "id": "34",
+   "kicker": "Position · semana 34",
+   "en": "Giving feedback",
+   "pt": "Específico, com impacto e próximo passo",
+   "habilidade": "Feedback que desenvolve",
+   "armadilha": "You need to improve / You must…",
+   "intro": "Dar feedback em outra língua é arriscado: suavizar demais e ninguém entende; direto demais e a relação sofre. E cada cultura recebe crítica de um jeito.",
+   "prep": [
+    [
+     "1 · ABERTURA",
+     "«Good feedback is specific enough to act on and kind enough to hear.»"
+    ],
+    [
+     "2 · CENA",
+     "Ciclo de avaliação: a Lívia dá feedback a Vikram, desenvolvedor do time do Arjun em Bangalore."
+    ],
+    [
+     "3 · HABILIDADE E MODELO",
+     "Situação · comportamento · impacto · próximo passo. Elogio específico antes, sem «sanduíche» automático. Diretividade por cultura (Meyer). Base: Scott, Radical Candor."
+    ],
+    [
+     "4 · ESCADA",
+     "Elogiar com especificidade; apontar um ponto; sugerir o próximo passo."
+    ],
+    [
+     "5 · ARMADILHA",
+     "You need to improve / You must… «Describe the behavior and the impact; suggest, don't order.»"
+    ],
+    [
+     "6 · CLAREZA E MISSÃO",
+     "Tom suave sem perder clareza. Missão: roteiro de um feedback real."
+    ]
+   ],
+   "cena": [
+    [
+     "Lívia",
+     "Vikram, thanks for making the time. First, I really liked how you handled the refund bug last week. You found the root cause in two hours, and that saved us a weekend."
+    ],
+    [
+     "Vikram",
+     "Thank you, Lívia."
+    ],
+    [
+     "Lívia",
+     "One thing that would make your work even stronger: in the last two sprints, I found out about delays only in the stand-up, on the deadline day."
+    ],
+    [
+     "Lívia",
+     "The impact is that I can't warn Megan in time, and she has to change plans at the last minute."
+    ],
+    [
+     "Vikram",
+     "I understand. I didn't want to bother you before I had a solution."
+    ],
+    [
+     "Lívia",
+     "That makes sense, and I appreciate it. Next time, could you message me as soon as you think something might slip, even without a solution?"
+    ],
+    [
+     "Vikram",
+     "Yes, I can do that."
+    ]
+   ],
+   "escadas": [
+    {
+     "funcao": "Elogiar com especificidade",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "I really liked how you handled the refund bug.",
+       "ctx": "Abertura",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "Great job on the refund bug, especially the speed.",
+       "ctx": "Informal",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "I want to recognize the way you found the root cause in two hours.",
+       "ctx": "Avaliação formal",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "Good job.",
+       "ctx": "Vago; não ensina nada",
+       "ruim": true
+      }
+     ]
+    },
+    {
+     "funcao": "Apontar um ponto",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "One thing that would make your work even stronger is…",
+       "ctx": "Qualquer cultura",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "One thing to work on: …",
+       "ctx": "Relação próxima, cultura direta",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "I noticed that…, and the impact was…",
+       "ctx": "Formal, com fatos",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "You need to improve.",
+       "ctx": "Vago e soa como julgamento",
+       "ruim": true
+      }
+     ]
+    },
+    {
+     "funcao": "Sugerir o próximo passo",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "Next time, could you message me earlier?",
+       "ctx": "Fechamento",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "Maybe try a quick message first?",
+       "ctx": "Informal",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "What would you think about flagging risks as soon as you see them?",
+       "ctx": "Convida a pessoa a decidir",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "You must do it different.",
+       "ctx": "Ordem e erro de forma",
+       "ruim": true
+      }
+     ]
+    }
+   ],
+   "clareza": "Tom: «One thing that would make it even STRONger…» (positivo, sem drama).",
+   "listening": {
+    "vozes": "Voz 1: Lívia (moderada) · Voz 2: Vikram (indiano, natural) · Voz 3: Megan (natural)",
+    "qa": [
+     [
+      "What did Vikram do well?",
+      "Found the root cause of the refund bug in two hours."
+     ],
+     [
+      "What is the issue?",
+      "Lívia learns about delays only on the deadline day."
+     ],
+     [
+      "What is the impact?",
+      "She can't warn Megan in time."
+     ],
+     [
+      "Why did Vikram wait?",
+      "He didn't want to bother her before he had a solution."
+     ],
+     [
+      "What is the next step?",
+      "Message her as soon as something might slip."
+     ]
+    ]
+   },
+   "kits": [
+    [
+     "Tecnologia, Produto e UX",
+     "A Lívia (cena principal).",
+     "performance review, ownership, communication, root cause, delay, impact, growth area, next step"
+    ],
+    [
+     "Marketing, Publicidade e Agência",
+     "O Rodrigo dá feedback à agência sobre prazos de revisão.",
+     "feedback, rounds, turnaround, quality, impact, process, expectation, next step"
+    ],
+    [
+     "Logística e Supply Chain",
+     "A Paula dá feedback a um coordenador do armazém sobre erros de etiquetagem.",
+     "error rate, labeling, checklist, impact, customer, process, coaching, next step"
+    ],
+    [
+     "Finanças",
+     "O Henrique dá feedback a um analista júnior sobre um relatório.",
+     "accuracy, review, deadline, assumptions, impact, presentation, development, next step"
+    ]
+   ],
+   "leituras": [
+    {
+     "area": "Tecnologia",
+     "genero": "G30 · Comentários de avaliação · Lívia · avaliação do Vikram",
+     "texto": "Performance review · Vikram Rao · comments by Lívia Santos\n\nStrengths\nVikram is one of the strongest problem-solvers on the team. In November he found the root cause of the refund bug in two hours, which saved a weekend of work and protected Black Friday.\n\nGrowth area\nCommunicating risks early. In two sprints, delays were shared only on the deadline day, which made it hard to adjust plans with stakeholders.\n\nNext step\nFlag any risk to the deadline as soon as he sees it, even without a solution. We'll check in on this every two weeks.",
+     "traducao": "Avaliação de desempenho · Vikram Rao · comentários de Lívia Santos\n\nPontos fortes\nO Vikram é um dos melhores solucionadores de problemas do time. Em novembro, encontrou a causa raiz do bug de reembolso em duas horas, o que poupou um fim de semana de trabalho e protegeu a Black Friday.\n\nPonto de desenvolvimento\nComunicar riscos cedo. Em duas sprints, os atrasos só foram compartilhados no dia do prazo, o que dificultou ajustar os planos com os stakeholders.\n\nPróximo passo\nSinalizar qualquer risco ao prazo assim que o perceber, mesmo sem solução. Vamos conversar sobre isso a cada duas semanas.",
+     "notas": [
+      "Growth area → ponto de desenvolvimento",
+      "We'll check in on this → vamos acompanhar isso"
+     ],
+     "tarefas": [
+      "Encontre situação, comportamento e impacto no «Growth area».",
+      "O texto é justo? O que o torna justo?",
+      "Escreva um ponto forte de um colega com fato e impacto.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Scott, Radical Candor; modelo situação-comportamento-impacto. Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Marketing",
+     "genero": "G30 · Comentários de avaliação · Rodrigo · feedback anual à Halyard",
+     "texto": "Agency review 2026 · Halyard · Corvana Brazil\n\nWhat worked well\nThe Black Friday creative was the strongest of the year. \"Made by small brands\" tested best in every market, and the team adapted it for Mexico in two weeks.\n\nWhat we'd like to see more of\nFaster turnaround on revisions. In Q4, second rounds took five working days on average, against the three agreed. The impact was two delayed launches.\n\nFor 2027\nThree working days for revisions, tracked monthly. We'd love to keep the creative level exactly where it is.",
+     "traducao": "Avaliação da agência 2026 · Halyard · Corvana Brasil\n\nO que funcionou bem\nO criativo da Black Friday foi o mais forte do ano. «Made by small brands» teve o melhor resultado em todos os mercados, e o time adaptou para o México em duas semanas.\n\nO que gostaríamos de ver mais\nRevisões mais rápidas. No 4º trimestre, as segundas rodadas levaram em média cinco dias úteis, contra os três combinados. O impacto foram dois lançamentos atrasados.\n\nPara 2027\nTrês dias úteis para revisões, acompanhados mensalmente. Adoraríamos manter o nível criativo exatamente onde está.",
+     "notas": [
+      "What we'd like to see more of → o que gostaríamos de ver mais",
+      "turnaround → tempo de retorno"
+     ],
+     "tarefas": [
+      "Encontre como o Rodrigo transforma uma crítica em «what we'd like to see more of».",
+      "A avaliação mantém a relação? Que frase final ajuda?",
+      "Escreva um feedback a um fornecedor com fato, impacto e meta.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Scott, Radical Candor. Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Logística",
+     "genero": "G30 · Comentários de avaliação · Paula · avaliação do coordenador do armazém",
+     "texto": "Performance review · Thiago Souza · comments by Paula Ferreira\n\nStrengths\nThiago kept the warehouse running through peak with no safety incidents and a damage rate below 0.5%.\n\nGrowth area\nLabeling accuracy. The wrong-SKU delivery to our Chicago client in October came from a labeling error on his shift. The impact was a replacement by express and a difficult conversation with an important client.\n\nNext step\nIntroduce the second scan check on all B2B orders, and coach the shift leads on it by the end of January.",
+     "traducao": "Avaliação de desempenho · Thiago Souza · comentários de Paula Ferreira\n\nPontos fortes\nO Thiago manteve o armazém funcionando durante o pico, sem acidentes de segurança e com taxa de avarias abaixo de 0,5%.\n\nPonto de desenvolvimento\nPrecisão da etiquetagem. A entrega do SKU errado para o nosso cliente de Chicago em outubro veio de um erro de etiquetagem no turno dele. O impacto foi uma reposição por expresso e uma conversa difícil com um cliente importante.\n\nPróximo passo\nImplantar a segunda conferência por leitura em todos os pedidos B2B e treinar os líderes de turno até o fim de janeiro.",
+     "notas": [
+      "coach → treinar, orientar",
+      "shift leads → líderes de turno"
+     ],
+     "tarefas": [
+      "Encontre o fato concreto do ponto de desenvolvimento.",
+      "O texto culpa o Thiago ou descreve o que aconteceu?",
+      "Escreva o «Next step» de um feedback seu.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Scott, Radical Candor. Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Finanças",
+     "genero": "G30 · Comentários de avaliação · Henrique · avaliação da analista júnior",
+     "texto": "Performance review · Beatriz Lima · comments by Henrique Matos\n\nStrengths\nBeatriz learned the close process in three months and now prepares the accruals on her own, with very few corrections.\n\nGrowth area\nExplaining the \"why\" behind the numbers. In the November pack, the variance tables were accurate, but the comments only repeated the figures. Leadership had to ask for the drivers.\n\nNext step\nFor each variance above 5%, write one sentence on the driver and one on whether it's timing or structural. I'll review the first three packs with her.",
+     "traducao": "Avaliação de desempenho · Beatriz Lima · comentários de Henrique Matos\n\nPontos fortes\nA Beatriz aprendeu o processo de fechamento em três meses e hoje prepara as provisões sozinha, com pouquíssimas correções.\n\nPonto de desenvolvimento\nExplicar o «porquê» dos números. No pacote de novembro, as tabelas de variação estavam corretas, mas os comentários só repetiam os valores. A liderança precisou perguntar os motivos.\n\nPróximo passo\nPara cada variação acima de 5%, escrever uma frase sobre o motivo e uma sobre se é efeito de calendário ou estrutural. Vou revisar os três primeiros pacotes com ela.",
+     "notas": [
+      "on her own → sozinha",
+      "timing or structural → efeito de calendário ou estrutural"
+     ],
+     "tarefas": [
+      "Encontre o ponto de desenvolvimento e o exemplo concreto.",
+      "O Henrique ensina o que ele mesmo aprendeu? Onde?",
+      "Escreva um ponto de desenvolvimento com exemplo para alguém do seu time.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Scott, Radical Candor; NetSuite (variação). Texto autoral; nenhuma frase copiada."
+    }
+   ],
+   "encontro": "Cartão: The Polite Yes (quem recebe o feedback concorda com tudo; o aluno precisa checar se foi entendido). Preparo: cada aluno escreve um feedback real em SBI. Simulação: trios (quem dá, quem recebe, quem observa). Feedback: o comportamento foi descrito? houve próximo passo?",
+   "missao": "Escrever o roteiro de um feedback real (situação, comportamento, impacto, próximo passo)."
+  },
+  {
+   "id": "35",
+   "kicker": "Position · semana 35",
+   "en": "Receiving feedback",
+   "pt": "Agradecer, entender e responder sem se defender",
+   "habilidade": "Receber crítica sem defesa",
+   "armadilha": "Thanks for the feedbacks / But it was not my fault",
+   "intro": "Receber crítica direta em outra língua dá vontade de se explicar. Mas a justificativa imediata soa defensiva. A habilidade é ouvir até o fim, entender e responder com o que vai mudar.",
+   "prep": [
+    [
+     "1 · ABERTURA",
+     "«The way you receive feedback tells people whether it's worth giving you more.»"
+    ],
+    [
+     "2 · CENA",
+     "O Pieter dá ao Henrique um feedback direto sobre a apresentação do 2º semestre."
+    ],
+    [
+     "3 · HABILIDADE E MODELO",
+     "Agradecer · pedir um exemplo · reformular · dizer o que vai fazer. Discurso indireto para relatar depois: «He mentioned that…». Base: Stone e Heen, Thanks for the Feedback."
+    ],
+    [
+     "4 · ESCADA",
+     "Agradecer; pedir um exemplo; responder sem se defender."
+    ],
+    [
+     "5 · ARMADILHA",
+     "Thanks for the feedbacks / But it was not my fault, because… «Feedback is uncountable; and save the explanation for later, if at all.»"
+    ],
+    [
+     "6 · CLAREZA E MISSÃO",
+     "Calma e ritmo. Missão: registrar um feedback recebido no Logbook."
+    ]
+   ],
+   "cena": [
+    [
+     "Pieter",
+     "Henrique, the numbers were solid, but the presentation was too long. Twenty slides for ten minutes. We lost the message."
+    ],
+    [
+     "Henrique",
+     "Thanks, that's helpful. Could you give me an example of where you lost it?"
+    ],
+    [
+     "Pieter",
+     "Slides six to twelve. All detail, no conclusion. I didn't know what you wanted from us until the end."
+    ],
+    [
+     "Henrique",
+     "That makes sense. So you'd prefer the conclusion and the ask at the start, and the detail in the appendix?"
+    ],
+    [
+     "Pieter",
+     "Exactly."
+    ],
+    [
+     "Henrique",
+     "Fair. For the budget review, I'll do five slides, with the ask on slide one. Would you be willing to look at a draft?"
+    ],
+    [
+     "Pieter",
+     "Send it on Monday."
+    ]
+   ],
+   "escadas": [
+    {
+     "funcao": "Agradecer",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "Thanks, that's helpful.",
+       "ctx": "Qualquer feedback",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "Thanks for telling me.",
+       "ctx": "Relação próxima",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "I appreciate the candid feedback.",
+       "ctx": "Liderança",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "Thanks for the feedbacks.",
+       "ctx": "Feedback é incontável",
+       "ruim": true
+      }
+     ]
+    },
+    {
+     "funcao": "Pedir um exemplo",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "Could you give me an example?",
+       "ctx": "Depois de ouvir",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "What did that look like?",
+       "ctx": "Informal",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "It would help me to understand a specific moment where that happened.",
+       "ctx": "Liderança",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "Why you say this?",
+       "ctx": "Soa defensivo e falta do",
+       "ruim": true
+      }
+     ]
+    },
+    {
+     "funcao": "Responder sem se defender",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "That makes sense. Next time I'll put the ask first.",
+       "ctx": "Fechamento",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "Fair. I'll work on that.",
+       "ctx": "Informal",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "I take the point; here's what I'll do differently.",
+       "ctx": "Liderança",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "But it was not my fault, because…",
+       "ctx": "Justificativa imediata",
+       "ruim": true
+      }
+     ]
+    }
+   ],
+   "clareza": "Calma: pausa antes de responder.",
+   "listening": {
+    "vozes": "Voz 1: Pieter (direta) · Voz 2: Henrique (moderada) · Voz 3: James (natural)",
+    "qa": [
+     [
+      "What was the main problem with the presentation?",
+      "Too long; the message got lost."
+     ],
+     [
+      "How many slides for how many minutes?",
+      "Twenty slides for ten minutes."
+     ],
+     [
+      "Which slides were the problem?",
+      "Six to twelve: detail without conclusion."
+     ],
+     [
+      "What will Henrique change?",
+      "Five slides, with the ask on slide one."
+     ],
+     [
+      "What does «Send it on Monday» tell us about Pieter?",
+      "He's direct but supportive: he'll review the draft."
+     ]
+    ]
+   },
+   "kits": [
+    [
+     "Tecnologia, Produto e UX",
+     "A Lívia recebe feedback da Megan sobre a comunicação com o time.",
+     "stakeholders, updates, visibility, example, expectation, adjust, follow-up, check-in"
+    ],
+    [
+     "Marketing, Publicidade e Agência",
+     "O Rodrigo recebe feedback do James sobre o orçamento.",
+     "budget discipline, forecast, overspend, example, process, adjust, approval, check-in"
+    ],
+    [
+     "Logística e Supply Chain",
+     "A Paula recebe feedback do Pieter: fala pouco nas reuniões.",
+     "visibility, speak up, meetings, example, impact, adjust, practice, check-in"
+    ],
+    [
+     "Finanças",
+     "O Henrique (cena principal).",
+     "presentation, slides, conclusion, ask, appendix, example, draft, review"
+    ]
+   ],
+   "leituras": [
+    {
+     "area": "Tecnologia",
+     "genero": "G31 · Resposta a feedback (plano de ação) · Lívia depois do feedback da Megan",
+     "texto": "Hi Megan,\n\nThanks for the feedback in our 1:1. It was helpful.\n\nWhat I heard: stakeholders outside product don't always know what's coming, and they find out from customers.\n\nWhat I'll do:\n• A short monthly update for sales and customer care, starting in February.\n• A \"what's shipping\" note in #general before every release.\n\nCould we check in at the end of March to see if it's working?\n\nLívia",
+     "traducao": "Oi, Megan,\n\nObrigada pelo feedback na nossa 1:1. Foi útil.\n\nO que eu entendi: os stakeholders fora de produto nem sempre sabem o que vem por aí e descobrem pelos clientes.\n\nO que vou fazer:\n• Um update mensal curto para vendas e atendimento, a partir de fevereiro.\n• Uma nota «o que vai sair» no #general antes de cada lançamento.\n\nPodemos conversar no fim de março para ver se está funcionando?\n\nLívia",
+     "notas": [
+      "What I heard → o que eu entendi",
+      "what's coming → o que vem por aí"
+     ],
+     "tarefas": [
+      "Encontre a reformulação do feedback.",
+      "A Lívia se justifica em algum momento?",
+      "Escreva o «What I heard / What I'll do» de um feedback que você recebeu.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Stone e Heen, Thanks for the Feedback. Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Marketing",
+     "genero": "G31 · Resposta a feedback (plano de ação) · Rodrigo depois do feedback do James",
+     "texto": "Hi James,\n\nThank you for the candid feedback on budget discipline. I take the point.\n\nAs you mentioned, we committed spend in November before it was approved, and finance found out from the invoices.\n\nFrom January:\n• Any commitment above EUR 10k goes through the approval flow first.\n• I'll share a weekly spend vs budget view with Henrique every Monday.\n\nI appreciate you raising it directly.\n\nRodrigo",
+     "traducao": "Oi, James,\n\nObrigado pelo feedback franco sobre disciplina de orçamento. Entendi o ponto.\n\nComo você mencionou, comprometemos gastos em novembro antes da aprovação, e finanças descobriu pelas notas.\n\nA partir de janeiro:\n• Todo compromisso acima de 10 mil euros passa antes pelo fluxo de aprovação.\n• Vou compartilhar toda segunda com o Henrique uma visão semanal de gasto contra orçamento.\n\nAgradeço por ter falado diretamente.\n\nRodrigo",
+     "notas": [
+      "I take the point → entendi o ponto, aceito a crítica",
+      "As you mentioned → como você mencionou (discurso indireto)"
+     ],
+     "tarefas": [
+      "Encontre o discurso indireto e o que ele relata.",
+      "Que frase mostra que o Rodrigo valoriza o feedback, mesmo sendo duro?",
+      "Escreva uma resposta a um feedback duro, sem justificativa.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Stone e Heen. Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Logística",
+     "genero": "G31 · Resposta a feedback (plano de ação) · Paula depois do feedback do Pieter",
+     "texto": "Hi Pieter,\n\nThanks for telling me. It's not easy to hear, but it's fair.\n\nYou mentioned that in leadership meetings I often have the right data but don't share it until someone asks. You gave the example of the capacity alert: you only heard about it in my e-mail after the meeting.\n\nMy plan:\n• In every leadership meeting, share at least one point without being asked.\n• Prepare three sentences before each meeting.\n\nWould you be willing to tell me in a month if you see a difference?\n\nPaula",
+     "traducao": "Oi, Pieter,\n\nObrigada por me dizer. Não é fácil de ouvir, mas é justo.\n\nVocê mencionou que, nas reuniões de liderança, muitas vezes eu tenho os dados certos, mas só compartilho quando alguém pergunta. Você deu o exemplo do alerta de capacidade: só soube dele pelo meu e-mail depois da reunião.\n\nO meu plano:\n• Em toda reunião de liderança, trazer pelo menos um ponto sem que me perguntem.\n• Preparar três frases antes de cada reunião.\n\nVocê toparia me dizer daqui a um mês se percebe diferença?\n\nPaula",
+     "notas": [
+      "It's not easy to hear, but it's fair → não é fácil de ouvir, mas é justo",
+      "without being asked → sem que me perguntem"
+     ],
+     "tarefas": [
+      "Encontre o exemplo que o Pieter deu (relatado pela Paula).",
+      "Pedir ao Pieter para acompanhar é sinal de força ou de fraqueza?",
+      "Escreva o seu plano para um ponto de desenvolvimento seu.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Stone e Heen; Meyer (feedback direto). Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Finanças",
+     "genero": "G31 · Resposta a feedback (plano de ação) · Henrique depois do feedback do Pieter (cena)",
+     "texto": "Hi Pieter,\n\nThanks for the feedback on the H2 presentation. It was helpful.\n\nWhat I heard: the numbers were solid, but twenty slides for ten minutes hid the message. Slides six to twelve were detail without a conclusion.\n\nFor the budget review on 19 January:\n• Five slides, with the ask on slide one.\n• Detail in the appendix.\n\nI'll send you the draft on Monday, as agreed.\n\nHenrique",
+     "traducao": "Oi, Pieter,\n\nObrigado pelo feedback sobre a apresentação do 2º semestre. Foi útil.\n\nO que eu entendi: os números estavam sólidos, mas vinte slides para dez minutos esconderam a mensagem. Os slides de seis a doze eram detalhe sem conclusão.\n\nPara a revisão do orçamento em 19 de janeiro:\n• Cinco slides, com o pedido no slide um.\n• Detalhes no anexo.\n\nTe mando o rascunho na segunda, como combinado.\n\nHenrique",
+     "notas": [
+      "hid the message → esconderam a mensagem",
+      "as agreed → como combinado"
+     ],
+     "tarefas": [
+      "Compare com a cena: o que o Henrique registra por escrito?",
+      "Por que confirmar por escrito um feedback falado?",
+      "Escreva a confirmação de um feedback que você recebeu em uma conversa.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Stone e Heen. Texto autoral; nenhuma frase copiada."
+    }
+   ],
+   "encontro": "Cartão: The Direct One (dá o feedback). Preparo: cada aluno escolhe um feedback que recebeu e que doeu. Simulação: trios, com o «Pieter» dando um feedback direto e o aluno respondendo com a escada. Feedback: pediu exemplo? se justificou?",
+   "missao": "Registrar no Logbook um feedback recebido (em inglês, com discurso indireto: «She mentioned that…») e o que você vai fazer."
+  },
+  {
+   "id": "36",
+   "kicker": "Position · semana 36",
+   "en": "Writing to persuade",
+   "pt": "O one-pager que pede uma decisão",
+   "habilidade": "Escrita persuasiva",
+   "armadilha": "I would like to present you…",
+   "intro": "Em empresas globais, decisões importantes passam por documentos curtos. Quem escreve bem um one-pager ganha decisões sem precisar estar na sala.",
+   "prep": [
+    [
+     "1 · ABERTURA",
+     "«A good one-pager can win a decision when you're not even in the room.»"
+    ],
+    [
+     "2 · CENA",
+     "A Paula escreve um one-pager para o comitê pedindo o novo operador no Sul. A versão 1 começa pelo histórico; a versão 2, pela recomendação."
+    ],
+    [
+     "3 · HABILIDADE E MODELO",
+     "BLUF · três argumentos com dado · riscos e mitigação · pedido com data. Frases curtas, voz ativa. Base: Garner; Minto."
+    ],
+    [
+     "4 · ESCADA",
+     "Abrir com a recomendação; sustentar; pedir aprovação."
+    ],
+    [
+     "5 · ARMADILHA",
+     "I would like to present you the project. «Present it to you; better yet, start with the recommendation.»"
+    ],
+    [
+     "6 · CLAREZA E MISSÃO",
+     "Escrita: uma ideia por parágrafo. Missão: uma proposta ou e-mail persuasivo real."
+    ]
+   ],
+   "cena": [
+    [
+     "Paula (versão 1)",
+     "In this document I would like to present you the context of our logistics in the South of Brazil, which started in 2026 when…"
+    ],
+    [
+     "",
+     "corte · versão 2"
+    ],
+    [
+     "Paula (versão 2)",
+     "Recommendation: replace our current operator in Curitiba with Sulmar Logística from 1 March 2027.\n\nWhy: on-time delivery in the South was 86% in 2026, against 94% nationally. Sulmar delivers 96% for similar clients, at a 5% lower cost per order.\n\nWe're asking the committee to approve a three-month pilot from 1 March."
+    ],
+    [
+     "Pieter",
+     "Approved. Good document."
+    ]
+   ],
+   "escadas": [
+    {
+     "funcao": "Abrir com a recomendação",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "We recommend replacing our operator in Curitiba.",
+       "ctx": "Primeira linha",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "Bottom line: we should switch operators.",
+       "ctx": "Interno, informal",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "This paper recommends replacing our current operator from 1 March.",
+       "ctx": "Comitê, conselho",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "In this document I would like to present you the context…",
+       "ctx": "Começa pelo histórico; present you",
+       "ruim": true
+      }
+     ]
+    },
+    {
+     "funcao": "Sustentar",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "This is based on on-time data from 2026.",
+       "ctx": "Depois da recomendação",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "Here's why: …",
+       "ctx": "Informal",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "Three factors support this: service, cost and risk.",
+       "ctx": "Comitê",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "There are many reasons.",
+       "ctx": "Vago",
+       "ruim": true
+      }
+     ]
+    },
+    {
+     "funcao": "Pedir aprovação",
+     "degraus": [
+      {
+       "nivel": "Segura",
+       "ex": "We're asking the committee to approve a pilot.",
+       "ctx": "Fim do documento",
+       "ruim": false
+      },
+      {
+       "nivel": "Do dia a dia",
+       "ex": "We need a yes by Friday.",
+       "ctx": "Interno",
+       "ruim": false
+      },
+      {
+       "nivel": "Elegante · formal",
+       "ex": "We request approval to begin a three-month pilot on 1 March.",
+       "ctx": "Formal",
+       "ruim": false
+      },
+      {
+       "nivel": "O que o brasileiro diz",
+       "ex": "I would like to present you the project.",
+       "ctx": "Não pede nada",
+       "ruim": true
+      }
+     ]
+    }
+   ],
+   "clareza": "Escrita: frases curtas, voz ativa, números exatos.",
+   "listening": {
+    "vozes": "Voz 1: Paula lendo a versão 2 (moderada) · Voz 2: Pieter (natural) · Voz 3: Haruka (voz neutra)",
+    "qa": [
+     [
+      "What does Paula recommend?",
+      "Replacing the operator in Curitiba with Sulmar Logística."
+     ],
+     [
+      "What was on-time delivery in the South?",
+      "Eighty-six percent."
+     ],
+     [
+      "How much cheaper is Sulmar?",
+      "Five percent lower cost per order."
+     ],
+     [
+      "What exactly is the committee asked to approve?",
+      "A three-month pilot from 1 March."
+     ],
+     [
+      "Why did version 2 work better?",
+      "Recommendation first, data, clear ask."
+     ]
+    ]
+   },
+   "kits": [
+    [
+     "Tecnologia, Produto e UX",
+     "A Lívia escreve um one-pager pedindo mais um engenheiro.",
+     "headcount, roadmap, impact, cost, risk, timeline, approve, recommendation"
+    ],
+    [
+     "Marketing, Publicidade e Agência",
+     "O Rodrigo escreve um one-pager para trazer social para dentro de casa.",
+     "in-house, cost, speed, quality, pilot, risk, approve, recommendation"
+    ],
+    [
+     "Logística e Supply Chain",
+     "A Paula (cena principal).",
+     "operator, on-time, cost per order, pilot, risk, mitigation, approve, recommendation"
+    ],
+    [
+     "Finanças",
+     "O Henrique escreve um one-pager sobre proteção cambial.",
+     "FX, hedge, exposure, policy, cost, risk, approve, recommendation"
+    ]
+   ],
+   "leituras": [
+    {
+     "area": "Tecnologia",
+     "genero": "G32 · One-pager de decisão · Lívia · pedido de engenheiro",
+     "texto": "Decision memo · one more engineer for LATAM checkout\n\nRecommendation: add one engineer from Arjun's team to LATAM checkout from 1 April.\n\nWhy\n• Mexico launches in March; Colombia in June. With the current team, Colombia slips to September.\n• Each month of delay in Colombia costs around 2,500 orders.\n• The role is already in the 2027 budget as \"TBD\"; no new cost.\n\nRisk: onboarding in the middle of the Mexico launch. Mitigation: pair with Vikram for the first month.\n\nWe request approval by 31 January to start hiring.",
+     "traducao": "Memorando de decisão · mais um engenheiro para o checkout da América Latina\n\nRecomendação: incluir um engenheiro do time do Arjun no checkout da América Latina a partir de 1º de abril.\n\nPor quê\n• O México lança em março; a Colômbia, em junho. Com o time atual, a Colômbia escorrega para setembro.\n• Cada mês de atraso na Colômbia custa cerca de 2.500 pedidos.\n• A vaga já está no orçamento de 2027 como «a definir»; sem custo novo.\n\nRisco: integração da pessoa no meio do lançamento do México. Mitigação: trabalhar em dupla com o Vikram no primeiro mês.\n\nPedimos aprovação até 31 de janeiro para começar a contratação.",
+     "notas": [
+      "slips to September → escorrega para setembro",
+      "pair with → trabalhar em dupla com"
+     ],
+     "tarefas": [
+      "Encontre o argumento que elimina a objeção de custo.",
+      "O documento pode ser aprovado sem uma reunião? Por quê?",
+      "Escreva a primeira linha (a recomendação) de um memo seu.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Minto; Garner. Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Marketing",
+     "genero": "G32 · One-pager de decisão · Rodrigo · social interno",
+     "texto": "Decision memo · in-house social content\n\nRecommendation: create an in-house social team (two designers) from Q1 and remove social from the Halyard scope.\n\nThree factors support this:\n• Cost: about a third of the agency cost per post.\n• Speed: one day instead of five.\n• Relationship: Halyard agreed to the new scope and a lower fee (EUR 38k/month).\n\nRisk: quality in the first months. Mitigation: six-month review, with brand tracking.\n\nWe request approval to hire two designers in Q1.",
+     "traducao": "Memorando de decisão · conteúdo de social interno\n\nRecomendação: criar um time interno de social (dois designers) a partir do 1º trimestre e tirar o social do escopo da Halyard.\n\nTrês fatores sustentam isso:\n• Custo: cerca de um terço do custo da agência por post.\n• Velocidade: um dia em vez de cinco.\n• Relação: a Halyard concordou com o novo escopo e um valor menor (38 mil euros/mês).\n\nRisco: a qualidade nos primeiros meses. Mitigação: revisão em seis meses, com acompanhamento de marca.\n\nPedimos aprovação para contratar dois designers no 1º trimestre.",
+     "notas": [
+      "Three factors support this → três fatores sustentam isso",
+      "brand tracking → acompanhamento de marca"
+     ],
+     "tarefas": [
+      "Encontre o fator que responde ao medo de perder a agência.",
+      "Compare com o e-mail da semana 30. O que ficou mais forte?",
+      "Escreva os três fatores de uma recomendação sua.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Minto; Cialdini. Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Logística",
+     "genero": "G32 · One-pager de decisão · Paula · novo operador (cena)",
+     "texto": "Decision memo · new 3PL for the South\n\nRecommendation: replace our current operator in Curitiba with Sulmar Logística from 1 March 2027, starting with a three-month pilot.\n\nWhy\n• On-time delivery in the South was 86% in 2026, against 94% nationally.\n• Sulmar delivers 96% for similar clients, at a 5% lower cost per order.\n• The South is 18% of our orders and growing.\n\nRisk: disruption during the transition. Mitigation: both operators in parallel for four weeks.\n\nWe're asking the committee to approve the pilot.",
+     "traducao": "Memorando de decisão · novo operador logístico para o Sul\n\nRecomendação: substituir o nosso operador atual em Curitiba pela Sulmar Logística a partir de 1º de março de 2027, começando com um piloto de três meses.\n\nPor quê\n• A entrega no prazo no Sul foi de 86% em 2026, contra 94% no país.\n• A Sulmar entrega 96% para clientes parecidos, com custo por pedido 5% menor.\n• O Sul é 18% dos nossos pedidos e está crescendo.\n\nRisco: interrupções durante a transição. Mitigação: os dois operadores em paralelo por quatro semanas.\n\nPedimos ao comitê que aprove o piloto.",
+     "notas": [
+      "disruption → interrupção, problemas na operação",
+      "We're asking the committee to → pedimos ao comitê que"
+     ],
+     "tarefas": [
+      "Compare com a versão 1 da cena: o que mudou na primeira linha?",
+      "Que dado dá mais urgência à decisão?",
+      "Escreva um memo de decisão de no máximo 120 palavras.",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Minto; Garner. Texto autoral; nenhuma frase copiada."
+    },
+    {
+     "area": "Finanças",
+     "genero": "G32 · One-pager de decisão · Henrique · política de proteção cambial",
+     "texto": "Decision memo · FX hedge policy 2027\n\nRecommendation: hedge 50% of the São Paulo hub's committed euro costs for 2027, reviewed quarterly.\n\nWhy\n• EUR 6m of costs are in euros; revenue is in reais.\n• A 10% move in the real would cost about BRL 3.5m.\n• Hedge cost: around 1.2% of the hedged amount.\n\nRisk: if the real strengthens, we give up part of the gain. That's the price of predictability.\n\nWe request approval by 29 January, before Q1 payments.",
+     "traducao": "Memorando de decisão · política de proteção cambial 2027\n\nRecomendação: proteger 50% dos custos em euro já comprometidos do hub de São Paulo para 2027, com revisão trimestral.\n\nPor quê\n• 6 milhões de euros dos custos são em euro; a receita é em reais.\n• Uma variação de 10% no real custaria cerca de R$ 3,5 milhões.\n• Custo da proteção: cerca de 1,2% do valor protegido.\n\nRisco: se o real se valorizar, abrimos mão de parte do ganho. É o preço da previsibilidade.\n\nPedimos aprovação até 29 de janeiro, antes dos pagamentos do 1º trimestre.",
+     "notas": [
+      "we give up part of the gain → abrimos mão de parte do ganho",
+      "the price of predictability → o preço da previsibilidade"
+     ],
+     "tarefas": [
+      "Encontre a frase que transforma o risco num argumento.",
+      "O memo é mais curto que o e-mail da semana 30. Perdeu alguma coisa?",
+      "Escreva o risco de uma recomendação sua como «the price of…».",
+      "Resuma para o seu chefe em 3 linhas."
+     ],
+     "fonte": "Ficha de fonte: Minto; AFP. Texto autoral; nenhuma frase copiada."
+    }
+   ],
+   "encontro": "Situação: BLUF e o antes e depois. Preparo: cada aluno traz uma decisão real que depende de um documento. Simulação: escrever o one-pager em 20 minutos e trocar com um colega, que responde como o comitê (aprova, pede mais dados ou recusa). Feedback: o pedido estava na primeira linha?",
+   "missao": "Escrever e enviar uma proposta ou e-mail persuasivo real (ou para o professor). Vai para a devolutiva de escrita."
   }
  ],
  "paginas": [
@@ -6077,6 +8813,30 @@
    "kicker": "Gêneros novos do Capítulo II",
    "titulo": "Dez gêneros somados ao banco",
    "texto": "Gêneros novos do Capítulo II13 / 13\nDez gêneros somados ao bancoComentário em documento de decisão G13 · Sem. 14Onde: Docs, Confluence, Notion · Estrutura: Posição · razões numeradas · grau de certeza · abertura para revisar · Convenções: Curto, com dados, marca quem pode confirmar.Referências: GitLab Handbook · Sync vs. async cultureDiscordar por escrito G14 · Sem. 15Onde: E-mail, Slack · Estrutura: Reconhecer · preocupação com dado · alternativa · convite para conversar · Convenções: Sem «I disagree» seco; uma alternativa concreta.Referências: Meyer, The Culture Map (2014) · livro · Garner, HBR Guide to Better Business Writing · livroCombinados de reunião G15 · Sem. 16Onde: Página do time · Estrutura: Regras curtas em bullets, no presente · Convenções: Imperativo suave, nós inclusivo.Referências: GitLab · All-remote meetings · Atlassian · Stand-upsUpdate assíncrono semanal G16 · Sem. 17Onde: Slack, Teams, issue · Estrutura: TL;DR · feito · próximo · bloqueio · confiança · Convenções: Emojis de status, pessoa marcada, prazo.Referências: GitLab · Weekly async updatesResumo de descoberta G17 · Sem. 18Onde: Notas, CRM · Estrutura: Quem · situação · o que ouvimos (citação) · o que significa · a validar · próximos passos · Convenções: Separa fato de interpretação.Referências: Atlassian · Meeting notesResposta a reclamação G18 · Sem. 19Onde: E-mail ao cliente · Estrutura: Agradecer e desculpar · o que aconteceu · o que fizemos · próximos passos · Convenções: Uma desculpa, fatos, prazo, acompanhamento.Referências: Cloudflare · Post-mortems · Maersk · Temporary delay of ocean invoicesE-mail de pedido G19 · Sem. 20Onde: E-mail · Estrutura: Assunto com o pedido · quem sou (se preciso) · contexto · pedido com data · alternativa · Convenções: Sem fórmulas traduzidas do português.Referências: Garner, HBR Guide to Better Business Writing · livroSequência de follow-up G20 · Sem. 21Onde: E-mail, Slack · Estrutura: Lembrete · cobrança com prazo e consequência · escalonamento com cópia · Convenções: Neutro, sem culpa, prazo com fuso.Referências: Grammarly · How to recap a meeting (follow-up)Follow-up de networking G21 · Sem. 22Onde: LinkedIn · Estrutura: Lembrar o encontro · detalhe da conversa · ligação com você · pedido pequeno · Convenções: Curto, específico, sem pressão.Referências: Garner · livroPost «lessons learned» G22 · Sem. 23Onde: Blog interno · Estrutura: Cenário · complicação · virada · resultado · aprendizado · Convenções: Números exatos, frases curtas, aprendizado no fim.Referências: Heath e Heath, Made to Stick (2007) · livro · Cloudflare · Post-mortems\nPróxima ondaCapítulo III · PositionSemanas 27 a 38: apresentações, resultados, roadmap, recomendação, objeções, negociações, feedback e escrita persuasiva, com o Milestone III.TU PROF · O Portal · Inglês · Roteiros · ConnectUso interno"
+  },
+  {
+   "id": null,
+   "kicker": "",
+   "titulo": "",
+   "texto": "COMUNICAÇÃO PROFISSIONAL E INTERNACIONAL\nO Portal · Inglês, roteiros do Position\nDocumento 3, terceira onda. Semanas 27 a 38: a habilidade, a preparação gravada, a cena na Corvana, as escadas, o Listening Lab, os kits e as leituras das quatro áreas, o Encontro com os cartões culturais, a Missão e o Milestone III.\nUso interno · versão 1 para validação · dezembro de 2026Tuanne Mercedes, fundadora"
+  },
+  {
+   "id": "uso",
+   "kicker": "Capítulo III · Position",
+   "titulo": "Ser ouvido: o aluno comunica o que pensa com estrutura e argumentos",
+   "texto": "Capítulo III · Position01 / 13\nSer ouvido: o aluno comunica o que pensa com estrutura e argumentos\nDocumento 3, terceira onda: semanas 27 a 38. O capítulo das apresentações, dos resultados, das recomendações, das negociações e do feedback. Condicionais e modais deixam de ser regra de livro e viram ferramenta de propor, ceder e convencer.\nO que muda no Capítulo IIComo aparece\nCartões culturaisContinuam em quase todos os Encontros; nas semanas 30 e 31, dois cartões na mesma sala (quem apoia e quem questiona).\nFundamentos por situaçãoMinto e Duarte (apresentar), Fisher e Ury e Voss (negociar), Scott e Stone e Heen (feedback), Garner (escrever para convencer).\nTradução das leiturasAbre depois das perguntas, para servir de conferência, não de atalho.\nHot seatSemana 31: cada aluno responde a perguntas difíceis do grupo sobre o próprio trabalho.\nEscritaRoteiro de apresentação (27), perguntas difíceis (31), resumo de acordo (33) e one-pager (36) vão para a devolutiva de escrita.\nRitoMilestone III nas semanas 37 e 38: proposta do próprio trabalho com perguntas da turma.\n\nEstadoVersão 1, para validação do professor de inglês, como a primeira onda. Leituras escritas a partir do banco de gêneros, com dez gêneros novos (G23 a G32) listados na última página.\nFio da CorvanaDezembro a fevereiro: revisão trimestral e do 2º semestre, roadmap da América Latina, social interno, contratos de 2027 com a Elbline e a Dana, ciclo de avaliações e os memorandos de decisão.TU PROF · O Portal · Inglês · Roteiros · PositionUso interno"
+  },
+  {
+   "id": "milestone",
+   "kicker": "Position · semanas 37 e 38",
+   "titulo": "Milestone III: uma proposta do seu trabalho, defendida diante da turma",
+   "texto": "Position · semanas 37 e 3812 / 13\nMilestone III: uma proposta do seu trabalho, defendida diante da turma\nSemanas 37 e 38 · O ritoSemanas 37 e 38 · Milestone III. Metade da turma apresenta em cada semana: uma proposta do próprio trabalho, de 7 a 10 minutos, com recomendação e pedido, seguida de perguntas da turma (5 minutos). A turma usa os cartões The Direct One e The Understater para perguntar.\nPreparação · semanas 34 a 36Preparação nas semanas 34 a 36: tema escolhido na 34; roteiro em tópicos como devolutiva de escrita na 35; ensaio gravado de 7 minutos como devolutiva de fala na 36. O professor aponta no máximo dois pontos.\nRetornoRetorno ao vivo em 3 minutos: o que funcionou (nomeando a habilidade), no máximo um ponto, e a resposta mais forte às perguntas. Ficha individual nas cinco dimensões, comparando com a First Voice e com o espelho em português. Semana 39 (recesso): checkpoint individual e início da escolha da situação real do Crossing.\nEstrutura esperadaAbertura com a conclusão e a estrutura (semana 27)Dados com comparação e causa (semana 28)Recomendação, benefício e pedido de decisão (semana 30)Respostas às perguntas da turma com compostura (semana 31)\nHabilidade do rito: defender uma ideia em público. O critério principal é se o aluno convenceu (ou deixou a turma pronta para decidir), sendo em inglês o profissional que é em português.TU PROF · O Portal · Inglês · Roteiros · PositionUso interno"
+  },
+  {
+   "id": "generos",
+   "kicker": "Gêneros novos do Capítulo II",
+   "titulo": "Dez gêneros somados ao banco",
+   "texto": "Gêneros novos do Capítulo II13 / 13\nDez gêneros somados ao bancoNotas do apresentador G23 · Sem. 27Onde: Slides, roteiro pessoal · Estrutura: Frase de abertura · uma linha por slide · instruções para si (pausa, olhar) · frase de fecho · Convenções: Frases faladas entre aspas; lembretes curtos.Referências: Minto, The Pyramid Principle · livro · Duarte, Resonate (2010) · livroResumo executivo de resultados G24 · Sem. 28Onde: Relatório, e-mail, slide · Estrutura: Bullets com número, comparação e causa · «What it means» · Convenções: Verbos de tendência com preposição certa.Referências: eBay · Q2 2025 earnings call (transcrição) · Duarte, DataStory (2019) · livroRoadmap one-pager G25 · Sem. 29Onde: Documento de planejamento · Estrutura: Objetivo · fases com datas · dependências · risco e mitigação · pedido · Convenções: Uma linha por fase; o pedido no fim.Referências: Linear · Changelog (planejamento de produto)E-mail de recomendação G26 · Sem. 30Onde: E-mail · Estrutura: Recomendação · por quê (com números) · risco e mitigação · pedido de decisão · Convenções: Primeira linha é a recomendação.Referências: Cialdini, Influence (1984) · livro · Garner · livroPreparação de perguntas difíceis G27 · Sem. 31Onde: Documento pessoal · Estrutura: Pergunta · resposta curta · reconhecimento · compromisso com data · Convenções: Respostas de até três frases.Referências: Wayfair · transcrição de call de resultados (Q&A)Resumo de termos propostos G28 · Sem. 32Onde: Documento de negociação · Estrutura: Escopo · prazo · condições · fora do escopo · pontos em aberto · Convenções: Condicionais (if, provided that).Referências: Fisher e Ury, Getting to Yes (1981) · livroProposta / contraproposta G29 · Sem. 33Onde: E-mail · Estrutura: Agradecer a proposta · âncora · o que oferecemos em troca · prazo · Convenções: Cordial e firme; sempre algo em troca.Referências: Voss, Never Split the Difference (2016) · livro · Fisher e Ury · livroComentários de avaliação G30 · Sem. 34Onde: Sistema de avaliação, documento · Estrutura: Pontos fortes (fato e impacto) · ponto de desenvolvimento (situação, comportamento, impacto) · próximo passo · Convenções: Fatos, não adjetivos.Referências: Scott, Radical Candor (2017) · livroResposta a feedback (plano de ação) G31 · Sem. 35Onde: E-mail · Estrutura: Agradecer · o que eu entendi · o que vou fazer · pedido de acompanhamento · Convenções: Sem justificativa; discurso indireto.Referências: Stone e Heen, Thanks for the Feedback (2014) · livroOne-pager de decisão G32 · Sem. 36Onde: Memorando para comitê · Estrutura: Recomendação · por quê · risco e mitigação · pedido com data · Convenções: BLUF, frases curtas, voz ativa.Referências: Minto · livro · Garner · livro\nPróxima ondaCapítulo IV · ActSemanas 40 a 51: liderar reuniões, alinhar times de outros países, negociação complexa, entrevistas, networking e LinkedIn, conversas difíceis, o Crossing e o Encerramento.TU PROF · O Portal · Inglês · Roteiros · PositionUso interno"
   }
  ]
 }

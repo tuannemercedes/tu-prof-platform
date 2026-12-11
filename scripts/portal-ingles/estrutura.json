@@ -942,5 +942,424 @@
     ]
    }
   ]
+ },
+ {
+  "titulo": "Capítulo III · Position",
+  "descricao": "Ser ouvido: estruturar apresentações, comunicar resultados e dados, apresentar um roadmap, recomendar e defender propostas, responder objeções, negociar escopo, prazos e preço, dar e receber feedback e escrever para convencer. Termina no Milestone III.",
+  "capa": "/capas-prontas/negociar.jpg",
+  "fases": [
+   {
+    "titulo": "Abertura do capítulo",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Capítulo III, Position",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "O Capítulo III: as dez situações",
+      "url": "/portal-ingles/position/abertura.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 27 · Structuring a presentation",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Structuring a presentation",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da semana: cena, escadas e a sua área",
+      "url": "/portal-ingles/position/s27-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Listening Lab (5)",
+      "url": "/portal-ingles/position/s27-listening.html",
+      "exercicios": 5
+     },
+     {
+      "tipo": "html",
+      "titulo": "Leitura da semana",
+      "url": "/portal-ingles/position/s27-leitura.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da semana · Structuring a presentation",
+      "url": null,
+      "enunciado": "Escrever o roteiro de uma apresentação real: abertura com estrutura, duas transições e fechamento. Vai para a devolutiva de escrita.",
+      "entrega": "audio_texto",
+      "recursos": [
+       "logbook"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 28 · Presenting results and data",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Presenting results and data",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da semana: cena, escadas e a sua área",
+      "url": "/portal-ingles/position/s28-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Listening Lab (5)",
+      "url": "/portal-ingles/position/s28-listening.html",
+      "exercicios": 5
+     },
+     {
+      "tipo": "html",
+      "titulo": "Leitura da semana",
+      "url": "/portal-ingles/position/s28-leitura.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da semana · Presenting results and data",
+      "url": null,
+      "enunciado": "Gravar 2 minutos sobre um resultado do seu trabalho: número, comparação, causa e significado.",
+      "entrega": "audio_texto",
+      "recursos": [
+       "logbook"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 29 · Presenting a project or roadmap",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Presenting a project or roadmap",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da semana: cena, escadas e a sua área",
+      "url": "/portal-ingles/position/s29-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Listening Lab (5)",
+      "url": "/portal-ingles/position/s29-listening.html",
+      "exercicios": 5
+     },
+     {
+      "tipo": "html",
+      "titulo": "Leitura da semana",
+      "url": "/portal-ingles/position/s29-leitura.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da semana · Presenting a project or roadmap",
+      "url": null,
+      "enunciado": "UZUS: apresentação de projeto. Meta: objetivo, três fases, um risco com plano e um pedido.",
+      "entrega": "audio_texto",
+      "recursos": [
+       "logbook"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 30 · Recommending and defending a proposal",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Recommending and defending a proposal",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da semana: cena, escadas e a sua área",
+      "url": "/portal-ingles/position/s30-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Listening Lab (5)",
+      "url": "/portal-ingles/position/s30-listening.html",
+      "exercicios": 5
+     },
+     {
+      "tipo": "html",
+      "titulo": "Leitura da semana",
+      "url": "/portal-ingles/position/s30-leitura.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da semana · Recommending and defending a proposal",
+      "url": null,
+      "enunciado": "Defender uma ideia numa reunião real, terminando com um pedido de decisão. Registrar no Logbook a resposta.",
+      "entrega": "audio_texto",
+      "recursos": [
+       "logbook"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 31 · Handling objections and tough questions",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Handling objections and tough questions",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da semana: cena, escadas e a sua área",
+      "url": "/portal-ingles/position/s31-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Listening Lab (5)",
+      "url": "/portal-ingles/position/s31-listening.html",
+      "exercicios": 5
+     },
+     {
+      "tipo": "html",
+      "titulo": "Leitura da semana",
+      "url": "/portal-ingles/position/s31-leitura.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da semana · Handling objections and tough questions",
+      "url": null,
+      "enunciado": "Escrever as 5 perguntas mais difíceis da sua área, com respostas curtas. Vai para a devolutiva de escrita.",
+      "entrega": "audio_texto",
+      "recursos": [
+       "logbook"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 32 · Negotiation I: scope and timelines",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Negotiation I: scope and timelines",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da semana: cena, escadas e a sua área",
+      "url": "/portal-ingles/position/s32-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Listening Lab (5)",
+      "url": "/portal-ingles/position/s32-listening.html",
+      "exercicios": 5
+     },
+     {
+      "tipo": "html",
+      "titulo": "Leitura da semana",
+      "url": "/portal-ingles/position/s32-leitura.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da semana · Negotiation I: scope and timelines",
+      "url": null,
+      "enunciado": "UZUS: negociação de prazo. Meta: uma proposta, uma condição e uma recusa com alternativa.",
+      "entrega": "audio_texto",
+      "recursos": [
+       "logbook"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 33 · Negotiation II: price and terms",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Negotiation II: price and terms",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da semana: cena, escadas e a sua área",
+      "url": "/portal-ingles/position/s33-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Listening Lab (5)",
+      "url": "/portal-ingles/position/s33-listening.html",
+      "exercicios": 5
+     },
+     {
+      "tipo": "html",
+      "titulo": "Leitura da semana",
+      "url": "/portal-ingles/position/s33-leitura.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da semana · Negotiation II: price and terms",
+      "url": null,
+      "enunciado": "Simulação gravada em dupla (no Club ou com o professor). Enviar o resumo do acordo por escrito como devolutiva de escrita.",
+      "entrega": "audio_texto",
+      "recursos": [
+       "logbook"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 34 · Giving feedback",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Giving feedback",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da semana: cena, escadas e a sua área",
+      "url": "/portal-ingles/position/s34-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Listening Lab (5)",
+      "url": "/portal-ingles/position/s34-listening.html",
+      "exercicios": 5
+     },
+     {
+      "tipo": "html",
+      "titulo": "Leitura da semana",
+      "url": "/portal-ingles/position/s34-leitura.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da semana · Giving feedback",
+      "url": null,
+      "enunciado": "Escrever o roteiro de um feedback real (situação, comportamento, impacto, próximo passo).",
+      "entrega": "audio_texto",
+      "recursos": [
+       "logbook"
+      ]
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Milestone III · O meu tema",
+      "url": null,
+      "enunciado": "Escolha a proposta do seu trabalho que você vai defender no Milestone III e escreva, em duas ou três frases, a recomendação e o pedido. Na semana 35, o roteiro em tópicos é a sua devolutiva de escrita; na 36, um ensaio gravado de 7 minutos é a devolutiva de fala.",
+      "entrega": "texto",
+      "recursos": [
+       "logbook"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 35 · Receiving feedback",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Receiving feedback",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da semana: cena, escadas e a sua área",
+      "url": "/portal-ingles/position/s35-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Listening Lab (5)",
+      "url": "/portal-ingles/position/s35-listening.html",
+      "exercicios": 5
+     },
+     {
+      "tipo": "html",
+      "titulo": "Leitura da semana",
+      "url": "/portal-ingles/position/s35-leitura.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da semana · Receiving feedback",
+      "url": null,
+      "enunciado": "Registrar no Logbook um feedback recebido (em inglês, com discurso indireto: «She mentioned that…») e o que você vai fazer.",
+      "entrega": "audio_texto",
+      "recursos": [
+       "logbook"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 36 · Writing to persuade",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Writing to persuade",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da semana: cena, escadas e a sua área",
+      "url": "/portal-ingles/position/s36-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Listening Lab (5)",
+      "url": "/portal-ingles/position/s36-listening.html",
+      "exercicios": 5
+     },
+     {
+      "tipo": "html",
+      "titulo": "Leitura da semana",
+      "url": "/portal-ingles/position/s36-leitura.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da semana · Writing to persuade",
+      "url": null,
+      "enunciado": "Escrever e enviar uma proposta ou e-mail persuasivo real (ou para o professor). Vai para a devolutiva de escrita.",
+      "entrega": "audio_texto",
+      "recursos": [
+       "logbook"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Milestone III · semanas 37 e 38",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Como preparar o seu Milestone III",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Milestone III: estrutura e critério",
+      "url": "/portal-ingles/position/milestone-iii.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Logbook · Do Milestone II ao Milestone III",
+      "url": null,
+      "enunciado": "Depois do Milestone III, ouça a gravação ao lado da First Voice, do Milestone II e do espelho em português. Escreva (ou grave): você convenceu? Que resposta às perguntas da turma saiu mais forte?\n\nQuando você guardar este registro, o Capítulo III se fecha.",
+      "entrega": "registro",
+      "recursos": [
+       "logbook",
+       "espelho"
+      ],
+      "conclui_modulo": true
+     }
+    ]
+   }
+  ]
  }
 ]

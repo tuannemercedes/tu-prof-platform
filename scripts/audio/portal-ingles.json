@@ -1,8 +1,26 @@
 [
 {
+"arquivo": "public/audio/portal-ingles/0053df58aa40b96d.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "variances.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/00665b4237d48353.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "That's a valid concern, and it's one we've looked at closely.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/009c396996398494.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "holiday.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/00b941b6f43827e5.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "If you add peak capacity, we'll sign for twelve months.",
 "velocidade": "-4%"
 },
 {
@@ -24,6 +42,19 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/01f63109dfce867f.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "You're right that the market grew eight percent. That said, we're starting from a small base, and half of our growth comes from brands we've already signed.",
+"velocidade": "-14%",
+"tom": "-8%"
+},
+{
+"arquivo": "public/audio/portal-ingles/02331355944970fe.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "Recommendation: replace our current operator in Curitiba with Sulmar Logística from 1 March 2027. Why: on-time delivery in the South was 86% in 2026, against 94% nationally. Sulmar delivers 96% for similar clients, at a 5% lower cost per order. We're asking the committee to approve a three-month pilot from 1 March.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/0264bf2ee2feb8f3.mp3",
 "voz": "en-NG-EzinneNeural",
 "texto": "We've got five minutes left. So, who's doing what, by when?",
@@ -36,10 +67,28 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/02c0998895ba6c95.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I'll walk you through three things: ...",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/02d919289cb33ab2.mp3",
 "voz": "en-GB-ThomasNeural",
 "texto": "Good evening, Haruka! It must be quite late there.",
 "velocidade": "-14%"
+},
+{
+"arquivo": "public/audio/portal-ingles/02d93457e4afe2c9.mp3",
+"voz": "en-US-NancyNeural",
+"texto": "Good point. We need one more engineer from Arjun's team from April. That's my ask today.",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/032497e22be2b15e.mp3",
+"voz": "en-IN-AaravNeural",
+"texto": "I understand. I didn't want to bother you before I had a solution.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/0332101cc93ae6c6.mp3",
@@ -91,6 +140,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/042619a799376646.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Deal.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/042679ea1e58cec1.mp3",
 "voz": "en-US-AvaNeural",
 "texto": "Nice. And what are you focused on right now?",
@@ -101,6 +156,19 @@
 "voz": "en-US-AvaNeural",
 "texto": "Very helpful. I'm conscious of time, so let's wrap up with next steps.",
 "velocidade": "+6%"
+},
+{
+"arquivo": "public/audio/portal-ingles/0465d10185da0cd9.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Thanks, that's helpful. Could you give me an example of where you lost it?",
+"velocidade": "-14%",
+"tom": "-8%"
+},
+{
+"arquivo": "public/audio/portal-ingles/04c0de55e3675478.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Okay. What would work for you?",
+"velocidade": "-14%"
 },
 {
 "arquivo": "public/audio/portal-ingles/04fef00c961fa8fb.mp3",
@@ -127,6 +195,18 @@
 "velocidade": "+6%"
 },
 {
+"arquivo": "public/audio/portal-ingles/060ce40ed91faa21.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "The short answer is: half of our growth is already signed.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/061b669947b80673.mp3",
+"voz": "en-US-AriaNeural",
+"texto": "Okay. What would work for you?",
+"velocidade": "+3%"
+},
+{
 "arquivo": "public/audio/portal-ingles/06396b31080ce388.mp3",
 "voz": "en-US-AvaNeural",
 "texto": "Yes, thank you. Good evening from Singapore.",
@@ -137,6 +217,12 @@
 "voz": "en-US-JennyNeural",
 "texto": "dial in.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/06627920a9bf4525.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Here's why. We produce around forty social posts a month. With the agency, each costs about six hundred euros and takes five days. In-house, with two designers, it would cost around a third and take a day.",
+"velocidade": "-2%"
 },
 {
 "arquivo": "public/audio/portal-ingles/06990a622af16911.mp3",
@@ -166,6 +252,25 @@
 "arquivo": "public/audio/portal-ingles/077a79a0564c9a59.mp3",
 "voz": "en-NG-EzinneNeural",
 "texto": "Rodrigo, meet Kemi, founder of Ìtàn Home. Kemi, Rodrigo leads growth for Brazil.",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/078e91db7ff35603.mp3",
+"voz": "en-IN-AaravNeural",
+"texto": "That makes sense, and I appreciate it. Next time, could you message me as soon as you think something might slip, even without a solution?",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/078fe48ea25cc704.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Eighteen. Not eighty, I assume.",
+"velocidade": "-14%",
+"tom": "-8%"
+},
+{
+"arquivo": "public/audio/portal-ingles/07ba1e315cc01176.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "That's a fair question. Let me take it in two parts.",
 "velocidade": "0%"
 },
 {
@@ -205,10 +310,28 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/08b4035d45d16a0c.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "That makes sense, and I appreciate it. Next time, could you message me as soon as you think something might slip, even without a solution?",
+"velocidade": "-2%"
+},
+{
 "arquivo": "public/audio/portal-ingles/08bbff5f7a6f5485.mp3",
 "voz": "en-US-AvaNeural",
 "texto": "Go ahead.",
 "velocidade": "+6%"
+},
+{
+"arquivo": "public/audio/portal-ingles/08c44b3ee8ed83ec.mp3",
+"voz": "en-US-MichelleNeural",
+"texto": "Clear. What's the decision?",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/09360476c4bbdf07.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Bottom line: we should switch operators.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/095c3d3247ed3049.mp3",
@@ -233,6 +356,18 @@
 "voz": "en-IN-PrabhatNeural",
 "texto": "Okay team, we can only ship one of these before Black Friday: one-click reorder or Pix installments. Thoughts?",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/09ed973897e6ccb6.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Maybe try a quick message first?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/0a0c167c8fdc5990.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "funding.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/0a180ffa29ccd9f4.mp3",
@@ -271,6 +406,18 @@
 "velocidade": "-2%"
 },
 {
+"arquivo": "public/audio/portal-ingles/0abf5bb28523aff1.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Fifteen percent, Rodrigo, or we move part of the volume.",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/0ac64ff964fc6724.mp3",
+"voz": "en-US-MichelleNeural",
+"texto": "Phase one, March: Mexico, with cards and OXXO cash payments. Phase two, June: Colombia, with PSE bank transfers. Phase three, the second half: Chile and Peru.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/0adac90c18be1ff9.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "collection.",
@@ -293,6 +440,12 @@
 "voz": "en-NG-EzinneNeural",
 "texto": "Henrique Matos, FP&A. I work with James on the monthly forecast.",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/0b6ad1b5d4732b2e.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "pilot.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/0b7de66b32ed1c7c.mp3",
@@ -321,10 +474,24 @@
 "tom": "-7%"
 },
 {
+"arquivo": "public/audio/portal-ingles/0be6305106d6e793.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "I'm afraid we can't commit to a fixed volume without peak cover. But we could confirm our November forecast by the end of August. Would that help you plan?",
+"velocidade": "-6%",
+"tom": "-7%"
+},
+{
 "arquivo": "public/audio/portal-ingles/0c0872560a56adb1.mp3",
 "voz": "en-US-NancyNeural",
 "texto": "What's next for you?",
 "velocidade": "-2%"
+},
+{
+"arquivo": "public/audio/portal-ingles/0c10f07d15ed4df3.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Henrique, your forecast assumes twenty percent growth in 2027. Last year the market grew eight. Why should I believe twenty?",
+"velocidade": "-14%",
+"tom": "-8%"
 },
 {
 "arquivo": "public/audio/portal-ingles/0c11ac1aa014891d.mp3",
@@ -337,6 +504,13 @@
 "voz": "en-US-AvaNeural",
 "texto": "I don't think I can have the full version by then. Could we say Tuesday for a first draft, and Thursday for the final one?",
 "velocidade": "+6%"
+},
+{
+"arquivo": "public/audio/portal-ingles/0cadea72c966cf1a.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Slides six to twelve. All detail, no conclusion. I didn't know what you wanted from us until the end.",
+"velocidade": "-14%",
+"tom": "-8%"
 },
 {
 "arquivo": "public/audio/portal-ingles/0cdf58aa53ca63e6.mp3",
@@ -387,6 +561,12 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/0def1cd135fc6bec.mp3",
+"voz": "en-IN-AaravNeural",
+"texto": "Thank you, Lívia.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/0e03a6c6017f74cd.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "hiring freeze.",
@@ -417,9 +597,21 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/0f362beb13391c04.mp3",
+"voz": "en-US-AriaNeural",
+"texto": "Deal.",
+"velocidade": "+3%"
+},
+{
 "arquivo": "public/audio/portal-ingles/0f526a056d67eff1.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "demo day.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/0f648b30ca6aac72.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "contract length.",
 "velocidade": "-4%"
 },
 {
@@ -460,6 +652,18 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/103d7ccb1f39d9d2.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "exclusivity.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/10d78db75f36e51b.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Provided that we confirm by August, would you be prepared to offer plus forty?",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/10db2d9236a053f7.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "mid-November.",
@@ -478,6 +682,13 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/113d5de68c4f6c7d.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "Yes. Let's put that in writing.",
+"velocidade": "-14%",
+"tom": "-7%"
+},
+{
 "arquivo": "public/audio/portal-ingles/116d557b14699f59.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "impressions.",
@@ -494,6 +705,12 @@
 "voz": "en-US-AvaNeural",
 "texto": "Sorry, James, could you clarify what you mean by LE?",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/11c4c989fbc13070.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "next year.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/11f1096c5b7fe934.mp3",
@@ -532,6 +749,12 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/12db927eab781364.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "proposal.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/12e2aad5bc45e4af.mp3",
 "voz": "en-US-MichelleNeural",
 "texto": "Afternoon, Henrique. Or is it still morning for you?",
@@ -560,6 +783,18 @@
 "voz": "en-US-JennyNeural",
 "texto": "OTIF.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/135d66703f0b17c4.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "fraud rate.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/137778e93678a612.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Exactly.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/138d2831487c8519.mp3",
@@ -646,6 +881,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/15620df81ab87b90.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Thanks for telling me.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/158d35c424e0f4e4.mp3",
 "voz": "en-US-AvaNeural",
 "texto": "Great, Tuesday it is. Next item.",
@@ -664,9 +905,27 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/160e4b74e3c9fd1c.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "I understand. I didn't want to bother you before I had a solution.",
+"velocidade": "-14%"
+},
+{
+"arquivo": "public/audio/portal-ingles/160f64cf2d1fa2c3.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "per transaction.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/162fea55b4fe2c4f.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "processing time.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/164fb95bcd6dff7e.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "signed.",
 "velocidade": "-4%"
 },
 {
@@ -682,6 +941,12 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/170e07fe4ebe68b7.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "error rate.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/1738dc976ad3cda5.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "An alternative might be to keep Campinas for southern orders and review after peak.",
@@ -692,6 +957,12 @@
 "voz": "en-US-NancyNeural",
 "texto": "And?",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/175ff167b5138a8c.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Here's why. We produce around forty social posts a month. With the agency, each costs about six hundred euros and takes five days. In-house, with two designers, it would cost around a third and take a day.",
+"velocidade": "+6%"
 },
 {
 "arquivo": "public/audio/portal-ingles/1777583acb0bae74.mp3",
@@ -737,9 +1008,34 @@
 "velocidade": "-14%"
 },
 {
+"arquivo": "public/audio/portal-ingles/184a72b27b2140d5.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "terms.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/18608c3e5868117b.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Eigh-TEEN, yes. The main driver was Black Friday: orders grew by thirty-one percent year over year.",
+"velocidade": "-6%",
+"tom": "-8%"
+},
+{
 "arquivo": "public/audio/portal-ingles/1870009f16a00e2c.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "stakeholder.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/188164fcd145d441.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "driver.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/18c3891b5e80d0c8.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "risks.",
 "velocidade": "-4%"
 },
 {
@@ -762,10 +1058,28 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/19d5628adf88a7ae.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "base.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/19e37e1200eb945c.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Who's on this?",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/1a17faba70d840c3.mp3",
+"voz": "en-US-ChristopherNeural",
+"texto": "I'm afraid we can't commit to a fixed volume without peak cover. But we could confirm our November forecast by the end of August. Would that help you plan?",
+"velocidade": "-14%"
+},
+{
+"arquivo": "public/audio/portal-ingles/1a57c95aaf8dde00.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "Our objective for 2027 is to make checkout feel local in every Latin American market we enter. We'll roll this out in three phases.",
+"velocidade": "-2%"
 },
 {
 "arquivo": "public/audio/portal-ingles/1a72e6b33a2675e8.mp3",
@@ -818,6 +1132,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/1b272d2edc163e33.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "We'll roll this out in three phases.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/1b832b33f61813b8.mp3",
 "voz": "pt-BR-ThalitaMultilingualNeural",
 "texto": "Hi Lukas, I wanted to follow up on the below. We need your confirmation by Thursday, 12:00 CET, to keep the booking with the customer. Thanks!",
@@ -849,6 +1169,12 @@
 "velocidade": "-14%"
 },
 {
+"arquivo": "public/audio/portal-ingles/1bd069344665172f.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "year over year, that's an increase of 31%.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/1c2044517410c82b.mp3",
 "voz": "en-GB-ThomasNeural",
 "texto": "Sorry, James, could you clarify what you mean by LE?",
@@ -867,10 +1193,22 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/1c870efb1a2d5c59.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "We could do eight percent if you could commit to two years.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/1c94407a43982dcc.mp3",
 "voz": "en-US-NancyNeural",
 "texto": "That's all from me. Happy to share the data after the call.",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/1c95138b395c8de4.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Here's why. We produce around forty social posts a month. With the agency, each costs about six hundred euros and takes five days. In-house, with two designers, it would cost around a third and take a day.",
+"velocidade": "-14%"
 },
 {
 "arquivo": "public/audio/portal-ingles/1caa19aa148b573c.mp3",
@@ -897,16 +1235,35 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/1cfcf0115758d8ec.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "And if those brands don't perform?",
+"velocidade": "-2%"
+},
+{
 "arquivo": "public/audio/portal-ingles/1d4557c56714ef91.mp3",
 "voz": "en-GB-ThomasNeural",
 "texto": "The Campinas center is at fifty-five percent utilization. I propose we close it in Q1 and route everything through Cajamar.",
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/1d6194082031e04b.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "I don't have the full list to hand. I'll send it to you by end of day.",
+"velocidade": "-6%",
+"tom": "-8%"
+},
+{
 "arquivo": "public/audio/portal-ingles/1da40b9605fa2cb5.mp3",
 "voz": "en-IN-PrabhatNeural",
 "texto": "Exactly.",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/1da701cd642aa489.mp3",
+"voz": "en-US-ChristopherNeural",
+"texto": "Plus fifty is too much. We can't hold trucks empty all year.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/1dcd0d13b8cf0c58.mp3",
@@ -933,16 +1290,35 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/1e3890a56d960dff.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "That brings me to cost.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/1e54daa427de9dfc.mp3",
 "voz": "en-US-DavisNeural",
 "texto": "Hi everyone, I'm Lívia Santos. I'm a Product Manager based in São Paulo, and I look after our checkout experience. So basically, everything between add to cart and thank you for your order.",
 "velocidade": "-14%"
 },
 {
+"arquivo": "public/audio/portal-ingles/1e80fb5d1fe04e16.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Gross margin fell slightly, from thirty-four to thirty-two percent, mainly because of the peak freight surcharge. Excluding that, margin was flat.",
+"velocidade": "-14%",
+"tom": "-8%"
+},
+{
 "arquivo": "public/audio/portal-ingles/1e8b4a19842be68c.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "e-commerce.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/1e9d6a624d0ba566.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "Henrique, the numbers were solid, but the presentation was too long. Twenty slides for ten minutes. We lost the message.",
+"velocidade": "-2%"
 },
 {
 "arquivo": "public/audio/portal-ingles/1eddbb3f0d2b53e1.mp3",
@@ -963,6 +1339,12 @@
 "velocidade": "+4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/1f101d67668cf76c.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "So, to sum up: on time in peak, eight percent savings available, and one decision I need from you today.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/1f1b4d006ea67eb8.mp3",
 "voz": "en-US-NancyNeural",
 "texto": "What's next for you?",
@@ -973,6 +1355,12 @@
 "voz": "en-NG-EzinneNeural",
 "texto": "Great to meet you, Kemi. To start, could you walk me through how you sell today?",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/1f6b0d2f823a3fd1.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Henrique, your forecast assumes twenty percent growth in 2027. Last year the market grew eight. Why should I believe twenty?",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/1f79d44dfa156d46.mp3",
@@ -1011,6 +1399,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/212fda035eb91c7c.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Revenue grew by 18%.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/21404ad3cf43f782.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "workaround.",
@@ -1044,6 +1438,12 @@
 "arquivo": "public/audio/portal-ingles/225b5522c6b0ee79.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "reporting.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/231db9ecae8d7f33.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I'd like to take you through our quarter in three parts.",
 "velocidade": "-4%"
 },
 {
@@ -1107,6 +1507,12 @@
 "velocidade": "+6%"
 },
 {
+"arquivo": "public/audio/portal-ingles/2532b8a61ca29440.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "Send it on Monday.",
+"velocidade": "-14%"
+},
+{
 "arquivo": "public/audio/portal-ingles/258f3ec567eeb0a7.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "dashboard.",
@@ -1119,10 +1525,22 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/265f9500858bfeda.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "growth area.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/26ab0c4a4e84d2fb.mp3",
 "voz": "en-US-ChristopherNeural",
 "texto": "We've got five minutes left. So, who's doing what, by when?",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/26b38b8cf1dbec1d.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "May I ask... how many people do you need?",
+"velocidade": "-14%"
 },
 {
 "arquivo": "public/audio/portal-ingles/26e882944cd34257.mp3",
@@ -1134,6 +1552,12 @@
 "arquivo": "public/audio/portal-ingles/27022552e60c3190.mp3",
 "voz": "en-US-MichelleNeural",
 "texto": "Hi, I'm Rodrigo Azevedo. I'm the responsible for growth marketing in Brazil.",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/2708a88ff36ccc02.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Henrique, the numbers were solid, but the presentation was too long. Twenty slides for ten minutes. We lost the message.",
 "velocidade": "0%"
 },
 {
@@ -1155,6 +1579,18 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/2811e60d2e248321.mp3",
+"voz": "en-US-AriaNeural",
+"texto": "Fifteen percent, Rodrigo, or we move part of the volume.",
+"velocidade": "+6%"
+},
+{
+"arquivo": "public/audio/portal-ingles/2879311af1b087c1.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "I understand. Our proposal is to keep the current rate, because our return rate is half the market's.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/2893b85d362cde1f.mp3",
 "voz": "en-NG-EzinneNeural",
 "texto": "Right.",
@@ -1165,6 +1601,12 @@
 "voz": "en-US-JennyNeural",
 "texto": "Let me know if that works for you. Best,.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/28bf5b6212968c90.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Henrique, your forecast assumes twenty percent growth in 2027. Last year the market grew eight. Why should I believe twenty?",
+"velocidade": "-14%"
 },
 {
 "arquivo": "public/audio/portal-ingles/28eec7792b02be16.mp3",
@@ -1210,6 +1652,18 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/2985764ce43f8c72.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Ten and two years, with exclusivity for the first three months of each launch. Do we have a deal?",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/299d96125b172060.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "We'd be prepared to move on price in exchange for a longer commitment.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/29b4e20807dcf9ad.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "brand.",
@@ -1232,6 +1686,12 @@
 "voz": "en-US-AvaNeural",
 "texto": "And then, two hours before launch, the client called. The factory had shipped the wrong color. Forty thousand pairs.",
 "velocidade": "+6%"
+},
+{
+"arquivo": "public/audio/portal-ingles/2a7edb9b7f2a5a76.mp3",
+"voz": "en-US-MichelleNeural",
+"texto": "Our objective for 2027 is to make checkout feel local in every Latin American market we enter. We'll roll this out in three phases.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/2aa04b6e117100ad.mp3",
@@ -1258,16 +1718,58 @@
 "velocidade": "+6%"
 },
 {
+"arquivo": "public/audio/portal-ingles/2b35b6f60eb0d04a.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Revenue for the second half was BRL 52 million, up eighteen percent compared to the first half.",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/2b548e760cd18290.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "The impact is that I can't warn Megan in time, and she has to change plans at the last minute.",
+"velocidade": "-14%"
+},
+{
 "arquivo": "public/audio/portal-ingles/2b5a9d61280b3011.mp3",
 "voz": "en-GB-ThomasNeural",
 "texto": "Hi Lukas, given the timing, I've copied Anna, who may be able to help us confirm today. Anna, the question is below: can Elbline do an extra pickup on the 26th?",
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/2b5c25994d8c1522.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "coaching.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/2bbbd1a59cc3ec0b.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "development.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/2be09469fe122d90.mp3",
 "voz": "en-NG-EzinneNeural",
 "texto": "Sorry, sixteen or sixty?",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/2bf026ddcb1b9699.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I really liked how you handled the refund bug.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/2c73188ae31b6cf4.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "I'd recommend that we bring social content in-house, and keep Halyard for campaigns.",
+"velocidade": "-14%"
+},
+{
+"arquivo": "public/audio/portal-ingles/2c7ead2f8fde68a8.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "And the risk?",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/2ca983aded56d2d7.mp3",
@@ -1307,9 +1809,21 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/2de9f62337ae16c4.mp3",
+"voz": "en-IN-AaravNeural",
+"texto": "Vikram, thanks for making the time. First, I really liked how you handled the refund bug last week. You found the root cause in two hours, and that saved us a weekend.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/2e9d2c5d5636d453.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "So it all depends on the integration, right?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/2ea72ae5bc866cde.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "underdelivered.",
 "velocidade": "-4%"
 },
 {
@@ -1318,6 +1832,13 @@
 "texto": "Arjun, just to check: does we can try mean it's possible by Q1, or that it would be tight?",
 "velocidade": "-6%",
 "tom": "-7%"
+},
+{
+"arquivo": "public/audio/portal-ingles/2efbdcdd94e965cd.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Which brands?",
+"velocidade": "-14%",
+"tom": "-8%"
 },
 {
 "arquivo": "public/audio/portal-ingles/2f07d1b51ea382e4.mp3",
@@ -1350,16 +1871,46 @@
 "velocidade": "-2%"
 },
 {
+"arquivo": "public/audio/portal-ingles/300be585739ee596.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "I understand. Our proposal is to keep the current rate, because our return rate is half the market's.",
+"velocidade": "-2%"
+},
+{
 "arquivo": "public/audio/portal-ingles/30394d6458a67801.mp3",
 "voz": "en-IN-PrabhatNeural",
 "texto": "Sure. Corvana is an e-commerce and logistics platform that helps independent home and wellness brands sell across borders. In Brazil, we launched in January, we have around a hundred and forty people, and we already work with sixty local brands.",
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/30404fb63ee65c9a.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "Henrique, the numbers were solid, but the presentation was too long. Twenty slides for ten minutes. We lost the message.",
+"velocidade": "-14%"
+},
+{
 "arquivo": "public/audio/portal-ingles/30630623e5334efa.mp3",
 "voz": "en-GB-ThomasNeural",
 "texto": "Sure. I'll set up a call for ten a.m. your time and send you an invite. You'll have my comments by tonight.",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/306bec356ba506ba.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "We need a yes by Friday.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/306bf465d127056d.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "This would allow us to react to trends the same day. I'd like to ask for your approval to hire two designers in Q1.",
+"velocidade": "+6%"
+},
+{
+"arquivo": "public/audio/portal-ingles/308ac22575bea602.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "To sum up: ...",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/309b81c04ae73826.mp3",
@@ -1374,10 +1925,22 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/315ec368ddf79508.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Our recommendation is to bring social in-house, and here's why.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/31793c49bde4ab9f.mp3",
 "voz": "en-IN-PrabhatNeural",
 "texto": "That works for us. Thanks for flagging it.",
 "velocidade": "-2%"
+},
+{
+"arquivo": "public/audio/portal-ingles/31bfdff0203f0f36.mp3",
+"voz": "en-US-NancyNeural",
+"texto": "The main risk is local payment partners. In Colombia, contracts can take three months. To manage that, we're starting conversations in January, before the build.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/31da6d45b1eff19b.mp3",
@@ -1390,6 +1953,12 @@
 "voz": "en-US-JennyNeural",
 "texto": "promoted.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/324c7defb3601c5f.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Rather good, then.",
+"velocidade": "+6%"
 },
 {
 "arquivo": "public/audio/portal-ingles/326a9279c6ebe0bb.mp3",
@@ -1434,6 +2003,12 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/337cc377735f6841.mp3",
+"voz": "en-US-ChristopherNeural",
+"texto": "With confirmation by August... plus forty percent is possible.",
+"velocidade": "-14%"
+},
+{
 "arquivo": "public/audio/portal-ingles/339fe115e71a7b83.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "No way! Brazil might be my Singapore, then. We're preparing the Latin American launch.",
@@ -1473,6 +2048,12 @@
 "tom": "-7%"
 },
 {
+"arquivo": "public/audio/portal-ingles/3444a2142eaff2f7.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "false positives.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/348b07a200367804.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "We'd need your confirmation by Thursday, 12:00 CET, to keep the booking.",
@@ -1509,6 +2090,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/356346ff36b77169.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "We'd be prepared to offer eight percent, in exchange for a two-year contract and exclusive launches in Brazil for your new line.",
+"velocidade": "-2%"
+},
+{
 "arquivo": "public/audio/portal-ingles/3572d8ef4c234d03.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "office.",
@@ -1527,10 +2114,22 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/361bcf7745b5a752.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Let me get back to you on that by Friday.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/363b6d443df5bb23.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "shipment.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/36432c0c0cc3d53f.mp3",
+"voz": "en-US-MichelleNeural",
+"texto": "The main risk is local payment partners. In Colombia, contracts can take three months. To manage that, we're starting conversations in January, before the build.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/36ff50911c376b9f.mp3",
@@ -1601,6 +2200,12 @@
 "tom": "-8%"
 },
 {
+"arquivo": "public/audio/portal-ingles/3881dbe555e7b51a.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "year over year.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/38986aa1235ba5b9.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "conservative.",
@@ -1629,6 +2234,12 @@
 "voz": "en-US-MichelleNeural",
 "texto": "Building our Latin American network. That's the dream.",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/396eff41b27fe1b9.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "practice.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/3978aae8867dfaa1.mp3",
@@ -1667,6 +2278,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/3a55f5cee3e4164f.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "One thing that would make your work even stronger: in the last two sprints, I found out about delays only in the stand-up, on the deadline day.",
+"velocidade": "-2%"
+},
+{
 "arquivo": "public/audio/portal-ingles/3a8fde7e635e3cf2.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Bumping this.",
@@ -1685,6 +2302,12 @@
 "velocidade": "+6%"
 },
 {
+"arquivo": "public/audio/portal-ingles/3b110e84b0db7b2d.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "The main risk is local payment partners.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/3b3a925df8c091a7.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "downside.",
@@ -1697,11 +2320,23 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/3be17934279449f5.mp3",
+"voz": "en-US-AriaNeural",
+"texto": "I understand. Our proposal is to keep the current rate, because our return rate is half the market's.",
+"velocidade": "+6%"
+},
+{
 "arquivo": "public/audio/portal-ingles/3ca13f279a61520c.mp3",
 "voz": "pt-BR-ThalitaMultilingualNeural",
 "texto": "That makes sense. Then the real question is whether Arjun's integration is ready by then.",
 "velocidade": "-6%",
 "tom": "-7%"
+},
+{
+"arquivo": "public/audio/portal-ingles/3cc11b0d732f0b91.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "Thank you, Lívia.",
+"velocidade": "-14%"
 },
 {
 "arquivo": "public/audio/portal-ingles/3cc1718585619d22.mp3",
@@ -1713,6 +2348,12 @@
 "arquivo": "public/audio/portal-ingles/3ccee089bae39bb0.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Quick one on the deadline...",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/3cdfd753e576430c.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "What we can offer is a twelve-month contract with a base volume.",
 "velocidade": "-4%"
 },
 {
@@ -1732,6 +2373,12 @@
 "voz": "en-US-JennyNeural",
 "texto": "utilization.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/3da6cd0bde606701.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Gross margin fell slightly, from thirty-four to thirty-two percent, mainly because of the peak freight surcharge. Excluding that, margin was flat.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/3da7a31993da142d.mp3",
@@ -1758,9 +2405,27 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/3deda2525895e0d4.mp3",
+"voz": "en-US-ChristopherNeural",
+"texto": "For 2027 we need a twelve-month commitment at fixed volume. That's how we plan trucks.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/3df718fcab30b26b.mp3",
 "voz": "en-NG-EzinneNeural",
 "texto": "Sure, happy to talk. Quick question, Rodrigo: what exactly do you want to align? The numbers, or the priorities?",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/3e690175e4355a07.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Thank you, Lívia.",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/3e7063a91822ef8c.mp3",
+"voz": "en-US-MichelleNeural",
+"texto": "May I ask... how many people do you need?",
 "velocidade": "0%"
 },
 {
@@ -1780,6 +2445,18 @@
 "voz": "en-US-JennyNeural",
 "texto": "regional role.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/3ea5d529b47dacf0.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "Phase one, March: Mexico, with cards and OXXO cash payments. Phase two, June: Colombia, with PSE bank transfers. Phase three, the second half: Chile and Peru.",
+"velocidade": "-2%"
+},
+{
+"arquivo": "public/audio/portal-ingles/3ecf7e620fd4f7e5.mp3",
+"voz": "en-US-MichelleNeural",
+"texto": "Good morning. Bottom line first: we delivered peak on time, and we can cut freight cost by eight percent next year. I'll walk you through three things: what happened in peak, what it cost, and what I'm proposing for 2027.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/3ef8b416cfc17b2e.mp3",
@@ -1819,6 +2496,18 @@
 "velocidade": "-14%"
 },
 {
+"arquivo": "public/audio/portal-ingles/3fbdb29b97a67694.mp3",
+"voz": "en-US-NancyNeural",
+"texto": "May I ask... how many people do you need?",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/3ff2da3f37368d90.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "3PL.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/400a19edf187ff97.mp3",
 "voz": "pt-BR-ThalitaMultilingualNeural",
 "texto": "Hi Lukas, I wanted to follow up on the below. We need your confirmation by Thursday, 12:00 CET, to keep the booking with the customer. Thanks!",
@@ -1830,6 +2519,18 @@
 "voz": "en-US-AvaNeural",
 "texto": "Sorry, can I go back to something? Arjun, did you say the full forecast by Tuesday?",
 "velocidade": "+6%"
+},
+{
+"arquivo": "public/audio/portal-ingles/405d593a40289890.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "And margin?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/406ae854e2e3f4be.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Deal.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/408c205bbefde78a.mp3",
@@ -1865,6 +2566,18 @@
 "arquivo": "public/audio/portal-ingles/40d89a9d61f445a2.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "ETA.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/40dbda2027be4771.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "baseline.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/410054a77ebb79fa.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "fee.",
 "velocidade": "-4%"
 },
 {
@@ -1916,6 +2629,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/42651cfe5f573554.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "appendix.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/426523f95c4728bd.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "user experience.",
@@ -1953,6 +2672,18 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/4355a64ee0d2539e.mp3",
+"voz": "en-US-AriaNeural",
+"texto": "Fifteen percent, Rodrigo, or we move part of the volume.",
+"velocidade": "+3%"
+},
+{
+"arquivo": "public/audio/portal-ingles/43e44d1a93d062e6.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Next up: cost.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/441413c841fef3c4.mp3",
 "voz": "en-US-AriaNeural",
 "texto": "Okay. Thanks, Paula.",
@@ -1971,9 +2702,21 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/44727d077f3618d7.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Then we'd be closer to twelve percent. That scenario is on slide nine, and I'm happy to walk you through it.",
+"velocidade": "-14%"
+},
+{
 "arquivo": "public/audio/portal-ingles/447b3148e1e58b30.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "transit time.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/44919d999fc501ca.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "outlook.",
 "velocidade": "-4%"
 },
 {
@@ -1983,15 +2726,34 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/44eab852a9c47bdf.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "I understand you need predictability. Our challenge is that November is three times a normal month.",
+"velocidade": "-6%",
+"tom": "-7%"
+},
+{
 "arquivo": "public/audio/portal-ingles/4517b05b8c28812d.mp3",
 "voz": "en-US-DavisNeural",
 "texto": "Good point, Paula. Arjun?",
 "velocidade": "-2%"
 },
 {
+"arquivo": "public/audio/portal-ingles/452b5f769a998ca9.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "The key dependency we need to manage is partner contracts.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/456059f2593a03a8.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "back up.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/4561ca7a95a8f355.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I appreciate the candid feedback.",
 "velocidade": "-4%"
 },
 {
@@ -2017,6 +2779,12 @@
 "voz": "en-US-JennyNeural",
 "texto": "Can you let me know by Thursday?",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/4629c0c76f73ade2.mp3",
+"voz": "en-GB-LibbyNeural",
+"texto": "What we can offer is a twelve-month contract with a base volume, if you can add a flexible peak capacity of plus fifty percent in November.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/468811c598c88354.mp3",
@@ -2058,6 +2826,12 @@
 "arquivo": "public/audio/portal-ingles/48f9072d0efa48da.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "duplicate charge.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/4902b3dc49bf4c87.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "checklist.",
 "velocidade": "-4%"
 },
 {
@@ -2133,15 +2907,33 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/4a677d0ee82eb590.mp3",
+"voz": "en-US-ChristopherNeural",
+"texto": "What we can offer is a twelve-month contract with a base volume, if you can add a flexible peak capacity of plus fifty percent in November.",
+"velocidade": "-14%"
+},
+{
 "arquivo": "public/audio/portal-ingles/4a8f30c0abbcb738.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Sorry, I missed that last part.",
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/4a9a67fef799b64d.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "And margin?",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/4aa73d3a5f328d64.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "parking lot.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/4aa9785ad4cd4995.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "adoption.",
 "velocidade": "-4%"
 },
 {
@@ -2163,6 +2955,18 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/4b6448c24fd09276.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Phase one is Mexico.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/4b9ebac013110bae.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Which brands?",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/4ba365f0eab6f59e.mp3",
 "voz": "en-NG-EzinneNeural",
 "texto": "So EBITDA came in at four point two, slightly below the LE. We'll need a reforecast by WD3.",
@@ -2181,11 +2985,23 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/4c31f7781b0b3089.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "I love the speed!",
+"velocidade": "-14%"
+},
+{
 "arquivo": "public/audio/portal-ingles/4c90bae0bc57029e.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "Sorry, James, could you clarify what you mean by LE?",
 "velocidade": "-6%",
 "tom": "-8%"
+},
+{
+"arquivo": "public/audio/portal-ingles/4d5cc5f46db4705c.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "approve.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/4d5efabcf32e38e6.mp3",
@@ -2200,15 +3016,33 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/4da82b51572c5b36.mp3",
+"voz": "en-GB-LibbyNeural",
+"texto": "For 2027 we need a twelve-month commitment at fixed volume. That's how we plan trucks.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/4de995e375073935.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Got it. / Makes sense.",
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/4e15b391f5d0cd4c.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Great. Let me summarize what we've agreed, and I'll send it in writing today.",
+"velocidade": "-2%"
+},
+{
 "arquivo": "public/audio/portal-ingles/4e2c1155c1ac1f39.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "relieved.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/4e33891351e5324e.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "mix.",
 "velocidade": "-4%"
 },
 {
@@ -2242,6 +3076,12 @@
 "velocidade": "+6%"
 },
 {
+"arquivo": "public/audio/portal-ingles/5007284b8ea509e3.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "We want fifteen percent off for 2027. Other platforms are cheaper.",
+"velocidade": "-14%"
+},
+{
 "arquivo": "public/audio/portal-ingles/501eee7006ae231c.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "That sounds fascinating. How did you get into regional roles?",
@@ -2253,6 +3093,12 @@
 "voz": "en-US-MichelleNeural",
 "texto": "Good evening, Haruka! It must be quite late there.",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/5043a7aa45e8277f.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Revenue was up 18%.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/505cff9446788a36.mp3",
@@ -2303,10 +3149,23 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/51aac58ed1783d76.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "cost per post.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/51c51025389d7569.mp3",
 "voz": "en-US-AvaNeural",
 "texto": "Latest estimate. Apologies, finance jargon.",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/51cde10ccba2e847.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Rather good. And the outlook for Q1 is in line with budget.",
+"velocidade": "-14%",
+"tom": "-8%"
 },
 {
 "arquivo": "public/audio/portal-ingles/51faf7ce6accc4b5.mp3",
@@ -2339,6 +3198,18 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/52c873c225b8cf63.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "First, Mexico; then Colombia; finally, Chile and Peru.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/52cabfc028e4f5f7.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Quality in the first months. That's why I'd keep Halyard for the big campaigns, and review in six months.",
+"velocidade": "+6%"
+},
+{
 "arquivo": "public/audio/portal-ingles/52cb5300babb22bb.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "pivot.",
@@ -2357,6 +3228,18 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/5362e46af1b4ed63.mp3",
+"voz": "en-IN-AaravNeural",
+"texto": "I understand. I didn't want to bother you before I had a solution.",
+"velocidade": "-2%"
+},
+{
+"arquivo": "public/audio/portal-ingles/536d4766ded40446.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "Clear. What's the decision?",
+"velocidade": "-2%"
+},
+{
 "arquivo": "public/audio/portal-ingles/539dc21059b1d63e.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "margin.",
@@ -2373,6 +3256,18 @@
 "voz": "en-US-JennyNeural",
 "texto": "The main dependency right now is legal approval.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/543e5bc09e9f4023.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "The thing that worries me is contracts.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/54511f667f76df08.mp3",
+"voz": "en-US-MichelleNeural",
+"texto": "Recommendation: replace our current operator in Curitiba with Sulmar Logística from 1 March 2027. Why: on-time delivery in the South was 86% in 2026, against 94% nationally. Sulmar delivers 96% for similar clients, at a 5% lower cost per order. We're asking the committee to approve a three-month pilot from 1 March.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/5493a3e48a70bcca.mp3",
@@ -2430,6 +3325,13 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/56293642d6c23f13.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "What we can offer is a twelve-month contract with a base volume, if you can add a flexible peak capacity of plus fifty percent in November.",
+"velocidade": "-14%",
+"tom": "-7%"
+},
+{
 "arquivo": "public/audio/portal-ingles/5699d6e78274602f.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "findings.",
@@ -2440,6 +3342,19 @@
 "voz": "en-US-JennyNeural",
 "texto": "bottleneck.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/56b9552586f4482c.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "rounds of revision.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/56cbd51e34416d20.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "Good morning. Bottom line first: we delivered peak on time, and we can cut freight cost by eight percent next year. I'll walk you through three things: what happened in peak, what it cost, and what I'm proposing for 2027.",
+"velocidade": "-14%",
+"tom": "-7%"
 },
 {
 "arquivo": "public/audio/portal-ingles/56e9ddf78b3c7edf.mp3",
@@ -2472,10 +3387,34 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/581444f8ba60f489.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "And the risk?",
+"velocidade": "-14%"
+},
+{
 "arquivo": "public/audio/portal-ingles/5818d59192cc8371.mp3",
 "voz": "en-US-NancyNeural",
 "texto": "Love it. How long have you been with us now?",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/582c30c0613bdd8d.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "Send it on Monday.",
+"velocidade": "-2%"
+},
+{
+"arquivo": "public/audio/portal-ingles/5835ff28949c2b6c.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I'd recommend that we bring social content in-house, and keep Halyard for campaigns.",
+"velocidade": "+6%"
+},
+{
+"arquivo": "public/audio/portal-ingles/589f929df6862d8c.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "FX exposure.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/590637e08f823dd2.mp3",
@@ -2496,10 +3435,22 @@
 "velocidade": "+6%"
 },
 {
+"arquivo": "public/audio/portal-ingles/595432255a594536.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "Our objective for 2027 is to make checkout feel local in every Latin American market we enter. We'll roll this out in three phases.",
+"velocidade": "-14%"
+},
+{
 "arquivo": "public/audio/portal-ingles/59e9ff2943c8d2b1.mp3",
 "voz": "pt-BR-ThalitaMultilingualNeural",
 "texto": "Quick question Who owns our banking documents for Mexico? Our Pix test partner needs our certificate of incorporation by Friday. Valentina, do you know who to ask? Thanks!",
 "velocidade": "-14%"
+},
+{
+"arquivo": "public/audio/portal-ingles/5a758ef89bbd55ee.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "We'd be prepared to offer eight percent, in exchange for a two-year contract and exclusive launches in Brazil for your new line.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/5a83b9a2cd691c09.mp3",
@@ -2512,6 +3463,13 @@
 "voz": "en-US-JennyNeural",
 "texto": "What if we keep Campinas for the South only?",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/5abdcb65fa97ae60.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "So, to sum up: on time in peak, eight percent savings available, and one decision I need from you today.",
+"velocidade": "-14%",
+"tom": "-7%"
 },
 {
 "arquivo": "public/audio/portal-ingles/5add41072ca705c0.mp3",
@@ -2541,6 +3499,12 @@
 "arquivo": "public/audio/portal-ingles/5b77189babbf4d74.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "twist.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/5b823edd7743fb38.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "in-house.",
 "velocidade": "-4%"
 },
 {
@@ -2592,6 +3556,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/5c6156bde90acf29.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "in writing.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/5c912ffaa2fe6837.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "agency.",
@@ -2607,6 +3577,12 @@
 "arquivo": "public/audio/portal-ingles/5cf0d637feff6037.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "run rate.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/5d09219ca251f4ae.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Thanks, that's helpful.",
 "velocidade": "-4%"
 },
 {
@@ -2664,6 +3640,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/5f069f56d81418aa.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "That makes sense, and I appreciate it. Next time, could you message me as soon as you think something might slip, even without a solution?",
+"velocidade": "-14%"
+},
+{
 "arquivo": "public/audio/portal-ingles/5f41e795b24ddee8.mp3",
 "voz": "en-US-DavisNeural",
 "texto": "The Campinas center is at fifty-five percent utilization. I propose we close it in Q1 and route everything through Cajamar.",
@@ -2681,6 +3663,12 @@
 "texto": "I'm fairly sure the margin is similar for both, so I'd go with Lívia's option.",
 "velocidade": "-14%",
 "tom": "-8%"
+},
+{
+"arquivo": "public/audio/portal-ingles/601f9fb40d14de0b.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "visibility.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/6027a1b5b85b804a.mp3",
@@ -2711,6 +3699,12 @@
 "voz": "en-US-ChristopherNeural",
 "texto": "Let me recap. I'll send the carrier comparison by Friday. Lukas will confirm November capacity by Wednesday. And Henrique will update the cost model once we have both.",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/609036232b8f315a.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "meetings.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/60b56d21080e4f55.mp3",
@@ -2773,6 +3767,25 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/6207ade466090c1f.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "You're right that the market grew eight percent.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/620b53249f2ed467.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "With confirmation by August... plus forty percent is possible.",
+"velocidade": "-14%",
+"tom": "-7%"
+},
+{
+"arquivo": "public/audio/portal-ingles/621e1ed8af4e4429.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "stakeholders.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/62408d036e88f27c.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "air freight.",
@@ -2809,6 +3822,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/631341e8f6d8e77f.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "performance review.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/6331bdd71e7714e3.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "post-mortem.",
@@ -2827,10 +3846,23 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/636a167451af44d2.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "That brings me to cost...",
+"velocidade": "-14%",
+"tom": "-7%"
+},
+{
 "arquivo": "public/audio/portal-ingles/636ab04c88e85efd.mp3",
 "voz": "en-IN-PrabhatNeural",
 "texto": "Okay, Lívia, you're up.",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/636cfd877c1da491.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Ten and two years, with exclusivity for the first three months of each launch. Do we have a deal?",
+"velocidade": "-14%"
 },
 {
 "arquivo": "public/audio/portal-ingles/636d021eb07a69c4.mp3",
@@ -2863,6 +3895,12 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/648a4c6db353d2af.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "What did that look like?",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/64afe9f8490a8529.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I'm currently leading the rollout of a new payment option for Brazil.",
@@ -2881,11 +3919,29 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/650777911e7cd644.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Fifteen percent, Rodrigo, or we move part of the volume.",
+"velocidade": "-14%"
+},
+{
+"arquivo": "public/audio/portal-ingles/65499c84768ece19.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Rather good, then.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/656ea26abdee0052.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "Haruka! Good to see you in person. I really enjoyed your point in the panel about patience in new markets.",
 "velocidade": "-6%",
 "tom": "-8%"
+},
+{
+"arquivo": "public/audio/portal-ingles/65a0978996c0d0d0.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I'd like to ask for your approval to hire two designers in Q1.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/65b094bf698dc17d.mp3",
@@ -2912,6 +3968,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/662bb3805f14c301.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "turnaround.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/66445a280caa60f7.mp3",
 "voz": "en-IN-PrabhatNeural",
 "texto": "On our side, the integration should be live in two sprints.",
@@ -2922,6 +3984,24 @@
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "Ah... both, I think. Sorry, in Brazil we say alinhar for almost everything.",
 "velocidade": "-2%"
+},
+{
+"arquivo": "public/audio/portal-ingles/66e95f67caca56db.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "Good morning. Bottom line first: we delivered peak on time, and we can cut freight cost by eight percent next year. I'll walk you through three things: what happened in peak, what it cost, and what I'm proposing for 2027.",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/66ef548f39171acb.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "decision.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/672c3e3122c44108.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "basis points.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/6737f05b7dca9513.mp3",
@@ -2948,6 +4028,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/6788fc943bac04fd.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "Approved. Good document.",
+"velocidade": "-2%"
+},
+{
 "arquivo": "public/audio/portal-ingles/6799b8d9df518de3.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "customers.",
@@ -2966,6 +4052,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/67fea1c326425c9e.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "One thing that would make your work even stronger is...",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/6801c601e92ab3b8.mp3",
 "voz": "en-GB-ThomasNeural",
 "texto": "Paula, apologies, I was at a client site. Yes, the 26th is confirmed, 2 p.m. pickup.",
@@ -2976,6 +4068,12 @@
 "voz": "en-US-AvaNeural",
 "texto": "I've been with Corvana since January, and the highlight so far has been launching our first cross-border route, to Mexico.",
 "velocidade": "-14%"
+},
+{
+"arquivo": "public/audio/portal-ingles/6854d1e8357e6c08.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "That's a fair question. Let me take it in two parts.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/6868b89cfd921438.mp3",
@@ -3080,6 +4178,13 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/6af1935e6ff50264.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "For 2027 we need a twelve-month commitment at fixed volume. That's how we plan trucks.",
+"velocidade": "-14%",
+"tom": "-7%"
+},
+{
 "arquivo": "public/audio/portal-ingles/6b284779ef909b3a.mp3",
 "voz": "en-US-AvaNeural",
 "texto": "Sure. Most of my time goes into working with engineering and design. I run discovery with users, I prioritize the backlog, and I report to you on progress.",
@@ -3092,9 +4197,28 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/6b5da1dc44570498.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "That brings me to cost...",
+"velocidade": "-6%",
+"tom": "-7%"
+},
+{
 "arquivo": "public/audio/portal-ingles/6b96c55d1b177f92.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "challenge.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/6c11aa19cea7c9f4.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "I don't have the full list to hand. I'll send it to you by end of day.",
+"velocidade": "-14%"
+},
+{
+"arquivo": "public/audio/portal-ingles/6c46ab86c29d8a58.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I noticed that..., and the impact was...",
 "velocidade": "-4%"
 },
 {
@@ -3103,6 +4227,18 @@
 "texto": "I see the logic on cost. My concern is the South: without Campinas, delivery to Curitiba goes from two days to four.",
 "velocidade": "-6%",
 "tom": "-7%"
+},
+{
+"arquivo": "public/audio/portal-ingles/6c89b70555e9033c.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "rate per parcel.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/6c9898cddb37eac2.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "drop-off.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/6cb05c27a790ace9.mp3",
@@ -3115,6 +4251,18 @@
 "voz": "en-US-MichelleNeural",
 "texto": "Thank you, Henrique. It's a lesson I learned the hard way, in Japan.",
 "velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/portal-ingles/6cde82045830065c.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "This would allow us to react to trends the same day. I'd like to ask for your approval to hire two designers in Q1.",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/6cf2a27e3b65e116.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Slides six to twelve. All detail, no conclusion. I didn't know what you wanted from us until the end.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/6d09f26d0b78147f.mp3",
@@ -3149,15 +4297,34 @@
 "velocidade": "-14%"
 },
 {
+"arquivo": "public/audio/portal-ingles/6dfd8f53135941ba.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "So, to sum up: on time in peak, eight percent savings available, and one decision I need from you today.",
+"velocidade": "-6%",
+"tom": "-7%"
+},
+{
 "arquivo": "public/audio/portal-ingles/6e0cf88d6aa92a49.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Yesterday I finished the user interviews.",
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/6e16b0d8fa9d7de3.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Can we agree to go ahead?",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/6e3dccb0ec78f40f.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "James, quick one:.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/6e5f63b625cf273a.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "surcharge.",
 "velocidade": "-4%"
 },
 {
@@ -3203,11 +4370,30 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/6fb5333dfcf929ec.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "We're asking the committee to approve a pilot.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/6fc4b51554bfb1e2.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "I'm fairly sure the margin is similar for both, so I'd go with Lívia's option.",
 "velocidade": "-6%",
 "tom": "-8%"
+},
+{
+"arquivo": "public/audio/portal-ingles/6fdfbffc9d4cbcbf.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Fair. For the budget review, I'll do five slides, with the ask on slide one. Would you be willing to look at a draft?",
+"velocidade": "-6%",
+"tom": "-8%"
+},
+{
+"arquivo": "public/audio/portal-ingles/6fed34d7742cef8e.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "renewal.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/700427292a83aa1f.mp3",
@@ -3219,6 +4405,12 @@
 "arquivo": "public/audio/portal-ingles/70201615670d570c.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "user research.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/704080581eb21338.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Fair point.",
 "velocidade": "-4%"
 },
 {
@@ -3240,6 +4432,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/710f3d6d6a07f15a.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "summary.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/712ce456a4d933ad.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I started my career in planning, and then I moved to e-commerce logistics.",
@@ -3249,6 +4447,25 @@
 "arquivo": "public/audio/portal-ingles/717223111a0cae39.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I'm in São Paulo.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/71a61149b4648ab2.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "That's a fair question. Let me take it in two parts.",
+"velocidade": "-14%",
+"tom": "-8%"
+},
+{
+"arquivo": "public/audio/portal-ingles/71a713de0c8a9eea.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "base volume.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/71bb49320a760df9.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "rate card.",
 "velocidade": "-4%"
 },
 {
@@ -3262,6 +4479,12 @@
 "voz": "en-US-JennyNeural",
 "texto": "Thank you for your understanding. Kind regards,.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/72971ee361e0f240.mp3",
+"voz": "en-US-NancyNeural",
+"texto": "Love it. What could slow us down?",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/72ab995727e4c610.mp3",
@@ -3282,10 +4505,22 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/72db152510226c0f.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Ten, and two years. No exclusivity.",
+"velocidade": "-14%"
+},
+{
 "arquivo": "public/audio/portal-ingles/72de42c7cb2021fa.mp3",
 "voz": "en-US-AvaNeural",
 "texto": "That's really useful. Thanks, Rodrigo.",
 "velocidade": "+4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/7330d4fd69b37e14.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Revenue increased by 18%, well ahead of plan.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/73553425f56d77dc.mp3",
@@ -3349,15 +4584,39 @@
 "tom": "-7%"
 },
 {
+"arquivo": "public/audio/portal-ingles/7486f2c43e55aa9a.mp3",
+"voz": "en-US-ChristopherNeural",
+"texto": "Yes. Let's put that in writing.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/74a88ee1618dd5da.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "reach.",
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/74b2c930cd49bac9.mp3",
+"voz": "en-GB-LibbyNeural",
+"texto": "I understand you need predictability. Our challenge is that November is three times a normal month.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/74b60648f859b831.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "agency side.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/74c94301c7765e59.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "The goal is to make checkout feel local.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/74cb4cd24eef3e0e.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Next time, could you message me earlier?",
 "velocidade": "-4%"
 },
 {
@@ -3403,6 +4662,13 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/75b3590d30863307.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "Plus fifty is too much. We can't hold trucks empty all year.",
+"velocidade": "-14%",
+"tom": "-7%"
+},
+{
 "arquivo": "public/audio/portal-ingles/75fa8038b66d2ac0.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "team size.",
@@ -3412,6 +4678,12 @@
 "arquivo": "public/audio/portal-ingles/760160bd12d6c29b.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "What we're aiming for is a ten-point drop in checkout abandonment.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/764800fb828bf056.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "vendor.",
 "velocidade": "-4%"
 },
 {
@@ -3469,6 +4741,30 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/77e8c55628e65e30.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "slides.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/7823b9a9565b9d73.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "metrics.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/782da45e049e1362.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Let me summarize what we've agreed, and I'll send it in writing today.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/7856e0ce26e97a8c.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "cash flow.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/786516e2d2509d2c.mp3",
 "voz": "en-NG-EzinneNeural",
 "texto": "Exactly.",
@@ -3488,6 +4784,13 @@
 "velocidade": "-14%"
 },
 {
+"arquivo": "public/audio/portal-ingles/789611fbe92d453b.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Revenue for the second half was BRL 52 million, up eighteen percent compared to the first half.",
+"velocidade": "-6%",
+"tom": "-8%"
+},
+{
 "arquivo": "public/audio/portal-ingles/79013c8b056e1563.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I've spent the last ten years in supply chain, mostly in fast-paced e-commerce.",
@@ -3497,6 +4800,18 @@
 "arquivo": "public/audio/portal-ingles/79066a4e1873821d.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I'll share some comments on the draft by Thursday.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/7919ddb40f3fa3f0.mp3",
+"voz": "en-US-ChristopherNeural",
+"texto": "Yes. Let's put that in writing.",
+"velocidade": "-14%"
+},
+{
+"arquivo": "public/audio/portal-ingles/794bbb46af118ed7.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "speed.",
 "velocidade": "-4%"
 },
 {
@@ -3542,6 +4857,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/7ac5a51b638fe367.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "FX.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/7ac76629d6e52b8a.mp3",
 "voz": "en-GB-ThomasNeural",
 "texto": "Four point two million.",
@@ -3560,6 +4881,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/7b5eae0734a4affb.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "budget discipline.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/7bc12240b1ffd17f.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "So what's the biggest headache?",
@@ -3569,6 +4896,12 @@
 "arquivo": "public/audio/portal-ingles/7bf96722213c165c.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "drill-down.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/7c0f7968dbe5abac.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "agreement.",
 "velocidade": "-4%"
 },
 {
@@ -3590,6 +4923,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/7c75d2af6759adbd.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "Clear. What's the decision?",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/7ca3d2a8a3241131.mp3",
 "voz": "en-US-AvaNeural",
 "texto": "Nice. And what are you focused on right now?",
@@ -3602,10 +4941,22 @@
 "velocidade": "-14%"
 },
 {
+"arquivo": "public/audio/portal-ingles/7cf877484b186129.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "This was largely driven by Black Friday volumes.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/7cfd4ee77b753182.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "standup bot.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/7d253a29194a7067.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Rather good. And the outlook for Q1 is in line with budget.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/7d2caa95f98ff38d.mp3",
@@ -3614,10 +4965,29 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/7d2fb6232d39c82e.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Quality in the first months. That's why I'd keep Halyard for the big campaigns, and review in six months.",
+"velocidade": "-2%"
+},
+{
 "arquivo": "public/audio/portal-ingles/7d4f09b09dd00208.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "revise.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/7d5cf2bacf44fcd5.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Then we'd be closer to twelve percent. That scenario is on slide nine, and I'm happy to walk you through it.",
+"velocidade": "-14%",
+"tom": "-8%"
+},
+{
+"arquivo": "public/audio/portal-ingles/7d6760e1863e2577.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "And margin?",
+"velocidade": "+6%"
 },
 {
 "arquivo": "public/audio/portal-ingles/7da77b66b8294e43.mp3",
@@ -3680,6 +5050,19 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/7fe41ca784a26428.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "We want fifteen percent off for 2027. Other platforms are cheaper.",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/8000b7e041e9db20.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "Approved. Good document.",
+"velocidade": "-14%",
+"tom": "-7%"
+},
+{
 "arquivo": "public/audio/portal-ingles/8088b93706dcc962.mp3",
 "voz": "en-US-DavisNeural",
 "texto": "Hm. Show me the numbers. Arjun, does that work for the system?",
@@ -3729,6 +5112,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/81b27e30abf659ed.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "contract.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/81c33e6891529ed9.mp3",
 "voz": "en-GB-ThomasNeural",
 "texto": "Good evening from Singapore.",
@@ -3766,6 +5155,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/831fc9bd5a7ae4d4.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Send it on Monday.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/833bd71551c2036e.mp3",
 "voz": "en-US-AvaNeural",
 "texto": "Arjun's team in Bangalore, and Henrique in finance for the business case.",
@@ -3788,6 +5183,12 @@
 "voz": "en-US-JennyNeural",
 "texto": "Let me recap: ...",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/83857b32e7761bea.mp3",
+"voz": "en-IN-AaravNeural",
+"texto": "Yes, I can do that.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/839f4997bb1d30eb.mp3",
@@ -3839,6 +5240,18 @@
 "velocidade": "-14%"
 },
 {
+"arquivo": "public/audio/portal-ingles/855a1725a2ea8c9a.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "volumes.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/8582b2d951b111a9.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "This would allow us to react to trends the same day. I'd like to ask for your approval to hire two designers in Q1.",
+"velocidade": "-2%"
+},
+{
 "arquivo": "public/audio/portal-ingles/85927ac66c1dcd3b.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "P&L.",
@@ -3855,6 +5268,24 @@
 "voz": "en-US-DavisNeural",
 "texto": "Yes, we can try.",
 "velocidade": "-14%"
+},
+{
+"arquivo": "public/audio/portal-ingles/85c2c652d882bc58.mp3",
+"voz": "en-IN-AaravNeural",
+"texto": "The impact is that I can't warn Megan in time, and she has to change plans at the last minute.",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/85da855eadb7365e.mp3",
+"voz": "en-US-NancyNeural",
+"texto": "Our objective for 2027 is to make checkout feel local in every Latin American market we enter. We'll roll this out in three phases.",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/860ea2d85e539701.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "highlights.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/8625e511bd7d54ad.mp3",
@@ -3887,6 +5318,12 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/86cb9a6c5091bc36.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "switch.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/86f46d3b828ecde9.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "traffic peak.",
@@ -3909,6 +5346,12 @@
 "voz": "pt-BR-ThalitaMultilingualNeural",
 "texto": "Very helpful. I'm conscious of time, so let's wrap up with next steps.",
 "velocidade": "-2%"
+},
+{
+"arquivo": "public/audio/portal-ingles/878da212e05d9591.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "Fair. For the budget review, I'll do five slides, with the ask on slide one. Would you be willing to look at a draft?",
+"velocidade": "-14%"
 },
 {
 "arquivo": "public/audio/portal-ingles/87e4045ae1d45067.mp3",
@@ -3971,6 +5414,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/894840e1379592b3.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I'm glad you asked that; it goes to the heart of the forecast.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/895fb78c6741e7b2.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I'm fairly sure the margin is similar.",
@@ -4012,6 +5461,12 @@
 "voz": "en-US-JennyNeural",
 "texto": "How about keeping it for the South?",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/8a53dfbb65cd3936.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Fair. For the budget review, I'll do five slides, with the ask on slide one. Would you be willing to look at a draft?",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/8a64cb1a0b0d61db.mp3",
@@ -4056,6 +5511,25 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/8b9cd504af9abfd5.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "That makes sense. Next time I'll put the ask first.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/8baa4243f6c5d7bd.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Revenue for the second half was BRL 52 million, up eighteen percent compared to the first half.",
+"velocidade": "-14%",
+"tom": "-8%"
+},
+{
+"arquivo": "public/audio/portal-ingles/8bb09595a34002c4.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "You're right that the market grew eight percent. That said, we're starting from a small base, and half of our growth comes from brands we've already signed.",
+"velocidade": "-14%"
+},
+{
 "arquivo": "public/audio/portal-ingles/8bbc4875f268dfac.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "conversion.",
@@ -4096,6 +5570,19 @@
 "voz": "en-US-MichelleNeural",
 "texto": "By accident, really. I moved to Singapore for one year. That was nine years ago.",
 "velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/portal-ingles/8cdb220158b4dfa2.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "That makes sense. So you'd prefer the conclusion and the ask at the start, and the detail in the appendix?",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/8d49719f2f2fd0be.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Rather good, then.",
+"velocidade": "-14%",
+"tom": "-8%"
 },
 {
 "arquivo": "public/audio/portal-ingles/8d56c469003c03ab.mp3",
@@ -4146,6 +5633,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/8eab6f7d76402af7.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "hire.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/8edb802ccf61859f.mp3",
 "voz": "pt-BR-ThalitaMultilingualNeural",
 "texto": "Paula, apologies, I was at a client site. Yes, the 26th is confirmed, 2 p.m. pickup.",
@@ -4184,6 +5677,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/8fc6b9805abc7039.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Our proposal is to keep the current rate.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/8fd4595a75aef791.mp3",
 "voz": "en-US-NancyNeural",
 "texto": "Sold out in three days. What I learned was that the plan matters less than how fast you react when it breaks.",
@@ -4200,6 +5699,13 @@
 "voz": "en-US-AriaNeural",
 "texto": "Paula, we received three hundred units of the wrong SKU. Our promotion starts Monday. This is not okay.",
 "velocidade": "+3%"
+},
+{
+"arquivo": "public/audio/portal-ingles/8fe53ad2d6f6654a.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Eigh-TEEN, yes. The main driver was Black Friday: orders grew by thirty-one percent year over year.",
+"velocidade": "-14%",
+"tom": "-8%"
 },
 {
 "arquivo": "public/audio/portal-ingles/9007be32c58d7e05.mp3",
@@ -4220,10 +5726,28 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/901a6547608db628.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "net 60.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/9095ea2ef3e7a6e9.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "conclusion.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/90f0e8d08e53ed6d.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "led a team.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/9105c816b2d9f255.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "How am I supposed to justify fifteen percent with the same volume?",
+"velocidade": "-2%"
 },
 {
 "arquivo": "public/audio/portal-ingles/911a1c81e136f89c.mp3",
@@ -4238,6 +5762,18 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/914d06da56ab4043.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "If there's one thing to take away, it's...",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/91578fb80451af6b.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "seasonality.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/919ec756f6332d94.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "Just after lunch here. Busy, but good. We closed the month yesterday, so I'm relieved. How about you?",
@@ -4249,6 +5785,12 @@
 "voz": "en-US-JennyNeural",
 "texto": "link.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/91d46e1b6163ed4b.mp3",
+"voz": "en-US-AriaNeural",
+"texto": "Ten, and two years. No exclusivity.",
+"velocidade": "+3%"
 },
 {
 "arquivo": "public/audio/portal-ingles/91f012f6ac81fc33.mp3",
@@ -4293,10 +5835,23 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/92c8d6305a4328ff.mp3",
+"voz": "en-US-AriaNeural",
+"texto": "We want fifteen percent off for 2027. Other platforms are cheaper.",
+"velocidade": "+6%"
+},
+{
 "arquivo": "public/audio/portal-ingles/92eb8ac83149d944.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "release window.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/932b0f7cd879d912.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Henrique, the numbers were solid, but the presentation was too long. Twenty slides for ten minutes. We lost the message.",
+"velocidade": "-14%",
+"tom": "-8%"
 },
 {
 "arquivo": "public/audio/portal-ingles/932b8dede9fdd36f.mp3",
@@ -4324,10 +5879,29 @@
 "tom": "-8%"
 },
 {
+"arquivo": "public/audio/portal-ingles/93b134c2062ab84c.mp3",
+"voz": "en-US-MichelleNeural",
+"texto": "That brings me to cost...",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/93b16f8427d4424d.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "need.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/93ca247b939a4794.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "phase.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/943b6ae17693c77d.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "And if those brands don't perform?",
+"velocidade": "-14%",
+"tom": "-8%"
 },
 {
 "arquivo": "public/audio/portal-ingles/94578d90874536e1.mp3",
@@ -4352,6 +5926,12 @@
 "voz": "en-US-JennyNeural",
 "texto": "opex.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/94fb6ea3c2280bdf.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "I love the speed!",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/9512898d85b6da37.mp3",
@@ -4385,6 +5965,12 @@
 "tom": "-8%"
 },
 {
+"arquivo": "public/audio/portal-ingles/95e6ab3d3de8f0ef.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Here's why. We produce around forty social posts a month. With the agency, each costs about six hundred euros and takes five days. In-house, with two designers, it would cost around a third and take a day.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/9606af97838f6904.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "on time.",
@@ -4397,6 +5983,24 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/965fb77cf52c3a34.mp3",
+"voz": "en-US-AriaNeural",
+"texto": "We want fifteen percent off for 2027. Other platforms are cheaper.",
+"velocidade": "+3%"
+},
+{
+"arquivo": "public/audio/portal-ingles/9667699314706c60.mp3",
+"voz": "en-US-MichelleNeural",
+"texto": "Approved. Good document.",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/969e07465caf6dd6.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "And if those brands don't perform?",
+"velocidade": "-14%"
+},
+{
 "arquivo": "public/audio/portal-ingles/96a7fea651113ecf.mp3",
 "voz": "en-US-MichelleNeural",
 "texto": "Sure. I graduated in production engineering in Belo Horizonte, and I started my career at a steel company, in planning.",
@@ -4407,6 +6011,13 @@
 "voz": "en-US-AvaNeural",
 "texto": "Yes, end of day Tuesday.",
 "velocidade": "+6%"
+},
+{
+"arquivo": "public/audio/portal-ingles/972858d41fb36e8c.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Rather good. And the outlook for Q1 is in line with budget.",
+"velocidade": "-6%",
+"tom": "-8%"
 },
 {
 "arquivo": "public/audio/portal-ingles/972b4ed8dd815e0e.mp3",
@@ -4463,6 +6074,13 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/97c2a2de12b85652.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Thanks, that's helpful. Could you give me an example of where you lost it?",
+"velocidade": "-6%",
+"tom": "-8%"
+},
+{
 "arquivo": "public/audio/portal-ingles/97e40b8819e884b3.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "version.",
@@ -4475,9 +6093,22 @@
 "velocidade": "-14%"
 },
 {
+"arquivo": "public/audio/portal-ingles/98500bf10acc4e83.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "Let's start with peak. Ninety-four percent of orders arrived on time, against a target of ninety-two.",
+"velocidade": "-6%",
+"tom": "-7%"
+},
+{
 "arquivo": "public/audio/portal-ingles/9872e12ab93a0b92.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "terminal.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/988e7ee1cd299366.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "ownership.",
 "velocidade": "-4%"
 },
 {
@@ -4560,10 +6191,23 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/9ae2005557a2c682.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Eighteen. Not eighty, I assume.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/9afbddd483f4decd.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "If I understand correctly, we'd need additional capacity before mid-November.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/9b7ee596c2281e20.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "I'm afraid we can't commit to a fixed volume without peak cover. But we could confirm our November forecast by the end of August. Would that help you plan?",
+"velocidade": "-14%",
+"tom": "-7%"
 },
 {
 "arquivo": "public/audio/portal-ingles/9b9eb5e9797cea2a.mp3",
@@ -4575,6 +6219,12 @@
 "arquivo": "public/audio/portal-ingles/9bb1e243012b6d84.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Big Four.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/9c46fb4dbdf666d6.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "outcomes.",
 "velocidade": "-4%"
 },
 {
@@ -4622,10 +6272,28 @@
 "tom": "-8%"
 },
 {
+"arquivo": "public/audio/portal-ingles/9dc1f87e2383dd25.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I love the speed!",
+"velocidade": "+6%"
+},
+{
 "arquivo": "public/audio/portal-ingles/9dc267e9c801aef9.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "fulfillment centers.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/9dd84c697caad392.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "That makes sense, and I appreciate it. Next time, could you message me as soon as you think something might slip, even without a solution?",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/9deb4598c7ebd86b.mp3",
+"voz": "en-US-AriaNeural",
+"texto": "Ten and two years, with exclusivity for the first three months of each launch. Do we have a deal?",
+"velocidade": "+6%"
 },
 {
 "arquivo": "public/audio/portal-ingles/9df33ba2c4ff4dd2.mp3",
@@ -4640,6 +6308,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/9e4a029ae758c5ac.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "rounds.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/9e4c8034b8caeca0.mp3",
 "voz": "en-US-MichelleNeural",
 "texto": "That sounds fascinating. How did you get into regional roles?",
@@ -4650,6 +6324,12 @@
 "voz": "en-US-JennyNeural",
 "texto": "monthly forecast.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/9e8d18a41b3c0768.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "Henrique, your forecast assumes twenty percent growth in 2027. Last year the market grew eight. Why should I believe twenty?",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/9eb44bfa921ce245.mp3",
@@ -4688,10 +6368,34 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/9f613bd8fc83c155.mp3",
+"voz": "en-US-ChristopherNeural",
+"texto": "I understand you need predictability. Our challenge is that November is three times a normal month.",
+"velocidade": "-14%"
+},
+{
+"arquivo": "public/audio/portal-ingles/9f9aa7f8e3858ee8.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Revenue for the second half was BRL 52 million, up eighteen percent compared to the first half.",
+"velocidade": "+6%"
+},
+{
 "arquivo": "public/audio/portal-ingles/9fb2f40b47f67c48.mp3",
 "voz": "en-US-MichelleNeural",
 "texto": "Of course.",
 "velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/portal-ingles/9fc4aec1554b19af.mp3",
+"voz": "en-US-ChristopherNeural",
+"texto": "For 2027 we need a twelve-month commitment at fixed volume. That's how we plan trucks.",
+"velocidade": "-14%"
+},
+{
+"arquivo": "public/audio/portal-ingles/9fd0cd76bbcc75ec.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "And the risk?",
+"velocidade": "+6%"
 },
 {
 "arquivo": "public/audio/portal-ingles/9ffd6789e61410ee.mp3",
@@ -4731,6 +6435,12 @@
 "velocidade": "-2%"
 },
 {
+"arquivo": "public/audio/portal-ingles/a0b7809ad6f337b7.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I understand. I didn't want to bother you before I had a solution.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/a10f2b3479be0332.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "What happened was...",
@@ -4757,6 +6467,12 @@
 "tom": "-8%"
 },
 {
+"arquivo": "public/audio/portal-ingles/a17b5276d985e46a.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "It would help me to understand a specific moment where that happened.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/a1868fc8f44a01c0.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "revenue.",
@@ -4769,9 +6485,21 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/a221326fede46323.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "outperformed.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/a234db388dda5ec1.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "cut-off time.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/a26386078dfba3b9.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "change request.",
 "velocidade": "-4%"
 },
 {
@@ -4781,10 +6509,22 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/a26dde7d227eecb0.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "next quarter.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/a2ac4485da5024ae.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "And then, two hours before launch, the client called. The factory had shipped the wrong color. Forty thousand pairs.",
 "velocidade": "-2%"
+},
+{
+"arquivo": "public/audio/portal-ingles/a2ca065d7d377ade.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "Phase one, March: Mexico, with cards and OXXO cash payments. Phase two, June: Colombia, with PSE bank transfers. Phase three, the second half: Chile and Peru.",
+"velocidade": "-14%"
 },
 {
 "arquivo": "public/audio/portal-ingles/a3377f2e545236bd.mp3",
@@ -4803,6 +6543,18 @@
 "voz": "en-IN-PrabhatNeural",
 "texto": "Either works for us technically.",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/a38bdeb033e08601.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "peak capacity.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/a3a1e24088e5afd5.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "close calendar.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/a3c1b6253e31df55.mp3",
@@ -4854,10 +6606,35 @@
 "tom": "-8%"
 },
 {
+"arquivo": "public/audio/portal-ingles/a4e124777414d551.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "presentation.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/a4e94099d1824254.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Exactly.",
+"velocidade": "-14%",
+"tom": "-8%"
+},
+{
 "arquivo": "public/audio/portal-ingles/a4f4026523662dc4.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Just following up on my e-mail from last week.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/a50f6dbad4dd6d62.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "One thing to work on: ...",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/a515b04e4fe4170c.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "One thing that would make your work even stronger: in the last two sprints, I found out about delays only in the stand-up, on the deadline day.",
+"velocidade": "-14%"
 },
 {
 "arquivo": "public/audio/portal-ingles/a53f1c859b884f99.mp3",
@@ -4891,10 +6668,22 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/a5c82c7fc0bdb3cb.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Thanks, that's helpful. Could you give me an example of where you lost it?",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/a5d7a5ca542740e2.mp3",
 "voz": "en-US-MichelleNeural",
 "texto": "How much relationships matter before numbers. I don't want to monopolize you, but could I connect with you on LinkedIn?",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/a61d1a537f4fe550.mp3",
+"voz": "en-US-AriaNeural",
+"texto": "Ten, and two years. No exclusivity.",
+"velocidade": "+6%"
 },
 {
 "arquivo": "public/audio/portal-ingles/a64b3c4a2f6a08c4.mp3",
@@ -4909,9 +6698,21 @@
 "velocidade": "-14%"
 },
 {
+"arquivo": "public/audio/portal-ingles/a66cc7d5bd9c7470.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "Slides six to twelve. All detail, no conclusion. I didn't know what you wanted from us until the end.",
+"velocidade": "-14%"
+},
+{
 "arquivo": "public/audio/portal-ingles/a67c2ed8d1ab2f2a.mp3",
 "voz": "en-US-ChristopherNeural",
 "texto": "Rodrigo, I'm meeting a partner in Lagos tomorrow. Can you give me the one-minute version of what we do in Brazil?",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/a680d84f755b010b.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "How am I supposed to justify fifteen percent with the same volume?",
 "velocidade": "0%"
 },
 {
@@ -4921,10 +6722,22 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/a7267a425a92fc76.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "half.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/a7285cfee1088c7c.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "tracking.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/a7546f756bd66fcc.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Ten and two years, with exclusivity for the first three months of each launch. Do we have a deal?",
+"velocidade": "-2%"
 },
 {
 "arquivo": "public/audio/portal-ingles/a7724e92494800e0.mp3",
@@ -4933,10 +6746,22 @@
 "velocidade": "-14%"
 },
 {
+"arquivo": "public/audio/portal-ingles/a77eeca4aa825ef4.mp3",
+"voz": "en-GB-LibbyNeural",
+"texto": "With confirmation by August... plus forty percent is possible.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/a780724055b16c67.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "reconciled.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/a7979d9a70da29a8.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "This would allow us to react to trends the same day. I'd like to ask for your approval to hire two designers in Q1.",
+"velocidade": "-14%"
 },
 {
 "arquivo": "public/audio/portal-ingles/a7be2f0ada36833e.mp3",
@@ -4951,9 +6776,33 @@
 "velocidade": "-14%"
 },
 {
+"arquivo": "public/audio/portal-ingles/a8333140f36d6253.mp3",
+"voz": "en-US-ChristopherNeural",
+"texto": "Plus fifty is too much. We can't hold trucks empty all year.",
+"velocidade": "-14%"
+},
+{
 "arquivo": "public/audio/portal-ingles/a8348e1494455864.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "error.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/a859592366ed0b14.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "We request approval to begin a three-month pilot on 1 March.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/a85ff2cc60c30fc3.mp3",
+"voz": "en-GB-LibbyNeural",
+"texto": "If we confirm by the fifteenth of August, would you agree to plus forty?",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/a8759cbbc32d2808.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "How about twelve months with a base volume?",
 "velocidade": "-4%"
 },
 {
@@ -5006,9 +6855,21 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/a9b8617144867da6.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "mitigation.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/a9b960de579c234d.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "lead time.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/aa22d2a02bf4be5a.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "We recommend replacing our operator in Curitiba.",
 "velocidade": "-4%"
 },
 {
@@ -5024,9 +6885,21 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/aad68efd17602ecf.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "I'd recommend that we bring social content in-house, and keep Halyard for campaigns.",
+"velocidade": "-2%"
+},
+{
 "arquivo": "public/audio/portal-ingles/ab29b49bafdfd690.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "off-site.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/ab37239f0a6ef385.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Here's why: ...",
 "velocidade": "-4%"
 },
 {
@@ -5048,6 +6921,18 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/abe0c0543415cae7.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Rather good, then.",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/abffe8ac5e78cb90.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "learnings.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/ac9126c04955d2a2.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I'll connect you with Paula.",
@@ -5066,6 +6951,30 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/ada37f042804236b.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "Vikram, thanks for making the time. First, I really liked how you handled the refund bug last week. You found the root cause in two hours, and that saved us a weekend.",
+"velocidade": "-14%"
+},
+{
+"arquivo": "public/audio/portal-ingles/adac60d2cdb94502.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "early payment discount.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/adc6921931deb949.mp3",
+"voz": "en-US-ChristopherNeural",
+"texto": "With confirmation by August... plus forty percent is possible.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/adf1d0060a5d81c8.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "Which brands?",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/adf8fba7146bdc77.mp3",
 "voz": "en-US-MichelleNeural",
 "texto": "Yes, thank you. Good evening from Singapore.",
@@ -5078,16 +6987,46 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/ae4b9152526671fe.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "index.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/ae4ebcb9510fbfc5.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I'm afraid we can't do that, but we could confirm by August.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/ae7ad86c1573e9f1.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "Then would it be helpful if I introduced you to Paula, who runs our logistics? After that, we can talk about Brazil.",
 "velocidade": "-2%"
 },
 {
+"arquivo": "public/audio/portal-ingles/ae8e3f84326f5d44.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "share of payments.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/ae97d141525729bd.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "retainer.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/aead5c7e040a71de.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "ship.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/aeb261a534bc3e8a.mp3",
+"voz": "en-IN-AaravNeural",
+"texto": "Thank you, Lívia.",
+"velocidade": "-2%"
 },
 {
 "arquivo": "public/audio/portal-ingles/aef9fc5535f16f5e.mp3",
@@ -5108,10 +7047,23 @@
 "velocidade": "-2%"
 },
 {
+"arquivo": "public/audio/portal-ingles/af009d1a7d5adc73.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "And margin?",
+"velocidade": "-14%",
+"tom": "-8%"
+},
+{
 "arquivo": "public/audio/portal-ingles/af0398d673e3af7c.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "route.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/af56db9877fc63aa.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Yes, I can do that.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/b00956b9505c4d76.mp3",
@@ -5124,6 +7076,12 @@
 "voz": "en-US-JennyNeural",
 "texto": "Right. / I see.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/b045a87519886071.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "The impact is that I can't warn Megan in time, and she has to change plans at the last minute.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/b098ca24e0ecade5.mp3",
@@ -5145,6 +7103,24 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/b0f3b8b73693eb98.mp3",
+"voz": "en-US-AriaNeural",
+"texto": "How am I supposed to justify fifteen percent with the same volume?",
+"velocidade": "+6%"
+},
+{
+"arquivo": "public/audio/portal-ingles/b1671acbbad9bcfa.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Moving on to cost.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/b187ad0d0fce9af7.mp3",
+"voz": "en-US-MichelleNeural",
+"texto": "May I ask... how many people do you need?",
+"velocidade": "-6%"
+},
+{
 "arquivo": "public/audio/portal-ingles/b1b4fb529cdc6dd8.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "We're a platform that helps independent brands sell across borders.",
@@ -5160,6 +7136,12 @@
 "arquivo": "public/audio/portal-ingles/b1d91d554435d6da.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Could we set up a quick call tomorrow?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/b246ec70880c8820.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "We'd like to propose a twelve-month agreement with a flexible peak component.",
 "velocidade": "-4%"
 },
 {
@@ -5187,10 +7169,22 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/b294f6139fc9e78e.mp3",
+"voz": "en-US-ChristopherNeural",
+"texto": "If we confirm by the fifteenth of August, would you agree to plus forty?",
+"velocidade": "-14%"
+},
+{
 "arquivo": "public/audio/portal-ingles/b2bc1aa8d1ea0ad9.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "portfolio.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/b2bef1bd414bcc2d.mp3",
+"voz": "en-US-MichelleNeural",
+"texto": "Let's start with peak. Ninety-four percent of orders arrived on time, against a target of ninety-two.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/b2c2716005b535d5.mp3",
@@ -5229,6 +7223,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/b3c0b257e67603f4.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "How am I supposed to justify fifteen percent with the same volume?",
+"velocidade": "-14%"
+},
+{
 "arquivo": "public/audio/portal-ingles/b3d4d0a568175369.mp3",
 "voz": "en-IN-PrabhatNeural",
 "texto": "Yes, end of day Tuesday.",
@@ -5241,10 +7241,35 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/b44239d5a2ba1d01.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "Let's start with peak. Ninety-four percent of orders arrived on time, against a target of ninety-two.",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/b4747c722ea68d40.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "labeling.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/b4a3c03ae07bd7ca.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "Exactly.",
+"velocidade": "-2%"
+},
+{
 "arquivo": "public/audio/portal-ingles/b4b9fd5d46001210.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "CPM.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/b50c6dad2c1a6bd4.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "If we confirm by the fifteenth of August, would you agree to plus forty?",
+"velocidade": "-6%",
+"tom": "-7%"
 },
 {
 "arquivo": "public/audio/portal-ingles/b50d13055eaf7353.mp3",
@@ -5262,6 +7287,12 @@
 "arquivo": "public/audio/portal-ingles/b6188eb986d3301f.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I'd like to make sure we're on the same page about the priorities.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/b61cbfb673cc66e0.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "renegotiate.",
 "velocidade": "-4%"
 },
 {
@@ -5289,10 +7320,23 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/b6abd733fe8ac34d.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Great. Let me summarize what we've agreed, and I'll send it in writing today.",
+"velocidade": "-14%"
+},
+{
 "arquivo": "public/audio/portal-ingles/b6c8ad651d1ff6a2.mp3",
 "voz": "en-IN-PrabhatNeural",
 "texto": "The Campinas center is at fifty-five percent utilization. I propose we close it in Q1 and route everything through Cajamar.",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/b70cde23ea85d856.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "I understand you need predictability. Our challenge is that November is three times a normal month.",
+"velocidade": "-14%",
+"tom": "-7%"
 },
 {
 "arquivo": "public/audio/portal-ingles/b7555760dddb4ddc.mp3",
@@ -5325,6 +7369,24 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/b79050371680fbd2.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "check-in.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/b796870681e08e70.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "That doesn't work for us. What about...?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/b79d09c938d09438.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "quality.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/b7a3e47052b0c81e.mp3",
 "voz": "en-US-DavisNeural",
 "texto": "Hm. Show me the numbers. Arjun, does that work for the system?",
@@ -5335,6 +7397,12 @@
 "voz": "en-US-JennyNeural",
 "texto": "journey.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/b7f1f69a343d89f0.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Which brands?",
+"velocidade": "-14%"
 },
 {
 "arquivo": "public/audio/portal-ingles/b824dfec4b98cacd.mp3",
@@ -5352,6 +7420,12 @@
 "arquivo": "public/audio/portal-ingles/b8a6248462554965.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "reviewed.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/b8b5c36b4558f424.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "The main driver was Black Friday.",
 "velocidade": "-4%"
 },
 {
@@ -5386,9 +7460,21 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/b936cc1ef9021d93.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "Approved. Good document.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/b98a70f46fd6cdf6.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Let me fix this now.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/b9ae6c1cf9aaf4cd.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "rate.",
 "velocidade": "-4%"
 },
 {
@@ -5465,6 +7551,12 @@
 "velocidade": "+4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/bbe765017c64dac5.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "example.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/bcde4b593847d714.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I think we should go with installments.",
@@ -5489,6 +7581,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/bd4cfff20a87172c.mp3",
+"voz": "en-GB-LibbyNeural",
+"texto": "Plus fifty is too much. We can't hold trucks empty all year.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/bd6d95ff0032ec58.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "incident.",
@@ -5499,6 +7597,12 @@
 "voz": "en-US-JennyNeural",
 "texto": "channel.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/bdb457ff2592e595.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Quality in the first months. That's why I'd keep Halyard for the big campaigns, and review in six months.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/bdcbee8694e0fa50.mp3",
@@ -5526,9 +7630,21 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/be6191a4139592ad.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "operator.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/be62016143880829.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Understood. / That's a fair point.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/be773dac0c9d0989.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Our objective for 2027 is to make checkout feel local in every market we enter.",
 "velocidade": "-4%"
 },
 {
@@ -5538,15 +7654,57 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/bed30ace2d85abf0.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "That brings me to cost...",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/bef5878a1e1ac9fb.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "You're right that the market grew eight percent. That said, we're starting from a small base, and half of our growth comes from brands we've already signed.",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/bf22cf6f835af8da.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "So, bottom line: ...",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/bf41e72d1cfd62f8.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "pitched.",
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/bf66205351373c8d.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "Good point. We need one more engineer from Arjun's team from April. That's my ask today.",
+"velocidade": "-2%"
+},
+{
 "arquivo": "public/audio/portal-ingles/bf895e2ea2af34f0.mp3",
 "voz": "en-US-NancyNeural",
 "texto": "Haruka! Good to see you in person. I really enjoyed your point in the panel about patience in new markets.",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/bfa2f02211aa5910.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "accuracy.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/bfbf86aa8b3f0a35.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "expectation.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/bfcf9ace6cbbf8f8.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "And if those brands don't perform?",
 "velocidade": "0%"
 },
 {
@@ -5561,6 +7719,13 @@
 "voz": "en-US-JennyNeural",
 "texto": "FP&A.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/c0629440bb17d026.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "I don't have the full list to hand. I'll send it to you by end of day.",
+"velocidade": "-14%",
+"tom": "-8%"
 },
 {
 "arquivo": "public/audio/portal-ingles/c074a59ae5554d2e.mp3",
@@ -5579,6 +7744,13 @@
 "voz": "en-NG-EzinneNeural",
 "texto": "That makes sense. What's the main challenge you'd like to solve first?",
 "velocidade": "0%",
+"tom": "-8%"
+},
+{
+"arquivo": "public/audio/portal-ingles/c0d3c0b8b64ea63e.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Fair. For the budget review, I'll do five slides, with the ask on slide one. Would you be willing to look at a draft?",
+"velocidade": "-14%",
 "tom": "-8%"
 },
 {
@@ -5648,6 +7820,18 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/c25c286256785004.mp3",
+"voz": "en-US-MichelleNeural",
+"texto": "So, to sum up: on time in peak, eight percent savings available, and one decision I need from you today.",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/c27565e6d04c628f.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Eighteen. Not eighty, I assume.",
+"velocidade": "+6%"
+},
+{
 "arquivo": "public/audio/portal-ingles/c29e7ee40bde49c8.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I'm based in São Paulo.",
@@ -5666,10 +7850,23 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/c2e8a3df1d6d2b91.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "Recommendation: replace our current operator in Curitiba with Sulmar Logística from 1 March 2027. Why: on-time delivery in the South was 86% in 2026, against 94% nationally. Sulmar delivers 96% for similar clients, at a 5% lower cost per order. We're asking the committee to approve a three-month pilot from 1 March.",
+"velocidade": "-14%",
+"tom": "-7%"
+},
+{
 "arquivo": "public/audio/portal-ingles/c2f828a378f6f610.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "pending.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/c337943a02fd761d.mp3",
+"voz": "en-IN-AaravNeural",
+"texto": "Yes, I can do that.",
+"velocidade": "-2%"
 },
 {
 "arquivo": "public/audio/portal-ingles/c344ac2a2947b846.mp3",
@@ -5678,9 +7875,28 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/c3533ed3012b7717.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "So, three things from me today.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/c37f33fdc66e78b0.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "final cut.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/c3ab099c5be0225b.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "What we can offer is a twelve-month contract with a base volume, if you can add a flexible peak capacity of plus fifty percent in November.",
+"velocidade": "-6%",
+"tom": "-7%"
+},
+{
+"arquivo": "public/audio/portal-ingles/c3ab82bf7e44d5df.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "hedge.",
 "velocidade": "-4%"
 },
 {
@@ -5700,6 +7916,13 @@
 "voz": "en-US-DavisNeural",
 "texto": "Sure, I'll send a recap right after the call.",
 "velocidade": "-14%"
+},
+{
+"arquivo": "public/audio/portal-ingles/c4c8202825283d65.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "Clear. What's the decision?",
+"velocidade": "-14%",
+"tom": "-7%"
 },
 {
 "arquivo": "public/audio/portal-ingles/c52ba1a6ea8959ed.mp3",
@@ -5727,11 +7950,23 @@
 "tom": "-7%"
 },
 {
+"arquivo": "public/audio/portal-ingles/c5798131a2231e6e.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Love it. What could slow us down?",
+"velocidade": "+4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/c5a0ab82d4e6618f.mp3",
 "voz": "pt-BR-ThalitaMultilingualNeural",
 "texto": "Friday. You're sure?",
 "velocidade": "-14%",
 "tom": "-7%"
+},
+{
+"arquivo": "public/audio/portal-ingles/c5b4eb0dd2e27022.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "competition.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/c5ddf1709cffb6ab.mp3",
@@ -5759,10 +7994,22 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/c5fa6a0183b591d4.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "deal.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/c62039a6ddc0e7b2.mp3",
 "voz": "pt-BR-ThalitaMultilingualNeural",
 "texto": "Arjun's team in Bangalore, and Henrique in finance for the business case.",
 "velocidade": "-2%"
+},
+{
+"arquivo": "public/audio/portal-ingles/c654d6203c8f52bf.mp3",
+"voz": "en-US-NancyNeural",
+"texto": "Phase one, March: Mexico, with cards and OXXO cash payments. Phase two, June: Colombia, with PSE bank transfers. Phase three, the second half: Chile and Peru.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/c696a1b0700a6914.mp3",
@@ -5795,6 +8042,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/c6f04e2096e79cfa.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "recommendation.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/c6f4be6f9b4f7688.mp3",
 "voz": "en-US-NancyNeural",
 "texto": "Sure. Most of my time goes into working with engineering and design. I run discovery with users, I prioritize the backlog, and I report to you on progress.",
@@ -5818,6 +8071,12 @@
 "voz": "en-US-JennyNeural",
 "texto": "channels.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/c741176ffcc67654.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Vikram, thanks for making the time. First, I really liked how you handled the refund bug last week. You found the root cause in two hours, and that saved us a weekend.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/c74a8f55fbcae8a3.mp3",
@@ -5856,6 +8115,18 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/c81131662d2cca6a.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "savings.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/c84c2c59e8b598cd.mp3",
+"voz": "en-US-AriaNeural",
+"texto": "Great. Let me summarize what we've agreed, and I'll send it in writing today.",
+"velocidade": "+6%"
+},
+{
 "arquivo": "public/audio/portal-ingles/c8a488138c0de045.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "feedback.",
@@ -5880,10 +8151,46 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/c8eb2deef3a4a5a5.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "customer.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/c92db5cfe2cb08a7.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I don't have that figure to hand; I'll send it to you by end of day.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/c958b2786b469f47.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "Then we'd be closer to twelve percent. That scenario is on slide nine, and I'm happy to walk you through it.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/c96a1e0dcb6b5ec5.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "Oh, I've got one. So, this happened about eight years ago. We were launching a sneaker campaign for a big brand, and everything was ready: TV, outdoor, influencers.",
 "velocidade": "-14%"
+},
+{
+"arquivo": "public/audio/portal-ingles/c98e8884f39c905b.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "That's a fair question. Let me take it in two parts.",
+"velocidade": "-14%"
+},
+{
+"arquivo": "public/audio/portal-ingles/c9a74701f23ebbd9.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "The main risk is local payment partners. In Colombia, contracts can take three months. To manage that, we're starting conversations in January, before the build.",
+"velocidade": "-2%"
+},
+{
+"arquivo": "public/audio/portal-ingles/c9ac08a01c287c7f.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "gross margin.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/c9d599846f3c1b76.mp3",
@@ -5922,6 +8229,18 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/caa5fb491b9435ea.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "That would be difficult for us; an alternative might be an earlier forecast.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/caa83d999b03b300.mp3",
+"voz": "en-US-MichelleNeural",
+"texto": "Good point. We need one more engineer from Arjun's team from April. That's my ask today.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/caeb925ea6f2df81.mp3",
 "voz": "en-US-DavisNeural",
 "texto": "The Campinas center is at fifty-five percent utilization. I propose we close it in Q1 and route everything through Cajamar.",
@@ -5949,6 +8268,12 @@
 "arquivo": "public/audio/portal-ingles/cb598bb91cfd9f47.mp3",
 "voz": "en-US-MichelleNeural",
 "texto": "Great. Haruka, sorry, you broke up there. Could you repeat the last part?",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/cb81d678672b2276.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Great. Let me summarize what we've agreed, and I'll send it in writing today.",
 "velocidade": "0%"
 },
 {
@@ -6099,9 +8424,28 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/cf487b8dff15cc71.mp3",
+"voz": "en-US-AriaNeural",
+"texto": "We'd be prepared to offer eight percent, in exchange for a two-year contract and exclusive launches in Brazil for your new line.",
+"velocidade": "+6%"
+},
+{
+"arquivo": "public/audio/portal-ingles/cf4e0482c0210d8d.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "That's a fair question. Let me take it in two parts.",
+"velocidade": "-6%",
+"tom": "-8%"
+},
+{
 "arquivo": "public/audio/portal-ingles/cf6676555f8fb506.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I chose this topic because...",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/cf8cebb4672329f7.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Could you give me an example?",
 "velocidade": "-4%"
 },
 {
@@ -6127,6 +8471,12 @@
 "voz": "en-GB-ThomasNeural",
 "texto": "Nine p.m. It's fine. I had a long day, but a good one.",
 "velocidade": "-14%"
+},
+{
+"arquivo": "public/audio/portal-ingles/d00a1a57fc1e4ad4.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "improved.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/d02ddc3335495d96.mp3",
@@ -6159,9 +8509,21 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/d0eeda79f48916e5.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Are we good to go?",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/d0fa97c106442f40.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Quick question: who owns the banking documents for Mexico?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/d1360a32ae9f8199.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Based on volume, we'd propose a rate of...",
 "velocidade": "-4%"
 },
 {
@@ -6207,6 +8569,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/d31435192f7a04c4.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "on-time.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/d31556ba1a8e8f2b.mp3",
 "voz": "en-US-DavisNeural",
 "texto": "Great, Tuesday it is. Next item.",
@@ -6234,6 +8602,18 @@
 "arquivo": "public/audio/portal-ingles/d437606582a95a14.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "effort.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/d475ca42712a9901.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "The main risk is local payment partners. In Colombia, contracts can take three months. To manage that, we're starting conversations in January, before the build.",
+"velocidade": "-14%"
+},
+{
+"arquivo": "public/audio/portal-ingles/d52fb183ed7518a0.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "launch plan.",
 "velocidade": "-4%"
 },
 {
@@ -6298,10 +8678,22 @@
 "velocidade": "-2%"
 },
 {
+"arquivo": "public/audio/portal-ingles/d6d54081d38d695a.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "vs. last quarter.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/d6f1badccc84bf20.mp3",
 "voz": "pt-BR-ThalitaMultilingualNeural",
 "texto": "Hi everyone, thanks for joining. Let's get started. The goal today is to agree on the APAC test for Pix. Haruka, can you hear me okay?",
 "velocidade": "-14%"
+},
+{
+"arquivo": "public/audio/portal-ingles/d73007145b78e0d8.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "My suggestion is to do social in-house.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/d741f2c5ff2dc7f5.mp3",
@@ -6314,6 +8706,12 @@
 "voz": "en-US-JennyNeural",
 "texto": "cost per order.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/d816804bc8186cdc.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "Vikram, thanks for making the time. First, I really liked how you handled the refund bug last week. You found the root cause in two hours, and that saved us a weekend.",
+"velocidade": "-2%"
 },
 {
 "arquivo": "public/audio/portal-ingles/d8228e5d3905caf0.mp3",
@@ -6346,6 +8744,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/d8ecdd9988f0b3dd.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "trend.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/d90ddde11852d25a.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "FYI: deadline is Friday.",
@@ -6355,6 +8759,12 @@
 "arquivo": "public/audio/portal-ingles/d930c981b7a82b55.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "One thing worth bearing in mind is that sixty percent of our sales came from search.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/d9643abcbc6a58be.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Eighteen. Not eighty, I assume.",
 "velocidade": "-4%"
 },
 {
@@ -6376,9 +8786,27 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/d9e730487226898d.mp3",
+"voz": "en-GB-LibbyNeural",
+"texto": "I'm afraid we can't commit to a fixed volume without peak cover. But we could confirm our November forecast by the end of August. Would that help you plan?",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/da1f4e2a58bac76b.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "end of day.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/da587b8285770d2b.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "Thanks, that's helpful. Could you give me an example of where you lost it?",
+"velocidade": "-14%"
+},
+{
+"arquivo": "public/audio/portal-ingles/da99faddf4f0faf1.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "ask.",
 "velocidade": "-4%"
 },
 {
@@ -6424,6 +8852,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/db50c2b350d0f460.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "policy.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/db6fc4577600d267.mp3",
 "voz": "en-US-NancyNeural",
 "texto": "Building our Latin American network. That's the dream.",
@@ -6451,6 +8885,12 @@
 "arquivo": "public/audio/portal-ingles/db9cf0aa77ebbfb5.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "attached.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/dbc14f25c3973992.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "sign.",
 "velocidade": "-4%"
 },
 {
@@ -6496,6 +8936,12 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/dc49d576574c87a9.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Eigh-TEEN, yes. The main driver was Black Friday: orders grew by thirty-one percent year over year.",
+"velocidade": "+6%"
+},
+{
 "arquivo": "public/audio/portal-ingles/dc5db8f1419dfb7a.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "So we had a choice: cancel everything, or change the campaign. We changed it. We turned the mistake into the story: the color nobody planned.",
@@ -6505,6 +8951,12 @@
 "arquivo": "public/audio/portal-ingles/dc64b4f26be88989.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I'd love to hear more about how you approached that.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/dce74834860c7f0b.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Great job on the refund bug, especially the speed.",
 "velocidade": "-4%"
 },
 {
@@ -6520,10 +8972,22 @@
 "velocidade": "-14%"
 },
 {
+"arquivo": "public/audio/portal-ingles/dd56696eeb06acd6.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "If you can do plus forty, we're in.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/dd6029f56b35801d.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "prudent.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/ddb0431024ccdc32.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "Yes, I can do that.",
+"velocidade": "-14%"
 },
 {
 "arquivo": "public/audio/portal-ingles/ddef2e538bb1e208.mp3",
@@ -6533,16 +8997,41 @@
 "tom": "-8%"
 },
 {
+"arquivo": "public/audio/portal-ingles/de33b239b8ff4db4.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "milestone.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/de4f01440e3b70aa.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "That makes sense. So you'd prefer the conclusion and the ask at the start, and the detail in the appendix?",
+"velocidade": "-6%",
+"tom": "-8%"
+},
+{
 "arquivo": "public/audio/portal-ingles/de5dc8e76237522d.mp3",
 "voz": "en-US-ChristopherNeural",
 "texto": "Sorry, sixteen or sixty?",
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/de697df51b4e354d.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "volatility.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/de6a1770c6652c1f.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I'd go with installments.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/deb2e20f4311f9fc.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "That makes sense. So you'd prefer the conclusion and the ask at the start, and the detail in the appendix?",
+"velocidade": "-14%"
 },
 {
 "arquivo": "public/audio/portal-ingles/debeb0c4f37381a9.mp3",
@@ -6587,9 +9076,21 @@
 "velocidade": "-2%"
 },
 {
+"arquivo": "public/audio/portal-ingles/e0201b4efeca4d77.mp3",
+"voz": "en-US-MichelleNeural",
+"texto": "Love it. What could slow us down?",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/e091f2b0a08e20c8.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Probably about the same.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/e0a0ce0ee7a521cd.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Do we have a deal?",
 "velocidade": "-4%"
 },
 {
@@ -6597,6 +9098,12 @@
 "voz": "en-US-JennyNeural",
 "texto": "Just to make sure I understood: you need the forecast by Tuesday?",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/e116540887a9c00c.mp3",
+"voz": "en-US-AriaNeural",
+"texto": "Deal.",
+"velocidade": "+6%"
 },
 {
 "arquivo": "public/audio/portal-ingles/e11b1d0162fa737b.mp3",
@@ -6621,6 +9128,12 @@
 "voz": "en-US-JennyNeural",
 "texto": "What this taught me is...",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/e1b1c3e8a15c58cc.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "Slides six to twelve. All detail, no conclusion. I didn't know what you wanted from us until the end.",
+"velocidade": "-2%"
 },
 {
 "arquivo": "public/audio/portal-ingles/e1bcb52bcac66427.mp3",
@@ -6661,10 +9174,22 @@
 "tom": "-7%"
 },
 {
+"arquivo": "public/audio/portal-ingles/e28617be4eaa4154.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "process.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/e297e4a882865f9d.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "So basically, breakage first?",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/e2a99e7010169f03.mp3",
+"voz": "en-US-DavisNeural",
+"texto": "I don't have the full list to hand. I'll send it to you by end of day.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/e2e9bcab95120c44.mp3",
@@ -6673,9 +9198,28 @@
 "velocidade": "-14%"
 },
 {
+"arquivo": "public/audio/portal-ingles/e2fec48b37b4b862.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "This would allow us to react the same day.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/e32a47bb4cfe0008.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "If we confirm by the fifteenth of August, would you agree to plus forty?",
+"velocidade": "-14%",
+"tom": "-7%"
+},
+{
 "arquivo": "public/audio/portal-ingles/e365dce8318e693c.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "early start.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/e3a3f45491182d09.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "payment terms.",
 "velocidade": "-4%"
 },
 {
@@ -6685,9 +9229,21 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/e3fea3a9d6b7ace3.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Three factors support this: service, cost and risk.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/e4021e5c1ae5cc07.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "talk.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/e43524ab346141f9.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "fuel surcharge.",
 "velocidade": "-4%"
 },
 {
@@ -6715,6 +9271,12 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/e5648caea15660d5.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "This paper recommends replacing our current operator from 1 March.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/e565f19b9d999fc5.mp3",
 "voz": "en-NG-EzinneNeural",
 "texto": "Legal in Mexico City has it. I'll ask Sofía and get back to you today.",
@@ -6737,6 +9299,18 @@
 "voz": "en-US-JennyNeural",
 "texto": "QA.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/e60bdf86a2e4ff61.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "This would put us in a position to react to trends in real time.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/e63d49efe46d074d.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Okay. What would work for you?",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/e64092e3112b78ac.mp3",
@@ -6763,9 +9337,21 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/e6e488f5a087ee62.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "This is based on on-time data from 2026.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/e6e62d7845b33d58.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "user interview.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/e7099e3da7439fbe.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Mainly thanks to Black Friday.",
 "velocidade": "-4%"
 },
 {
@@ -6794,6 +9380,13 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/e78c06bb2af1b26c.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Gross margin fell slightly, from thirty-four to thirty-two percent, mainly because of the peak freight surcharge. Excluding that, margin was flat.",
+"velocidade": "-6%",
+"tom": "-8%"
+},
+{
 "arquivo": "public/audio/portal-ingles/e7a587d6e1a8f39f.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "carrier.",
@@ -6804,6 +9397,18 @@
 "voz": "en-IN-PrabhatNeural",
 "texto": "Either works for us technically.",
 "velocidade": "-2%"
+},
+{
+"arquivo": "public/audio/portal-ingles/e7c7a499c9f4fb40.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "flat.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/e7ee8a77d74e8ccf.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "speak up.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/e8226495f7b427d9.mp3",
@@ -6823,6 +9428,12 @@
 "voz": "en-US-JennyNeural",
 "texto": "Could you repeat that figure, just so I note it correctly?",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/e874d7ca2cccbd5e.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Rather good. And the outlook for Q1 is in line with budget.",
+"velocidade": "+6%"
 },
 {
 "arquivo": "public/audio/portal-ingles/e88bbd661ae70f67.mp3",
@@ -6850,6 +9461,12 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/e9684c7cd224ba3a.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "pipeline.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/e96d0fabd4b53503.mp3",
 "voz": "en-US-DavisNeural",
 "texto": "Sorry, can I go back to something? Arjun, did you say the full forecast by Tuesday?",
@@ -6872,6 +9489,31 @@
 "voz": "en-US-JennyNeural",
 "texto": "direction.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/ea4101e9afbb7b02.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "A/B.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/ea58f30210af15c3.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Ten, and two years. No exclusivity.",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/ea5efd941f7fc5ba.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "flexibility.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/ea79548df4b510ee.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Send it on Monday.",
+"velocidade": "-14%",
+"tom": "-8%"
 },
 {
 "arquivo": "public/audio/portal-ingles/ea87ffc6521b083b.mp3",
@@ -6898,9 +9540,33 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/ebb71ecfbc097502.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "What we want is a local-feeling checkout.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/ebb91c51c4b9a202.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "peak season.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/ebcbb0947d320c67.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "That way, we can move faster.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/ec40a56dfc02290b.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Fair. I'll work on that.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/ecb24ce2881d0345.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Good question. Let me think for a second.",
 "velocidade": "-4%"
 },
 {
@@ -6922,6 +9588,12 @@
 "velocidade": "+4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/ed42b17a450a8c30.mp3",
+"voz": "en-GB-LibbyNeural",
+"texto": "Yes. Let's put that in writing.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/portal-ingles/ed5c693b97f6b753.mp3",
 "voz": "en-US-AvaNeural",
 "texto": "Love it. How long have you been with us now?",
@@ -6940,6 +9612,12 @@
 "velocidade": "-14%"
 },
 {
+"arquivo": "public/audio/portal-ingles/eda5212a8d76cb22.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "commitment.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/edb72189662ee7af.mp3",
 "voz": "en-US-AvaNeural",
 "texto": "Hi, sorry I'm late! What did I miss?",
@@ -6956,6 +9634,18 @@
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "Sixty. Six, zero. And our goal is to reach two hundred brands by the end of the year.",
 "velocidade": "-2%"
+},
+{
+"arquivo": "public/audio/portal-ingles/ee4bbcfd84e5170d.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "I understand. Our proposal is to keep the current rate, because our return rate is half the market's.",
+"velocidade": "-14%"
+},
+{
+"arquivo": "public/audio/portal-ingles/ee6a253e7ba701f7.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "adjust.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/ee8e3fb5df89f738.mp3",
@@ -6977,6 +9667,12 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/eea69c66fff8ac32.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Gross margin fell slightly, from thirty-four to thirty-two percent, mainly because of the peak freight surcharge. Excluding that, margin was flat.",
+"velocidade": "+6%"
+},
+{
 "arquivo": "public/audio/portal-ingles/eebf271ceff6ffe4.mp3",
 "voz": "en-GB-ThomasNeural",
 "texto": "Latest estimate. Apologies, finance jargon.",
@@ -6987,6 +9683,18 @@
 "voz": "en-US-AvaNeural",
 "texto": "Thanks, Henrique. WD4 is fine. Appreciate the heads-up.",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/eecdfff205647db0.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "exposure.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/eefb96f2895a7bba.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "The impact is that I can't warn Megan in time, and she has to change plans at the last minute.",
+"velocidade": "-2%"
 },
 {
 "arquivo": "public/audio/portal-ingles/eefeb95f6379f7f0.mp3",
@@ -7026,6 +9734,12 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/f0148f39e76e8622.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "We'd be prepared to offer eight percent, in exchange for a two-year contract and exclusive launches in Brazil for your new line.",
+"velocidade": "-14%"
+},
+{
 "arquivo": "public/audio/portal-ingles/f0b5c2d30e6bcd97.mp3",
 "voz": "pt-BR-ThalitaMultilingualNeural",
 "texto": "Hi, I'm Paula Ferreira, Supply Chain Coordinator. I work closely with Lukas's team in Hamburg on our carrier operations.",
@@ -7045,10 +9759,22 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/f0e691e71a749f8f.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "What would you think about flagging risks as soon as you see them?",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/f128f7069080c4ea.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Then the question is whether the integration is ready by then.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/f14b54a689fe3d31.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Deal.",
+"velocidade": "-14%"
 },
 {
 "arquivo": "public/audio/portal-ingles/f151c7ebd985b4e8.mp3",
@@ -7067,6 +9793,12 @@
 "voz": "en-US-JennyNeural",
 "texto": "controller.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/f18b8d944f94578e.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "Love it. What could slow us down?",
+"velocidade": "-14%"
 },
 {
 "arquivo": "public/audio/portal-ingles/f1e4c750998689ef.mp3",
@@ -7131,10 +9863,29 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/f355a4d0306981ab.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "volume tier.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/f370dd77d0589fa6.mp3",
 "voz": "en-NG-EzinneNeural",
 "texto": "Ha, I like that. So let's get aligned on the priorities first, then go through the numbers. And could you send me your feedback on the draft before we talk?",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/f37fc18fe118dafc.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "Good point. We need one more engineer from Arjun's team from April. That's my ask today.",
+"velocidade": "-14%"
+},
+{
+"arquivo": "public/audio/portal-ingles/f38a5d28d3f17db0.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "That makes sense. So you'd prefer the conclusion and the ask at the start, and the detail in the appendix?",
+"velocidade": "-14%",
+"tom": "-8%"
 },
 {
 "arquivo": "public/audio/portal-ingles/f3a1caf2bcabb5b3.mp3",
@@ -7149,6 +9900,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/f420879f2167f5e2.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I want to recognize the way you found the root cause in two hours.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/f4270160c8a1d7f7.mp3",
 "voz": "en-US-DavisNeural",
 "texto": "Sure. I'll set up a call for ten a.m. your time and send you an invite. You'll have my comments by tonight.",
@@ -7159,6 +9916,12 @@
 "voz": "en-US-MichelleNeural",
 "texto": "Only that our partners need four weeks' notice.",
 "velocidade": "-6%"
+},
+{
+"arquivo": "public/audio/portal-ingles/f453da93494b7f02.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I take the point; here's what I'll do differently.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/f461fcc1f92e8b32.mp3",
@@ -7185,6 +9948,12 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/portal-ingles/f4f1d86b17563b53.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "communication.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/f50035949bf7b235.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Most of my time goes into working with engineering and design.",
@@ -7201,6 +9970,19 @@
 "voz": "en-IN-PrabhatNeural",
 "texto": "Right.",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/f6076a58f2675db6.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "And the risk?",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/f69da43e5de83636.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "Let's start with peak. Ninety-four percent of orders arrived on time, against a target of ninety-two.",
+"velocidade": "-14%",
+"tom": "-7%"
 },
 {
 "arquivo": "public/audio/portal-ingles/f6b019beb42ea67a.mp3",
@@ -7245,6 +10027,12 @@
 "velocidade": "-14%"
 },
 {
+"arquivo": "public/audio/portal-ingles/f9aa663ec94b3b94.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Meet halfway?",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/f9db8e120d7ac532.mp3",
 "voz": "en-US-NancyNeural",
 "texto": "That's really useful. Thanks, Rodrigo.",
@@ -7261,6 +10049,18 @@
 "voz": "en-US-JennyNeural",
 "texto": "execution.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/fa16f79442c1d710.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "I love the speed!",
+"velocidade": "+4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/fa23bc18b04049cc.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "Eigh-TEEN, yes. The main driver was Black Friday: orders grew by thirty-one percent year over year.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/portal-ingles/fa3e7c11cdd820eb.mp3",
@@ -7299,6 +10099,18 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/fb4f933d84060ed8.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "compared to the first half.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/portal-ingles/fb941ae62a351a1f.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "overspend.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/fbf31dc2b5882053.mp3",
 "voz": "en-IN-PrabhatNeural",
 "texto": "That's a big number. Who do you work most closely with on it?",
@@ -7308,6 +10120,12 @@
 "arquivo": "public/audio/portal-ingles/fc19974bf54b531f.mp3",
 "voz": "en-IN-PrabhatNeural",
 "texto": "And Lagos needs the new SLA before we sign anything.",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/fc4ceffff93cda2d.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "One thing that would make your work even stronger: in the last two sprints, I found out about delays only in the stand-up, on the deadline day.",
 "velocidade": "0%"
 },
 {
@@ -7323,6 +10141,12 @@
 "texto": "Honestly, breakage. Last year we lost twelve percent of international orders.",
 "velocidade": "-4%",
 "tom": "-8%"
+},
+{
+"arquivo": "public/audio/portal-ingles/fca3f4e5102d42f6.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Quality in the first months. That's why I'd keep Halyard for the big campaigns, and review in six months.",
+"velocidade": "-14%"
 },
 {
 "arquivo": "public/audio/portal-ingles/fcb16849834f1299.mp3",
@@ -7349,9 +10173,28 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/fd2a5086404ea890.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Then we'd be closer to twelve percent. That scenario is on slide nine, and I'm happy to walk you through it.",
+"velocidade": "-6%",
+"tom": "-8%"
+},
+{
 "arquivo": "public/audio/portal-ingles/fd70701e94e3c860.mp3",
 "voz": "en-US-NancyNeural",
 "texto": "Arjun's team in Bangalore, and Henrique in finance for the business case.",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/fdb3a13cb20f6481.mp3",
+"voz": "en-IN-AaravNeural",
+"texto": "One thing that would make your work even stronger: in the last two sprints, I found out about delays only in the stand-up, on the deadline day.",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/fdb54bd8f3321102.mp3",
+"voz": "en-GB-ThomasNeural",
+"texto": "I'd recommend that we bring social content in-house, and keep Halyard for campaigns.",
 "velocidade": "0%"
 },
 {
@@ -7359,6 +10202,12 @@
 "voz": "en-US-MichelleNeural",
 "texto": "Right. Shall we get started?",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/feb0056a9e254a4b.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "updates.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/feb7ad8ae6661196.mp3",
@@ -7397,6 +10246,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/ff56f307d0591ea9.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "We were thinking around five percent.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/portal-ingles/ff57934b49770358.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "pickup.",
@@ -7409,16 +10264,35 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/ff6e37f1702e3a96.mp3",
+"voz": "en-US-AriaNeural",
+"texto": "Okay. What would work for you?",
+"velocidade": "+6%"
+},
+{
 "arquivo": "public/audio/portal-ingles/ff9e9d3f1495e7e2.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Basically, I...",
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/portal-ingles/ffa119d9076fc919.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "You're right that the market grew eight percent. That said, we're starting from a small base, and half of our growth comes from brands we've already signed.",
+"velocidade": "-6%",
+"tom": "-8%"
+},
+{
 "arquivo": "public/audio/portal-ingles/ffad7a5dfdc036bb.mp3",
 "voz": "en-GB-ThomasNeural",
 "texto": "Hm. Show me the numbers. Arjun, does that work for the system?",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/portal-ingles/ffc3538c57afbf4b.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I'd recommend that we bring social content in-house.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/portal-ingles/ffda25a4dedcb198.mp3",
@@ -7674,6 +10548,113 @@
 "public/audio/portal-ingles/95d784c2ffedfcfa.mp3",
 "public/audio/portal-ingles/3a2a70c3062b4c3d.mp3",
 "public/audio/portal-ingles/18fd5d9cdee2f155.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/cena-position-s27.mp3",
+"juntar": [
+"public/audio/portal-ingles/98500bf10acc4e83.mp3",
+"public/audio/portal-ingles/6b5da1dc44570498.mp3",
+"public/audio/portal-ingles/6dfd8f53135941ba.mp3",
+"public/audio/portal-ingles/536d4766ded40446.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/cena-position-s28.mp3",
+"juntar": [
+"public/audio/portal-ingles/789611fbe92d453b.mp3",
+"public/audio/portal-ingles/d9643abcbc6a58be.mp3",
+"public/audio/portal-ingles/18608c3e5868117b.mp3",
+"public/audio/portal-ingles/405d593a40289890.mp3",
+"public/audio/portal-ingles/e78c06bb2af1b26c.mp3",
+"public/audio/portal-ingles/65499c84768ece19.mp3",
+"public/audio/portal-ingles/972858d41fb36e8c.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/cena-position-s29.mp3",
+"juntar": [
+"public/audio/portal-ingles/1a57c95aaf8dde00.mp3",
+"public/audio/portal-ingles/3ea5d529b47dacf0.mp3",
+"public/audio/portal-ingles/c5798131a2231e6e.mp3",
+"public/audio/portal-ingles/c9a74701f23ebbd9.mp3",
+"public/audio/portal-ingles/b187ad0d0fce9af7.mp3",
+"public/audio/portal-ingles/bf66205351373c8d.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/cena-position-s30.mp3",
+"juntar": [
+"public/audio/portal-ingles/aad68efd17602ecf.mp3",
+"public/audio/portal-ingles/06627920a9bf4525.mp3",
+"public/audio/portal-ingles/fa16f79442c1d710.mp3",
+"public/audio/portal-ingles/2c7ead2f8fde68a8.mp3",
+"public/audio/portal-ingles/7d2fb6232d39c82e.mp3",
+"public/audio/portal-ingles/8582b2d951b111a9.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/cena-position-s31.mp3",
+"juntar": [
+"public/audio/portal-ingles/1f6b0d2f823a3fd1.mp3",
+"public/audio/portal-ingles/cf4e0482c0210d8d.mp3",
+"public/audio/portal-ingles/ffa119d9076fc919.mp3",
+"public/audio/portal-ingles/4b9ebac013110bae.mp3",
+"public/audio/portal-ingles/1d6194082031e04b.mp3",
+"public/audio/portal-ingles/1cfcf0115758d8ec.mp3",
+"public/audio/portal-ingles/fd2a5086404ea890.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/cena-position-s32.mp3",
+"juntar": [
+"public/audio/portal-ingles/3deda2525895e0d4.mp3",
+"public/audio/portal-ingles/44eab852a9c47bdf.mp3",
+"public/audio/portal-ingles/c3ab099c5be0225b.mp3",
+"public/audio/portal-ingles/1da701cd642aa489.mp3",
+"public/audio/portal-ingles/0be6305106d6e793.mp3",
+"public/audio/portal-ingles/adc6921931deb949.mp3",
+"public/audio/portal-ingles/b50c6dad2c1a6bd4.mp3",
+"public/audio/portal-ingles/7486f2c43e55aa9a.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/cena-position-s33.mp3",
+"juntar": [
+"public/audio/portal-ingles/965fb77cf52c3a34.mp3",
+"public/audio/portal-ingles/300be585739ee596.mp3",
+"public/audio/portal-ingles/4355a64ee0d2539e.mp3",
+"public/audio/portal-ingles/9105c816b2d9f255.mp3",
+"public/audio/portal-ingles/061b669947b80673.mp3",
+"public/audio/portal-ingles/356346ff36b77169.mp3",
+"public/audio/portal-ingles/91d46e1b6163ed4b.mp3",
+"public/audio/portal-ingles/a7546f756bd66fcc.mp3",
+"public/audio/portal-ingles/0f362beb13391c04.mp3",
+"public/audio/portal-ingles/4e15b391f5d0cd4c.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/cena-position-s34.mp3",
+"juntar": [
+"public/audio/portal-ingles/d816804bc8186cdc.mp3",
+"public/audio/portal-ingles/aeb261a534bc3e8a.mp3",
+"public/audio/portal-ingles/3a55f5cee3e4164f.mp3",
+"public/audio/portal-ingles/eefb96f2895a7bba.mp3",
+"public/audio/portal-ingles/5362e46af1b4ed63.mp3",
+"public/audio/portal-ingles/08b4035d45d16a0c.mp3",
+"public/audio/portal-ingles/c337943a02fd761d.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/cena-position-s35.mp3",
+"juntar": [
+"public/audio/portal-ingles/1e9d6a624d0ba566.mp3",
+"public/audio/portal-ingles/97c2a2de12b85652.mp3",
+"public/audio/portal-ingles/e1b1c3e8a15c58cc.mp3",
+"public/audio/portal-ingles/de4f01440e3b70aa.mp3",
+"public/audio/portal-ingles/b4a3c03ae07bd7ca.mp3",
+"public/audio/portal-ingles/6fdfbffc9d4cbcbf.mp3",
+"public/audio/portal-ingles/582c30c0613bdd8d.mp3"
 ]
 },
 {
@@ -8433,6 +11414,351 @@
 "public/audio/portal-ingles/14dc77065a34fb2c.mp3",
 "public/audio/portal-ingles/eea2cabbe67421a2.mp3",
 "public/audio/portal-ingles/7ee5956c7026f250.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s27-v1.mp3",
+"juntar": [
+"public/audio/portal-ingles/56cbd51e34416d20.mp3",
+"public/audio/portal-ingles/f69da43e5de83636.mp3",
+"public/audio/portal-ingles/636a167451af44d2.mp3",
+"public/audio/portal-ingles/5abdcb65fa97ae60.mp3",
+"public/audio/portal-ingles/c4c8202825283d65.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s27-v2.mp3",
+"juntar": [
+"public/audio/portal-ingles/66e95f67caca56db.mp3",
+"public/audio/portal-ingles/b44239d5a2ba1d01.mp3",
+"public/audio/portal-ingles/bed30ace2d85abf0.mp3",
+"public/audio/portal-ingles/1f101d67668cf76c.mp3",
+"public/audio/portal-ingles/7c75d2af6759adbd.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s27-v3.mp3",
+"juntar": [
+"public/audio/portal-ingles/3ecf7e620fd4f7e5.mp3",
+"public/audio/portal-ingles/b2bef1bd414bcc2d.mp3",
+"public/audio/portal-ingles/93b134c2062ab84c.mp3",
+"public/audio/portal-ingles/c25c286256785004.mp3",
+"public/audio/portal-ingles/08c44b3ee8ed83ec.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s28-v1.mp3",
+"juntar": [
+"public/audio/portal-ingles/8baa4243f6c5d7bd.mp3",
+"public/audio/portal-ingles/078fe48ea25cc704.mp3",
+"public/audio/portal-ingles/8fe53ad2d6f6654a.mp3",
+"public/audio/portal-ingles/af009d1a7d5adc73.mp3",
+"public/audio/portal-ingles/1e80fb5d1fe04e16.mp3",
+"public/audio/portal-ingles/8d49719f2f2fd0be.mp3",
+"public/audio/portal-ingles/51cde10ccba2e847.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s28-v2.mp3",
+"juntar": [
+"public/audio/portal-ingles/2b35b6f60eb0d04a.mp3",
+"public/audio/portal-ingles/9ae2005557a2c682.mp3",
+"public/audio/portal-ingles/fa23bc18b04049cc.mp3",
+"public/audio/portal-ingles/4a9a67fef799b64d.mp3",
+"public/audio/portal-ingles/3da6cd0bde606701.mp3",
+"public/audio/portal-ingles/abe0c0543415cae7.mp3",
+"public/audio/portal-ingles/7d253a29194a7067.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s28-v3.mp3",
+"juntar": [
+"public/audio/portal-ingles/9f9aa7f8e3858ee8.mp3",
+"public/audio/portal-ingles/c27565e6d04c628f.mp3",
+"public/audio/portal-ingles/dc49d576574c87a9.mp3",
+"public/audio/portal-ingles/7d6760e1863e2577.mp3",
+"public/audio/portal-ingles/eea69c66fff8ac32.mp3",
+"public/audio/portal-ingles/324c7defb3601c5f.mp3",
+"public/audio/portal-ingles/e874d7ca2cccbd5e.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s29-v1.mp3",
+"juntar": [
+"public/audio/portal-ingles/595432255a594536.mp3",
+"public/audio/portal-ingles/a2ca065d7d377ade.mp3",
+"public/audio/portal-ingles/f18b8d944f94578e.mp3",
+"public/audio/portal-ingles/d475ca42712a9901.mp3",
+"public/audio/portal-ingles/26b38b8cf1dbec1d.mp3",
+"public/audio/portal-ingles/f37fc18fe118dafc.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s29-v2.mp3",
+"juntar": [
+"public/audio/portal-ingles/2a7edb9b7f2a5a76.mp3",
+"public/audio/portal-ingles/0ac64ff964fc6724.mp3",
+"public/audio/portal-ingles/e0201b4efeca4d77.mp3",
+"public/audio/portal-ingles/36432c0c0cc3d53f.mp3",
+"public/audio/portal-ingles/3e7063a91822ef8c.mp3",
+"public/audio/portal-ingles/caa83d999b03b300.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s29-v3.mp3",
+"juntar": [
+"public/audio/portal-ingles/85da855eadb7365e.mp3",
+"public/audio/portal-ingles/c654d6203c8f52bf.mp3",
+"public/audio/portal-ingles/72971ee361e0f240.mp3",
+"public/audio/portal-ingles/31bfdff0203f0f36.mp3",
+"public/audio/portal-ingles/3fbdb29b97a67694.mp3",
+"public/audio/portal-ingles/02d93457e4afe2c9.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s30-v1.mp3",
+"juntar": [
+"public/audio/portal-ingles/2c73188ae31b6cf4.mp3",
+"public/audio/portal-ingles/1c95138b395c8de4.mp3",
+"public/audio/portal-ingles/4c31f7781b0b3089.mp3",
+"public/audio/portal-ingles/581444f8ba60f489.mp3",
+"public/audio/portal-ingles/fca3f4e5102d42f6.mp3",
+"public/audio/portal-ingles/a7979d9a70da29a8.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s30-v2.mp3",
+"juntar": [
+"public/audio/portal-ingles/fdb54bd8f3321102.mp3",
+"public/audio/portal-ingles/95e6ab3d3de8f0ef.mp3",
+"public/audio/portal-ingles/94fb6ea3c2280bdf.mp3",
+"public/audio/portal-ingles/f6076a58f2675db6.mp3",
+"public/audio/portal-ingles/bdb457ff2592e595.mp3",
+"public/audio/portal-ingles/6cde82045830065c.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s30-v3.mp3",
+"juntar": [
+"public/audio/portal-ingles/5835ff28949c2b6c.mp3",
+"public/audio/portal-ingles/175ff167b5138a8c.mp3",
+"public/audio/portal-ingles/9dc1f87e2383dd25.mp3",
+"public/audio/portal-ingles/9fd0cd76bbcc75ec.mp3",
+"public/audio/portal-ingles/52cabfc028e4f5f7.mp3",
+"public/audio/portal-ingles/306bf465d127056d.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s31-v1.mp3",
+"juntar": [
+"public/audio/portal-ingles/28bf5b6212968c90.mp3",
+"public/audio/portal-ingles/c98e8884f39c905b.mp3",
+"public/audio/portal-ingles/8bb09595a34002c4.mp3",
+"public/audio/portal-ingles/b7f1f69a343d89f0.mp3",
+"public/audio/portal-ingles/6c11aa19cea7c9f4.mp3",
+"public/audio/portal-ingles/969e07465caf6dd6.mp3",
+"public/audio/portal-ingles/44727d077f3618d7.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s31-v2.mp3",
+"juntar": [
+"public/audio/portal-ingles/0c10f07d15ed4df3.mp3",
+"public/audio/portal-ingles/71a61149b4648ab2.mp3",
+"public/audio/portal-ingles/01f63109dfce867f.mp3",
+"public/audio/portal-ingles/2efbdcdd94e965cd.mp3",
+"public/audio/portal-ingles/c0629440bb17d026.mp3",
+"public/audio/portal-ingles/943b6ae17693c77d.mp3",
+"public/audio/portal-ingles/7d5cf2bacf44fcd5.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s31-v3.mp3",
+"juntar": [
+"public/audio/portal-ingles/9e8d18a41b3c0768.mp3",
+"public/audio/portal-ingles/07ba1e315cc01176.mp3",
+"public/audio/portal-ingles/bef5878a1e1ac9fb.mp3",
+"public/audio/portal-ingles/adf1d0060a5d81c8.mp3",
+"public/audio/portal-ingles/e2a99e7010169f03.mp3",
+"public/audio/portal-ingles/bfcf9ace6cbbf8f8.mp3",
+"public/audio/portal-ingles/c958b2786b469f47.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s32-v1.mp3",
+"juntar": [
+"public/audio/portal-ingles/9fc4aec1554b19af.mp3",
+"public/audio/portal-ingles/9f613bd8fc83c155.mp3",
+"public/audio/portal-ingles/4a677d0ee82eb590.mp3",
+"public/audio/portal-ingles/a8333140f36d6253.mp3",
+"public/audio/portal-ingles/1a17faba70d840c3.mp3",
+"public/audio/portal-ingles/337cc377735f6841.mp3",
+"public/audio/portal-ingles/b294f6139fc9e78e.mp3",
+"public/audio/portal-ingles/7919ddb40f3fa3f0.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s32-v2.mp3",
+"juntar": [
+"public/audio/portal-ingles/6af1935e6ff50264.mp3",
+"public/audio/portal-ingles/b70cde23ea85d856.mp3",
+"public/audio/portal-ingles/56293642d6c23f13.mp3",
+"public/audio/portal-ingles/75b3590d30863307.mp3",
+"public/audio/portal-ingles/9b7ee596c2281e20.mp3",
+"public/audio/portal-ingles/620b53249f2ed467.mp3",
+"public/audio/portal-ingles/e32a47bb4cfe0008.mp3",
+"public/audio/portal-ingles/113d5de68c4f6c7d.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s32-v3.mp3",
+"juntar": [
+"public/audio/portal-ingles/4da82b51572c5b36.mp3",
+"public/audio/portal-ingles/74b2c930cd49bac9.mp3",
+"public/audio/portal-ingles/4629c0c76f73ade2.mp3",
+"public/audio/portal-ingles/bd4cfff20a87172c.mp3",
+"public/audio/portal-ingles/d9e730487226898d.mp3",
+"public/audio/portal-ingles/a77eeca4aa825ef4.mp3",
+"public/audio/portal-ingles/a85ff2cc60c30fc3.mp3",
+"public/audio/portal-ingles/ed42b17a450a8c30.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s33-v1.mp3",
+"juntar": [
+"public/audio/portal-ingles/92c8d6305a4328ff.mp3",
+"public/audio/portal-ingles/3be17934279449f5.mp3",
+"public/audio/portal-ingles/2811e60d2e248321.mp3",
+"public/audio/portal-ingles/b0f3b8b73693eb98.mp3",
+"public/audio/portal-ingles/ff6e37f1702e3a96.mp3",
+"public/audio/portal-ingles/cf487b8dff15cc71.mp3",
+"public/audio/portal-ingles/a61d1a537f4fe550.mp3",
+"public/audio/portal-ingles/9deb4598c7ebd86b.mp3",
+"public/audio/portal-ingles/e116540887a9c00c.mp3",
+"public/audio/portal-ingles/c84c2c59e8b598cd.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s33-v2.mp3",
+"juntar": [
+"public/audio/portal-ingles/5007284b8ea509e3.mp3",
+"public/audio/portal-ingles/ee4bbcfd84e5170d.mp3",
+"public/audio/portal-ingles/650777911e7cd644.mp3",
+"public/audio/portal-ingles/b3c0b257e67603f4.mp3",
+"public/audio/portal-ingles/04c0de55e3675478.mp3",
+"public/audio/portal-ingles/f0148f39e76e8622.mp3",
+"public/audio/portal-ingles/72db152510226c0f.mp3",
+"public/audio/portal-ingles/636cfd877c1da491.mp3",
+"public/audio/portal-ingles/f14b54a689fe3d31.mp3",
+"public/audio/portal-ingles/b6abd733fe8ac34d.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s33-v3.mp3",
+"juntar": [
+"public/audio/portal-ingles/7fe41ca784a26428.mp3",
+"public/audio/portal-ingles/2879311af1b087c1.mp3",
+"public/audio/portal-ingles/0abf5bb28523aff1.mp3",
+"public/audio/portal-ingles/a680d84f755b010b.mp3",
+"public/audio/portal-ingles/e63d49efe46d074d.mp3",
+"public/audio/portal-ingles/5a758ef89bbd55ee.mp3",
+"public/audio/portal-ingles/ea58f30210af15c3.mp3",
+"public/audio/portal-ingles/2985764ce43f8c72.mp3",
+"public/audio/portal-ingles/042619a799376646.mp3",
+"public/audio/portal-ingles/cb81d678672b2276.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s34-v1.mp3",
+"juntar": [
+"public/audio/portal-ingles/ada37f042804236b.mp3",
+"public/audio/portal-ingles/3cc11b0d732f0b91.mp3",
+"public/audio/portal-ingles/a515b04e4fe4170c.mp3",
+"public/audio/portal-ingles/2b548e760cd18290.mp3",
+"public/audio/portal-ingles/160e4b74e3c9fd1c.mp3",
+"public/audio/portal-ingles/5f069f56d81418aa.mp3",
+"public/audio/portal-ingles/ddb0431024ccdc32.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s34-v2.mp3",
+"juntar": [
+"public/audio/portal-ingles/2de9f62337ae16c4.mp3",
+"public/audio/portal-ingles/0def1cd135fc6bec.mp3",
+"public/audio/portal-ingles/fdb3a13cb20f6481.mp3",
+"public/audio/portal-ingles/85c2c652d882bc58.mp3",
+"public/audio/portal-ingles/032497e22be2b15e.mp3",
+"public/audio/portal-ingles/078e91db7ff35603.mp3",
+"public/audio/portal-ingles/83857b32e7761bea.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s34-v3.mp3",
+"juntar": [
+"public/audio/portal-ingles/c741176ffcc67654.mp3",
+"public/audio/portal-ingles/3e690175e4355a07.mp3",
+"public/audio/portal-ingles/fc4ceffff93cda2d.mp3",
+"public/audio/portal-ingles/b045a87519886071.mp3",
+"public/audio/portal-ingles/a0b7809ad6f337b7.mp3",
+"public/audio/portal-ingles/9dd84c697caad392.mp3",
+"public/audio/portal-ingles/af56db9877fc63aa.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s35-v1.mp3",
+"juntar": [
+"public/audio/portal-ingles/30404fb63ee65c9a.mp3",
+"public/audio/portal-ingles/da587b8285770d2b.mp3",
+"public/audio/portal-ingles/a66cc7d5bd9c7470.mp3",
+"public/audio/portal-ingles/deb2e20f4311f9fc.mp3",
+"public/audio/portal-ingles/a7724e92494800e0.mp3",
+"public/audio/portal-ingles/878da212e05d9591.mp3",
+"public/audio/portal-ingles/2532b8a61ca29440.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s35-v2.mp3",
+"juntar": [
+"public/audio/portal-ingles/932b0f7cd879d912.mp3",
+"public/audio/portal-ingles/0465d10185da0cd9.mp3",
+"public/audio/portal-ingles/0cadea72c966cf1a.mp3",
+"public/audio/portal-ingles/f38a5d28d3f17db0.mp3",
+"public/audio/portal-ingles/a4e94099d1824254.mp3",
+"public/audio/portal-ingles/c0d3c0b8b64ea63e.mp3",
+"public/audio/portal-ingles/ea79548df4b510ee.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s35-v3.mp3",
+"juntar": [
+"public/audio/portal-ingles/2708a88ff36ccc02.mp3",
+"public/audio/portal-ingles/a5c82c7fc0bdb3cb.mp3",
+"public/audio/portal-ingles/6cf2a27e3b65e116.mp3",
+"public/audio/portal-ingles/8cdb220158b4dfa2.mp3",
+"public/audio/portal-ingles/137778e93678a612.mp3",
+"public/audio/portal-ingles/8a53dfbb65cd3936.mp3",
+"public/audio/portal-ingles/831fc9bd5a7ae4d4.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s36-v1.mp3",
+"juntar": [
+"public/audio/portal-ingles/c2e8a3df1d6d2b91.mp3",
+"public/audio/portal-ingles/8000b7e041e9db20.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s36-v2.mp3",
+"juntar": [
+"public/audio/portal-ingles/02331355944970fe.mp3",
+"public/audio/portal-ingles/b936cc1ef9021d93.mp3"
+]
+},
+{
+"arquivo": "public/audio/portal-ingles/ll-position-s36-v3.mp3",
+"juntar": [
+"public/audio/portal-ingles/54511f667f76df08.mp3",
+"public/audio/portal-ingles/9667699314706c60.mp3"
 ]
 }
 ]
