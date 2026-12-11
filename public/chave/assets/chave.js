@@ -117,9 +117,12 @@ function t(s) { return UI_ES && UI_DIC[s] != null ? UI_DIC[s] : s; }
     } else if (respondidas === total) {
       fim.classList.add("on");
       fim.querySelector(".grande").textContent = certas + "/" + total;
-      var msg = certas === total ? t("Perfeito. Agora é a Missão Chave.") :
-        certas >= Math.ceil(total * 0.8) ? t("Muito bom. Releia as explicações das que errou e siga para a Missão.") :
-        t("Vale rever a aula e refazer os que errou antes da Missão.");
+      var MSG = D.mensagens; // páginas que pedem outra mensagem final (Listening Lab do Portal · Inglês)
+      var msg = certas === total ? (MSG ? MSG[0] : t("Perfeito. Agora é a Missão Chave.")) :
+        certas >= Math.ceil(total * 0.8) ? (MSG ? MSG[1] : t("Muito bom. Releia as explicações das que errou e siga para a Missão.")) :
+        (MSG ? MSG[2] : t("Vale rever a aula e refazer os que errou antes da Missão."));
+      var depois = document.getElementById("depois"); // conteúdo que só abre no fim (a transcrição do Listening Lab)
+      if (depois) depois.hidden = false;
       fim.querySelector("p:not(.k)").textContent = msg;
       fim.querySelector("[data-refazer-erros]").style.display = certas === total ? "none" : "";
     }

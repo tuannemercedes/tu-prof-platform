@@ -79,10 +79,12 @@ export default function MissaoEntrega({
 }) {
   const soMarcar = entrega === "feito";
   const registro = entrega === "registro";
+  // O Portal · Inglês chama o Diário de Bordo de Logbook (recurso «logbook» nas missões).
+  const diario = recursos.includes("logbook") ? "Logbook" : "Diário de Bordo";
   const pedeAudio = entrega !== "texto" && !soMarcar;
   const pedeTexto = entrega === "texto" || entrega === "audio_texto" || soMarcar || registro;
   const rotulo = registro
-    ? "Diário de Bordo"
+    ? diario
     : titulo?.startsWith("Missão da Semana")
       ? "Missão da Semana"
       : titulo && !titulo.startsWith("Missão Chave") && !titulo.startsWith("Entregar o Checkpoint")
@@ -211,7 +213,7 @@ export default function MissaoEntrega({
 
       {lista.length > 0 && (
         <div className="flex flex-col gap-3">
-          <span className="text-sm font-semibold">{soMarcar ? "Feita" : registro ? "No seu Diário de Bordo" : lista.length === 1 ? "A sua entrega" : "As suas entregas"}</span>
+          <span className="text-sm font-semibold">{soMarcar ? "Feita" : registro ? `No seu ${diario}` : lista.length === 1 ? "A sua entrega" : "As suas entregas"}</span>
           {simuladas.length > 0 && (
             <span className="text-[13px] text-[var(--gold-text)]">Prévia: é assim que o aluno vê a entrega. Nada foi salvo nem enviado para a equipe.</span>
           )}
@@ -276,13 +278,13 @@ export default function MissaoEntrega({
           {pedeTexto && (
             <label className="flex flex-col gap-2">
               <span className="text-sm font-semibold">
-                {soMarcar ? "Quer contar como foi? (opcional)" : registro ? "Ou escreva no Diário" : pedeAudio ? "Quer escrever também? (opcional)" : "Escreva a sua resposta"}
+                {soMarcar ? "Quer contar como foi? (opcional)" : registro ? (diario === "Logbook" ? "Ou escreva no Logbook" : "Ou escreva no Diário") : pedeAudio ? "Quer escrever também? (opcional)" : "Escreva a sua resposta"}
               </span>
               {soMarcar && (
                 <span className="text-[13px] text-[var(--text-secondary)]">Esta missão não precisa de correção: é só marcar quando fizer.</span>
               )}
               {registro && (
-                <span className="text-[13px] text-[var(--text-secondary)]">Fica guardado no seu Diário de Bordo, só para você rever depois. Não vai para correção.</span>
+                <span className="text-[13px] text-[var(--text-secondary)]">Fica guardado no seu {diario}, só para você rever depois. Não vai para correção.</span>
               )}
               <textarea
                 value={texto}
@@ -299,7 +301,7 @@ export default function MissaoEntrega({
             disabled={enviando}
             className={`${botao} self-start bg-[var(--accent)] text-[var(--accent-contrast)] disabled:opacity-50`}
           >
-            {enviando ? "Enviando…" : soMarcar ? "Fiz a missão" : registro ? "Guardar no Diário" : "Enviar missão"}
+            {enviando ? "Enviando…" : soMarcar ? "Fiz a missão" : registro ? (diario === "Logbook" ? "Guardar no Logbook" : "Guardar no Diário") : "Enviar missão"}
           </button>
         </div>
       )}
