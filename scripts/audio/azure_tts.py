@@ -14,16 +14,17 @@ REGIAO = os.environ.get("AZURE_SPEECH_REGION", "").strip() or "brazilsouth"
 URL = f"https://{REGIAO}.tts.speech.microsoft.com/cognitiveservices/v1"
 
 
-def ssml(voz, texto, velocidade):
+def ssml(voz, texto, velocidade, tom=None):
     lingua = "-".join(voz.split("-")[:2])
+    pitch = f' pitch="{tom}"' if tom else ""
     return (
         f'<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="{lingua}">'
-        f'<voice name="{voz}"><prosody rate="{velocidade}">{escape(texto)}</prosody></voice></speak>'
+        f'<voice name="{voz}"><prosody rate="{velocidade}"{pitch}>{escape(texto)}</prosody></voice></speak>'
     ).encode("utf-8")
 
 
-def sintetizar(voz, texto, velocidade="-4%"):
-    req = urllib.request.Request(URL, data=ssml(voz, texto, velocidade), method="POST", headers={
+def sintetizar(voz, texto, velocidade="-4%", tom=None):
+    req = urllib.request.Request(URL, data=ssml(voz, texto, velocidade, tom), method="POST", headers={
         "Ocp-Apim-Subscription-Key": CHAVE,
         "Content-Type": "application/ssml+xml",
         "X-Microsoft-OutputFormat": "audio-24khz-48kbitrate-mono-mp3",
@@ -44,7 +45,10 @@ MANIFESTO = "scripts/audio/feitos-azure.json"  # arquivo -> assinatura do que j�
 
 
 def assinatura(p):
-    base = json.dumps([p.get("voz"), p.get("texto"), p.get("velocidade"), p.get("juntar")], ensure_ascii=False)
+    campos = [p.get("voz"), p.get("texto"), p.get("velocidade"), p.get("juntar")]
+    if p.get("tom"):  # só entra quando existe, para não mudar a assinatura dos áudios antigos
+        campos.append(p["tom"])
+    base = json.dumps(campos, ensure_ascii=False)
     return hashlib.sha1(base.encode()).hexdigest()[:16]
 
 
@@ -91,7 +95,7 @@ def main():
             continue
         os.makedirs(os.path.dirname(destino), exist_ok=True)
         try:
-            audio = sintetizar(p["voz"], p["texto"], p.get("velocidade", "-4%"))
+            audio = sintetizar(p["voz"], p["texto"], p.get("velocidade", "-4%"), p.get("tom"))
         except RuntimeError as e:
             falhas.append(f"{destino}: {e}")
             continue
