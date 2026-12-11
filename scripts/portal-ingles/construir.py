@@ -288,7 +288,8 @@ def leituras(s, pasta, rotulo, n_cap):
 
 ENTREGA = {"0b": "registro", "2": "audio", "3": "registro", "4": "registro", "5": "texto", "6": "registro", "8": "audio",
            "9": "texto", "10": "registro", "14": "registro", "15": "texto", "17": "texto", "18": "registro", "19": "texto",
-           "20": "texto", "21": "texto", "22": "texto", "23": "registro"}
+           "20": "texto", "21": "texto", "22": "texto", "23": "registro",
+           "27": "texto", "28": "audio", "30": "registro", "31": "texto", "34": "texto", "35": "registro", "36": "texto"}
 
 
 def m(titulo, texto, entrega="audio_texto", recursos=()):

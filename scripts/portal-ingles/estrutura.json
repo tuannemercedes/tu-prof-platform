@@ -992,7 +992,7 @@
       "titulo": "Missão da semana · Structuring a presentation",
       "url": null,
       "enunciado": "Escrever o roteiro de uma apresentação real: abertura com estrutura, duas transições e fechamento. Vai para a devolutiva de escrita.",
-      "entrega": "audio_texto",
+      "entrega": "texto",
       "recursos": [
        "logbook"
       ]
@@ -1028,7 +1028,7 @@
       "titulo": "Missão da semana · Presenting results and data",
       "url": null,
       "enunciado": "Gravar 2 minutos sobre um resultado do seu trabalho: número, comparação, causa e significado.",
-      "entrega": "audio_texto",
+      "entrega": "audio",
       "recursos": [
        "logbook"
       ]
@@ -1100,7 +1100,7 @@
       "titulo": "Missão da semana · Recommending and defending a proposal",
       "url": null,
       "enunciado": "Defender uma ideia numa reunião real, terminando com um pedido de decisão. Registrar no Logbook a resposta.",
-      "entrega": "audio_texto",
+      "entrega": "registro",
       "recursos": [
        "logbook"
       ]
@@ -1136,7 +1136,7 @@
       "titulo": "Missão da semana · Handling objections and tough questions",
       "url": null,
       "enunciado": "Escrever as 5 perguntas mais difíceis da sua área, com respostas curtas. Vai para a devolutiva de escrita.",
-      "entrega": "audio_texto",
+      "entrega": "texto",
       "recursos": [
        "logbook"
       ]
@@ -1244,7 +1244,7 @@
       "titulo": "Missão da semana · Giving feedback",
       "url": null,
       "enunciado": "Escrever o roteiro de um feedback real (situação, comportamento, impacto, próximo passo).",
-      "entrega": "audio_texto",
+      "entrega": "texto",
       "recursos": [
        "logbook"
       ]
@@ -1290,7 +1290,7 @@
       "titulo": "Missão da semana · Receiving feedback",
       "url": null,
       "enunciado": "Registrar no Logbook um feedback recebido (em inglês, com discurso indireto: «She mentioned that…») e o que você vai fazer.",
-      "entrega": "audio_texto",
+      "entrega": "registro",
       "recursos": [
        "logbook"
       ]
@@ -1326,7 +1326,7 @@
       "titulo": "Missão da semana · Writing to persuade",
       "url": null,
       "enunciado": "Escrever e enviar uma proposta ou e-mail persuasivo real (ou para o professor). Vai para a devolutiva de escrita.",
-      "entrega": "audio_texto",
+      "entrega": "texto",
       "recursos": [
        "logbook"
       ]
