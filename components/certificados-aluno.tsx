@@ -98,7 +98,7 @@ export default async function CertificadosAluno({
               <>
                 <p className="m-0 text-[13px] leading-relaxed rounded-lg border border-[var(--gold)]/50 bg-[var(--surface)] px-3 py-2.5">
                   <strong>O Portal:</strong> conclusão só com a Travessia Final realizada e a frequência mínima nos encontros. Sem isso, emita
-                  o de participação. Com «O Portal» no nome e tipo Conclusão, sai o certificado próprio do Portal, com verso.
+                  o de participação. Com «O Portal · Espanhol» ou «O Portal · Inglês» no nome e tipo Conclusão, sai o certificado próprio do Portal, com verso.
                 </p>
                 <label className={rotulo}>
                   Travessia Final (opcional)

@@ -16,11 +16,11 @@ function dataBR(iso: string) {
 export default async function PontePage() {
   const supabase = await createClient();
   const [{ data: programas }, { data: ponte }] = await Promise.all([
-    supabase.from("turmas").select("id, nome").in("nome", ["Espanhol Chave", "O Portal"]),
+    supabase.from("turmas").select("id, nome").in("nome", ["Espanhol Chave", "O Portal · Espanhol"]),
     supabase.from("ponte_alunos").select("aluno_id, inicio, meta_materia_id, observacoes, profiles(nome)").order("inicio"),
   ]);
   const chave = programas?.find((p) => p.nome === "Espanhol Chave");
-  const portal = programas?.find((p) => p.nome === "O Portal");
+  const portal = programas?.find((p) => p.nome === "O Portal · Espanhol");
   const [{ data: pms }, { data: membrosChave }, { data: membrosPortal }] = await Promise.all([
     supabase.from("programa_materias").select("materia_id, ordem, materias(titulo)").eq("turma_id", chave?.id ?? "").order("ordem"),
     supabase.from("turma_membros").select("aluno_id, profiles(nome)").eq("turma_id", chave?.id ?? ""),

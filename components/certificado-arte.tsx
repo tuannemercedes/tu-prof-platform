@@ -1,4 +1,4 @@
-import { periodo, tituloDoTipo, dataExtenso, ehConclusaoPortal, type Certificado } from "@/lib/certificados";
+import { periodo, tituloDoTipo, dataExtenso, ehConclusaoPortal, idiomaDoPortal, type Certificado } from "@/lib/certificados";
 
 // A arte do certificado no padrão oficial Tu Prof (o mesmo da Sensorama):
 // fundo com o mapa iluminado, moldura dourada dupla e selo de cera já na imagem;
@@ -38,6 +38,7 @@ export default function CertificadoArte({ c, verificacao, variante }: { c: Certi
   const k = CORES[variante ?? varianteDo(c)];
   const quando = periodo(c.inicio, c.fim);
   const portal = ehConclusaoPortal(c);
+  const idiomaPortal = idiomaDoPortal(c.titulo);
   const subtitulo = tituloDoTipo(c.tipo).replace(/^Certificado\s+/i, "") + (portal ? " · O Portal" : "");
   const horas = c.carga_horaria ? `${c.carga_horaria} ${c.carga_horaria === 1 ? "hora" : "horas"}` : null;
   const centro = { position: "absolute" as const, left: 0, right: 0, textAlign: "center" as const };
@@ -74,12 +75,12 @@ export default function CertificadoArte({ c, verificacao, variante }: { c: Certi
 
         {portal ? (
           <p style={{ ...centro, top: u(530), margin: "0 auto", width: u(900), fontSize: u(20.5), lineHeight: 1.6, color: k.suave }}>
-            concluiu O Portal, programa de comunicação profissional em espanhol da Tu Prof
+            concluiu O Portal, programa de comunicação profissional em {idiomaPortal} da Tu Prof
             {quando ? `, ${quando}` : ""}
             {horas ? `, com carga horária total de ${horas}` : ""}. Ao longo de 38 situações de trabalho e quatro ritos de passagem
             {c.travessia?.trim() ? (
               <>
-                , conduziu em espanhol a sua Travessia Final: <span style={{ color: k.texto }}>«{c.travessia.trim()}»</span>.
+                , conduziu em {idiomaPortal} a sua Travessia Final: <span style={{ color: k.texto }}>«{c.travessia.trim()}»</span>.
               </>
             ) : (
               "."
