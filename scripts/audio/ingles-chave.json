@@ -7,25 +7,25 @@
 },
 {
 "arquivo": "public/audio/ingles-chave/176abca217304e38.mp3",
-"voz": "en-US-AvaNeural",
+"voz": "en-US-JennyNeural",
 "texto": "Did you get my email?",
 "velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/ingles-chave/27fee3d4ba445174.mp3",
-"voz": "en-US-AvaNeural",
+"voz": "en-US-JennyNeural",
 "texto": "Does she work in Toronto?",
 "velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/ingles-chave/3034f37c4b6070f7.mp3",
-"voz": "en-US-AvaNeural",
+"voz": "en-US-JennyNeural",
 "texto": "Would you mind sharing your screen?",
 "velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/ingles-chave/6493697daf2e2d54.mp3",
-"voz": "en-US-AvaNeural",
+"voz": "en-US-JennyNeural",
 "texto": "I won't be there, sorry.",
 "velocidade": "-4%"
 },
@@ -43,7 +43,7 @@
 },
 {
 "arquivo": "public/audio/ingles-chave/7b9cffa505434f60.mp3",
-"voz": "en-US-AvaNeural",
+"voz": "en-US-JennyNeural",
 "texto": "I didn't see it.",
 "velocidade": "-4%"
 },
@@ -55,19 +55,19 @@
 },
 {
 "arquivo": "public/audio/ingles-chave/864f405117d5c4be.mp3",
-"voz": "en-US-AvaNeural",
+"voz": "en-US-JennyNeural",
 "texto": "Do you work remotely?",
 "velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/ingles-chave/8733e4bad52b49d6.mp3",
-"voz": "en-US-AvaNeural",
+"voz": "en-US-JennyNeural",
 "texto": "I wouldn't change the date.",
 "velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/ingles-chave/8e82cd5eeb92de61.mp3",
-"voz": "en-US-AvaNeural",
+"voz": "en-US-JennyNeural",
 "texto": "Will you join the call?",
 "velocidade": "-4%"
 },

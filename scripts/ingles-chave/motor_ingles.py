@@ -15,10 +15,11 @@ import gerar as G  # noqa: E402  (motor do Espanhol Chave)
 PUB = os.path.join(RAIZ, "public")
 PEDIDOS = {}  # caminho -> (voz, texto)
 
-# Vozes dos personagens (fio narrativo de 10/12/2026). PROVISÓRIAS: a Tuanne escolhe as definitivas
+# Vozes dos personagens (fio narrativo de 10/12/2026). Escolhidas pela Tuanne em 11/12: Jenny e Brian (EUA), Sonia (Reino Unido),
+# Clara (Canadá), Natasha (Austrália), Neerja (Índia), Abeo (Nigéria). Ryan (Oliver) e Emma (Andrea) seguem provisórias;
 # na página «Vozes de inglês · Tu Prof»; ao trocar aqui, o gerador da Azure refaz os áudios.
 VOZES = {
-    "narradora": "en-US-AvaNeural",    # narradora da Tu Prof, americana neutra
+    "narradora": "en-US-JennyNeural",  # narradora da Tu Prof, americana neutra (escolhida em 11/12)
     "sarah": "en-CA-ClaraNeural",      # canadense, gestora
     "dan": "en-US-BrianNeural",        # americano de Chicago, rápido
     "priya": "en-IN-NeerjaNeural",     # indiana, dados
