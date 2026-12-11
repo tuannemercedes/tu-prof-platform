@@ -27,6 +27,7 @@ VOZES = {
     "emeka": "en-NG-AbeoNeural",       # nigeriano, Customer Success
     "chloe": "en-AU-NatashaNeural",    # australiana, design
     "andrea": "en-US-EmmaNeural",      # mexicana, não nativa (a Azure não tem inglês com sotaque mexicano)
+    "servico": "en-CA-LiamNeural",      # personagens de serviço sem nome em Toronto (recepção, balcão, loja, rua)
     "bruno": "pt-BR-MacerioMultilingualNeural",  # brasileiro falando inglês (provisória: voz multilíngue brasileira)
 }
 VELOCIDADE = {"dan": "0%"}  # o Dan fala rápido; os outros, um pouco mais devagar
