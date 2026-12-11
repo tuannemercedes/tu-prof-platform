@@ -15,6 +15,8 @@ def recursos(it):
     r = []
     if it["titulo"].startswith("Gravação de partida"):
         r.append("quien_eres")  # volta nos Espelhos dos Desafios
+    if "Parte 3 · Espelho" in it["titulo"]:
+        r += ["espelho", "quien_eres"]  # mostra a gravação de partida ao lado da de agora
     if it.get("destaque"):
         r.append("destaque")
     return r
