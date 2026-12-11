@@ -27,6 +27,7 @@ VOZES = {
     "emeka": "en-NG-AbeoNeural",       # nigeriano, Customer Success
     "chloe": "en-AU-NatashaNeural",    # australiana, design
     "andrea": "en-US-EmmaNeural",      # mexicana, não nativa (a Azure não tem inglês com sotaque mexicano)
+    "bruno": "pt-BR-MacerioMultilingualNeural",  # brasileiro falando inglês (provisória: voz multilíngue brasileira)
 }
 VELOCIDADE = {"dan": "0%"}  # o Dan fala rápido; os outros, um pouco mais devagar
 
@@ -72,3 +73,76 @@ def pedidos_azure(saida=os.path.join(RAIZ, "scripts", "audio", "ingles-chave.jso
     print("pedidos para a Azure:", len(lista))
 
 
+
+
+# ---------------------------------------------------------------- aulas do Inglês Chave
+import html as _html  # noqa: E402
+
+from base import missao, video  # noqa: E402
+
+
+def livre(p, m, e="", ph=None):
+    """«No seu trabalho»: resposta aberta, comparada com o modelo (sem nota)."""
+    it = {"t": "livre", "p": p, "m": m, "e": e, "tag": "resposta aberta"}
+    if ph:
+        it["ph"] = ph
+    return it
+
+
+def falar(p, m, e=""):
+    """Exercício «Gravar» do roteiro: o aluno fala em voz alta e compara com o modelo. A gravação de verdade é a Missão."""
+    return {"t": "livre", "p": p, "m": m, "e": e, "falar": True, "tag": "fale em voz alta"}
+
+
+def cena_html(falas, narracao=None):
+    """falas: [(quem, fala)]. Diálogo da cena, como texto (o vídeo dramatiza)."""
+    linhas = "".join(f'<p><b>{_html.escape(q)}:</b> <span style="font-weight:400">{_html.escape(f)}</span></p>' for q, f in falas)
+    nar = f'<p class="nota" style="margin:0 0 8px">{_html.escape(narracao)}</p>' if narracao else ""
+    return f'<div class="card">{nar}{linhas}</div>'
+
+
+def banco_tabela(entradas, voz="narradora"):
+    """entradas: [(expressão, português, exemplo)]. Toque no exemplo para ouvir."""
+    trs = "".join(
+        f'<tr><td><b>{_html.escape(x)}</b></td><td>{_html.escape(pt)}</td>'
+        f'<td><span class="banco"><button type="button" data-src="{audio(ex, voz)}">{_html.escape(ex)} <i>▶</i></button></span></td></tr>'
+        for x, pt, ex in entradas
+    )
+    return f'<div class="card"><table><tr><th>Expressão</th><th>Em português</th><th>Exemplo (toque para ouvir)</th></tr>{trs}</table></div>'
+
+
+def montar_aula(mod, a, rodape, sub_historia):
+    """a: n, titulo, lead, objetivo, atalho (tipo, texto), armadilha, cena, cena_nar, explicacao [parágrafos],
+    historia, trabalho, missao (título, texto), prof (título, texto), banco [(x, pt, ex)], entrega, destaque."""
+    pasta, n = f"m{mod}", a["n"]
+    secoes = [
+        {"titulo": "Na história", "sub": sub_historia, "itens": a["historia"]},
+        {"titulo": "No seu trabalho", "sub": "As mesmas estruturas na sua vida profissional. Escreva ou fale, compare com o modelo e ajuste.", "itens": a["trabalho"]},
+    ]
+    url_ex, total = G.pagina_exercicios(f"{pasta}/a{n:02d}-exercicios.html", f"Módulo {mod} · Aula {n} · Exercícios", a["titulo"], a["lead"], secoes, rodape)
+    tipo, atalho = a["atalho"]
+    expl = "".join(f"<p>{x}</p>" for x in a["explicacao"])
+    destaque = " · destaque do módulo" if a.get("destaque") else ""
+    partes = [
+        f'<div class="card"><p class="k">Objetivo da aula</p><p style="margin:0">{a["objetivo"]}</p></div>',
+        f'<div class="card dark"><p class="k">Atalho Chave · {tipo}</p><h3 style="margin:0">{atalho}</h3></div>',
+        "<h2>A cena</h2>", cena_html(a["cena"], a.get("cena_nar")),
+        f'<h2>A explicação</h2><div class="card">{expl}</div>',
+        f'<div class="card"><p class="k">Armadilha do brasileiro</p><p style="margin:0">{a["armadilha"]}</p></div>',
+        "<h2>Banco Chave<small>As expressões da aula. Toque no exemplo para ouvir e repita em voz alta.</small></h2>", banco_tabela(a["banco"]),
+        f'<div class="missao"><p class="k">Missão Chave · 24 horas{destaque}</p><h3>{a["missao"][0]}</h3><p>{a["missao"][1]}</p></div>',
+        f'<div class="card dark"><p class="k">Versão profissional</p><h3>{a["prof"][0]}</h3><p style="margin:0">{a["prof"][1]}</p></div>',
+    ]
+    url_ficha = G.pagina_livre(f"{pasta}/a{n:02d}-ficha.html", f"Módulo {mod} · Aula {n} · Ficha e Missão", a["titulo"], "", "".join(partes), rodape)
+    m = missao(f"Missão Chave · {a['missao'][0]}", a["missao"][1], a["prof"], a.get("entrega", "audio_texto"))
+    if a.get("destaque"):
+        m["destaque"] = True
+    return {
+        "titulo": f"Aula {n} · {a['titulo']}",
+        "itens": [
+            video(f"Vídeo · {a['titulo']}"),
+            {"tipo": "html", "titulo": f"Exercícios ({total})", "url": url_ex, "exercicios": total},
+            {"tipo": "html", "titulo": "Ficha, Banco Chave e Missão", "url": url_ficha},
+            m,
+        ],
+    }

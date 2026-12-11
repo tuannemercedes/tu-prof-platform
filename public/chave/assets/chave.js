@@ -190,6 +190,31 @@ function t(s) { return UI_ES && UI_DIC[s] != null ? UI_DIC[s] : s; }
       q.appendChild(conf);
       q.appendChild(r);
     },
+    // Resposta aberta («No seu trabalho»): o aluno escreve (ou fala em voz alta) e compara com o modelo.
+    // Não há certo ou errado: conta como feito quando ele abre o modelo.
+    livre: function (it, q, i) {
+      var r = el("div", "r");
+      var area = null;
+      if (!it.falar) {
+        area = el("textarea", "livre");
+        area.rows = 2;
+        area.placeholder = it.ph || t("Escreva aqui");
+        area.spellcheck = false;
+        q.appendChild(area);
+      }
+      var b = el("button", "bt", t(it.falar ? "Já falei em voz alta · ver o modelo" : "Ver o modelo"));
+      b.type = "button";
+      b.addEventListener("click", function () {
+        if (b.disabled) return;
+        if (area && !area.value.trim()) { area.focus(); return; }
+        b.disabled = true;
+        if (area) area.readOnly = true;
+        q.classList.add("certo");
+        resposta(r, "ok", t("<b>Modelo:</b> ") + it.m + (it.e ? " " + it.e : "") + t(" <small>Compare com o seu e ajuste o que quiser. Não tem nota.</small>"));
+        registrar(i, true);
+      });
+      q.appendChild(b); q.appendChild(r);
+    },
     fill: function (it, q, i) {
       var r = el("div", "r");
       var c = el("div", "campo");
