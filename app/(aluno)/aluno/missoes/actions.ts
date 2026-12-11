@@ -1,6 +1,7 @@
 "use server";
 
 import { revalidatePath } from "next/cache";
+import { getAcessoPortal, missaoAberta } from "@/lib/portal-acesso";
 import { createClient } from "@/lib/supabase/server";
 import { getUser } from "@/lib/dal";
 import { concederSelos } from "@/lib/selos";
@@ -14,6 +15,7 @@ export async function enviarMissao(materialId: string, audioPath: string | null,
   const supabase = await createClient();
   const { data: material } = await supabase.from("materiais").select("entrega").eq("id", materialId).eq("tipo", "missao").maybeSingle();
   if (!material) return { error: "Missão não encontrada." };
+  if (!missaoAberta(await getAcessoPortal(supabase, user.id), materialId)) return { error: "Esta missão está fechada no seu plano." };
   // "Só marcar que fez" e "registro no Diário de Bordo" não entram na fila de correção.
   const soMarcar = material.entrega === "feito";
   const semCorrecao = soMarcar || material.entrega === "registro";

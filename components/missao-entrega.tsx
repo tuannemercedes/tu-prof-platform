@@ -7,6 +7,7 @@ import { useRouter } from "next/navigation";
 import { createClient } from "@/lib/supabase/client";
 import { enviarMissao } from "@/app/(aluno)/aluno/missoes/actions";
 import { dataHora } from "@/lib/data-hora";
+import type { GravacaoEspelho } from "./material-card";
 
 export type EntregaMissao = {
   id: string;
@@ -52,6 +53,10 @@ export default function MissaoEntrega({
   conversa,
   alunoId,
   readOnly,
+  fechada = false,
+  recursos = [],
+  espelho = [],
+  textoAnterior = null,
   onEnviada,
 }: {
   materialId: string;
@@ -62,6 +67,14 @@ export default function MissaoEntrega({
   conversa?: Conversa | null;
   alunoId: string;
   readOnly: boolean;
+  /** Plano encerrado: mostra as entregas, mas não aceita novas. */
+  fechada?: boolean;
+  /** materiais.recursos: destaque, espelho, reescrever_m5… */
+  recursos?: string[];
+  /** Espelho: gravações anteriores de «¿Quién eres?», para ouvir lado a lado. */
+  espelho?: GravacaoEspelho[];
+  /** Reescrita: o texto antigo que o aluno vai reescrever. */
+  textoAnterior?: { titulo: string; texto: string; data: string } | null;
   onEnviada: () => void;
 }) {
   const soMarcar = entrega === "feito";
@@ -74,7 +87,10 @@ export default function MissaoEntrega({
       ? "Missão da Semana"
       : titulo && !titulo.startsWith("Missão Chave") && !titulo.startsWith("Entregar o Checkpoint")
         ? "Missão"
-        : "Missão Chave · 24 horas";
+        : // O prazo segue o roteiro: 48 horas nas missões de destaque e nas produções longas.
+          /48 (horas|h\b)/i.test(enunciado)
+          ? "Missão Chave · 48 horas"
+          : "Missão Chave · 24 horas";
   const router = useRouter();
   const [audio, setAudio] = useState<AudioGravado | null>(null);
   const [chaveGravador, setChaveGravador] = useState(0);
@@ -82,7 +98,8 @@ export default function MissaoEntrega({
   const [livre, setLivre] = useState(!temConversa);
   const [texto, setTexto] = useState("");
   const [erro, setErro] = useState<string | null>(null);
-  const [aberto, setAberto] = useState(entregas.length === 0);
+  const [abertoEstado, setAberto] = useState(entregas.length === 0);
+  const aberto = abertoEstado && !fechada;
   // Na prévia, a entrega é simulada só na tela, para a equipe ver a experiência do aluno.
   const [simuladas, setSimuladas] = useState<EntregaMissao[]>([]);
   const lista = [...entregas, ...simuladas];
@@ -143,9 +160,54 @@ export default function MissaoEntrega({
   return (
     <div className="p-5 sm:p-7 flex flex-col gap-6 bg-[var(--surface)]">
       <div className="rounded-2xl border border-dashed border-[var(--gold)] bg-[#fffdf7] dark:bg-transparent p-5">
-        <span className="block text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--gold-text)] mb-2">{rotulo}</span>
+        <div className="flex flex-wrap items-center gap-2 mb-2">
+          <span className="block text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--gold-text)]">{rotulo}</span>
+          {recursos.includes("destaque") && (
+            <span className="text-[11px] font-semibold uppercase tracking-[0.14em] px-2.5 py-0.5 rounded-full bg-[linear-gradient(155deg,#1d3766,#0e1b33)] text-[#e9cf8a]">
+              ★ Missão de destaque
+            </span>
+          )}
+        </div>
         <Enunciado texto={enunciado} />
       </div>
+
+      {recursos.includes("espelho") && (
+        <div className="flex flex-col gap-3">
+          <span className="text-sm font-semibold">As suas gravações de «¿Quién eres?»</span>
+          {espelho.length ? (
+            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {espelho.map((g, i) => (
+                <div key={i} className="rounded-2xl border border-[var(--border)] p-4 flex flex-col gap-2">
+                  <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--gold-text)]">{g.titulo}</span>
+                  <span className="text-xs text-[var(--text-secondary)]">{dataHora(g.data)}</span>
+                  {g.audioUrl ? <audio src={g.audioUrl} controls preload="none" className="w-full" /> : <span className="text-sm">Sem áudio.</span>}
+                </div>
+              ))}
+            </div>
+          ) : (
+            <p className="m-0 text-sm text-[var(--text-secondary)]">As gravações anteriores aparecem aqui assim que existirem.</p>
+          )}
+          <p className="m-0 text-[13px] text-[var(--text-secondary)]">Ouça uma depois da outra, da mais antiga para a mais recente. Depois de enviar, a de hoje entra nesta lista.</p>
+        </div>
+      )}
+
+      {recursos.includes("reescrever_m5") && (
+        <div className="rounded-2xl border border-[var(--border)] p-4 flex flex-col gap-2">
+          <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--gold-text)]">El texto que vas a reescribir</span>
+          {textoAnterior ? (
+            <>
+              <span className="text-xs text-[var(--text-secondary)]">
+                {textoAnterior.titulo} · {dataHora(textoAnterior.data)}
+              </span>
+              <p className="m-0 text-[15px] whitespace-pre-wrap">{textoAnterior.texto}</p>
+            </>
+          ) : (
+            <p className="m-0 text-sm text-[var(--text-secondary)]">
+              No encontramos tu texto del Checkpoint del Módulo 5. Usa cualquier texto antiguo tuyo de la comunidad y pégalo junto con la nueva versión.
+            </p>
+          )}
+        </div>
+      )}
 
       {lista.length > 0 && (
         <div className="flex flex-col gap-3">
@@ -173,12 +235,18 @@ export default function MissaoEntrega({
               )}
             </div>
           ))}
-          {!aberto && !soMarcar && (
+          {!aberto && !soMarcar && !fechada && (
             <button type="button" onClick={() => setAberto(true)} className="self-start text-sm font-semibold text-[var(--gold-text)]">
               {registro ? "Guardar mais um registro" : "Enviar uma nova versão"}
             </button>
           )}
         </div>
+      )}
+
+      {fechada && (
+        <p className="m-0 text-sm text-[var(--text-secondary)]">
+          O seu plano terminou: este material fica disponível para consulta, mas as missões não recebem novas entregas.
+        </p>
       )}
 
       {aberto && (

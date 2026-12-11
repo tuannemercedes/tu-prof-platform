@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { headers } from "next/headers";
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/server";
-import CertificadoArte from "@/components/certificado-arte";
+import CertificadoArte, { CertificadoVerso } from "@/components/certificado-arte";
 import { BotaoImprimir } from "@/components/relatorio-acoes";
-import { tituloDoTipo, type Certificado } from "@/lib/certificados";
+import { tituloDoTipo, ehConclusaoPortal, type Certificado } from "@/lib/certificados";
 
 export const metadata: Metadata = { title: "Certificado · Tu Prof", robots: { index: false } };
 
@@ -32,10 +32,10 @@ export default async function CertificadoPage({ params }: { params: Promise<{ co
   }
 
   return (
-    <main className="min-h-screen bg-[#f3efe6] print:bg-white text-[#0e1b33] flex flex-col items-center gap-5 px-4 py-6 print:p-0">
+    <main className="min-h-screen bg-[#f3efe6] print:bg-white text-[#0e1b33] flex flex-col items-center gap-5 print:gap-0 px-4 py-6 print:p-0">
       <style>{`
         @page { size: A4 landscape; margin: 0; }
-        @media print { .certificado-caixa { max-width: none !important; width: 297mm !important; } }
+        @media print { .certificado-caixa { max-width: none !important; width: 297mm !important; } .certificado-verso { break-before: page; } }
       `}</style>
       <link rel="preconnect" href="https://fonts.googleapis.com" />
       {/* eslint-disable-next-line @next/next/no-page-custom-font */}
@@ -52,8 +52,9 @@ export default async function CertificadoPage({ params }: { params: Promise<{ co
         </div>
       </div>
       <CertificadoArte c={c} verificacao={`${host}/certificado/${c.codigo}`} />
+      {ehConclusaoPortal(c) && <CertificadoVerso c={c} verificacao={`${host}/certificado/${c.codigo}`} />}
       <p className="print:hidden m-0 text-[13px] text-[#5b6372]">
-        Para salvar em PDF: clique em &quot;Imprimir / salvar em PDF&quot; e escolha &quot;Salvar como PDF&quot;, papel A4 deitado, sem margens.
+        Para salvar em PDF: clique em &quot;Imprimir / salvar em PDF&quot; e escolha &quot;Salvar como PDF&quot;, papel A4 deitado, sem margens{ehConclusaoPortal(c) ? " (o PDF sai com frente e verso)" : ""}.
       </p>
     </main>
   );

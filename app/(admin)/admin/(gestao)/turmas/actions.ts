@@ -59,7 +59,7 @@ export async function updateTurmaAcessos(formData: FormData) {
   const inclui = formData.getAll("inclui").map(String).filter((x) => x && x !== id);
 
   const supabase = await createClient();
-  await supabase.from("turmas").update({ uzus: formData.get("uzus") === "on" }).eq("id", id);
+  await supabase.from("turmas").update({ uzus: formData.get("uzus") === "on", sequencial: formData.get("sequencial") === "on" }).eq("id", id);
   await supabase.from("turma_inclui").delete().eq("turma_id", id);
   if (inclui.length) await supabase.from("turma_inclui").insert(inclui.map((inclui_id) => ({ turma_id: id, inclui_id })));
   revalidatePath("/admin/turmas");

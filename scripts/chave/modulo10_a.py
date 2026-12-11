@@ -1,0 +1,167 @@
+"""Espanhol Chave · Módulo 10 · aulas 1 a 5 (roteiro de dezembro de 2026)."""
+from base import corr, fill, match, mc
+from gerar import tabela
+
+AULAS_A = [
+    # ---------------------------------------------------------------- AULA 1
+    {
+        "n": 1,
+        "titulo": "Había terminado: o passado do passado",
+        "lead": "Había + participio para una acción anterior a otra en el pasado, y para lo que nunca había pasado hasta ese momento.",
+        "historia": [
+            mc("Ya ___ pasado el control cuando llegaste.", ["había", "tenía", "ha"], 0, "El auxiliar es siempre «haber»."),
+            fill("Dijo que lo ___ escrito anoche.", ["había"]),
+            fill("Nunca ___ tenido amigos así fuera de Perú. (yo)", ["había"]),
+            fill("Nunca me ___ sentido tan mal por llegar tarde.", ["había"]),
+            mc("¿Qué pasó primero?", ["Sofía escribió la carta", "Sofía pasó el control", "Diego llegó"], 0),
+            mc("«Eu já tinha saído»:", ["Ya había salido.", "Ya tenía salido.", "Ya salera."], 0),
+            mc("Escucha a Diego. ¿Por qué llegó tarde?", ["había un accidente y el taxi no se movía", "salió tarde de casa", "se equivocó de aeropuerto"], 0,
+               "«Había un accidente en Viaducto y el taxi no se movía.»", audio="¡No puede ser! Salí temprano, pero había un accidente en Viaducto y el taxi no se movía.", voz="mx2"),
+        ],
+        "trabalho": [
+            mc("«Quando o diretor chegou, já tínhamos começado»:", ["Cuando llegó el director, ya habíamos empezado.", "Cuando llegó el director, ya teníamos empezado.", "Cuando llegó el director, ya empezáramos."], 0),
+            fill("«O cliente nunca tinha trabalhado com uma agência» → El cliente nunca ___ trabajado con una agencia.", ["había"]),
+            fill("«Eu tinha enviado o relatório na véspera» → ___ enviado el informe el día anterior.", ["Había"]),
+            corr("Une con pluscuamperfecto: «El tren salió. / Llegamos a la estación.» → Cuando llegamos, …", ["Cuando llegamos, el tren ya había salido."]),
+            mc("Participio de «hacer»:", ["hecho", "hacido", "hizo"], 0),
+        ],
+        "missao": ("Llegué tarde", "Cuenta por escrito una vez que llegaste tarde a algo importante, o que alguien llegó tarde por ti. Usa al menos cuatro verbos en pluscuamperfecto: qué ya había pasado, qué nunca te había pasado, qué te habían dicho."),
+        "prof": ("El contexto del problema", "Explica a tu jefe el contexto de un problema: «Cuando me incorporé al proyecto, el equipo ya había cambiado el alcance dos veces y el cliente no había aprobado el presupuesto…»."),
+        "entrega": "texto",
+        "ficha": tabela(["Persona", "Haber", "+ participio"], [["yo", "había", "había terminado"], ["tú", "habías", "habías visto"], ["usted, él, ella", "había", "había salido"], ["nosotros", "habíamos", "habíamos hecho"], ["ustedes, ellos", "habían", "habían dicho"]])
+        + '<p class="nota">Línea del tiempo: «escribió la carta» → «pasó el control» → «llegó Diego». Con «cuando», «ya» y «nunca», el pluscuamperfecto deja todo claro. <b>Lista roja:</b> «tinha passado» → «había pasado», nunca «tenía pasado».</p>',
+        "banco": ["había · habías", "habíamos · habían", "ya había…", "nunca había…", "el día anterior", "la víspera", "el control de seguridad", "el sobre", "¡no puede ser!", "incorporarse", "el alcance"],
+        "erros": [("tenía pasado", "había pasado"), ("había hacido", "había hecho"), ("había ponido", "había puesto")],
+    },
+    # ---------------------------------------------------------------- AULA 2
+    {
+        "n": 2,
+        "titulo": "Si tuviera tiempo: hipóteses",
+        "lead": "Si + presente para lo posible; si + imperfecto de subjuntivo + condicional para lo improbable o imaginario. Y la regla de oro: después de «si», nunca futuro ni condicional.",
+        "historia": [
+            mc("Si ___ vivir en cualquier país hispano, ¿cuál elegirías?", ["pudieras", "podrías", "puedas"], 0),
+            fill("Si ___ (ser) más joven, me iría a Buenos Aires.", ["fuera", "fuese"]),
+            fill("Si tuviera más tiempo, ___ (aprender) a bailar salsa.", ["aprendería"]),
+            mc("Si mañana ___, vamos en taxi.", ["llueve", "llueva", "lloverá"], 0, "Posibilidad real: presente."),
+            mc("«Se eu tiver tempo, vou»:", ["Si tengo tiempo, voy.", "Si tenga tiempo, voy.", "Si tendré tiempo, voy."], 0),
+            mc("«Se eu tivesse tempo, iria»:", ["Si tuviera tiempo, iría.", "Si tendría tiempo, iría.", "Si tenía tiempo, iría."], 0),
+            mc("Escucha a Andrés. ¿Dónde viviría hoy?", ["en Uruguay", "en Buenos Aires", "en Cali"], 0,
+               "«Pero hoy elegiría Uruguay.»", audio="Si fuera más joven, me iría a Buenos Aires. Pero hoy elegiría Uruguay: tranquilo y cerca del mar.", voz="mx_m3"),
+        ],
+        "trabalho": [
+            mc("«Se o cliente aprovar, começamos na segunda»:", ["Si el cliente aprueba, empezamos el lunes.", "Si el cliente apruebe, empezamos el lunes.", "Si el cliente aprobará, empezamos el lunes."], 0),
+            fill("«Se tivéssemos mais gente, entregaríamos antes» → Si ___ más gente, entregaríamos antes.", ["tuviéramos", "tuviésemos"]),
+            fill("«Seria ideal se pudéssemos adiantar a reunião» → Sería ideal si ___ adelantar la reunión.", ["pudiéramos", "pudiésemos"]),
+            fill("Si yo ___ (ser) director, cambiaría el horario.", ["fuera", "fuese"]),
+            fill("¿Qué harías si ___ (ganar, tú) la lotería?", ["ganaras", "ganases"]),
+        ],
+        "missao": ("Si pudiera vivir en…", "Misión destacada del módulo (48 horas). Graba un audio de dos minutos: «Si pudiera vivir en cualquier país hispano, ¿dónde viviría y por qué?». Explica en qué ciudad, qué harías allí, cómo sería tu día y qué extrañarías de Brasil."),
+        "prof": ("Una propuesta con hipótesis", "Graba una propuesta para tu jefe con hipótesis: «Si tuviéramos un equipo en México, podríamos…; si el presupuesto fuera mayor, haríamos…; si el cliente acepta, empezamos en enero»."),
+        "entrega": "audio",
+        "ficha": tabela(["Tipo", "Estructura", "Ejemplo"], [["posible, real", "si + presente → presente, futuro o imperativo", "Si llueve, vamos en taxi."], ["improbable o imaginaria", "si + imperfecto de subjuntivo → condicional", "Si tuviera tiempo, aprendería salsa."]])
+        + '<p class="nota"><b>Regla de oro:</b> después de «si», nunca futuro ni condicional. <b>Lista roja:</b> «si tendría» → «si tuviera»; «se eu tiver» → «si tengo». Los más útiles para empezar: fuera, tuviera, pudiera, estuviera, hiciera, supiera, quisiera. En el trabajo, el tipo imaginario propone sin presionar: «si pudiéramos adelantar la reunión, sería ideal».</p>',
+        "banco": ["si + presente", "si tuviera", "si fuera", "si pudiera", "si supiera", "si quisiera", "sería ideal si…", "la fonda", "adelantar", "¿qué harías si…?"],
+        "erros": [("si tendría tiempo", "si tuviera tiempo"), ("si tendré tiempo", "si tengo tiempo")],
+    },
+    # ---------------------------------------------------------------- AULA 3
+    {
+        "n": 3,
+        "titulo": "O imperfecto de subjuntivo: formas e usos",
+        "lead": "Se forma desde «ellos» del indefinido: quita «-ron» y añade -ra. Y se usa cuando el verbo principal está en pasado o en condicional.",
+        "historia": [
+            fill("Javier quería que ___ (abrir, nosotros) el 1 de marzo.", ["abriéramos", "abriésemos"]),
+            fill("Pidió que no ___ (hacer, nosotros) fiesta.", ["hiciéramos", "hiciésemos"]),
+            fill("…hasta que ___ (llegar) él.", ["llegara", "llegase"]),
+            mc("Era importante que Andrés ___ presente.", ["estuviera", "esté", "estaba"], 0, "Verbo principal en pasado."),
+            fill("Me gustaría que Andrés ___ (revisar) la presentación.", ["revisara", "revisase"]),
+            mc("Imperfecto de subjuntivo de «decir» (yo):", ["dijera", "diciera", "dijiera"], 0, "De «dijeron»."),
+            mc("Escucha a Renata. ¿Qué pidió Javier?", ["que no hicieran fiesta hasta que llegara él", "que abrieran en abril", "que cancelaran la reunión"], 0,
+               audio="Mira lo que escribió Javier: quería que abriéramos el 1 de marzo, pero pidió que no hiciéramos fiesta hasta que llegara él.", voz="mx_f2"),
+        ],
+        "trabalho": [
+            fill("«O diretor pediu que enviássemos o relatório» → El director pidió que ___ el informe.", ["enviáramos", "enviásemos"]),
+            fill("«Eu gostaria que você revisasse o contrato» → Me gustaría que ___ el contrato.", ["revisaras", "revisases"]),
+            mc("«Agradeceria se você pudesse me ligar»:", ["Te agradecería que me llamaras.", "Te agradecería que me llames.", "Te agradecería si me llamarías."], 0),
+            corr("Pasa al pasado: «El cliente quiere que bajemos el precio.»", ["El cliente quería que bajáramos el precio.", "El cliente quería que bajásemos el precio."]),
+            match("Une el infinitivo con su forma:", [["tener", "tuviera"], ["hacer", "hiciera"], ["pedir", "pidiera"], ["leer", "leyera"], ["ir", "fuera"]]),
+        ],
+        "missao": ("Lo que querían de mí", "Escribe ocho frases sobre lo que tus padres o profesores querían, esperaban o te pedían cuando eras niño o niña: «Mis padres querían que yo estudiara…, mi profesora me pedía que…»."),
+        "prof": ("Pedir con delicadeza", "Escribe un correo pidiendo algo con delicadeza, usando «me gustaría que» y «te agradecería que» + imperfecto de subjuntivo, por ejemplo, para cambiar una fecha o pedir más información."),
+        "entrega": "texto",
+        "ficha": tabela(["Infinitivo", "Ellos (indefinido)", "Imperfecto de subjuntivo"], [
+            ["hablar", "hablaron", "hablara, hablaras, habláramos"], ["comer", "comieron", "comiera, comieras, comiéramos"], ["tener", "tuvieron", "tuviera, tuvieras, tuviéramos"],
+            ["ser · ir", "fueron", "fuera, fueras, fuéramos"], ["hacer", "hicieron", "hiciera, hicieras, hiciéramos"], ["decir", "dijeron", "dijera, dijeras, dijéramos"],
+            ["pedir", "pidieron", "pidiera, pidieras, pidiéramos"], ["leer", "leyeron", "leyera, leyeras, leyéramos"],
+        ]) + tabela(["Presente", "Pasado o condicional"], [["Quiere que abramos.", "Quería que abriéramos."], ["Es importante que la preparemos.", "Era importante que la preparáramos."], ["Me alegra que vengas.", "Me alegró que vinieras."], ["Te pido que lo revises.", "Te pedí que lo revisaras. · Me gustaría que lo revisaras."]])
+        + '<p class="nota">La forma «nosotros» lleva acento: habláramos. La forma en -se (hablase, tuviese) significa lo mismo; basta con reconocerla.</p>',
+        "banco": ["hablara · comiera", "tuviera · fuera", "hiciera · dijera", "pudiera · supiera", "estuviera · viniera", "quería que…", "me gustaría que…", "te agradecería que…", "era importante que…", "con tiempo"],
+        "erros": [("diciera", "dijera"), ("teniera", "tuviera"), ("quería que abramos", "quería que abriéramos")],
+    },
+    # ---------------------------------------------------------------- AULA 4
+    {
+        "n": 4,
+        "titulo": "Si hubiera sabido: o que poderia ter sido",
+        "lead": "El pasado que ya no se puede cambiar: si + hubiera + participio → habría + participio. Y las mezclas pasado-presente.",
+        "historia": [
+            mc("Si ___ revisado la versión, no habría llevado la presentación de enero.", ["hubiera", "habría", "había"], 0),
+            fill("…no ___ llevado la presentación de enero.", ["habría", "hubiera"]),
+            fill("Si ___ probado el proyector ayer… (nosotros)", ["hubiéramos", "hubiésemos"]),
+            fill("Si lo hubiera sabido, ___ traído el estudio de mercado.", ["habría", "hubiera"]),
+            mc("Si mandamos una propuesta mejor esta semana, todavía ___ ganarlo.", ["podemos", "pudiéramos", "habríamos podido"], 0, "Posibilidad real."),
+            mc("«Se eu tivesse sabido»:", ["Si hubiera sabido", "Si habría sabido", "Si tuviera sabido"], 0),
+            mc("Escucha a Andrés. ¿Qué dice?", ["que fue culpa suya", "que fue culpa del proyector", "que el cliente no entendió"], 0,
+               audio="Fue culpa mía. Si hubiera revisado la versión, no habría llevado la presentación de enero.", voz="mx_m3"),
+        ],
+        "trabalho": [
+            mc("«Se tivéssemos testado antes, não teríamos atrasado»:", ["Si hubiéramos probado antes, no nos habríamos retrasado.", "Si habríamos probado antes, no nos hubiéramos retrasado.", "Si tuviéramos probado antes, no nos tendríamos retrasado."], 0),
+            fill("«Se o cliente tivesse respondido…» → Si el cliente ___ contestado, ya habríamos empezado.", ["hubiera", "hubiese"]),
+            mc("«Se eu tivesse aceitado aquela vaga, hoje moraria em Lima»:", ["Si hubiera aceptado aquel puesto, hoy viviría en Lima.", "Si hubiera aceptado aquel puesto, hoy habría vivido en Lima.", "Si aceptara aquel puesto, hoy viviría en Lima."], 0, "Pasado imposible, consecuencia en el presente."),
+            corr("Transforma: «No salí temprano. Perdí el vuelo.» → Si…", ["Si hubiera salido temprano, no habría perdido el vuelo.", "Si hubiese salido temprano, no habría perdido el vuelo.", "Si hubiera salido temprano, no hubiera perdido el vuelo."]),
+            match("Une el tipo con el ejemplo:", [["posible", "Si mandamos la propuesta, podemos ganarlo."], ["imaginaria", "Si tuviera los números, los mostraría."], ["imposible (pasado)", "Si hubiera tenido los números, los habría mostrado."]]),
+        ],
+        "missao": ("Tres decisiones", "Piensa en tres decisiones de tu vida y escribe qué habría pasado si hubieras elegido diferente. Al menos una frase con consecuencia en el presente: «Si no me hubiera mudado, ahora…»."),
+        "prof": ("Lecciones aprendidas", "Escribe el apartado «Lecciones aprendidas» de un proyecto real: tres frases con «si hubiéramos…, habríamos…» y una propuesta para la próxima vez."),
+        "entrega": "texto",
+        "ficha": tabela(["Tipo", "Estructura", "Ejemplo"], [
+            ["posible", "si + presente → presente o futuro", "Si mandamos una propuesta, podemos ganarlo."],
+            ["imaginaria (presente)", "si + imperfecto de subj. → condicional", "Si tuviera los números, los mostraría."],
+            ["imposible (pasado)", "si + pluscuamperfecto de subj. → condicional compuesto", "Si hubiera tenido los números, los habría mostrado."],
+        ]) + '<p class="nota">Hubiera, hubieras, hubiera, hubiéramos, hubieran. Mezcla pasado-presente: «Si hubiera estudiado Derecho, ahora sería abogada». En la conversación, muchos nativos usan «hubiera» también en la consecuencia («lo hubiera traído»); en un texto formal, prefiere «habría». <b>Lista roja:</b> «si habría sabido» → «si hubiera sabido».</p>',
+        "banco": ["si hubiera sabido", "si hubiéramos…", "habría…", "fue culpa mía", "no todo está perdido", "el estudio de mercado", "las lecciones aprendidas", "el proyector", "cerrar un trato", "firmar"],
+        "erros": [("si habría sabido", "si hubiera sabido"), ("si tuviera sabido", "si hubiera sabido")],
+    },
+    # ---------------------------------------------------------------- AULA 5
+    {
+        "n": 5,
+        "titulo": "Habría ido: condicional composto",
+        "lead": "Habría + participio para tu versión, la consecuencia de un pasado imposible y las suposiciones sobre el pasado. Y «debería haber» para analizar sin acusar.",
+        "historia": [
+            mc("Andrés, ¿tú qué ___ hecho distinto?", ["habrías", "tendrías", "hubieras"], 0),
+            fill("Yo ___ revisado todo el día anterior.", ["habría"]),
+            fill("Yo debería ___ confirmado qué quería ver.", ["haber"]),
+            fill("Me ___ ahorrado el mal rato.", ["habría"]),
+            mc("«Habría tenido otra reunión antes» es:", ["una suposición", "una certeza"], 0, embaralhar=False),
+            mc("«Você deveria ter me avisado»:", ["Deberías haberme avisado.", "Deberías tenerme avisado.", "Habrías debido avisarme."], 0),
+            mc("Escucha a Camila. ¿Por dónde habría empezado?", ["por los números", "por la parte creativa", "por el video"], 0,
+               "«El señor Herrera es financiero, no creativo.»", audio="Yo habría empezado por los números. El señor Herrera es financiero, no creativo.", voz="mx"),
+        ],
+        "trabalho": [
+            fill("«Eu teria pedido mais prazo» → Yo ___ pedido más plazo.", ["habría"]),
+            fill("«Teria sido melhor ligar antes» → Habría ___ mejor llamar antes.", ["sido"]),
+            mc("«O fornecedor deve ter tido um problema»:", ["El proveedor habría tenido un problema.", "El proveedor tendría tenido un problema.", "El proveedor debe tener tenido un problema."], 0, "También: «debe de haber tenido»."),
+            mc("En un análisis profesional, lo que más funciona es empezar por:", ["«Yo debería haber…»", "«Tú deberías haber…»", "«La culpa fue de…»"], 0),
+            fill("«Eu teria gostado de ver» → Me ___ gustado verlo.", ["habría"]),
+        ],
+        "missao": ("Hoy actuaría diferente", "Graba un audio de un minuto sobre una situación de tu vida en la que hoy actuarías diferente: qué hiciste, qué habrías hecho, qué deberías haber hecho y qué aprendiste."),
+        "prof": ("El análisis sin culpables", "Conduce, en un audio, el análisis de un proyecto que no salió bien, sin acusar a nadie: empieza por «yo debería haber…», sigue con «habría sido mejor…» y termina con una propuesta."),
+        "entrega": "audio",
+        "ficha": tabela(["Uso", "Ejemplo", "En portugués"], [
+            ["consecuencia de un pasado imposible", "Si lo hubiera sabido, lo habría traído.", "teria trazido"],
+            ["tu versión: qué habrías hecho", "Yo habría empezado por los números.", "eu teria começado"],
+            ["suposición sobre el pasado", "Habría tenido otra reunión.", "deve ter tido"],
+            ["deseo no cumplido", "Me habría gustado verlo.", "eu teria gostado"],
+        ]) + '<p class="nota">Para criticar o aconsejar sobre el pasado: «deberías haberme avisado». Más suave: «habría sido mejor confirmarlo antes». «Yo debería haber…» abre la conversación; «tú deberías haber…» la cierra. <b>Lista roja:</b> «tendría hecho» → «habría hecho».</p>',
+        "banco": ["habría hecho", "yo habría…", "debería haber…", "habría sido mejor…", "me habría gustado", "vamos por partes", "el mal rato", "improvisar", "ahorrarse", "distinto"],
+        "erros": [("tendría hecho", "habría hecho"), ("deberías tenerme avisado", "deberías haberme avisado")],
+    },
+]

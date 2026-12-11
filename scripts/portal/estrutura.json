@@ -1217,5 +1217,518 @@
     ]
    }
   ]
+ },
+ {
+  "titulo": "Capítulo IV · Actuar",
+  "descricao": "Actuar como líder: liderar reuniones, conducir equipos internacionales, atender clientes insatisfechos, entrevistas, networking, malas noticias y conversaciones difíciles. Termina en la Travesía Final y el cierre del Portal.",
+  "capa": "/capas-prontas/pronta-globo.jpg",
+  "fases": [
+   {
+    "titulo": "Apertura del capítulo",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Video · Capítulo IV, Actuar",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "El Capítulo IV: las ocho situaciones",
+      "url": "/portal/cap4/abertura.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 40 · Liderar una reunión",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparación · Liderar una reunión",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit de la situación",
+      "url": "/portal/cap4/s40-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ejercicios (11)",
+      "url": "/portal/cap4/s40-exercicios.html",
+      "exercicios": 11
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Misión de la semana · Conducir la reunión trimestral",
+      "url": null,
+      "enunciado": "Conduce una reunión con Martín, Rosa y Francisca: abre con objetivo y tiempo, frena a quien se extiende, incluye a quien no habla y cierra con decisiones, responsables y fechas. Si puedes, conduce también una reunión real (o parte de ella) en español esta semana.",
+      "entrega": "audio",
+      "conversa": {
+       "situacoes": [
+        {
+         "titulo": "La reunión trimestral",
+         "abre": "Tú empiezas: abre la reunión con el objetivo, el tiempo y los temas.",
+         "falas": [
+          {
+           "texto": "Antes de empezar, che, quiero volver a lo del año pasado, porque la verdad que el soporte nos falló varias veces y nadie nos explicó bien por qué, y además…",
+           "audio": "/audio/chave/d54eb643f63f19d1.mp3",
+           "dica": "Reconoce el tema de Martín y dale otro espacio: «Para no extendernos, ¿te parece si…?»."
+          },
+          {
+           "texto": "Por nosotros está bien.",
+           "audio": "/audio/chave/b00d5942d6516e34.mp3",
+           "dica": "Rosa habla poco: pregúntale por su nombre, con una pregunta abierta."
+          },
+          {
+           "texto": "Desde Andes necesitamos saber cuándo llegan los reportes. Sin eso no podemos cerrar el trimestre.",
+           "audio": "/audio/chave/994e0f00e46efdfb.mp3",
+           "dica": "Responde, define una fecha y avanza en la agenda."
+          },
+          {
+           "texto": "Bueno, ¿entonces cómo quedamos?",
+           "audio": "/audio/chave/0ef915c2369f1da3.mp3",
+           "dica": "Cierra: «Quisiera resumir lo que decidimos…», con responsables y fechas."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 41 · Alinear a un equipo de otro país",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparación · Alinear a un equipo de otro país",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit de la situación",
+      "url": "/portal/cap4/s41-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ejercicios (11)",
+      "url": "/portal/cap4/s41-exercicios.html",
+      "exercicios": 11
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Misión de la semana · Alinear a Lima y a Madrid",
+      "url": null,
+      "enunciado": "Comunica una decisión real de tu empresa (o una inventada) primero al equipo de Lima y después al de Madrid, adaptando el registro. Responde a las preguntas de cada uno. Si puedes, haz también un alineamiento real por correo o videollamada en español.",
+      "entrega": "audio",
+      "conversa": {
+       "situacoes": [
+        {
+         "titulo": "El equipo de Lima",
+         "abre": "Tú empiezas: comunica la decisión con «ustedes»: qué se decidió, por qué, qué cambia y qué no.",
+         "falas": [
+          {
+           "texto": "Entiendo, pero ¿esto quiere decir que vamos a perder gente en el equipo?",
+           "audio": "/audio/chave/2238eb185ba0fe7b.mp3",
+           "dica": "Reconoce la preocupación y responde solo lo que sabes; promete confirmar lo que no."
+          },
+          {
+           "texto": "¿Y qué le decimos a los clientes si preguntan?",
+           "audio": "/audio/chave/a5ebebff3cadf8d7.mp3",
+           "dica": "Define lo que esperas de ellos y ofrece apoyo: «Cuenten conmigo para…»."
+          }
+         ]
+        },
+        {
+         "titulo": "El equipo de Madrid",
+         "abre": "Ahora, la misma decisión con «vosotros».",
+         "falas": [
+          {
+           "texto": "Vale, lo entendemos. Pero nos preocupa la diferencia horaria. ¿Quién nos atiende por la mañana?",
+           "audio": "/audio/chave/6f25e6d0f434ff8e.mp3",
+           "dica": "Responde con «vosotros» y comprométete con una fecha para confirmar."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 42 · Negociación compleja",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparación · Negociación compleja",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit de la situación",
+      "url": "/portal/cap4/s42-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ejercicios (11)",
+      "url": "/portal/cap4/s42-exercicios.html",
+      "exercicios": 11
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Misión de la semana · Una negociación a tres",
+      "url": null,
+      "enunciado": "Conduce la negociación entre Camilo y Francisca. Pregunta por el interés detrás de cada posición, construye una hipótesis en la que todos ganen y propone validar antes de cerrar.",
+      "entrega": "audio",
+      "conversa": {
+       "situacoes": [
+        {
+         "titulo": "Café, contenedores y un comprador",
+         "abre": "Tú empiezas: abre la negociación e invita a todos a poner todo sobre la mesa.",
+         "falas": [
+          {
+           "texto": "Para nosotros es simple: o el café sale en marzo, o este contrato no nos sirve.",
+           "audio": "/audio/chave/758d0343e3b419ce.mp3",
+           "dica": "No discutas la posición: pregunta qué pasa exactamente si sale en abril."
+          },
+          {
+           "texto": "Y nosotros en marzo no tenemos contenedores. No es una cuestión de voluntad.",
+           "audio": "/audio/chave/dd6e985a397a4992.mp3",
+           "dica": "Pregunta qué necesitarían para tenerlos: «¿Qué necesitarían ustedes para…?»."
+          },
+          {
+           "texto": "Si tuviéramos la confirmación del volumen antes, podríamos intentarlo.",
+           "audio": "/audio/chave/5032afae1b175dfe.mp3",
+           "dica": "Construye la hipótesis que une los intereses: «Si…, podríamos…»."
+          },
+          {
+           "texto": "Eso me interesa, pero lo tengo que consultar con mi socio.",
+           "audio": "/audio/chave/592fab1f6ca867af.mp3",
+           "dica": "Resume el acuerdo y propone una pausa para validar y retomarlo."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 43 · Entrevista de trabajo I",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparación · Entrevista de trabajo I",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit de la situación",
+      "url": "/portal/cap4/s43-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ejercicios (11)",
+      "url": "/portal/cap4/s43-exercicios.html",
+      "exercicios": 11
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Misión de la semana · Entrevista por competencias",
+      "url": null,
+      "enunciado": "Carmen te entrevista para el puesto que quieres (o que te gustaría tener). Responde a cada pregunta con un caso real: situación, acción, resultado y aprendizaje.",
+      "entrega": "audio",
+      "conversa": {
+       "situacoes": [
+        {
+         "titulo": "Entrevista con Carmen",
+         "falas": [
+          {
+           "texto": "Buenos días. Para empezar, cuénteme brevemente su trayectoria y por qué este puesto tiene sentido para usted.",
+           "audio": "/audio/chave/9827327d5de9d3e8.mp3",
+           "dica": "Trayectoria en un minuto, terminando en lo que buscas."
+          },
+          {
+           "texto": "Cuénteme una situación en la que tuvo que tomar una decisión difícil sin toda la información.",
+           "audio": "/audio/chave/0e61f70fd764e4ff.mp3",
+           "dica": "Situación, acción en primera persona, resultado con número."
+          },
+          {
+           "texto": "¿Y cuál diría que es su principal punto fuerte? Deme un ejemplo.",
+           "audio": "/audio/chave/04bea01c7fcba9a5.mp3",
+           "dica": "«Uno de mis puntos fuertes es…, y un ejemplo es…»."
+          },
+          {
+           "texto": "¿Y qué aspecto está desarrollando hoy?",
+           "audio": "/audio/chave/bfbc34af611af6d9.mp3",
+           "dica": "Un punto real, que ya estás trabajando, sin destruirte."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 44 · Entrevista de trabajo II",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparación · Entrevista de trabajo II",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit de la situación",
+      "url": "/portal/cap4/s44-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ejercicios (11)",
+      "url": "/portal/cap4/s44-exercicios.html",
+      "exercicios": 11
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Misión de la semana · Las preguntas que más temes",
+      "url": null,
+      "enunciado": "Carmen te hace las preguntas más incómodas de una entrevista. Responde con seguridad y termina con tus dos preguntas. Antes de grabar, escribe aquí tu expectativa salarial y su justificación (puedes usar un valor ficticio).",
+      "entrega": "audio_texto",
+      "conversa": {
+       "situacoes": [
+        {
+         "titulo": "Segunda etapa con Carmen",
+         "falas": [
+          {
+           "texto": "Hablemos con franqueza: ¿por qué quiere dejar su empresa actual?",
+           "audio": "/audio/chave/17aeb1bfd61a8021.mp3",
+           "dica": "Habla de lo que buscas: «Busco un desafío en el que pueda…»."
+          },
+          {
+           "texto": "Veo en su currículum un periodo de casi un año sin trabajo formal. ¿Qué pasó?",
+           "audio": "/audio/chave/0539cf0432030a19.mp3",
+           "dica": "Explica con calma y muestra lo que hiciste o aprendiste en ese tiempo."
+          },
+          {
+           "texto": "¿Y cuál es su expectativa salarial?",
+           "audio": "/audio/chave/09a7efc79f5b25e5.mp3",
+           "dica": "Un número con contexto y «estaría abierto/a a conversarlo»."
+          },
+          {
+           "texto": "Perfecto. ¿Tiene alguna pregunta para nosotros?",
+           "audio": "/audio/chave/d067ea50be58942a.mp3",
+           "dica": "Dos preguntas: cómo se mide el éxito y los próximos pasos."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 45 · Networking y eventos",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparación · Networking y eventos",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit de la situación",
+      "url": "/portal/cap4/s45-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ejercicios (11)",
+      "url": "/portal/cap4/s45-exercicios.html",
+      "exercicios": 11
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Misión de la semana · El seguimiento",
+      "url": null,
+      "enunciado": "Escribe (y, si puedes, envía) un mensaje de seguimiento en LinkedIn, en español, para alguien que conociste o que te gustaría conocer: recuerda dónde se conocieron, el motivo para seguir hablando y un próximo paso concreto. Pega aquí el texto.",
+      "entrega": "texto"
+     },
+     {
+      "tipo": "video",
+      "titulo": "Video · Cómo preparar tu Travesía",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "La Travesía Final: cómo funciona",
+      "url": "/portal/cap4/travesia.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Travesía · Mi situación y mi objetivo",
+      "url": null,
+      "enunciado": "¿Qué conversación en español, si saliera muy bien, cambiaría tu próximo año? Describe la situación en pocas líneas: con quién, en qué empresa, en qué momento. Después, escribe tu objetivo en una frase: «Al final de mi Travesía, quiero que…».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 46 · Malas noticias",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparación · Malas noticias",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit de la situación",
+      "url": "/portal/cap4/s46-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ejercicios (11)",
+      "url": "/portal/cap4/s46-exercicios.html",
+      "exercicios": 11
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Misión de la semana · Llamar a Jorge con una mala noticia",
+      "url": null,
+      "enunciado": "Escribe aquí el guion de una mala noticia real o probable de tu trabajo (aviso, noticia, causa, responsabilidad y plan). Después, da la noticia a Jorge, que va a reaccionar de verdad.",
+      "entrega": "audio_texto",
+      "conversa": {
+       "situacoes": [
+        {
+         "titulo": "Jorge recibe la noticia",
+         "abre": "Tú empiezas: saluda y da la noticia en la primera frase después del saludo.",
+         "falas": [
+          {
+           "texto": "¿Cómo que no? Esto ya lo habíamos acordado hace un mes. ¿Qué pasó?",
+           "audio": "/audio/chave/1aff1684e2f7eab0.mp3",
+           "dica": "La causa en una frase: «Se había previsto…, pero…». Asume la responsabilidad."
+          },
+          {
+           "texto": "Mire, esto nos deja en una posición muy difícil con nuestra dirección.",
+           "audio": "/audio/chave/179d5d018e0631ba.mp3",
+           "dica": "Escucha el impacto, reconócelo y presenta tu plan con fechas."
+          },
+          {
+           "texto": "¿Y cómo sé que la nueva fecha no se va a mover también?",
+           "audio": "/audio/chave/0d2baf9f0b80c2af.mp3",
+           "dica": "Ofrece seguimiento concreto: informes, un responsable, un punto de control."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Travesía · El briefing del otro lado",
+      "url": null,
+      "enunciado": "Escribe la ficha para quien va a hacer el papel del otro lado: quién es (empresa y cargo), qué quiere de esta conversación, qué le preocupa, cómo es (directo, desconfiado, simpático, apurado…) y una pregunta difícil que te va a hacer.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 47 · Conversaciones difíciles",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparación · Conversaciones difíciles",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit de la situación",
+      "url": "/portal/cap4/s47-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ejercicios (11)",
+      "url": "/portal/cap4/s47-exercicios.html",
+      "exercicios": 11
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Misión de la semana · La conversación con Sergio",
+      "url": null,
+      "enunciado": "Conduce la conversación difícil con Sergio: abre, describe el hecho y su impacto, escucha, reconoce lo que corresponde, pide lo que necesitas y cierra con un acuerdo. Después, trae la semana que viene el borrador del guion de tu Travesía.",
+      "entrega": "audio",
+      "conversa": {
+       "situacoes": [
+        {
+         "titulo": "Sergio, después de la reunión",
+         "abre": "Tú empiezas: abre la conversación y describe el hecho y su impacto, sin generalizar.",
+         "falas": [
+          {
+           "texto": "Mira, yo solo dije la verdad. Ese plazo no se puede cumplir y alguien tenía que decirlo.",
+           "audio": "/audio/chave/94882113f1450669.mp3",
+           "dica": "No discutas el plazo todavía: pregunta cómo lo está viviendo."
+          },
+          {
+           "texto": "Mi equipo ya trabaja los sábados y nadie me consultó antes de prometerle eso al cliente.",
+           "audio": "/audio/chave/248447f1995a29ac.mp3",
+           "dica": "Reconoce lo que es justo y, al mismo tiempo, di lo que necesitas: «Necesito que…»."
+          },
+          {
+           "texto": "Está bien. ¿Y qué propones?",
+           "audio": "/audio/chave/dfe6b8006409d6ff.mp3",
+           "dica": "Pregunta qué le ayudaría y cierra con un acuerdo de los dos lados: «Acordemos cómo seguimos»."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "titulo": "Travesía Final · semanas 48 a 50",
+    "itens": [
+     {
+      "tipo": "missao",
+      "titulo": "Travesía · Mi guion",
+      "url": null,
+      "enunciado": "Entrega aquí tu guion: la apertura, los dos o tres momentos de la conversación con las frases clave de cada uno, la respuesta a la pregunta más difícil y el cierre. La facilitadora lo aprueba con un comentario antes del ensayo.",
+      "entrega": "texto"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Ensayo · Apertura y cierre",
+      "url": null,
+      "enunciado": "Después del ensayo en grupo, graba otra vez la apertura y el cierre de tu Travesía con el ajuste que recibiste.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Cierre del Portal · semana 51",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "El cierre del Portal",
+      "url": "/portal/cap4/cierre.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Diario de Bordo · Del Átrio a la Travesía",
+      "url": null,
+      "enunciado": "Escucha tu Átrio y tu Travesía, una después de la otra. Escribe (o graba) qué cambió en este año: en tu seguridad, en tu vocabulario, en cómo conduces una conversación, en tu presencia. Y comparte la frase que más usaste, la que ya es tuya.\n\nCuando guardes este registro, el Capítulo IV se cierra y recibes el sello del capítulo.",
+      "entrega": "registro",
+      "conclui_modulo": true
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Carta para mí dentro de un año",
+      "url": null,
+      "enunciado": "Escribe una carta en español para la persona que vas a ser dentro de un año: qué quieres haber conseguido, qué conversaciones quieres haber tenido y qué no quieres olvidar de este año. Te la enviamos en doce meses.",
+      "entrega": "texto"
+     }
+    ]
+   }
+  ]
  }
 ]

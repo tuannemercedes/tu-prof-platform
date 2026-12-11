@@ -5,6 +5,7 @@ import { getTrilhasDoAluno, pct } from "@/lib/trilhas";
 import CabecalhoPagina from "@/components/cabecalho-pagina";
 import { doIdioma } from "@/lib/idioma";
 import { getLiberados, rota, type Visao } from "@/lib/visao";
+import { getAcessoPortal, textoTrava, type Trava } from "@/lib/portal-acesso";
 
 type Programa = { id: string; nome: string; descricao: string | null; ordem: number | null };
 
@@ -12,11 +13,20 @@ export default async function TelaTrilha({ v, programa }: { v: Visao; programa?:
   const supabase = await createClient();
   const idioma = v.idioma;
   const lib = await getLiberados(supabase, v);
-  const [todas, { data: membros }, { data: pms }] = await Promise.all([
+  const [todas, { data: membros }, { data: pms }, acesso] = await Promise.all([
     getTrilhasDoAluno(supabase, v.alunoId, idioma, lib),
     supabase.from("turma_membros").select("turmas(id, nome, idioma, descricao, ordem)").eq("aluno_id", v.alunoId),
     supabase.from("programa_materias").select("turma_id, materia_id, ordem").order("ordem"),
+    getAcessoPortal(supabase, v.alunoId),
   ]);
+  // Módulo inteiro travado pelo calendário do Portal: a trava da primeira fase.
+  const travaDoModulo = (t: (typeof todas)[number]): Trava | null => {
+    if (!acesso) return null;
+    const ids = [...t.fases.flatMap((f) => f.materiais), ...t.materiaisSemFase].map((m) => m.id);
+    if (!ids.length || !ids.every((id) => acesso.materiais.has(id))) return null;
+    const primeira = t.fases.flatMap((f) => f.materiais)[0] ?? t.materiaisSemFase[0];
+    return acesso.materiais.get(primeira.id) ?? null;
+  };
   const modulos = todas.filter((t) => t.categoria === "trilha");
 
   // Só os programas do aluno no idioma em estudo, cada um com os seus módulos.
@@ -98,6 +108,8 @@ export default async function TelaTrilha({ v, programa }: { v: Visao; programa?:
   const total = trilhas.reduce((a, t) => a + t.total, 0);
   const feitos = trilhas.reduce((a, t) => a + t.concluidos, 0);
   const geral = pct(feitos, total);
+  const aulas = trilhas.reduce((a, t) => a + t.aulas, 0);
+  const aulasFeitas = trilhas.reduce((a, t) => a + t.aulasConcluidas, 0);
 
   return (
     <div>
@@ -138,7 +150,9 @@ export default async function TelaTrilha({ v, programa }: { v: Visao; programa?:
             </div>
             <div>
               <p className="text-[15px] font-semibold">
-                {feitos} de {total} aulas concluídas
+                {aulas
+                  ? `${aulasFeitas} de ${aulas} aulas · ${feitos} de ${total} atividades`
+                  : `${feitos} de ${total} atividades concluídas`}
               </p>
               <p className="text-sm text-[var(--on-navy-muted)]">
                 {v.objetivo ? `Meta: ${v.objetivo}` : "Continue no seu ritmo."}
@@ -150,7 +164,8 @@ export default async function TelaTrilha({ v, programa }: { v: Visao; programa?:
             {trilhas.map((t, i) => {
               const p = pct(t.concluidos, t.total);
               const capa = urlCapa(supabase, t.capa_path);
-              const atual = i === trilhas.findIndex((x) => x.concluidos < x.total);
+              const trava = travaDoModulo(t);
+              const atual = !trava && i === trilhas.findIndex((x) => x.concluidos < x.total && !travaDoModulo(x));
               return (
                 <Link
                   key={t.id}
@@ -167,6 +182,15 @@ export default async function TelaTrilha({ v, programa }: { v: Visao; programa?:
                   <div className="absolute top-3 left-3 flex gap-1.5">
                     {atual && (
                       <span className="botao-ouro rounded-full px-2.5 py-1 text-[11px] font-semibold">Continue aqui</span>
+                    )}
+                    {trava && (
+                      <span className="inline-flex items-center gap-1.5 rounded-full bg-black/55 backdrop-blur px-2.5 py-1 text-[11px] font-semibold text-white">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden="true">
+                          <rect x="4" y="11" width="16" height="10" rx="2" />
+                          <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+                        </svg>
+                        {textoTrava(trava)}
+                      </span>
                     )}
                   </div>
                   <div className="absolute inset-x-0 bottom-0 p-4 flex flex-col gap-2 text-white">

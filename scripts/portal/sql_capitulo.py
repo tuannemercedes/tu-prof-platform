@@ -2,13 +2,21 @@
 
 Uso: python3 scripts/portal/sql_capitulo.py 3 > supabase/exemplos/portal-capitulo3.sql
 (o número é a posição do capítulo: 0 = Átrio, 1 = Cap. I, 2 = Cap. II, 3 = Cap. III...)"""
-import json, os, sys
+import json, os, re, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 n = int(sys.argv[1])
 cap = json.load(open(os.path.join(AQUI, "estrutura.json")))[n]
+def semana(titulo):
+    """Semana em que a fase abre ("Semana 14 · …", "Marco II · semanas 24 e 25"); a abertura abre com a primeira."""
+    r = re.search(r"[Ss]emanas?\s+(\d+)", titulo)
+    return int(r.group(1)) if r else None
+
+
+semanas = [semana(f["titulo"]) for f in cap["fases"]]
+primeira = min([x for x in semanas if x is not None], default=0)
 m = {"t": cap["titulo"], "d": cap["descricao"], "c": cap.get("capa"), "s": False, "f": [
-    {"t": f["titulo"], "i": [[it["tipo"], it["titulo"], it.get("url"), it.get("enunciado"), it.get("entrega"),
+    {"t": f["titulo"], "s": semana(f["titulo"]) if semana(f["titulo"]) is not None else primeira, "i": [[it["tipo"], it["titulo"], it.get("url"), it.get("enunciado"), it.get("entrega"),
                                bool(it.get("conclui_modulo")), it.get("conversa")] for it in f["itens"]]}
     for f in cap["fases"]]}
 lit = json.dumps(m, ensure_ascii=False).replace("'", "''")
@@ -25,7 +33,7 @@ begin
   values (m->>'t', m->>'d', 'trilha', {201 + n}, m->>'c', (m->>'s')::boolean) returning id into mid;
   insert into programa_materias(turma_id, materia_id, ordem) values (prog, mid, {n + 1});
   for f in select * from jsonb_array_elements(m->'f') loop
-    insert into fases(materia_id, titulo, ordem) values (mid, f->>'t', ofa) returning id into fid;
+    insert into fases(materia_id, titulo, ordem, semana) values (mid, f->>'t', ofa, (f->>'s')::int) returning id into fid;
     ofa := ofa + 1;
     for it in select * from jsonb_array_elements(f->'i') loop
       oi := oi + 1;

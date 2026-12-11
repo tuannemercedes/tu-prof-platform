@@ -54,6 +54,18 @@ export async function salvarEscola(formData: FormData) {
   revalidatePath("/admin/configuracoes");
 }
 
+// Carga horária do certificado de cada formação em sequência (Espanhol Chave, Inglês Chave).
+export async function salvarCargas(formData: FormData) {
+  await requireAdmin();
+  const supabase = await createClient();
+  for (const [k, v] of formData.entries()) {
+    if (!k.startsWith("carga_")) continue;
+    const n = parseInt(String(v).replace(/\D/g, ""), 10);
+    await supabase.from("turmas").update({ carga_horaria: Number.isFinite(n) && n > 0 ? n : null }).eq("id", k.slice(6)).eq("sequencial", true);
+  }
+  revalidatePath("/admin/configuracoes");
+}
+
 // Acessos de um professor: idiomas, programas que conduz e se corrige missões.
 export async function salvarProfessor(formData: FormData) {
   await requireAdmin();

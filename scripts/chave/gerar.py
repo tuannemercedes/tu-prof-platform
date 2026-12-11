@@ -25,6 +25,16 @@ VOZES = {
     "es3": ("es_ES-sharvard-medium", 0),
     "co_m": ("es_ES-davefx-medium", None),
     "mx_f2": ("es_AR-daniela-high", None),
+    "us_f": ("es_MX-claude-high", None),
+    "us_m": ("es_MX-ald-medium", None),
+    "mx_m2": ("es_MX-ald-medium", None),
+    "pe_m": ("es_ES-davefx-medium", None),
+    "do_f": ("es_MX-claude-high", None),
+    "cu_f": ("es_MX-claude-high", None),
+    "mx_m3": ("es_MX-ald-medium", None),
+    "mx_m4": ("es_MX-ald-medium", None),
+    "cr_f": ("es_MX-claude-high", None),
+    "ec_f": ("es_MX-claude-high", None),
 }
 PEDIDOS = {}  # caminho -> (voz, texto)
 
@@ -34,6 +44,8 @@ AZURE = {
     "ar": "es-AR-ElenaNeural", "ar_m": "es-AR-TomasNeural", "cl": "es-CL-CatalinaNeural", "co": "es-CO-SalomeNeural",
     "co_m": "es-CO-GonzaloNeural", "pe": "es-PE-CamilaNeural", "pe_m": "es-PE-AlexNeural",
     "es": "es-ES-ElviraNeural", "es2": "es-ES-AlvaroNeural", "es3": "es-ES-AlvaroNeural", "br_m": "es-US-AlonsoNeural",
+    "us_f": "es-US-PalomaNeural", "us_m": "es-US-AlonsoNeural",
+    "do_f": "es-DO-RamonaNeural", "cu_f": "es-CU-BelkysNeural", "mx_m3": "es-MX-GerardoNeural", "mx_m4": "es-MX-CecilioNeural", "cr_f": "es-CR-MariaNeural", "ec_f": "es-EC-AndreaNeural",
 }
 
 # Textos que não se leem como estão escritos (abreviações de chat etc.).
@@ -78,11 +90,11 @@ def esc(s):
 
 
 TOPO = """<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{titulo}</title><link rel="stylesheet" href="/chave/assets/chave.css?v=6"></head><body><div class="w">
+<title>{titulo}</title><link rel="stylesheet" href="/chave/assets/chave.css?v=7"></head><body><div class="w">
 <div class="topo"><img src="/logo-tuprof-claro.png" alt="Tu Prof"><span>Espanhol Chave</span></div>
 <p class="k">{kicker}</p><h1>{titulo}</h1>{lead}"""
 FIM = """<div class="rodape"><span><b>TU PROF</b> · Comunicação profissional e internacional</span><span>{rodape}</span></div>
-</div><script id="dados" type="application/json">{dados}</script><script src="/chave/assets/chave.js?v=6"></script></body></html>"""
+</div><script id="dados" type="application/json">{dados}</script><script src="/chave/assets/chave.js?v=7"></script></body></html>"""
 
 
 def salvar(rel, conteudo):
@@ -189,12 +201,17 @@ def pedidos_azure(cenas=None, saida=os.path.join(RAIZ, "scripts", "audio", "pedi
 
 
 if __name__ == "__main__":
+    import importlib
     import comece, modulo1, modulo2, modulo3, modulo4
 
     m4 = modulo4.gerar()
     c = comece.gerar()
     c["fases"].append(m4.pop("teste"))  # o Teste de Ponto de Partida mora no Comece aqui
     estrutura = [c, modulo1.gerar(), modulo2.gerar(), modulo3.gerar(), m4]
+    # Módulos 5 a 12: entram conforme os arquivos existem.
+    for n in range(5, 13):
+        if os.path.exists(os.path.join(AQUI, f"modulo{n}.py")):
+            estrutura.append(importlib.import_module(f"modulo{n}").gerar())
     json.dump(estrutura, open(os.path.join(AQUI, "estrutura.json"), "w"), ensure_ascii=False, indent=1)
     n_ex = sum(it.get("exercicios", 0) for m in estrutura for f in m["fases"] for it in f["itens"])
     n_aulas = sum(len(f["itens"]) for m in estrutura for f in m["fases"])

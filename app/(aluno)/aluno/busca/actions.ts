@@ -1,5 +1,6 @@
 "use server";
 
+import { abertoNoPortal, getAcessoPortal } from "@/lib/portal-acesso";
 import { createClient } from "@/lib/supabase/server";
 
 export type ResultadoBusca = {
@@ -21,7 +22,9 @@ export async function buscarMateriais(termo: string): Promise<ResultadoBusca[]> 
     .order("titulo")
     .limit(20);
 
-  return (data ?? []).map((m) => ({
+  const { data: auth } = await supabase.auth.getUser();
+  const acesso = auth.user ? await getAcessoPortal(supabase, auth.user.id) : null;
+  return (data ?? []).filter((m) => abertoNoPortal(acesso, m.id)).map((m) => ({
     id: m.id,
     titulo: m.titulo,
     tipo: m.tipo,

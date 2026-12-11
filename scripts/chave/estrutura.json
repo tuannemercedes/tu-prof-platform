@@ -236,7 +236,7 @@
       "tipo": "missao",
       "titulo": "Missão Chave · 30 segundos sobre você",
       "url": null,
-      "enunciado": "Grave um áudio de 30 segundos: cumprimento, nome, de onde é, onde mora e «mucho gusto». Envie aqui.\n\nVersão profissional: A sua linha de abertura. Escreva como você se apresentaria no início de uma call com um cliente novo: cumprimento, nome, cidade e «encantado/encantada». Depois, a versão com usted para perguntar o nome dele.",
+      "enunciado": "Grave um áudio de 30 segundos: cumprimento, nome, de onde é, onde mora e «mucho gusto». Envie aqui. É a Missão de destaque do módulo; ela volta no Checkpoint.\n\nVersão profissional: A sua linha de abertura. Escreva como você se apresentaria no início de uma call com um cliente novo: cumprimento, nome, cidade e «encantado/encantada». Depois, a versão com usted para perguntar o nome dele.",
       "entrega": "audio_texto"
      }
     ]
@@ -1711,6 +1711,3129 @@
      {
       "tipo": "video",
       "titulo": "Vídeo · Fechamento da Base: o Club, o Portal e a Ampliação",
+      "url": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Módulo 5 · Contar o que aconteceu",
+  "descricao": "Abre a Ampliação. A volta de Oaxaca e um cliente em Madri: o indefinido, os irregulares, o pretérito perfecto, Espanha × América, experiências, viagens, marcar o tempo, sequenciar e reagir a uma história.",
+  "capa": "/capas-prontas/presenting.jpg",
+  "fases": [
+   {
+    "titulo": "Boas-vindas à Ampliação",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 0A · Abertura da Ampliação",
+      "url": null
+     },
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 0B · A volta de Oaxaca",
+      "url": null
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 1 · Ayer trabajé: o passado mais usado",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ayer trabajé: o passado mais usado",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m5/a01-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m5/a01-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O meu dia de ontem",
+      "url": null,
+      "enunciado": "Escreva seis frases sobre o seu dia de ontem com verbos regulares: a que horas chegou, com quem falou, o que comeu, o que comprou, quando voltou para casa. Marque o acento em todas.\n\nVersão profissional: A minha semana de trabalho. Escreva o resumo da sua última semana de trabalho para um gestor da Colômbia: «El lunes presenté…, el miércoles terminamos…, el viernes enviamos…».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 2 · Fui, tuve, hice: os irregulares essenciais",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Fui, tuve, hice: os irregulares essenciais",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m5/a02-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m5/a02-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O último lugar que visitei",
+      "url": null,
+      "enunciado": "Grave um áudio de um minuto sobre o último lugar que você visitou: onde foi, como foi, o tempo que fez, o que você teve que fazer e o que não pôde fazer. Pelo menos cinco irregulares.\n\nVersão profissional: A última viagem de trabalho. Grave como foi a sua última viagem de trabalho ou o último evento da sua área: «Fui a…, estuve dos días, tuve tres reuniones, hice una presentación…».",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 3 · Hoy he trabajado: o pretérito perfecto",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Hoy he trabajado: o pretérito perfecto",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m5/a03-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m5/a03-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O balanço de hoje",
+      "url": null,
+      "enunciado": "No fim do dia, escreva o seu «balanço de hoje» com cinco frases no pretérito perfecto: o que você fez, o que leu, com quem falou, o que resolveu e o que ainda não fez.\n\nVersão profissional: O resumo semanal para a Espanha. Escreva o resumo semanal para um cliente da Espanha: «Esta semana hemos terminado…, hemos tenido…, todavía no hemos recibido…».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Pronúncia em Foco · D suave, B e V",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · D suave, B e V",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios de escuta (10)",
+      "url": "/chave/m5/pronuncia-exercicios.html",
+      "exercicios": 10
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 4 · Espanha e América: qual passado escolher",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Espanha e América: qual passado escolher",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m5/a04-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m5/a04-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O meu dia, duas versões",
+      "url": null,
+      "enunciado": "Escreva o seu dia de hoje duas vezes: uma versão como diria o Javier, em Madri, e outra como diria o Diego, na Cidade do México. Depois escolha qual vai ser a sua.\n\nVersão profissional: O mesmo update, dois lados do oceano. Escreva o mesmo update curto de projeto para uma equipe em Madri e para outra em Bogotá, ajustando o passado e o tratamento (vosotros × ustedes).",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 5 · Contar o fim de semana: os ajustes do passado",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Contar o fim de semana: os ajustes do passado",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m5/a05-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m5/a05-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O meu último fim de semana",
+      "url": null,
+      "enunciado": "Escreva o seu último fim de semana em oito frases, usando pelo menos dois verbos de cada grupo da aula. Poste na comunidade e responda a um colega com uma pergunta no passado.\n\nVersão profissional: A reunião difícil. Escreva o resumo de uma reunião difícil: o que o cliente pidió, o que a equipe explicó, quem prefirió outra opção e como ela empezó e terminó.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 6 · Ya, todavía, alguna vez: experiências",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ya, todavía, alguna vez: experiências",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m5/a06-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m5/a06-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · ¿Alguna vez has…?",
+      "url": null,
+      "enunciado": "Escreva cinco perguntas «¿Alguna vez has…?» e poste na comunidade. Responda às de dois colegas, sempre com o detalhe no indefinido.\n\nVersão profissional: A pergunta da entrevista. Prepare a resposta para «¿Ha trabajado alguna vez con equipos internacionales?»: uma frase de experiência no perfecto e duas de detalhe no indefinido.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aprender a Aprender · O platô e a falta de tempo",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · O platô do intermediário",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "O platô e a falta de tempo",
+      "url": "/chave/m5/aprender-a-aprender.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 7 · Narrar uma viagem: do voo à volta",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Narrar uma viagem: do voo à volta",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m5/a07-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m5/a07-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Uma viagem em quatro partes",
+      "url": null,
+      "enunciado": "Grave um áudio de um minuto contando uma viagem que você fez, com as quatro partes: ida, hospedagem, passeio e volta. Use pelo menos quedarse, conocer e tardar.\n\nVersão profissional: A última viagem de trabalho. Conte a sua última viagem de trabalho para um colega da Argentina: o voo, onde ficou, quem conheceu, o que aproveitou para fazer e como foi a volta.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 8 · Hace, desde, durante: marcar o tempo",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Hace, desde, durante: marcar o tempo",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m5/a08-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m5/a08-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · A minha linha do tempo",
+      "url": null,
+      "enunciado": "Escreva a sua linha do tempo em seis frases: quando nasceu, desde quando mora onde mora, há quanto tempo trabalha onde trabalha, um lugar onde viveu ou estudou durante um tempo e há quanto tempo estuda espanhol.\n\nVersão profissional: A minha trajetória. Escreva o resumo da sua trajetória para um perfil em espanhol ou para responder «Cuénteme de su experiencia»: «Trabajo en… desde hace…; antes, trabajé durante… en…».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 9 · Primero, luego, al final: sequenciar uma história",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Primero, luego, al final: sequenciar uma história",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m5/a09-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m5/a09-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Um imprevisto",
+      "url": null,
+      "enunciado": "Grave um áudio de até dois minutos contando um imprevisto que você viveu: um voo perdido, uma chave esquecida, um susto. Use pelo menos seis conectores e nenhum «aí».\n\nVersão profissional: O relato de incidente. Conte um problema que aconteceu num projeto e como a equipe resolveu: «Al principio…, de repente…, entonces…, al final…». É o formato de relato de incidente que gestores pedem em reuniões.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 10 · ¿En serio?, ¡qué bien!: reagir a uma história",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · ¿En serio?, ¡qué bien!: reagir a uma história",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m5/a10-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m5/a10-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Reagir aos colegas",
+      "url": null,
+      "enunciado": "Na comunidade, ouça os áudios de imprevistos que os colegas gravaram na Aula 9. Responda a três deles com uma reação e uma pergunta diferente em cada um.\n\nVersão profissional: Escuta ativa na reunião. Escreva como você reagiria a três notícias de um colega estrangeiro (um cliente novo, um atraso, uma promoção) com uma reação adequada ao trabalho e uma pergunta de acompanhamento.",
+      "entrega": "feito"
+     }
+    ]
+   },
+   {
+    "titulo": "Imersão Cultural · Espanha",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Espanha e o espanhol de Madri (8)",
+      "url": "/chave/m5/imersao.html",
+      "exercicios": 8
+     }
+    ]
+   },
+   {
+    "titulo": "Revisão Inteligente",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · O diário de viagem da Camila",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Caça aos erros e quiz (16)",
+      "url": "/chave/m5/revisao-quiz.html",
+      "exercicios": 16
+     },
+     {
+      "tipo": "html",
+      "titulo": "Semáforo: o que rever",
+      "url": "/chave/m5/revisao-semaforo.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Checkpoint · Meu último fim de semana",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Checkpoint: meu último fim de semana",
+      "url": "/chave/m5/checkpoint.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Entregar o Checkpoint do Módulo 5",
+      "url": null,
+      "enunciado": "Escreva aqui o relato de cerca de 100 palavras sobre o seu último fim de semana, nas cinco partes (abertura, sábado, domingo, experiência e fechamento com uma pergunta). Se quiser, grave também a versão em áudio, de até dois minutos, sem ler.\n\nVersão profissional: Na sua semana de trabalho. Se preferir, conte a sua última semana de trabalho para um colega estrangeiro: o que fez, um imprevisto, uma experiência e uma pergunta no fim.",
+      "entrega": "audio_texto",
+      "conclui_modulo": true
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão de destaque · A melhor viagem da minha vida",
+      "url": null,
+      "enunciado": "Grave um áudio de dois minutos sobre a melhor viagem da sua vida: para onde, com quem, o que aconteceu de inesperado e como terminou. Os áudios escolhidos pela equipe aparecem no boletim da comunidade, com a sua autorização.",
+      "entrega": "audio"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Módulo 6 · Descrever como era",
+  "descricao": "O Casa Común faz dez anos e o Javier vem de Madri: o imperfecto, antes e agora, cenário e ação, um caso de trabalho, descrever pessoas e lugares, comparar, superlativos, gostos no passado e relatar um problema.",
+  "capa": "/capas-prontas/status.jpg",
+  "fases": [
+   {
+    "titulo": "Boas-vindas",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 0 · Os dez anos do Casa Común",
+      "url": null
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 1 · Cuando era niña: o pretérito imperfecto",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Cuando era niña: o pretérito imperfecto",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m6/a01-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m6/a01-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Como era a minha vida",
+      "url": null,
+      "enunciado": "Escolha uma foto sua de infância, se quiser, e escreva seis frases sobre como era a sua vida nessa época: onde morava, com quem, como você era, o que gostava de fazer e o que fazia nos fins de semana.\n\nVersão profissional: O meu primeiro emprego. Descreva o seu primeiro emprego como era: «En mi primer trabajo, trabajaba en…, tenía un jefe que…, mi equipo era…, ganaba poco pero aprendía mucho».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 2 · Antes e agora: hábitos do passado",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Antes e agora: hábitos do passado",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m6/a02-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m6/a02-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Um lugar que mudou",
+      "url": null,
+      "enunciado": "Tire duas fotos, ou procure duas imagens, de um lugar da sua cidade que mudou muito. Escreva cinco frases de antes e cinco de agora, com había, solía e ya no.\n\nVersão profissional: A empresa antes e agora. Compare a sua empresa ou o seu setor antes e agora: «Antes había reuniones presenciales todos los días; ahora solemos…; ya no usamos…». Esse antes e depois aparece muito em apresentações de mudança e de resultados.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 3 · Cenário e ação: imperfecto ou indefinido",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Cenário e ação: imperfecto ou indefinido",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m6/a03-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m6/a03-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Como eu conheci…",
+      "url": null,
+      "enunciado": "Grave um áudio de um minuto contando como você conheceu alguém importante na sua vida ou como chegou ao lugar onde trabalha hoje. Primeiro o cenário, depois os fatos, com pelo menos uma frase «estaba… cuando…».\n\nVersão profissional: Como consegui o meu emprego. Conte como você conseguiu o seu emprego atual: «Trabajaba en…, buscaba algo nuevo y un día vi el anuncio…».",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 4 · Uma situação vivida no trabalho: contexto, ação, resultado",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Uma situação vivida no trabalho: contexto, ação, resultado",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m6/a04-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m6/a04-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O meu caso em quatro partes",
+      "url": null,
+      "enunciado": "Escreva o seu caso em quatro partes: uma situação difícil que você viveu no trabalho e resolveu. Depois grave em áudio, sem ler, em até um minuto e meio.\n\nVersão profissional: Um segundo caso. Esta Missão já é profissional. Para ir além, prepare um segundo caso para a pergunta «Cuénteme de un logro del que esté orgulloso», com o mesmo formato.",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 5 · Descrever pessoas: aparência e personalidade",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Descrever pessoas: aparência e personalidade",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m6/a05-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m6/a05-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Uma pessoa importante",
+      "url": null,
+      "enunciado": "Descreva em seis frases uma pessoa importante na sua vida: como ela é por fora, como é de personalidade e o que costuma usar. Poste na comunidade sem dizer quem é; os colegas fazem uma pergunta cada.\n\nVersão profissional: Um colega que admiro. Descreva um colega ou um gestor que você admira para alguém que vai conhecê-lo: aparência para reconhecê-lo numa reunião presencial e três características profissionais.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Pronúncia em Foco · Ligação e entonação",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ligação e entonação",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios de escuta (10)",
+      "url": "/chave/m6/pronuncia-exercicios.html",
+      "exercicios": 10
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 6 · Descrever lugares e cidades: como é e como era",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Descrever lugares e cidades: como é e como era",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m6/a06-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m6/a06-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · A cidade onde cresci (destaque)",
+      "url": null,
+      "enunciado": "Missão de destaque do módulo, com prazo de 48 horas. Grave um áudio de dois minutos descrevendo a cidade ou o bairro onde você cresceu, como era: como eram as ruas, o que havia, como era a vida, o que as pessoas costumavam fazer. Termine com uma frase sobre como está hoje.\n\nVersão profissional: A cidade da sede. Descreva a cidade onde fica a sede da sua empresa para um colega estrangeiro que vai visitá-la: como é, como está hoje, o bairro do escritório e onde há bons lugares para almoçar.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aprender a Aprender · Pensar em espanhol",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Pensar em espanhol",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Pensar em espanhol",
+      "url": "/chave/m6/aprender-a-aprender.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 7 · Más que, tan como: comparar",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Más que, tan como: comparar",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m6/a07-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m6/a07-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · A minha cidade e uma cidade hispânica",
+      "url": null,
+      "enunciado": "Escreva uma comparação de oito frases entre a sua cidade e uma cidade hispânica que você conhece ou gostaria de conhecer: tamanho, custo de vida, trânsito, comida e ritmo de trabalho. Use as cinco estruturas e pelo menos dois irregulares.\n\nVersão profissional: Duas opções para uma decisão. Compare duas opções para uma decisão do seu trabalho, como dois fornecedores, duas ferramentas ou dois planos: «El proveedor A es más barato que el B, pero no es tan rápido…». É a base de qualquer recomendação numa reunião.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 8 · El mejor, el peor: superlativos",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · El mejor, el peor: superlativos",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m6/a08-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m6/a08-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O meu guia da cidade",
+      "url": null,
+      "enunciado": "Faça o seu «guia pessoal» da sua cidade para um visitante hispano: o melhor restaurante, o lugar mais bonito, o bairro mais animado, o prato mais típico e o que é lo más importante saber. Poste na comunidade.\n\nVersão profissional: O nosso produto mais importante. Apresente o produto ou serviço mais importante da sua empresa a um cliente hispano: «Es nuestro producto más vendido, el más completo del mercado, y lo mejor es que…».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 9 · Me gustaba, me molestaba: gostos no passado",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Me gustaba, me molestaba: gostos no passado",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m6/a09-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m6/a09-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Uma mudança na minha vida",
+      "url": null,
+      "enunciado": "Grave um áudio de um minuto sobre uma mudança importante na sua vida, como uma cidade nova, um emprego novo ou um filho: o que agradava, o que incomodava, o que era difícil no começo e o que já não importa.\n\nVersão profissional: A retrospectiva do projeto. Dê um feedback sobre um projeto encerrado: «Nos gustó…, nos preocupaba…, al cliente le pareció…, al equipo le costó…». É o formato das reuniões de retrospectiva.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 10 · Relatar um problema: o que estava acontecendo e o que aconteceu",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Relatar um problema: o que estava acontecendo e o que aconteceu",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m6/a10-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m6/a10-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Um problema real",
+      "url": null,
+      "enunciado": "Pense num problema real que aconteceu com você: um voo, uma entrega, um aparelho. Grave o relato oral em quatro movimentos e depois escreva a versão em e-mail, com até 80 palavras.\n\nVersão profissional: O e-mail de incidente. Escreva o e-mail de incidente que você mandaria a um cliente hispano depois de um atraso ou de uma falha: desculpas, o que aconteceu, o que já foi resolvido e o próximo passo.",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Imersão Cultural · Peru",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Peru e o espanhol de Lima (8)",
+      "url": "/chave/m6/imersao.html",
+      "exercicios": 8
+     }
+    ]
+   },
+   {
+    "titulo": "Revisão Inteligente",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · «Casa Común: antes y ahora»",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Boletim e quiz (16)",
+      "url": "/chave/m6/revisao-quiz.html",
+      "exercicios": 16
+     },
+     {
+      "tipo": "html",
+      "titulo": "Semáforo: o que rever",
+      "url": "/chave/m6/revisao-semaforo.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Checkpoint · Minha vida há dez anos e hoje",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Checkpoint: minha vida há dez anos e hoje",
+      "url": "/chave/m6/checkpoint.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Entregar o Checkpoint do Módulo 6",
+      "url": null,
+      "enunciado": "Grave um áudio de até dois minutos sobre como era a sua vida há dez anos e como é hoje, nas cinco partes: há dez anos, um hábito, um momento («estaba… cuando…»), hoje (com uma comparação) e uma avaliação.\n\nVersão profissional: A sua carreira, antes e agora. Se preferir, conte como era a sua vida profissional há dez anos e como é hoje: o primeiro emprego, um hábito da época, o momento em que algo mudou e o que você prefere hoje.",
+      "entrega": "audio",
+      "conclui_modulo": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Módulo 7 · Explicar como funciona",
+  "descricao": "A empresa do Javier abre operação no México e a Camila explica tudo à Renata: pronomes combinados, imperativo negativo, o se impessoal, processos, apps, regras, o futuro simples, causa e consequência, por e para e o tutorial.",
+  "capa": "/capas-prontas/pronta-ondas.jpg",
+  "fases": [
+   {
+    "titulo": "Boas-vindas",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 0 · A notícia do Javier",
+      "url": null
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 1 · Se lo explico: pronomes combinados",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Se lo explico: pronomes combinados",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m7/a01-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m7/a01-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Respostas com dois pronomes",
+      "url": null,
+      "enunciado": "Escreva oito perguntas e respostas curtas sobre o que você entregou, enviou ou explicou a alguém nesta semana, respondendo sempre com dois pronomes: «¿Le enviaste el contrato a tu jefe? Sí, se lo envié el martes».\n\nVersão profissional: O status do projeto. Responda a cinco perguntas de status de um gestor hispano sobre entregas do seu projeto, só com respostas curtas: «¿Ya le mandaste el presupuesto a Lima? Sí, se lo mandé esta mañana».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 2 · Haz, no hagas: instruções completas",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Haz, no hagas: instruções completas",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m7/a02-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m7/a02-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Dez dicas para a minha cidade",
+      "url": null,
+      "enunciado": "Escreva dez dicas para alguém que vai morar na sua cidade: cinco afirmativas e cinco negativas, com pelo menos três pronomes. «Visita el centro el domingo; no lo visites el lunes, porque los museos cierran».\n\nVersão profissional: O faça e não faça da reunião. Escreva o «faça e não faça» de uma reunião com o seu maior cliente, para um colega novo: cinco instruções com tú e as mesmas cinco com usted, como se fossem para um diretor.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Pronúncia em Foco · A sílaba forte",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · A sílaba forte",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios de escuta (10)",
+      "url": "/chave/m7/pronuncia-exercicios.html",
+      "exercicios": 10
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 3 · Se dice, se usa: o se impessoal",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Se dice, se usa: o se impessoal",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m7/a03-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m7/a03-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Um manual cultural do Brasil",
+      "url": null,
+      "enunciado": "Escreva um «manual cultural» do Brasil para um colega hispano, com oito frases com «se»: horários, cumprimentos, refeições, pontualidade, como se fala com o chefe.\n\nVersão profissional: Um processo interno. Explique, com «se», como funciona um processo interno da sua empresa: «Primero se abre una solicitud, se adjuntan los documentos y se espera la aprobación».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 4 · Explicar um processo passo a passo",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Explicar um processo passo a passo",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m7/a04-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m7/a04-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Um processo em seis etapas",
+      "url": null,
+      "enunciado": "Escolha um processo do seu dia a dia, como renovar um documento, organizar uma viagem ou fazer compras do mês, e explique em seis etapas, com seis conectores diferentes. Depois grave em áudio.\n\nVersão profissional: Um processo da minha área. Explique um processo da sua área para um colega novo de outro país: como se aprova um orçamento, como se contrata um fornecedor, como se publica um conteúdo. Até um minuto e meio.",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 5 · Como funciona: aparelhos, apps e serviços",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Como funciona: aparelhos, apps e serviços",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m7/a05-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m7/a05-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Um aplicativo que uso todo dia",
+      "url": null,
+      "enunciado": "Grave um áudio de um minuto explicando como usar um aplicativo que você usa todo dia, como o do banco, de transporte ou de entrega, para um amigo hispano que acabou de chegar ao Brasil.\n\nVersão profissional: Uma ferramenta da empresa. Explique a um colega de outro país como acessar e usar uma ferramenta da sua empresa (CRM, intranet, sistema de chamados): como entrar, onde clicar, o que não fazer e a quem pedir ajuda.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 6 · Regras e normas: se puede, está prohibido",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Regras e normas: se puede, está prohibido",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m7/a06-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m7/a06-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · As normas da casa",
+      "url": null,
+      "enunciado": "Escreva as «normas da casa» de um lugar que você conhece bem, como o seu prédio, a sua academia ou a sua casa para visitas: oito normas, com pelo menos uma de cada grau.\n\nVersão profissional: Três políticas da empresa. Explique a um colega estrangeiro três políticas reais da sua empresa (home office, viagens, reembolsos, segurança da informação), com o que se pode, o que é obrigatório e o que não é necessário.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 7 · Mañana lloverá: o futuro simples",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Mañana lloverá: o futuro simples",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m7/a07-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m7/a07-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Carta para daqui a um ano",
+      "url": null,
+      "enunciado": "Escreva a sua «carta para daqui a um ano»: oito frases no futuro simples sobre onde estará, o que fará e o que terá conseguido em espanhol. Use pelo menos quatro irregulares. Guarde para reler no fim da formação.\n\nVersão profissional: O slide de próximos passos. Escreva o slide «Próximos pasos» de um projeto seu: cinco frases no futuro simples, com datas e responsáveis. «En enero, el equipo de TI hará las pruebas…».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 8 · Porque, por eso, así que: causa e consequência",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Porque, por eso, así que: causa e consequência",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m7/a08-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m7/a08-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Uma decisão importante",
+      "url": null,
+      "enunciado": "Explique uma decisão importante que você tomou, como mudar de emprego, de cidade ou de curso: duas causas e duas consequências, com quatro conectores diferentes. Grave em áudio.\n\nVersão profissional: O prazo que mudou. Escreva um e-mail de até 100 palavras explicando a um cliente hispano por que um prazo mudou: causa com «debido a», consequência com «por lo tanto», e o próximo passo no futuro simples.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 9 · Por e para: o primeiro contraste",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Por e para: o primeiro contraste",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m7/a09-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m7/a09-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O plano de uma viagem",
+      "url": null,
+      "enunciado": "Escreva o plano de uma viagem real ou imaginária em oito frases, usando por e para pelo menos quatro vezes cada: para onde vai, para quê, por quanto pagou, por onde vai passar, para quando precisa voltar.\n\nVersão profissional: A organização de uma entrega. Escreva a mensagem de organização de uma entrega: para quem é o material, para quando é, por qual meio será enviado, por que houve mudança e o que é preciso para aprovar.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aprender a Aprender · Ensinar para aprender",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ensinar para aprender",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ensinar para aprender",
+      "url": "/chave/m7/aprender-a-aprender.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 10 · Ensinar algo que você sabe fazer: o tutorial",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ensinar algo que você sabe fazer: o tutorial",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m7/a10-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m7/a10-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O meu tutorial (destaque)",
+      "url": null,
+      "enunciado": "Missão de destaque do módulo, com prazo de 48 horas. Grave um tutorial em vídeo ou áudio, de até dois minutos, ensinando uma receita típica da sua família ou da sua região, nas cinco partes: anúncio, materiais, passos, cuidados e resultado. Mostre as mãos e os materiais, se quiser.\n\nVersão profissional: Um tutorial do trabalho. Grave o tutorial de uma tarefa do seu trabalho para um colega novo de outro país: como montar um relatório, como abrir um chamado, como preparar uma apresentação. Mesmas cinco partes, até dois minutos.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Imersão Cultural · Chile",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Chile e o espanhol de Santiago (8)",
+      "url": "/chave/m7/imersao.html",
+      "exercicios": 8
+     }
+    ]
+   },
+   {
+    "titulo": "Revisão Inteligente",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · O guia de boas-vindas da Renata",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Caça aos erros e quiz (16)",
+      "url": "/chave/m7/revisao-quiz.html",
+      "exercicios": 16
+     },
+     {
+      "tipo": "html",
+      "titulo": "Semáforo: o que rever",
+      "url": "/chave/m7/revisao-semaforo.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Checkpoint · Instruções para quem nunca usou",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Checkpoint: instruções para quem nunca usou",
+      "url": "/chave/m7/checkpoint.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Entregar o Checkpoint do Módulo 7",
+      "url": null,
+      "enunciado": "Escreva aqui as instruções, de cerca de 120 palavras, para alguém que vai usar algo pela primeira vez, nas cinco partes: para que serve, antes de começar, passo a passo, cuidados e resultado. Se quiser, grave também a versão em áudio.\n\nVersão profissional: Uma ferramenta do trabalho. Se preferir, escreva as instruções de uma ferramenta ou de um processo do seu trabalho para um colega novo de outro país, sem dados confidenciais.",
+      "entrega": "audio_texto",
+      "conclui_modulo": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Módulo 8 · Opinar e aconselhar",
+  "descricao": "Fecha a Ampliação. Três decisões no Casa Común: dar opinião, concordar e discordar, o subjuntivo sem medo, desejos, votos, dúvida, emoções, conselhos com condicional, pero e sino e o debate. Termina com o Desafio da Ampliação.",
+  "capa": "/capas-prontas/negociar.jpg",
+  "fases": [
+   {
+    "titulo": "Boas-vindas",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 0 · «¿Y tú qué opinas?»",
+      "url": null
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 1 · Creo que: dar opinião",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Creo que: dar opinião",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m8/a01-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m8/a01-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · A minha opinião",
+      "url": null,
+      "enunciado": "Escolha um tema atual da sua cidade ou do seu país e grave um áudio de um minuto com a sua opinião e dois motivos. Use três estruturas diferentes de opinião.\n\nVersão profissional: A opinião na reunião. Dê a sua opinião, como numa reunião, sobre uma decisão real da sua área: uma ferramenta nova, uma mudança de processo, um fornecedor. Comece com «a mi modo de ver» ou «desde mi punto de vista».",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 2 · Estoy de acuerdo, no del todo: concordar e discordar",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Estoy de acuerdo, no del todo: concordar e discordar",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m8/a02-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m8/a02-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Concordar e discordar dos colegas",
+      "url": null,
+      "enunciado": "Na comunidade, ouça a Missão da Aula 1 de dois colegas e responda em áudio: concorde em parte com um e discorde com educação do outro, sempre com um motivo.\n\nVersão profissional: Discordar do diretor. Escreva como você discordaria, com respeito, de um diretor que propõe cortar o orçamento do seu projeto pela metade: reconheça, discorde, dê dois motivos e proponha uma alternativa.",
+      "entrega": "feito"
+     }
+    ]
+   },
+   {
+    "titulo": "Pronúncia em Foco · Ênfase e tom",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ênfase e tom",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios de escuta (10)",
+      "url": "/chave/m8/pronuncia-exercicios.html",
+      "exercicios": 10
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 3 · O subjuntivo sem medo: como se forma",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · O subjuntivo sem medo: como se forma",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m8/a03-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m8/a03-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O meu quadro do subjuntivo",
+      "url": null,
+      "enunciado": "Monte o seu quadro do subjuntivo: dez verbos que você mais usa no trabalho, com as cinco pessoas. Depois escreva cinco frases com «quiero que» sobre o que você quer que aconteça nesta semana.\n\nVersão profissional: Os subjuntivos de um e-mail. Releia um e-mail que você recebeu de um gestor ou cliente em português e marque os subjuntivos («peço que envie», «é importante que confirme»). Traduza três dessas frases para o espanhol.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 4 · Quiero que, es importante que: desejos e necessidades",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Quiero que, es importante que: desejos e necessidades",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m8/a04-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m8/a04-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O apartamento que eu quero",
+      "url": null,
+      "enunciado": "Imagine que você vai alugar um apartamento numa cidade hispana. Escreva para a imobiliária oito frases com o que você quer, prefere e precisa que o apartamento tenha e que o proprietário faça.\n\nVersão profissional: O briefing para um fornecedor. Escreva o briefing de um projeto para um fornecedor hispano, com seis frases: «Queremos que…, es importante que…, necesitamos que…, les pido que…».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 5 · Ojalá, espero que: esperanças e votos",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ojalá, espero que: esperanças e votos",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m8/a05-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m8/a05-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Os meus «ojalás»",
+      "url": null,
+      "enunciado": "Escreva a sua lista de «ojalás» para o próximo ano: oito frases com ojalá ou espero que, sobre você, a sua família, o seu trabalho e o seu espanhol.\n\nVersão profissional: A mensagem de fim de ano. Escreva a mensagem de fim de ano para um cliente hispano: agradecimento pelo ano, dois votos com «que» ou «espero que» e um desejo para o próximo projeto juntos.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 6 · No creo que: dúvida e negação",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · No creo que: dúvida e negação",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m8/a06-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m8/a06-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Verdades sobre aprender idiomas",
+      "url": null,
+      "enunciado": "Escolha cinco «verdades» que as pessoas repetem sobre aprender idiomas («adulto não aprende», «precisa morar fora») e responda a cada uma com a sua posição: «creo que…» ou «no creo que…», com um motivo.\n\nVersão profissional: Certezas e dúvidas da meta. Analise uma meta da sua área para o próximo trimestre: três frases de certeza («estoy seguro de que…») e três de dúvida («dudo que…», «no creo que…», «es posible que…»).",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 7 · Me alegra que, me preocupa que: emoções",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Me alegra que, me preocupa que: emoções",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m8/a07-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m8/a07-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Três notícias da semana",
+      "url": null,
+      "enunciado": "Grave um áudio de um minuto reagindo a três notícias reais da sua semana, do trabalho, da família ou do país, com três emoções diferentes.\n\nVersão profissional: O feedback em três frases. Escreva um feedback curto para um colega ou fornecedor hispano sobre uma entrega recente: o que alegra, o que preocupa e o que você propõe.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 8 · Yo que tú: conselhos com condicional",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Yo que tú: conselhos com condicional",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m8/a08-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m8/a08-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Três conselhos (destaque)",
+      "url": null,
+      "enunciado": "Missão de destaque do módulo, com prazo de 48 horas. Grave um áudio de até dois minutos dando três conselhos a um amigo que vai morar em outro país: um prático, um sobre trabalho e um sobre como se adaptar. Use três formas diferentes de aconselhar.\n\nVersão profissional: Os primeiros 90 dias. Um colega hispano vai assumir uma função nova na sua empresa. Grave três conselhos para os primeiros 90 dias dele: com quem conversar, o que evitar e o que fazer primeiro.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 9 · Aunque, sin embargo, pero, sino: contrastar ideias",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Aunque, sin embargo, pero, sino: contrastar ideias",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m8/a09-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m8/a09-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O balanço do meu ano",
+      "url": null,
+      "enunciado": "Faça o balanço do seu ano em oito frases, usando pelo menos seis conectores da aula: o que foi difícil, o que foi bom, o que você esperava e o que aconteceu de verdade.\n\nVersão profissional: O balanço do ano no relatório. Escreva o parágrafo «Balance del año» de um relatório para a sua liderança: resultados, um ponto de atenção com «sin embargo», uma correção com «no… sino…» e uma conquista com «a pesar de».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 10 · Debater um tema do dia a dia: a assembleia",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Debater um tema do dia a dia: a assembleia",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m8/a10-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m8/a10-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · A minha intervenção na assembleia",
+      "url": null,
+      "enunciado": "Você é membro do Casa Común. Grave a sua intervenção na assembleia sobre os cachorros, a favor ou contra, em até um minuto e meio, com as cinco partes. Depois responda ao áudio de um colega que escolheu o lado oposto, com uma concessão.\n\nVersão profissional: A intervenção na reunião. Grave a sua intervenção numa reunião sobre um tema real da sua empresa (trabalho híbrido, nova ferramenta, mudança de processo), com posição, dois argumentos, um dado, uma concessão e uma proposta.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aprender a Aprender · Errar na frente dos outros",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Errar na frente dos outros",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Errar na frente dos outros",
+      "url": "/chave/m8/aprender-a-aprender.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Imersão Cultural · O Caribe hispano",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "O espanhol do Caribe (8)",
+      "url": "/chave/m8/imersao.html",
+      "exercicios": 8
+     }
+    ]
+   },
+   {
+    "titulo": "Revisão Inteligente",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · A ata da assembleia",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Caça aos erros e quiz (16)",
+      "url": "/chave/m8/revisao-quiz.html",
+      "exercicios": 16
+     },
+     {
+      "tipo": "html",
+      "titulo": "Semáforo: o que rever",
+      "url": "/chave/m8/revisao-semaforo.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Checkpoint · Um texto de opinião",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Checkpoint: um texto de opinião",
+      "url": "/chave/m8/checkpoint.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Entregar o Checkpoint do Módulo 8",
+      "url": null,
+      "enunciado": "Escreva aqui o seu texto de opinião, de cerca de 120 palavras, nas cinco partes: o tema, um argumento a favor, um contra, a sua posição com uma concessão e uma recomendação. Se quiser, grave também a versão em áudio.\n\nVersão profissional: Um tema do seu trabalho. Se preferir, escreva sobre uma questão real da sua área: trabalho híbrido, uma ferramenta nova, uma mudança de processo.",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Desafio da Ampliação",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Desafio da Ampliação: as três partes",
+      "url": "/chave/m8/desafio-da-ampliacao.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Desafio da Ampliação · Parte 1 · Oral",
+      "url": null,
+      "enunciado": "Grave um áudio de até 5 minutos, sem ler, em três blocos: conte uma experiência vivida (cenário e fatos), explique um processo passo a passo e dê a sua opinião sobre um tema, com argumento, concessão e recomendação.",
+      "entrega": "audio",
+      "conclui_modulo": true
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Desafio da Ampliação · Parte 2 · Escrita",
+      "url": null,
+      "enunciado": "Escreva um e-mail de cerca de 150 palavras a um colega ou gestor hispano recomendando uma entre duas opções reais do seu trabalho: contexto, o que aconteceu, as duas opções comparadas, uma concessão e a recomendação final.",
+      "entrega": "texto"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Desafio da Ampliação · Parte 3 · Espelho",
+      "url": null,
+      "enunciado": "Grave de novo, em até dois minutos, a resposta a «¿Quién eres?», incluindo o que você fez no último ano. Depois ouça as três gravações, uma depois da outra: a do Comece aqui, a do Desafio da Base e a de agora.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Fechamento da Ampliação",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Fechamento da Ampliação: tudo em espanhol a partir de agora",
+      "url": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Módulo 9 · Precisão",
+  "descricao": "Abre o Aprofundamento, agora todo em espanhol. Javier convida a Camila para dirigir o escritório do México e a Valeria anota a «lista roja»: subjuntivo no futuro, finalidade, relativas, aunque, haya + particípio, ser e estar, por e para, verbos com preposição, a «a» pessoal e a revisão em quatro passadas.",
+  "capa": "/capas-prontas/correos.jpg",
+  "fases": [
+   {
+    "titulo": "Boas-vindas",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 0A · Bienvenido al Aprofundamento",
+      "url": null
+     },
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 0B · La propuesta de Javier",
+      "url": null
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 1 · Cuando llegues: o subjuntivo no futuro",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Cuando llegues: o subjuntivo no futuro",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m9/a01-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m9/a01-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Mis planes",
+      "url": null,
+      "enunciado": "Escribe ocho frases sobre tus planes para el próximo año con cuando, en cuanto, hasta que y antes de que («Cuando tenga vacaciones, voy a…»). Incluye dos frases de hábito, con indicativo, para comparar.\n\nVersão profissional: Los próximos pasos. Escribe el plan de los próximos pasos de un proyecto para un cliente: «En cuanto recibamos su aprobación, empezaremos… Cuando el equipo termine las pruebas, le enviaremos…».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 2 · Para que: finalidade",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Para que: finalidade",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m9/a02-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m9/a02-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · ¿Para qué lo hago?",
+      "url": null,
+      "enunciado": "Explica en un audio de un minuto para qué haces cinco cosas de tu rutina de estudio o de trabajo, y para qué les pides algo a otras personas. Usa «para» tres veces y «para que» tres veces.\n\nVersão profissional: El correo al proveedor. Escribe un correo pidiendo un documento a un proveedor, con la finalidad clara: «Le escribo para solicitar…, a fin de que nuestro equipo pueda…, con el objetivo de…».",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 3 · Busco a alguien que: orações relativas",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Busco a alguien que: orações relativas",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m9/a03-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m9/a03-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Lo ideal y lo real",
+      "url": null,
+      "enunciado": "Describe tu casa ideal, tu trabajo ideal y tu compañero de viaje ideal, con tres frases cada uno: «Quiero una casa que…». Después, describe tu casa, tu trabajo y un amigo reales, con indicativo.\n\nVersão profissional: El anuncio de la vacante. Escribe el anuncio de una vacante de tu área, en español, con cinco requisitos: «Buscamos a una persona que…, que tenga…, que sepa…». Revisa que no haya ningún requisito imposible.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 4 · Aunque llueva: concessão",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Aunque llueva: concessão",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m9/a04-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m9/a04-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Una decisión difícil",
+      "url": null,
+      "enunciado": "Graba un audio de un minuto sobre una decisión difícil que tomaste o que vas a tomar. Usa «aunque» con indicativo para los hechos y con subjuntivo para las posibilidades, además de «por más que» y «aun así».\n\nVersão profissional: La objeción del cliente. Responde a una objeción de un cliente con una concesión: «Aunque el precio es más alto, … Aunque surjan imprevistos, nos comprometemos a…».",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 5 · Que te haya ido bien: o perfecto de subjuntivo",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Que te haya ido bien: o perfecto de subjuntivo",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m9/a05-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m9/a05-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Tres respuestas",
+      "url": null,
+      "enunciado": "Responde por escrito a tres mensajes reales o imaginarios de esta semana: alguien que volvió de un viaje, alguien que tuvo un problema y alguien que logró algo. En cada respuesta, una frase con «haya» + participio.\n\nVersão profissional: El correo de seguimiento. Escribe un correo de seguimiento después de una reunión con un cliente: «Espero que la reunión le haya resultado útil. Me alegra que hayamos podido… En cuanto hayan revisado la propuesta, …».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 6 · Ser listo, estar listo: mudanças de sentido",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ser listo, estar listo: mudanças de sentido",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m9/a06-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m9/a06-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Ser y estar",
+      "url": null,
+      "enunciado": "Escribe diez frases, dos con cada uno de cinco adjetivos de la tabla: una con «ser» y otra con «estar». Que sean frases de tu vida real.\n\nVersão profissional: El perfil del candidato. Escribe un breve perfil de un candidato para un puesto en tu empresa, usando con precisión «es listo», «está interesado», «es seguro de sí mismo» y «está listo para…». Revisa que nada suene ambiguo.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 7 · Por e para: os casos difíceis",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Por e para: os casos difíceis",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m9/a07-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m9/a07-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Mi semana, con por",
+      "url": null,
+      "enunciado": "Escribe un mensaje a un amigo contándole tu semana con seis expresiones fijas de la aula: por ahora, por cierto, por lo visto, por si acaso, por lo menos y por suerte.\n\nVersão profissional: El estado del proyecto. Escribe el estado de un proyecto para tu jefe: lo que está hecho, lo que está por hacer, quién diseñó qué («fue diseñado por…»), y una nota con «por si acaso» y otra con «por cierto».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 8 · Pensar en, depender de: verbos com preposição",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Pensar en, depender de: verbos com preposição",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m9/a08-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m9/a08-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Sueños y recuerdos",
+      "url": null,
+      "enunciado": "Graba un audio de un minuto sobre tus sueños y tus recuerdos: con qué sueñas, de qué te acuerdas de tu infancia, en qué piensas antes de dormir, con quién cuentas siempre. Usa al menos seis verbos de la tabla.\n\nVersão profissional: Mi puesto. Escribe la descripción de tu puesto para tu perfil profesional: «Mi trabajo consiste en…, dependo de…, cuento con un equipo de…, asisto a…». Que no haya ni una preposición traducida.",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 9 · A pessoal e outros detalhes",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · A pessoal e outros detalhes",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m9/a09-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m9/a09-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Mis mensajes, con lupa",
+      "url": null,
+      "enunciado": "Toma tres mensajes que escribiste en español en el último mes, en la comunidad o en el trabajo, y búscales estos detalles: «a» personal, días, llegar a, partes del cuerpo, porcentajes y «hace». Anota lo que encontraste.\n\nVersão profissional: El resumen de la semana. Escribe un resumen de cinco líneas de tu última semana de trabajo con al menos dos personas, un día, un porcentaje y un tiempo pasado. Revísalo con la tabla antes de enviarlo.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Pronúncia em Foco · Nasales y L final",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Nasales y L final",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ejercicios de escucha (10)",
+      "url": "/chave/m9/pronuncia-exercicios.html",
+      "exercicios": 10
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 10 · Revisar o próprio texto: as quatro passadas",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Revisar o próprio texto: as quatro passadas",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m9/a10-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m9/a10-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Mi texto del Módulo 5, reescrito",
+      "url": null,
+      "enunciado": "Misión destacada del módulo. Recupera el texto que escribiste en el Checkpoint del Módulo 5, el relato de tu fin de semana (si no lo tienes, usa cualquier texto antiguo tuyo de la comunidad). Revísalo con las cuatro pasadas y reescríbelo con todo lo que sabes ahora. Envía las dos versiones, la antigua y la nueva, con una lista de lo que cambiaste. Tienes 48 horas.\n\nVersão profissional: Un correo real, antes y después. Aplica las cuatro pasadas a un correo real en español que tengas que enviar esta semana. Envía la versión de antes y la de después de la revisión.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aprender a Aprender · IA y correctores",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · IA y correctores",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "IA y correctores",
+      "url": "/chave/m9/aprender-a-aprender.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Imersão Cultural · El español en Estados Unidos",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "El español en Estados Unidos (8)",
+      "url": "/chave/m9/imersao.html",
+      "exercicios": 8
+     }
+    ]
+   },
+   {
+    "titulo": "Revisão Inteligente",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · La lista roja",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Lista roja, corrección y quiz (14)",
+      "url": "/chave/m9/revisao-quiz.html",
+      "exercicios": 14
+     },
+     {
+      "tipo": "html",
+      "titulo": "Semáforo: qué repasar",
+      "url": "/chave/m9/revisao-semaforo.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Checkpoint · Diez errores, diez explicaciones",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Checkpoint: el correo con diez errores",
+      "url": "/chave/m9/checkpoint.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Entregar o Checkpoint do Módulo 9",
+      "url": null,
+      "enunciado": "Escribe aquí el correo a Andrés corregido y, debajo, una línea por cada uno de los diez errores, con la regla que explica la corrección.\n\nVersão profissional: Versión ampliada. Si quieres, añade al final el correo reescrito en un registro más formal, para un director.",
+      "entrega": "texto",
+      "conclui_modulo": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Módulo 10 · Hipóteses e relatos",
+  "descricao": "A Sofía embarca para Madri, o Andrés entra na equipe e a primeira reunião com um cliente dá errado. Passado do passado, hipóteses com «si», imperfecto de subjuntivo, «si hubiera… habría…», discurso indireto, «como si», «ojalá hubiera» e uma história completa com idas e vindas no tempo.",
+  "capa": "/capas-prontas/pronta-globo.jpg",
+  "fases": [
+   {
+    "titulo": "Boas-vindas",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 0 · «¿Y si…?»",
+      "url": null
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 1 · Había terminado: o passado do passado",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Había terminado: o passado do passado",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m10/a01-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m10/a01-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Llegué tarde",
+      "url": null,
+      "enunciado": "Cuenta por escrito una vez que llegaste tarde a algo importante, o que alguien llegó tarde por ti. Usa al menos cuatro verbos en pluscuamperfecto: qué ya había pasado, qué nunca te había pasado, qué te habían dicho.\n\nVersão profissional: El contexto del problema. Explica a tu jefe el contexto de un problema: «Cuando me incorporé al proyecto, el equipo ya había cambiado el alcance dos veces y el cliente no había aprobado el presupuesto…».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 2 · Si tuviera tiempo: hipóteses",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Si tuviera tiempo: hipóteses",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m10/a02-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m10/a02-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Si pudiera vivir en…",
+      "url": null,
+      "enunciado": "Misión destacada del módulo (48 horas). Graba un audio de dos minutos: «Si pudiera vivir en cualquier país hispano, ¿dónde viviría y por qué?». Explica en qué ciudad, qué harías allí, cómo sería tu día y qué extrañarías de Brasil.\n\nVersão profissional: Una propuesta con hipótesis. Graba una propuesta para tu jefe con hipótesis: «Si tuviéramos un equipo en México, podríamos…; si el presupuesto fuera mayor, haríamos…; si el cliente acepta, empezamos en enero».",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 3 · O imperfecto de subjuntivo: formas e usos",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · O imperfecto de subjuntivo: formas e usos",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m10/a03-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m10/a03-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Lo que querían de mí",
+      "url": null,
+      "enunciado": "Escribe ocho frases sobre lo que tus padres o profesores querían, esperaban o te pedían cuando eras niño o niña: «Mis padres querían que yo estudiara…, mi profesora me pedía que…».\n\nVersão profissional: Pedir con delicadeza. Escribe un correo pidiendo algo con delicadeza, usando «me gustaría que» y «te agradecería que» + imperfecto de subjuntivo, por ejemplo, para cambiar una fecha o pedir más información.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 4 · Si hubiera sabido: o que poderia ter sido",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Si hubiera sabido: o que poderia ter sido",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m10/a04-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m10/a04-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Tres decisiones",
+      "url": null,
+      "enunciado": "Piensa en tres decisiones de tu vida y escribe qué habría pasado si hubieras elegido diferente. Al menos una frase con consecuencia en el presente: «Si no me hubiera mudado, ahora…».\n\nVersão profissional: Lecciones aprendidas. Escribe el apartado «Lecciones aprendidas» de un proyecto real: tres frases con «si hubiéramos…, habríamos…» y una propuesta para la próxima vez.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 5 · Habría ido: condicional composto",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Habría ido: condicional composto",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m10/a05-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m10/a05-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Hoy actuaría diferente",
+      "url": null,
+      "enunciado": "Graba un audio de un minuto sobre una situación de tu vida en la que hoy actuarías diferente: qué hiciste, qué habrías hecho, qué deberías haber hecho y qué aprendiste.\n\nVersão profissional: El análisis sin culpables. Conduce, en un audio, el análisis de un proyecto que no salió bien, sin acusar a nadie: empieza por «yo debería haber…», sigue con «habría sido mejor…» y termina con una propuesta.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 6 · Me dijo que: contar o que alguém disse",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Me dijo que: contar o que alguém disse",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m10/a06-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m10/a06-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Una conversación de esta semana",
+      "url": null,
+      "enunciado": "Piensa en una conversación importante de esta semana, con tu familia, un amigo o un colega. Escribe seis frases contando lo que dijo la otra persona, con al menos tres verbos introductorios diferentes.\n\nVersão profissional: El resumen para quien no estuvo. Escribe el resumen de una reunión para alguien que no estuvo: lo que dijo el cliente o el jefe, con «comentó que», «aclaró que», «aseguró que», y lo que se decidió.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aprender a Aprender · Shadowing",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Shadowing",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Shadowing: hablar en sombra",
+      "url": "/chave/m10/aprender-a-aprender.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 7 · Me pidió que: pedidos e perguntas relatados",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Me pidió que: pedidos e perguntas relatados",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m10/a07-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m10/a07-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Mi primer día",
+      "url": null,
+      "enunciado": "Recuerda tu primer día en un trabajo o en un curso. Escribe cinco cosas que te pidieron o te recomendaron y tres preguntas que te hicieron, todo en estilo indirecto.\n\nVersão profissional: Los pedidos del cliente. Escribe a tu equipo el resumen de los pedidos de un cliente después de una reunión: «El cliente nos pidió que…, insistió en que…, preguntó si…, quería saber cuándo…». Termina con los próximos pasos.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 8 · Como si: comparações irreais",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Como si: comparações irreais",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m10/a08-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m10/a08-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Personajes que todos conocemos",
+      "url": null,
+      "enunciado": "Describe, con humor y sin nombres, cinco tipos de personas que todos conocemos: el que habla en las reuniones como si…, el que contesta los correos como si…, el que llega tarde como si… Usa también «como si nada» y «ni que fuera».\n\nVersão profissional: Ante un error. Escribe un párrafo sobre cómo te gustaría que tu equipo actuara ante un error: «Prefiero que hablemos del error como si fuera…, y no como si…».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 9 · Ojalá hubiera: arrependimentos e desejos",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ojalá hubiera: arrependimentos e desejos",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m10/a09-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m10/a09-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Carta a mí mismo",
+      "url": null,
+      "enunciado": "Escribe una carta corta a ti mismo de hace diez años: tres cosas que ojalá hubieras hecho, dos que te habría gustado vivir antes y tres deseos para los próximos años, con «ojalá» + presente.\n\nVersão profissional: El balance constructivo. Escribe un breve balance de un proyecto con un lamento constructivo: «Ojalá hubiéramos…; me habría gustado…; para el próximo proyecto, ojalá podamos…».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Pronúncia em Foco · Ritmo de narración",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ritmo de narración",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ejercicios de escucha (8)",
+      "url": "/chave/m10/pronuncia-exercicios.html",
+      "exercicios": 8
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 10 · Uma história completa, com idas e vindas no tempo",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Uma história completa, com idas e vindas no tempo",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m10/a10-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m10/a10-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · La historia de un cambio",
+      "url": null,
+      "enunciado": "Graba un audio de hasta tres minutos con la historia de un cambio importante en tu vida (una mudanza, un trabajo, una decisión), con las cinco capas y al menos cuatro marcadores de tiempo. Si quieres, empieza por el final. Tienes 48 horas.\n\nVersão profissional: Mi trayectoria. Cuenta tu trayectoria profesional como la contarías en una entrevista o al presentarte ante un equipo nuevo, con las cinco capas y una reflexión final.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Imersão Cultural · Uruguay",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Uruguay (8)",
+      "url": "/chave/m10/imersao.html",
+      "exercicios": 8
+     }
+    ]
+   },
+   {
+    "titulo": "Revisão Inteligente",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · El acta de la reunión",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Caza de errores y quiz (17)",
+      "url": "/chave/m10/revisao-quiz.html",
+      "exercicios": 17
+     },
+     {
+      "tipo": "html",
+      "titulo": "Semáforo: qué repasar",
+      "url": "/chave/m10/revisao-semaforo.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Checkpoint · Contar una conversación real",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Checkpoint: contar una conversación real",
+      "url": "/chave/m10/checkpoint.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Entregar o Checkpoint do Módulo 10",
+      "url": null,
+      "enunciado": "Escribe aquí tu relato de unas 150 palabras, con las cinco partes: contexto, lo que dijo la otra persona, lo que pidió o preguntó, lo que respondiste y una reflexión. Si quieres, graba también la versión en audio.\n\nVersão profissional: Una conversación de trabajo. Si prefieres, cuenta una reunión real con tu jefe, un cliente o un proveedor.",
+      "entrega": "audio_texto",
+      "conclui_modulo": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Módulo 11 · Registro e situações formais",
+  "descricao": "A segunda chance com o senhor Herrera, uma reclamação ao fornecedor, a apresentação para Madri e a primeira reunião regional. Tú, usted e vos, vosotros e voseo, cortesia, e-mail formal, reclamação, perífrases, conectores formais, mudança de registro, cinco sotaques e ligações formais.",
+  "capa": "/capas-prontas/apresentar.jpg",
+  "fases": [
+   {
+    "titulo": "Boas-vindas",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 0 · «¿Cómo le escribo?»",
+      "url": null
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 1 · Tú, usted, vos: o tratamento pelo mundo hispânico",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Tú, usted, vos: o tratamento pelo mundo hispânico",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m11/a01-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m11/a01-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · ¿Tú o usted?",
+      "url": null,
+      "enunciado": "Haz una lista de cinco personas hispanohablantes con las que hablas o podrías hablar, reales o imaginarias, y decide el tratamiento para cada una, explicando por qué en una frase.\n\nVersão profissional: El primer mensaje al cliente. Escribe el primer mensaje a un cliente nuevo de otro país, en usted, y la respuesta que darías si él te pidiera que lo tutearas. Revisa la coherencia de pronombres y posesivos.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 2 · Vosotros e voseo: entender quem fala diferente",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Vosotros e voseo: entender quem fala diferente",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m11/a02-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m11/a02-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · A la caza del voseo",
+      "url": null,
+      "enunciado": "Busca un video corto de un creador de contenido argentino o uruguayo y otro de España. Anota cinco formas de voseo y cinco de vosotros que escuches, con su equivalente con tú o ustedes.\n\nVersão profissional: Dos respuestas. Escribe cómo responderías, en tu propio español, a dos mensajes: uno de una directora de Madrid («¿Podéis enviarme el informe hoy?») y otro de un colega de Buenos Aires («¿Vos tenés el contacto del proveedor?»).",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 3 · Suavizar um pedido: ¿le importaría…?",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Suavizar um pedido: ¿le importaría…?",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m11/a03-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m11/a03-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Dos versiones",
+      "url": null,
+      "enunciado": "Escribe tres pedidos reales que tienes que hacer esta semana, en el trabajo o en la vida, cada uno en dos versiones: una para un amigo y otra para alguien con más jerarquía.\n\nVersão profissional: Pedir más recursos. Graba un audio pidiendo a un director más presupuesto, más plazo o más personas para un proyecto: un recurso de cortesía, una razón clara con un número y una propuesta.",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 4 · E-mail formal: abrir, pedir e fechar",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · E-mail formal: abrir, pedir e fechar",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m11/a04-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m11/a04-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Un correo formal",
+      "url": null,
+      "enunciado": "Escribe un correo formal a una persona que no conoces, por ejemplo, la coordinadora de un curso o un posible proveedor, pidiendo información. Usa las seis partes de la tabla.\n\nVersão profissional: Pedir una reunión. Escribe a un cliente real o posible un correo pidiendo una reunión, con dos opciones de horario y un motivo concreto. Revísalo con las cuatro pasadas del Módulo 9.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 5 · Solicitar, reclamar e agradecer por escrito",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Solicitar, reclamar e agradecer por escrito",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m11/a05-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m11/a05-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Mi reclamación",
+      "url": null,
+      "enunciado": "Misión destacada del módulo (48 horas). Escribe un correo formal de reclamación a una empresa, sobre una situación real o inventada: un vuelo cancelado, un producto defectuoso, un cobro indebido. Usa las seis partes de la reclamación y cierra con «Atentamente».\n\nVersão profissional: Reclamar y agradecer. Escribe la reclamación de tu empresa a un proveedor por un incumplimiento, y después el correo de agradecimiento cuando lo resuelvan.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 6 · Acabo de, vuelvo a, llevo años: perífrases",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Acabo de, vuelvo a, llevo años: perífrases",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m11/a06-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m11/a06-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · La foto de mi vida",
+      "url": null,
+      "enunciado": "Graba un audio de un minuto con la «foto» de tu vida ahora: qué acabas de hacer, qué llevas tiempo haciendo, qué dejaste de hacer, qué volviste a hacer y qué estás a punto de empezar.\n\nVersão profissional: La diapositiva de estado. Prepara la primera diapositiva de un informe de estado de tu proyecto, con cinco frases con perífrasis: «Llevamos…, acabamos de…, seguimos…, estamos a punto de…, dejamos de…».",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 7 · No obstante, por lo tanto: conectores formais",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · No obstante, por lo tanto: conectores formais",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m11/a07-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m11/a07-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · El párrafo de informe",
+      "url": null,
+      "enunciado": "Escribe un párrafo de 100 palabras sobre un tema de tu ciudad o de tu país, como si fuera para un informe: un tema, dos datos, un contraste, una consecuencia y una conclusión, con cinco conectores formales.\n\nVersão profissional: El resumen ejecutivo. Escribe el resumen ejecutivo de un proyecto o de un trimestre de tu área, en un párrafo, con la estructura de la aula. Termina con «en definitiva» y una recomendación.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 8 · O mesmo recado para o amigo e para o diretor",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · O mesmo recado para o amigo e para o diretor",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m11/a08-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m11/a08-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Una noticia, cuatro personas",
+      "url": null,
+      "enunciado": "Elige una noticia de tu vida, por ejemplo, un cambio de casa o un viaje, y escríbela para cuatro personas: un amigo, un familiar mayor, un colega y una persona que no conoces bien.\n\nVersão profissional: Cuatro destinatarios. Elige una noticia real de tu trabajo y escríbela para cuatro destinatarios: chat del equipo, tu jefe directo, la dirección y un cliente. Compara la longitud y el vocabulario de cada versión.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aprender a Aprender · Tu banco de frases",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Tu banco de frases",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Tu banco de frases",
+      "url": "/chave/m11/aprender-a-aprender.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 9 · Ouvir sotaques: Espanha, Rio da Prata, Caribe, México, Andes",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ouvir sotaques: Espanha, Rio da Prata, Caribe, México, Andes",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m11/a09-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m11/a09-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · El acento que más me cuesta",
+      "url": null,
+      "enunciado": "Elige la variedad que más te cuesta entender. Escucha durante la semana tres contenidos cortos de esa región (pódcasts, entrevistas o noticias) y anota en la comunidad tres marcas que reconociste.\n\nVersão profissional: El acento de mi cliente. Elige el acento de tu cliente o colega principal y prepara una lista de diez palabras y expresiones típicas de ese país que te pueden aparecer en reuniones.",
+      "entrega": "feito"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 10 · Ligações formais: marcar, confirmar, remarcar",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ligações formais: marcar, confirmar, remarcar",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m11/a10-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m11/a10-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Dos llamadas",
+      "url": null,
+      "enunciado": "Graba dos llamadas simuladas de un minuto cada una: en la primera, marcas una cita con un médico, un abogado o un servicio; en la segunda, la cambias por un imprevisto.\n\nVersão profissional: Marcar con un cliente. Graba la llamada en la que marcas una reunión con un cliente o proveedor real o posible, con presentación, propuesta, negociación de horario y confirmación final.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Pronúncia em Foco · Soletrear y dictar",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Soletrear, dictar y hablar por teléfono",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ejercicios de escucha (9)",
+      "url": "/chave/m11/pronuncia-exercicios.html",
+      "exercicios": 9
+     }
+    ]
+   },
+   {
+    "titulo": "Imersão Cultural · Costa Rica",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Costa Rica y Centroamérica (8)",
+      "url": "/chave/m11/imersao.html",
+      "exercicios": 8
+     }
+    ]
+   },
+   {
+    "titulo": "Revisão Inteligente",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · La bandeja de salida",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Bandeja de salida y quiz (16)",
+      "url": "/chave/m11/revisao-quiz.html",
+      "exercicios": 16
+     },
+     {
+      "tipo": "html",
+      "titulo": "Semáforo: qué repasar",
+      "url": "/chave/m11/revisao-semaforo.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Checkpoint · De lo informal a lo formal",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Checkpoint: de lo informal a lo formal",
+      "url": "/chave/m11/checkpoint.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Entregar o Checkpoint do Módulo 11",
+      "url": null,
+      "enunciado": "Escribe aquí las dos versiones: el mensaje a Laura en registro formal y el mensaje a Andrés en registro informal, sin perder ninguna información.\n\nVersão profissional: Versión ampliada. Si quieres, añade una tercera versión del mensaje a Laura, para el equipo interno.",
+      "entrega": "texto",
+      "conclui_modulo": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Módulo 12 · Nuances e autonomia",
+  "descricao": "O último módulo. A inauguração do escritório da Roma, a reportagem da Valeria e uma brasileira recém-chegada. Marcadores da fala, expressões, vocabulário por país, diminutivos, ironia, áudio em velocidade real, imprensa, texto de opinião, plano de estudo e a própria evolução. Termina com o Desafio Final, o certificado e o Encerramento.",
+  "capa": "/capas-prontas/pronta-constelacao.jpg",
+  "fases": [
+   {
+    "titulo": "Boas-vindas",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 0 · «¿Y ahora qué?»",
+      "url": null
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 1 · Bueno, pues, o sea: os marcadores da fala",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Bueno, pues, o sea: os marcadores da fala",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m12/a01-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m12/a01-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Cazador de marcadores",
+      "url": null,
+      "enunciado": "Escucha cinco minutos de una entrevista o un vlog en español y anota todos los marcadores que oigas. Después graba un audio de un minuto contando tu día con al menos cinco marcadores distintos, sin «tipo» ni «né».\n\nVersão profissional: La apertura de la reunión. Graba la apertura de una reunión de equipo de un minuto, con marcadores para empezar, organizar, aclarar y cerrar: «Bueno, gracias por venir. A ver, hoy tenemos tres temas…».",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 2 · Expressões que todo nativo usa",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Expressões que todo nativo usa",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m12/a02-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m12/a02-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Mi historia con expresiones",
+      "url": null,
+      "enunciado": "Cuenta por escrito una historia real de tu vida en ocho frases, usando al menos cinco expresiones de la tabla. Después, haz una lista de tres expresiones del portugués que usas mucho y busca su equivalente en español.\n\nVersão profissional: El error, en dos versiones. Escribe dos versiones de un mensaje sobre un error de tu equipo: una para el chat del equipo, con expresiones («metimos la pata, pero ya nos pusimos las pilas»), y otra para la dirección, sin ellas.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 3 · Coche, carro, auto: o vocabulário de cada país",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Coche, carro, auto: o vocabulário de cada país",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m12/a03-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m12/a03-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Mi glosario",
+      "url": null,
+      "enunciado": "Elige el país hispano con el que más contacto tienes o quieres tener. Haz tu propio glosario de quince palabras de ese país, con su equivalente general y en portugués.\n\nVersão profissional: Adaptar al destinatario. Revisa un correo o una presentación que vas a enviar a otro país y adapta el vocabulario al destinatario. Anota tres palabras que cambiaste y por qué.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 4 · Ahorita, cafecito: diminutivos e afeto",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ahorita, cafecito: diminutivos e afeto",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m12/a04-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m12/a04-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · A la caza de diminutivos",
+      "url": null,
+      "enunciado": "Escucha una canción o un video de México, Colombia o Costa Rica y anota todos los diminutivos. Después, escribe cinco frases tuyas en las que el diminutivo suavice un pedido.\n\nVersão profissional: Una ayudita. Escribe a un colega latinoamericano un mensaje pidiendo una ayuda pequeña, con uno o dos diminutivos bien usados, y la misma petición para un colega de Madrid, sin diminutivos.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 5 · Humor e ironia: entender o que não foi dito",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Humor e ironia: entender o que não foi dito",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m12/a05-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m12/a05-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Humor en español",
+      "url": null,
+      "enunciado": "Mira diez minutos de un monólogo de comedia o de una serie de humor en español, con subtítulos en español. Anota tres momentos de ironía o exageración y explica en la comunidad por qué son graciosos.\n\nVersão profissional: El brindis. Escribe un brindis o unas palabras de agradecimiento de un minuto para el fin de un proyecto, con una broma ligera sobre una dificultad que el equipo superó y una vuelta a lo serio.",
+      "entrega": "feito"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 6 · Ouvir em velocidade natural",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ouvir em velocidade natural",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m12/a06-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m12/a06-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Un pódcast entero",
+      "url": null,
+      "enunciado": "Misión destacada del módulo. Escucha un episodio entero de un pódcast nativo, de 20 a 40 minutos, sobre un tema que te interese. Después, resume el episodio en cinco frases y graba un audio de un minuto con tu opinión.\n\nVersão profissional: El pódcast de mi área. Elige un pódcast de tu área profesional en español. Resume un episodio en cinco frases, como si lo recomendaras a tu equipo, y añade una idea que podrías aplicar en tu trabajo.",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 7 · Ler um jornal em espanhol",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ler um jornal em espanhol",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m12/a07-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m12/a07-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Tres textos, tres géneros",
+      "url": null,
+      "enunciado": "Elige un periódico de un país hispano y lee tres textos: una noticia, un reportaje y una columna de opinión. Para cada uno, escribe en dos frases el tema y el género, y por qué lo identificaste así.\n\nVersão profissional: El resumen para el equipo. Lee una noticia en español sobre tu sector o sobre una empresa de tu mercado. Escribe un resumen de cinco líneas para tu equipo, citando la fuente con «según…».",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 8 · Escrever uma opinião bem argumentada",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Escrever uma opinião bem argumentada",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m12/a08-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m12/a08-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Mi columna",
+      "url": null,
+      "enunciado": "Escribe una columna de opinión de 250 palabras sobre uno de estos temas o uno que te importe, con las cuatro partes: ¿el trabajo remoto debería ser la norma?, ¿la inteligencia artificial hará innecesario aprender idiomas?, ¿las reuniones deberían durar como máximo 30 minutos? Es el formato del Desafío Final. Tienes 48 horas.\n\nVersão profissional: Un artículo para mi perfil. Escribe un artículo de opinión de 250 palabras sobre un tema de tu área, para publicar en tu perfil profesional en español. Incluye un ejemplo de tu experiencia y un contraargumento.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 9 · Seu plano de estudo depois do Chave",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Seu plano de estudo depois do Chave",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m12/a09-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m12/a09-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · El borrador de mis metas",
+      "url": null,
+      "enunciado": "Escribe el borrador de tu meta principal para los próximos seis meses y de tus tres metas intermedias. El plan completo, con las cinco partes, es tu Checkpoint del módulo.\n\nVersão profissional: Una meta profesional. Basa tu meta principal en una situación profesional real que vas a vivir en los próximos seis meses: una presentación, una negociación, un viaje, una entrevista.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aprender a Aprender · Mantener el español vivo",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Mantener el español vivo",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Mantener el español vivo",
+      "url": "/chave/m12/aprender-a-aprender.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 10 · Do Módulo 1 ao 12: ouvir a própria evolução",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Do Módulo 1 ao 12: ouvir a própria evolução",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/chave/m12/a10-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/chave/m12/a10-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Carta a mí del primer día",
+      "url": null,
+      "enunciado": "Escribe una carta corta, de 150 palabras, a la persona que eras el primer día del Espanhol Chave. Cuéntale lo que conseguiste, lo que fue difícil, lo que le aconsejarías y lo que te gustaría haber sabido. Usa todos los tiempos que aprendiste.\n\nVersão profissional: Lo que cambió en mi trabajo. Escribe también, en tres frases, qué cambió en tu vida profesional gracias al español: una reunión, un cliente, una oportunidad.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Pronúncia em Foco · Los cinco sonidos",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Los cinco sonidos y tu acento",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ejercicios de escucha (7)",
+      "url": "/chave/m12/pronuncia-exercicios.html",
+      "exercicios": 7
+     }
+    ]
+   },
+   {
+    "titulo": "Imersão Cultural · El español en el mundo",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "El español en el mundo (8)",
+      "url": "/chave/m12/imersao.html",
+      "exercicios": 8
+     }
+    ]
+   },
+   {
+    "titulo": "Revisão Inteligente",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · El reportaje de Valeria",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Lectura cazadora y quiz (13)",
+      "url": "/chave/m12/revisao-quiz.html",
+      "exercicios": 13
+     },
+     {
+      "tipo": "html",
+      "titulo": "Semáforo: qué repasar",
+      "url": "/chave/m12/revisao-semaforo.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Checkpoint · Tu plan para los próximos seis meses",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Checkpoint: tu plan de estudio",
+      "url": "/chave/m12/checkpoint.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Entregar o Checkpoint do Módulo 12",
+      "url": null,
+      "enunciado": "Escribe aquí tu plan para los próximos seis meses, en español, con las cinco partes (meta principal, metas intermedias, rutina, recursos y medición) y tus cuatro hábitos. Si quieres, graba también el audio de la versión ampliada.\n\nVersão profissional: Una meta profesional. Basa tu meta principal en una situación profesional real de los próximos seis meses.",
+      "entrega": "audio_texto",
+      "conclui_modulo": true
+     }
+    ]
+   },
+   {
+    "titulo": "Desafio Final",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Desafio Final: las tres partes",
+      "url": "/chave/m12/desafio-final.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Desafio Final · Parte 1 · Oral",
+      "url": null,
+      "enunciado": "Graba una presentación de 5 a 7 minutos, sin leer, sobre un tema que conoces y te gusta, con apertura, una historia vivida, una explicación, una opinión y un cierre. Puede ser en video o en audio.",
+      "entrega": "audio"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Desafio Final · Parte 2 · Escrita",
+      "url": null,
+      "enunciado": "Escribe una columna de opinión de 250 palabras, con tesis, dos o tres argumentos con ejemplos, contraargumento con respuesta y conclusión. Revísala con las cuatro pasadas antes de enviarla.",
+      "entrega": "texto"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Desafio Final · Parte 3 · Espejo",
+      "url": null,
+      "enunciado": "Responde otra vez, en hasta tres minutos, a «¿Quién eres?»: quién eres, qué viviste en esta formación y adónde quieres llegar. Después, escucha tus cuatro grabaciones, del primer día hasta hoy.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Encerramento da formação",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Encerramento do Espanhol Chave: ¡lo lograste!",
       "url": null
      }
     ]

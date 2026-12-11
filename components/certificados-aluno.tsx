@@ -13,11 +13,13 @@ export default async function CertificadosAluno({
   nome,
   programaSugerido,
   podeEmitir,
+  portal = false,
 }: {
   alunoId: string;
   nome: string;
   programaSugerido: string;
   podeEmitir: boolean;
+  portal?: boolean; // aluno do Portal: campo da Travessia e regra de emissão
 }) {
   const supabase = await createClient();
   const { data: lista } = await supabase
@@ -92,6 +94,18 @@ export default async function CertificadosAluno({
                 <input name="carga_horaria" type="number" min={1} className={campo} />
               </label>
             </div>
+            {portal && (
+              <>
+                <p className="m-0 text-[13px] leading-relaxed rounded-lg border border-[var(--gold)]/50 bg-[var(--surface)] px-3 py-2.5">
+                  <strong>O Portal:</strong> conclusão só com a Travessia Final realizada e a frequência mínima nos encontros. Sem isso, emita
+                  o de participação. Com «O Portal» no nome e tipo Conclusão, sai o certificado próprio do Portal, com verso.
+                </p>
+                <label className={rotulo}>
+                  Travessia Final (opcional)
+                  <input name="travessia" placeholder="Título da Travessia, como vai impresso no certificado" className={campo} />
+                </label>
+              </>
+            )}
             <label className={rotulo}>
               Empresa (opcional)
               <input name="empresa" placeholder="Só para certificados de participação do Corporate" className={campo} />

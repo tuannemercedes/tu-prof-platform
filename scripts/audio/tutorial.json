@@ -1,0 +1,398 @@
+[
+{
+"arquivo": "public/audio/tutorial/equipe-abertura.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Este é o guia da plataforma da Tu Prof para a equipe. Em poucos minutos, você vai ver onde fica cada ferramenta e como usá-la no dia a dia. Todos os exemplos usam a Aluna Demonstração e nomes fictícios.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-fecho.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Pronto. Quando tiver dúvida sobre uma ferramenta, volte ao capítulo dela. Bom trabalho!",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-01-01.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "À esquerda fica o menu: Início, Pessoas, Programas, Missões, Empresas, Acervo, Financeiro e Configurações. O professor vê só os alunos dele, e o Financeiro é só da fundadora.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-01-02.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "No Início ficam os números do dia: alunos ativos, aulas da semana, tarefas atrasadas e checkpoints a fazer.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-01-03.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Em «Precisa da sua atenção» aparece quem está com tarefas atrasadas ou sem próxima aula, com o atalho para resolver. Ao lado, as aulas desta semana.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-01-04.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "No alto, você alterna entre a visão da fundadora, com a escola toda, e a visão do professor, só com os seus alunos.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-01-05.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Mais abaixo fica a lista de todos os alunos, com programa, professor, tarefas e situação, e o botão Matricular aluno.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-02-01.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Em Pessoas você cadastra alunos e professores. Escolha Aluno ou Professor, coloque o e-mail e o nome, marque os programas e o professor responsável.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-02-02.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Atenção a esta caixa: sem marcar, o aluno fica em montagem e não recebe nenhum e-mail. Quando tudo estiver pronto, você libera o acesso e ele recebe as boas-vindas com login e senha.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-02-03.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Na lista, cada aluno tem os botões Abrir ficha, Conteúdos e Ver como aluno, além dos programas e do professor. A senha também pode ser redefinida aqui.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-03-01.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "A ficha do aluno reúne tudo. No topo: programas, horário, objetivo e a área confidencial, que só a fundadora vê. À direita, os botões Relatório do mês e Ver como aluno.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-03-02.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Se o aluno estuda dois idiomas, escolha qual está vendo. As abas organizam o trabalho: Aulas e tarefas, Plano, Evolução, Fichas de aula, Glossário e Dados do aluno.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-03-03.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Depois de cada aula, registre aqui o tema, o que trabalharam e a tarefa para a próxima aula, escolhendo como o aluno entrega: só marcar, texto, áudio ou link. O aluno vê o resumo no Plano.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-03-04.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Ao lado ficam as tarefas e entregas: o que o aluno enviou aparece aqui para você comentar. Em Aulas anteriores fica o histórico.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-03-05.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Para marcar a próxima aula, use Agendar próxima aula, com data, hora e tema. Ela aparece no Início do aluno.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-03-06.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Na aba Plano você monta o mapa do semestre: em cada período, o tema e a entrega real. Para começar rápido, escolha o modelo do programa e clique em Usar modelo.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-03-07.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Na aba Evolução fica o checkpoint, feito mais ou menos a cada quatro aulas. Marque o nível em cada competência e escreva um comentário curto. O primeiro checkpoint é o diagnóstico.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-03-08.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Alunos do Portal usam a régua própria do programa: cinco dimensões e quatro níveis, com evidência, ponto forte, focos, meta e hábito.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-03-09.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "O histórico mostra todos os checkpoints. Eles alimentam a tela Evolução do aluno e o relatório do mês.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-03-10.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Em Certificados você emite o certificado: tipo, curso, nome, datas e horas. Ele ganha um código de verificação e o aluno encontra na Evolução.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-03-11.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Em Fichas de aula, publique a ficha de uma aula por link, arquivo ou HTML. Ela aparece para o aluno no Plano e dentro da aula escolhida.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-03-12.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Em Dados do aluno ficam a área e a profissão, os gostos, os temas sugeridos e o que evitar em aula. Isso ajuda qualquer professor a preparar a aula.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-03-13.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "O Relatório do mês é montado sozinho, com aulas, tarefas e evolução. Você só escreve o comentário do mês e depois salva o rascunho ou publica e envia ao aluno. Também dá para salvar em PDF.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-03-14.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "No relatório, a evolução compara o primeiro checkpoint com o de agora, competência por competência.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-04-01.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Em Missões chegam as entregas das aulas do Espanhol Chave. Ouça ou leia, deixe um comentário curto, e ele aparece para o aluno na própria aula. O combinado é comentar em até dois dias úteis, e as mais antigas aparecem primeiro.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-04-02.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Use as abas para ver o que aguarda comentário, o que já foi comentado ou todas. As missões de só marcar que fez não pedem correção.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-05-01.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Em Programas você monta cada programa uma vez, e todo aluno matriculado recebe tudo. À esquerda ficam os programas; à direita, o que está aberto para edição.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-05-02.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Escolha o que o aluno recebe ao entrar: Espanhol Chave, Club, UZUS, Biblioteca e FIA, Glossário e certificado.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-05-03.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Mais abaixo ficam os módulos do programa, na ordem da Trilha. Use as setas para reordenar ou inclua um módulo que já existe.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-05-04.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Ao abrir um módulo, você edita o nome, a descrição, a capa e os programas em que ele aparece. Dá para ver como o aluno vê, duplicar ou excluir.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-05-05.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Em Etapas e aulas ficam os itens de cada aula: vídeo, exercícios, ficha e Missão. Quando o vídeo de uma aula ficar pronto, cole o link em Falta o vídeo e clique em Salvar link.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-06-01.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Em Empresas fica o Tu Prof Corporate: cada empresa, com contratos, grupos e participantes.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-06-02.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Dentro da empresa: grupos e aulas, diagnóstico de entrada, pesquisa, contrato e dados. Você agenda aulas avulsas ou semanais, adiciona participantes e emite os certificados do grupo. O botão Relatório para o RH monta o relatório da empresa.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-07-01.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "No Acervo você monta a FIA, para praticar com séries, filmes, podcasts e playlists, e a Biblioteca, para estudar. Escolha o idioma e cole o link.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-07-02.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Em Cartas fica o jogo dos alunos: na frente, a frase como muita gente fala; no verso, a forma mais natural, a explicação e o áudio. Só as cartas publicadas aparecem para os alunos.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-07-03.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "No Club Tu Prof você coloca o link da sala e o dia fixo, e acompanha quem confirmou o próximo encontro.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-07-04.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Os temas ficam no calendário. Clique num encontro para ver o roteiro e os materiais, ou para adicionar novos.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-08-01.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "O Financeiro é só da fundadora. Na visão geral aparecem o previsto, o recebido, o que está em atraso e as despesas do mês. Neste vídeo, os valores estão escondidos.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-08-02.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Abaixo, para onde vai o dinheiro: despesas, imposto do MEI, pró-labore e reserva, e o que fica na empresa. As abas Cobranças, Contratos, Despesas e Ajustes completam a área.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-09-01.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Em Configurações, a aba Escola guarda os dados da Tu Prof usados em contratos, relatórios e certificados, inclusive a carga horária do certificado do Espanhol Chave.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-09-02.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Na aba Avisos você confere se os e-mails automáticos estão ligados e pode mandar um teste para você.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-09-03.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Em Ferramentas ficam os atalhos para módulos, Club, glossário e coleções da FIA, além do recado para os alunos e dos links do UZUS e de contato.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/equipe-09-04.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Também em Ferramentas: a régua padrão do checkpoint, usada na mentoria e no Corporate, e a régua do Portal, só para consulta.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/aluno-abertura.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Boas-vindas à plataforma da Tu Prof! Neste vídeo, você vai ver como encontrar as suas aulas, fazer os exercícios, entregar as Missões e acompanhar a sua evolução.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/aluno-fecho.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Pronto! Se tiver qualquer dúvida, use o botão Fale comigo, no menu. Bons estudos!",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/aluno-01-01.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "O menu fica à esquerda: Início, Trilha, Plano, Club Tu Prof, Acervo, Cartas e Evolução. Se você estuda dois idiomas, escolha aqui em cima qual quer ver.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/aluno-01-02.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "No Início ficam o seu objetivo, a próxima aula e os seus números: aulas feitas, tarefas entregues e dias seguidos nas Cartas.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/aluno-01-03.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Logo abaixo ficam as tarefas da semana, que você marca quando terminar, e o próximo encontro do Club, em que você confirma se vai.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/aluno-02-01.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Na Trilha estão os seus programas. Clique em um deles para ver os módulos.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/aluno-02-02.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "No alto, o seu progresso: quantas aulas e atividades você já fez. O selo Continue aqui mostra onde você parou.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/aluno-02-03.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Cada cartão é um módulo, com a barra de progresso. No Espanhol Chave, cada módulo abre quando você entrega o Checkpoint do anterior.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/aluno-02-04.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Dentro do módulo, o botão dourado leva direto ao próximo passo.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/aluno-02-05.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Cada aula tem vídeo, exercícios, ficha e Missão, e a lista do módulo fica à direita. Depois de assistir, clique em Marcar como concluída e siga para a próxima.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/aluno-02-06.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Os exercícios corrigem na hora. Escreva ou escolha a resposta e clique em Conferir.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/aluno-02-07.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "A correção vem com uma explicação, para você entender o porquê.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/aluno-02-08.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "A Missão leva o espanhol para fora da tela. Leia o pedido e, se quiser, faça a versão profissional. Escreva a resposta e clique em Enviar missão. A equipe comenta em até dois dias úteis.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/aluno-02-09.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Nas Missões de áudio, clique em Gravar áudio e fale direto no navegador, ou envie um arquivo.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/aluno-03-01.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "No Plano está tudo da semana: aula, tarefas e o próximo Club. Use as setas para ver as outras semanas.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/aluno-04-01.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "No Acervo ficam as fichas permanentes, como a lista roja do Espanhol Chave, em que você também anota os seus próprios erros.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/aluno-04-02.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Ali também estão a FIA, para praticar com séries, podcasts e playlists, e a Biblioteca, para estudar.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/aluno-04-03.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Em Cartas você treina frases do trabalho e do dia a dia. Escolha um tema e clique em Jogar a rodada do dia.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/aluno-04-04.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Leia a frase, pense em como você diria e toque para virar.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/aluno-04-05.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "No verso aparecem a forma mais natural, o áudio e a explicação. Marque Eu diria assim ou Ainda não: as que você erra voltam mais vezes.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/aluno-05-01.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "No Club Tu Prof ficam os encontros ao vivo. Confirme Vou ou Não vou até vinte e quatro horas antes e abra a ficha do encontro para se preparar.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/aluno-05-02.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "Em Evolução estão os selos dos módulos que você concluiu.",
+"velocidade": "+0%"
+},
+{
+"arquivo": "public/audio/tutorial/aluno-05-03.mp3",
+"voz": "pt-BR-FranciscaNeural",
+"texto": "E também o seu último checkpoint, com o nível em cada competência e o comentário da sua professora.",
+"velocidade": "+0%"
+}
+]

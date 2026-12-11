@@ -93,7 +93,8 @@ def missao(titulo, texto, prof=None, entrega="audio_texto", conversa=None):
     conversa: roteiro da conversa guiada (o personagem fala, o aluno responde, grava-se tudo)."""
     enunciado = texto
     if prof:
-        enunciado += f"\n\nVersão profissional: {prof[0]}. {prof[1]}"
+        sep = " " if prof[0][-1:] in "?!." else ". "
+        enunciado += f"\n\nVersão profissional: {prof[0]}{sep}{prof[1]}"
     item = {"tipo": "missao", "titulo": titulo, "url": None, "enunciado": enunciado, "entrega": entrega}
     if conversa:
         item["conversa"] = conversa

@@ -1,72 +1,204 @@
 [
- {
-  "arquivo": "public/audio/amostras/es-MX-DaliaNeural.mp3",
-  "voz": "es-MX-DaliaNeural",
-  "texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
- },
- {
-  "arquivo": "public/audio/amostras/es-MX-JorgeNeural.mp3",
-  "voz": "es-MX-JorgeNeural",
-  "texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
- },
- {
-  "arquivo": "public/audio/amostras/es-AR-ElenaNeural.mp3",
-  "voz": "es-AR-ElenaNeural",
-  "texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
- },
- {
-  "arquivo": "public/audio/amostras/es-AR-TomasNeural.mp3",
-  "voz": "es-AR-TomasNeural",
-  "texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
- },
- {
-  "arquivo": "public/audio/amostras/es-CO-SalomeNeural.mp3",
-  "voz": "es-CO-SalomeNeural",
-  "texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
- },
- {
-  "arquivo": "public/audio/amostras/es-CO-GonzaloNeural.mp3",
-  "voz": "es-CO-GonzaloNeural",
-  "texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
- },
- {
-  "arquivo": "public/audio/amostras/es-CL-CatalinaNeural.mp3",
-  "voz": "es-CL-CatalinaNeural",
-  "texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
- },
- {
-  "arquivo": "public/audio/amostras/es-CL-LorenzoNeural.mp3",
-  "voz": "es-CL-LorenzoNeural",
-  "texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
- },
- {
-  "arquivo": "public/audio/amostras/es-PE-CamilaNeural.mp3",
-  "voz": "es-PE-CamilaNeural",
-  "texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
- },
- {
-  "arquivo": "public/audio/amostras/es-PE-AlexNeural.mp3",
-  "voz": "es-PE-AlexNeural",
-  "texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
- },
- {
-  "arquivo": "public/audio/amostras/es-ES-ElviraNeural.mp3",
-  "voz": "es-ES-ElviraNeural",
-  "texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
- },
- {
-  "arquivo": "public/audio/amostras/es-ES-AlvaroNeural.mp3",
-  "voz": "es-ES-AlvaroNeural",
-  "texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
- },
- {
-  "arquivo": "public/audio/amostras/es-US-PalomaNeural.mp3",
-  "voz": "es-US-PalomaNeural",
-  "texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
- },
- {
-  "arquivo": "public/audio/amostras/es-US-AlonsoNeural.mp3",
-  "voz": "es-US-AlonsoNeural",
-  "texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
- }
+{
+"arquivo": "public/audio/amostras/es-MX-DaliaNeural.mp3",
+"voz": "es-MX-DaliaNeural",
+"texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
+},
+{
+"arquivo": "public/audio/amostras/es-MX-JorgeNeural.mp3",
+"voz": "es-MX-JorgeNeural",
+"texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
+},
+{
+"arquivo": "public/audio/amostras/es-AR-ElenaNeural.mp3",
+"voz": "es-AR-ElenaNeural",
+"texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
+},
+{
+"arquivo": "public/audio/amostras/es-AR-TomasNeural.mp3",
+"voz": "es-AR-TomasNeural",
+"texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
+},
+{
+"arquivo": "public/audio/amostras/es-CO-SalomeNeural.mp3",
+"voz": "es-CO-SalomeNeural",
+"texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
+},
+{
+"arquivo": "public/audio/amostras/es-CO-GonzaloNeural.mp3",
+"voz": "es-CO-GonzaloNeural",
+"texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
+},
+{
+"arquivo": "public/audio/amostras/es-CL-CatalinaNeural.mp3",
+"voz": "es-CL-CatalinaNeural",
+"texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
+},
+{
+"arquivo": "public/audio/amostras/es-CL-LorenzoNeural.mp3",
+"voz": "es-CL-LorenzoNeural",
+"texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
+},
+{
+"arquivo": "public/audio/amostras/es-PE-CamilaNeural.mp3",
+"voz": "es-PE-CamilaNeural",
+"texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
+},
+{
+"arquivo": "public/audio/amostras/es-PE-AlexNeural.mp3",
+"voz": "es-PE-AlexNeural",
+"texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
+},
+{
+"arquivo": "public/audio/amostras/es-ES-ElviraNeural.mp3",
+"voz": "es-ES-ElviraNeural",
+"texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
+},
+{
+"arquivo": "public/audio/amostras/es-ES-AlvaroNeural.mp3",
+"voz": "es-ES-AlvaroNeural",
+"texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
+},
+{
+"arquivo": "public/audio/amostras/es-US-PalomaNeural.mp3",
+"voz": "es-US-PalomaNeural",
+"texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
+},
+{
+"arquivo": "public/audio/amostras/es-US-AlonsoNeural.mp3",
+"voz": "es-US-AlonsoNeural",
+"texto": "Buenos días, Rosa. ¿Ya revisaron la propuesta que les enviamos el viernes? Perfecto. Entonces quedamos en que ustedes nos confirman el martes, ¿verdad?"
+},
+{
+"arquivo": "public/audio/amostras/en/en-US-AvaNeural.mp3",
+"voz": "en-US-AvaNeural",
+"texto": "Hi everyone, thanks for joining. Quick update before we start: the client in Toronto approved the proposal, so today let's go over the next steps and the timeline for January. Does that work for you?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/amostras/en/en-US-EmmaNeural.mp3",
+"voz": "en-US-EmmaNeural",
+"texto": "Hi everyone, thanks for joining. Quick update before we start: the client in Toronto approved the proposal, so today let's go over the next steps and the timeline for January. Does that work for you?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/amostras/en/en-US-JennyNeural.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Hi everyone, thanks for joining. Quick update before we start: the client in Toronto approved the proposal, so today let's go over the next steps and the timeline for January. Does that work for you?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/amostras/en/en-US-AndrewNeural.mp3",
+"voz": "en-US-AndrewNeural",
+"texto": "Hi everyone, thanks for joining. Quick update before we start: the client in Toronto approved the proposal, so today let's go over the next steps and the timeline for January. Does that work for you?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/amostras/en/en-US-BrianNeural.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Hi everyone, thanks for joining. Quick update before we start: the client in Toronto approved the proposal, so today let's go over the next steps and the timeline for January. Does that work for you?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/amostras/en/en-GB-SoniaNeural.mp3",
+"voz": "en-GB-SoniaNeural",
+"texto": "Hi everyone, thanks for joining. Quick update before we start: the client in Toronto approved the proposal, so today let's go over the next steps and the timeline for January. Does that work for you?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/amostras/en/en-GB-LibbyNeural.mp3",
+"voz": "en-GB-LibbyNeural",
+"texto": "Hi everyone, thanks for joining. Quick update before we start: the client in Toronto approved the proposal, so today let's go over the next steps and the timeline for January. Does that work for you?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/amostras/en/en-GB-RyanNeural.mp3",
+"voz": "en-GB-RyanNeural",
+"texto": "Hi everyone, thanks for joining. Quick update before we start: the client in Toronto approved the proposal, so today let's go over the next steps and the timeline for January. Does that work for you?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/amostras/en/en-CA-ClaraNeural.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "Hi everyone, thanks for joining. Quick update before we start: the client in Toronto approved the proposal, so today let's go over the next steps and the timeline for January. Does that work for you?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/amostras/en/en-CA-LiamNeural.mp3",
+"voz": "en-CA-LiamNeural",
+"texto": "Hi everyone, thanks for joining. Quick update before we start: the client in Toronto approved the proposal, so today let's go over the next steps and the timeline for January. Does that work for you?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/amostras/en/en-AU-NatashaNeural.mp3",
+"voz": "en-AU-NatashaNeural",
+"texto": "Hi everyone, thanks for joining. Quick update before we start: the client in Toronto approved the proposal, so today let's go over the next steps and the timeline for January. Does that work for you?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/amostras/en/en-AU-WilliamNeural.mp3",
+"voz": "en-AU-WilliamNeural",
+"texto": "Hi everyone, thanks for joining. Quick update before we start: the client in Toronto approved the proposal, so today let's go over the next steps and the timeline for January. Does that work for you?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/amostras/en/en-IN-NeerjaNeural.mp3",
+"voz": "en-IN-NeerjaNeural",
+"texto": "Hi everyone, thanks for joining. Quick update before we start: the client in Toronto approved the proposal, so today let's go over the next steps and the timeline for January. Does that work for you?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/amostras/en/en-IN-PrabhatNeural.mp3",
+"voz": "en-IN-PrabhatNeural",
+"texto": "Hi everyone, thanks for joining. Quick update before we start: the client in Toronto approved the proposal, so today let's go over the next steps and the timeline for January. Does that work for you?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/amostras/en/en-NG-EzinneNeural.mp3",
+"voz": "en-NG-EzinneNeural",
+"texto": "Hi everyone, thanks for joining. Quick update before we start: the client in Toronto approved the proposal, so today let's go over the next steps and the timeline for January. Does that work for you?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/amostras/en/en-NG-AbeoNeural.mp3",
+"voz": "en-NG-AbeoNeural",
+"texto": "Hi everyone, thanks for joining. Quick update before we start: the client in Toronto approved the proposal, so today let's go over the next steps and the timeline for January. Does that work for you?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/amostras/en/en-IE-EmilyNeural.mp3",
+"voz": "en-IE-EmilyNeural",
+"texto": "Hi everyone, thanks for joining. Quick update before we start: the client in Toronto approved the proposal, so today let's go over the next steps and the timeline for January. Does that work for you?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/amostras/en/en-ZA-LeahNeural.mp3",
+"voz": "en-ZA-LeahNeural",
+"texto": "Hi everyone, thanks for joining. Quick update before we start: the client in Toronto approved the proposal, so today let's go over the next steps and the timeline for January. Does that work for you?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/amostras/en/narradora-en-US-AvaMultilingualNeural.mp3",
+"voz": "en-US-AvaMultilingualNeural",
+"texto": "Nesta aula, você vai aprender a abrir uma reunião em inglês. Repare na primeira frase: Shall we get started? Ela é educada e direta. Agora é a sua vez: Shall we get started?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/amostras/en/narradora-en-US-EmmaMultilingualNeural.mp3",
+"voz": "en-US-EmmaMultilingualNeural",
+"texto": "Nesta aula, você vai aprender a abrir uma reunião em inglês. Repare na primeira frase: Shall we get started? Ela é educada e direta. Agora é a sua vez: Shall we get started?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/amostras/en/narradora-en-US-AndrewMultilingualNeural.mp3",
+"voz": "en-US-AndrewMultilingualNeural",
+"texto": "Nesta aula, você vai aprender a abrir uma reunião em inglês. Repare na primeira frase: Shall we get started? Ela é educada e direta. Agora é a sua vez: Shall we get started?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/amostras/en/narradora-pt-BR-ThalitaMultilingualNeural.mp3",
+"voz": "pt-BR-ThalitaMultilingualNeural",
+"texto": "Nesta aula, você vai aprender a abrir uma reunião em inglês. Repare na primeira frase: Shall we get started? Ela é educada e direta. Agora é a sua vez: Shall we get started?",
+"velocidade": "-4%"
+}
 ]

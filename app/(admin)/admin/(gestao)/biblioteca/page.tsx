@@ -3,6 +3,9 @@ import { createClient } from "@/lib/supabase/server";
 import { rotuloIdioma } from "@/lib/programas";
 import { capaDoItem, TIPO_ROTULO, urlCapa } from "@/lib/capas";
 import BibliotecaAdicionar from "@/components/biblioteca-adicionar";
+import AcervoGaleria, { type ItemAcervo } from "@/components/acervo-galeria";
+import ListaRoja from "@/components/lista-roja";
+import { pastasDoGlossario } from "@/lib/glossario-pastas";
 import { excluirItemBiblioteca } from "./actions";
 
 type Row = {
@@ -26,7 +29,7 @@ export default async function AcervoEquipePage({
 }) {
   const { area = "fia", idioma = "todos" } = await searchParams;
   const supabase = await createClient();
-  const [{ data: itens }, { data: turmas }, { data: alunos }, { data: colecoes }, { count: termos }] = await Promise.all([
+  const [{ data: itens }, { data: turmas }, { data: alunos }, { data: colecoes }, { data: glossario }] = await Promise.all([
     supabase
       .from("materiais")
       .select(
@@ -37,11 +40,13 @@ export default async function AcervoEquipePage({
     supabase.from("turmas").select("id, nome").order("ordem").order("nome"),
     supabase.from("profiles").select("id, nome, email").eq("role", "aluno").order("nome"),
     supabase.from("materias").select("id, titulo, categoria").in("categoria", ["fia", "biblioteca"]).order("ordem"),
-    supabase.from("glossario_termos").select("*", { count: "exact", head: true }),
+    supabase.from("glossario_termos").select("id, termo, definicao, exemplo, categoria, idioma, aluno_id").is("aluno_id", null),
   ]);
+  const termos = glossario?.length ?? 0;
 
+  const doIdiomaEscolhido = (i: string | null) => idioma === "todos" || i === idioma || i === "espanhol_ingles";
   const lista = ((itens ?? []) as unknown as Row[]).filter(
-    (r) => r.materias?.categoria === area && (idioma === "todos" || r.idioma === idioma || r.idioma === "espanhol_ingles")
+    (r) => (r.materias?.categoria === "fia" || r.materias?.categoria === "biblioteca") && doIdiomaEscolhido(r.idioma)
   );
 
   const quemVe = (r: Row) => {
@@ -52,6 +57,42 @@ export default async function AcervoEquipePage({
     ];
     return partes.join(", ") || "Ninguém ainda";
   };
+
+  // Mesma galeria do aluno, com quem vê e Excluir embaixo de cada item.
+  const galeria: ItemAcervo[] = lista.map((r) => ({
+    id: r.id,
+    area: r.materias?.categoria === "fia" ? "fia" : "biblioteca",
+    tipo: r.tipo,
+    tag: TIPO_ROTULO[r.tipo] ?? "Item",
+    titulo: r.titulo,
+    colecao: `${rotuloIdioma(r.idioma)} · ${quemVe(r)}`,
+    capa: capaDoItem({ url: r.url, capa_url: r.capa_url, capa_publica: urlCapa(supabase, r.capa_path) }),
+    href: r.url ?? "#",
+    externo: true,
+    rodape: (
+      <form action={excluirItemBiblioteca} className="px-0.5">
+        <input type="hidden" name="id" value={r.id} />
+        <button type="submit" className="text-xs text-[var(--text-faint)] hover:text-[var(--danger-text)]">
+          Excluir
+        </button>
+      </form>
+    ),
+  }));
+  // O glossário entra na Biblioteca como pastas por tema, como o aluno vê.
+  pastasDoGlossario((glossario ?? []).filter((t) => doIdiomaEscolhido(t.idioma))).forEach((p) =>
+    galeria.push({
+      id: p.nome,
+      area: "biblioteca",
+      tipo: "glossario",
+      tag: "Glossário",
+      titulo: p.nome,
+      colecao: "Todos os alunos com glossário",
+      quantidade: p.termos.length,
+      busca: p.termos.map((t) => `${t.termo} ${t.definicao ?? ""}`).join(" "),
+      capa: null,
+      href: "/admin/glossario",
+    })
+  );
 
   const link = (a: string, i: string) => `/admin/biblioteca?area=${a}&idioma=${i}`;
   const chip = (on: boolean) =>
@@ -78,14 +119,7 @@ export default async function AcervoEquipePage({
 
       <section className="bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-[22px] flex flex-col gap-4">
         <div className="flex flex-wrap gap-3 justify-between items-center">
-          <div className="flex gap-2">
-            <Link href={link("fia", idioma)} className={chip(area === "fia")}>
-              FIA
-            </Link>
-            <Link href={link("biblioteca", idioma)} className={chip(area === "biblioteca")}>
-              Biblioteca
-            </Link>
-          </div>
+          <span className="text-[13px] text-[var(--text-secondary)]">Mostrar itens em:</span>
           <div className="flex gap-2">
             {[
               { v: "todos", l: "Todos os idiomas" },
@@ -99,62 +133,36 @@ export default async function AcervoEquipePage({
           </div>
         </div>
 
-        {area === "biblioteca" && (
+        {(
           <div className="flex flex-wrap gap-x-6 gap-y-1">
             <Link href="/admin/glossario" className="text-sm font-semibold text-[var(--gold-text)]">
-              Glossário ({termos ?? 0} termos), também aparece na Biblioteca →
+              Editar o glossário ({termos} termos) →
             </Link>
             <Link href="/admin/cartas" className="text-sm font-semibold text-[var(--gold-text)]">
-              Cartas (jogo dos alunos) →
+              Editar as Cartas (jogo dos alunos) →
             </Link>
           </div>
         )}
 
-        {lista.length ? (
-          <div className="grid gap-4 [grid-template-columns:repeat(auto-fill,minmax(190px,1fr))]">
-            {lista.map((r) => {
-              const capa = capaDoItem({
-                url: r.url,
-                capa_url: r.capa_url,
-                capa_publica: urlCapa(supabase, r.capa_path),
-              });
-              return (
-                <div key={r.id} className="flex flex-col gap-2">
-                  <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-[var(--border)] bg-[var(--navy)]">
-                    {capa ? (
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img src={capa} alt="" loading="lazy" className="absolute inset-0 w-full h-full object-cover" />
-                    ) : (
-                      <span className="absolute inset-0 p-3 flex items-end font-serif text-lg font-semibold leading-tight text-[var(--gold-light)]">
-                        {r.titulo}
-                      </span>
-                    )}
-                    <span className="absolute top-2 left-2 text-[11px] font-semibold px-2 py-1 rounded-lg bg-[var(--navy)]/85 text-[var(--gold-light)]">
-                      {TIPO_ROTULO[r.tipo] ?? r.tipo}
-                    </span>
-                    <span className="absolute top-2 right-2 text-[11px] font-semibold px-2 py-1 rounded-lg bg-white/90 text-[#0e1b33]">
-                      {r.idioma === "ingles" ? "Inglês" : r.idioma === "espanhol_ingles" ? "ES + EN" : "Espanhol"}
-                    </span>
-                  </div>
-                  <span className="text-sm font-semibold leading-snug line-clamp-2">{r.titulo}</span>
-                  <span className="text-xs text-[var(--text-secondary)]">
-                    {rotuloIdioma(r.idioma)} · {quemVe(r)}
-                  </span>
-                  <form action={excluirItemBiblioteca}>
-                    <input type="hidden" name="id" value={r.id} />
-                    <button type="submit" className="text-xs text-[var(--text-faint)] hover:text-[var(--danger-text)]">
-                      Excluir
-                    </button>
-                  </form>
-                </div>
-              );
-            })}
-          </div>
-        ) : (
-          <p className="m-0 text-sm text-[var(--text-secondary)]">
-            Nenhum item {area === "fia" ? "na FIA" : "na Biblioteca"} {idioma !== "todos" ? `em ${rotuloIdioma(idioma)}` : ""} ainda.
-          </p>
-        )}
+        <AcervoGaleria
+          itens={galeria}
+          abaInicial={area === "biblioteca" ? "biblioteca" : area === "lista-roja" && idioma !== "ingles" ? "extra" : "fia"}
+          extra={
+            idioma === "ingles"
+              ? null
+              : {
+                  label: "Lista roja",
+                  sub: "Revisar: os erros que ainda delatam o português",
+                  conteudo: (
+                    <ListaRoja
+                      proprios={[]}
+                      readOnly
+                      nota="Visão da equipe: estes são os 10 itens da Valeria. Cada aluno vê a lista no Acervo a partir do Módulo 9 do Espanhol Chave e acrescenta os próprios erros, que ficam só na conta dele."
+                    />
+                  ),
+                }
+          }
+        />
       </section>
     </div>
   );

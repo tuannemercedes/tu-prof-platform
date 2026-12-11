@@ -135,7 +135,7 @@ export default async function ModulosPage({ searchParams }: { searchParams: Prom
                         {m.descricao && <span className="text-[13px] text-[var(--text-secondary)] line-clamp-2">{m.descricao}</span>}
                         <span className="mt-auto pt-1 flex flex-wrap gap-1.5 text-[11px]">
                           <span className="px-2 py-0.5 rounded-md bg-[var(--surface-2)] font-semibold">
-                            {n} {n === 1 ? "aula" : "aulas"}
+                            {n} {n === 1 ? "item" : "itens"}
                           </span>
                           {progs.length ? (
                             progs.map((t) => (

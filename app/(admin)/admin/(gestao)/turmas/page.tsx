@@ -37,7 +37,7 @@ export default async function ProgramasPage({ searchParams }: { searchParams: Pr
   ] = await Promise.all([
     supabase
       .from("turmas")
-      .select("id, nome, idioma, descricao, calendario_embed_url, selo_metal, selo_formacao, uzus, turma_membros(count), empresas(nome)")
+      .select("id, nome, idioma, descricao, calendario_embed_url, selo_metal, selo_formacao, uzus, sequencial, turma_membros(count), empresas(nome)")
       .order("ordem")
       .order("nome"),
     supabase.from("materias").select("id, titulo, categoria, materiais(count)").order("ordem"),
@@ -61,6 +61,10 @@ export default async function ProgramasPage({ searchParams }: { searchParams: Pr
         .map((m) => (materias ?? []).find((x) => x.id === m.materia_id))
         .filter((m): m is NonNullable<typeof m> => !!m)
     : [];
+  const { data: fasesCalendario } = modulosAtual.length
+    ? await supabase.from("fases").select("materia_id").in("materia_id", modulosAtual.map((m) => m.id)).not("semana", "is", null).limit(1)
+    : { data: [] };
+  const temCalendario = !!fasesCalendario?.length;
   const etapasAtual = atual ? (etapas ?? []).filter((e) => e.turma_id === atual.id) : [];
   const disponiveis = (materias ?? []).filter((m) => m.categoria === "trilha" && !modulosAtual.some((x) => x.id === m.id));
   // Idioma de cada módulo = idioma dos programas em que ele já está.
@@ -287,7 +291,7 @@ export default async function ProgramasPage({ searchParams }: { searchParams: Pr
                     {m.titulo}
                   </Link>
                   <span className="text-[13px] text-[var(--text-secondary)]">
-                    {nMateriais(m)} {nMateriais(m) === 1 ? "aula" : "aulas"}
+                    {nMateriais(m)} {nMateriais(m) === 1 ? "item" : "itens"}
                   </span>
                   <form action={removerModulo}>
                     <input type="hidden" name="turma_id" value={atual.id} />
@@ -371,6 +375,20 @@ export default async function ProgramasPage({ searchParams }: { searchParams: Pr
               </form>
             </div>
 
+            {atual.nome === "Espanhol Chave" && (
+              <Link href="/admin/ponte" className="self-start text-sm font-semibold text-[var(--gold-text)]">
+                Alunos da Ponte (preparação para o Portal) →
+              </Link>
+            )}
+            {(temCalendario || atual.sequencial) && (
+              <Link
+                href={`/admin/turmas/${atual.id}/calendario`}
+                className="self-start inline-flex items-center gap-2 h-10 px-4 rounded-xl border border-[var(--gold)] text-sm font-semibold text-[var(--gold-text)] hover:bg-[var(--surface-2)]"
+              >
+                {temCalendario ? "Calendário e acesso dos alunos (turmas, plano, liberação) →" : "Acesso dos alunos (módulos em sequência, liberação) →"}
+              </Link>
+            )}
+
             <details className="text-sm">
               <summary className="cursor-pointer text-[var(--text-secondary)]">Mais opções</summary>
               <div className="pt-3 flex flex-col gap-3">
@@ -406,6 +424,10 @@ export default async function ProgramasPage({ searchParams }: { searchParams: Pr
                   <label className="flex items-center gap-2 text-[13px]">
                     <input type="checkbox" name="uzus" defaultChecked={!!atual.uzus} />
                     Acesso ao UZUS (o botão do simulador aparece para quem está neste programa)
+                  </label>
+                  <label className="flex items-center gap-2 text-[13px]">
+                    <input type="checkbox" name="sequencial" defaultChecked={!!atual.sequencial} />
+                    Módulos em sequência (cada módulo abre quando o aluno entrega o Checkpoint do anterior)
                   </label>
                   <fieldset className="flex flex-col gap-1.5 text-[13px]">
                     <legend className="font-semibold mb-1">Quem entra neste programa ganha também</legend>

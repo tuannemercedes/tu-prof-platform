@@ -30,7 +30,17 @@ export type MaterialCardData = {
   entrega?: string | null;
   entregas?: EntregaMissao[];
   conversa?: Conversa | null;
+  /** Missão fechada (plano do Portal encerrado). */
+  fechada?: boolean;
+  /** Comportamentos especiais (materiais.recursos): destaque, espelho, legenda… */
+  recursos?: string[];
+  /** Espelho: as gravações anteriores de «¿Quién eres?», da mais antiga à mais recente. */
+  espelho?: GravacaoEspelho[];
+  /** Reescrita: o texto que o aluno entregou antes (Checkpoint do Módulo 5). */
+  textoAnterior?: { titulo: string; texto: string; data: string } | null;
 };
+
+export type GravacaoEspelho = { titulo: string; data: string; audioUrl: string | null };
 
 // Página pronta guardada no site (ex.: /chave/m1/a01-exercicios.html).
 export function paginaEstatica(url: string | null | undefined) {

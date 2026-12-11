@@ -92,19 +92,35 @@ function t(s) { return UI_ES && UI_DIC[s] != null ? UI_DIC[s] : s; }
   if (!raiz || !D.secoes) return;
 
   var total = 0, respondidas = 0, certas = 0, estado = [];
+  // Blocos que só abrem com bom resultado no anterior (sec.abre_com = 0.8): o Teste de Ponto de Partida do Inglês Chave.
+  var blocos = [];
   var placar = document.getElementById("placar");
   var fim = document.getElementById("fim");
 
   function atualizar() {
     placar.querySelector("span").textContent = respondidas + " de " + total + " respondidas · " + certas + t(" certas");
     placar.querySelector(".barra i").style.width = (100 * respondidas / total) + "%";
-    if (respondidas === total) {
+    if (respondidas === total && D.resumo) {
+      fim.classList.add("on");
+      fim.querySelector(".grande").textContent = certas + "/" + total;
+      var linhas = [], parou = -1;
+      blocos.forEach(function (b, k) {
+        if (!b.aberto) return;
+        var n = 0, ac = 0;
+        for (var j = b.ini; j < b.fim; j++) { n++; if (estado[j]) ac++; }
+        linhas.push(b.sec.titulo + ": " + ac + " de " + n);
+        if (parou < 0 && ac < Math.ceil(n * (D.resumo.corte || 0.8))) parou = k;
+      });
+      var onde = parou >= 0 ? "Você começa n" + D.resumo.etapas[parou] + "." : D.resumo.todos;
+      fim.querySelector("p:not(.k)").innerHTML = "<b>" + linhas.join(" · ") + "</b><br>" + onde + " " + D.resumo.nota;
+      fim.querySelectorAll("button").forEach(function (b) { b.style.display = "none"; });
+    } else if (respondidas === total) {
       fim.classList.add("on");
       fim.querySelector(".grande").textContent = certas + "/" + total;
       var msg = certas === total ? t("Perfeito. Agora é a Missão Chave.") :
         certas >= Math.ceil(total * 0.8) ? t("Muito bom. Releia as explicações das que errou e siga para a Missão.") :
         t("Vale rever a aula e refazer os que errou antes da Missão.");
-      fim.querySelector("p").textContent = msg;
+      fim.querySelector("p:not(.k)").textContent = msg;
       fim.querySelector("[data-refazer-erros]").style.display = certas === total ? "none" : "";
     }
   }
@@ -113,6 +129,7 @@ function t(s) { return UI_ES && UI_DIC[s] != null ? UI_DIC[s] : s; }
     estado[i] = ok;
     respondidas++;
     if (ok) certas++;
+    portoes();
     atualizar();
   }
   function resposta(box, cls, texto) {
@@ -172,6 +189,31 @@ function t(s) { return UI_ES && UI_DIC[s] != null ? UI_DIC[s] : s; }
       });
       q.appendChild(conf);
       q.appendChild(r);
+    },
+    // Resposta aberta («No seu trabalho»): o aluno escreve (ou fala em voz alta) e compara com o modelo.
+    // Não há certo ou errado: conta como feito quando ele abre o modelo.
+    livre: function (it, q, i) {
+      var r = el("div", "r");
+      var area = null;
+      if (!it.falar) {
+        area = el("textarea", "livre");
+        area.rows = 2;
+        area.placeholder = it.ph || t("Escreva aqui");
+        area.spellcheck = false;
+        q.appendChild(area);
+      }
+      var b = el("button", "bt", t(it.falar ? "Já falei em voz alta · ver o modelo" : "Ver o modelo"));
+      b.type = "button";
+      b.addEventListener("click", function () {
+        if (b.disabled) return;
+        if (area && !area.value.trim()) { area.focus(); return; }
+        b.disabled = true;
+        if (area) area.readOnly = true;
+        q.classList.add("certo");
+        resposta(r, "ok", t("<b>Modelo:</b> ") + it.m + (it.e ? " " + it.e : "") + t(" <small>Compare com o seu e ajuste o que quiser. Não tem nota.</small>"));
+        registrar(i, true);
+      });
+      q.appendChild(b); q.appendChild(r);
     },
     fill: function (it, q, i) {
       var r = el("div", "r");
@@ -278,21 +320,55 @@ function t(s) { return UI_ES && UI_DIC[s] != null ? UI_DIC[s] : s; }
     }
   };
 
+  function portoes() {
+    blocos.forEach(function (b, k) {
+      if (b.aberto || k === 0) return;
+      var a = blocos[k - 1];
+      if (!a.aberto) return;
+      var n = 0, feitas = 0, ac = 0;
+      for (var j = a.ini; j < a.fim; j++) { n++; if (estado[j] != null) feitas++; if (estado[j]) ac++; }
+      if (feitas < n) return;
+      if (ac >= Math.ceil(n * b.sec.abre_com)) {
+        b.aberto = true;
+        b.wrap.style.display = "";
+        b.aviso.style.display = "none";
+        total += b.fim - b.ini;
+      } else {
+        b.aviso.innerHTML = "<b>O teste para aqui.</b> " + (b.sec.parada || "");
+        b.parado = true;
+        blocos.slice(k + 1).forEach(function (d) { d.aviso.style.display = "none"; if (d.tit) d.tit.style.display = "none"; });
+      }
+    });
+  }
+
   function montar(apenasErros) {
     var anteriores = estado.slice();
     raiz.innerHTML = "";
     total = 0; respondidas = 0; certas = 0; estado = [];
     fim.classList.remove("on");
     var idx = 0;
+    blocos = [];
     D.secoes.forEach(function (sec) {
+      var ini = idx;
       var itens = sec.itens.map(function (it) { return { it: it, i: idx++ }; });
       if (apenasErros) itens = itens.filter(function (x) { return anteriores[x.i] === false; });
       if (!itens.length) return;
-      var h = el("h2", "", sec.titulo + (sec.sub ? "<small>" + sec.sub + "</small>" : ""));
-      raiz.appendChild(h);
+      var travado = !apenasErros && sec.abre_com && blocos.length > 0;
+      var destino = raiz;
+      if (!apenasErros) {
+        var wrap = el("div", "bloco");
+        var aviso = el("div", "card trava", "🔒 " + (sec.trava || "Este bloco abre quando você acertar pelo menos " + Math.ceil(itens.length * (sec.abre_com || 0.8)) + " das " + itens.length + " questões do bloco anterior."));
+        var tit = null;
+        if (travado) { wrap.style.display = "none"; tit = el("h2", "", sec.titulo); raiz.appendChild(tit); raiz.appendChild(aviso); } else aviso.style.display = "none";
+        raiz.appendChild(wrap);
+        destino = wrap;
+        blocos.push({ sec: sec, wrap: wrap, aviso: aviso, tit: tit, ini: ini, fim: idx, aberto: !travado });
+      }
+      if (!travado) destino.appendChild(el("h2", "", sec.titulo + (sec.sub ? "<small>" + sec.sub + "</small>" : "")));
+      else destino.appendChild(el("p", "lead", sec.sub || ""));
       itens.forEach(function (x) {
         var it = x.it;
-        total++;
+        if (!travado) total++;
         var q = el("div", "q");
         q.appendChild(el("div", "n", t("Exercício ") + (x.i + 1) + (it.tag ? " · " + t(it.tag) : "")));
         if (it.ctx) q.appendChild(el("div", "ctx", it.ctx));
@@ -304,7 +380,7 @@ function t(s) { return UI_ES && UI_DIC[s] != null ? UI_DIC[s] : s; }
         }
         q.appendChild(el("p", "p", it.p));
         construtores[it.t](it, q, x.i);
-        raiz.appendChild(q);
+        destino.appendChild(q);
       });
     });
     // mantém o resultado das que já estavam certas, para "refazer os que errei"

@@ -51,7 +51,7 @@ export default function RelatorioAlunoDoc({ r, comentario }: { r: RelatorioAluno
             <table className="w-full border-collapse">
               <thead>
                 <tr>
-                  <th className={th}>Competência</th>
+                  <th className={th}>{r.rotuloCompetencia}</th>
                   <th className={th}>No início</th>
                   <th className={th}>Agora</th>
                 </tr>

@@ -7,16 +7,17 @@ import { getLiberados, liberado, rota, type Visao } from "@/lib/visao";
 import { type MaterialCardData } from "@/components/material-card";
 import PlayerModulo from "@/components/player-modulo";
 import { TrilhaProgressProvider } from "@/components/trilha-progress-context";
+import { abertoNoPortal, getAcessoPortal, textoTrava } from "@/lib/portal-acesso";
 
 export default async function TelaModulo({ v, id }: { v: Visao; id: string }) {
   const supabase = await createClient();
-  const lib = await getLiberados(supabase, v);
+  const [lib, acesso] = await Promise.all([getLiberados(supabase, v), getAcessoPortal(supabase, v.alunoId)]);
 
   const [{ data: materia }, { data: materiais }, { data: progresso }, { data: fases }] = await Promise.all([
     supabase.from("materias").select("id, titulo, capa_path, descricao").eq("id", id).single(),
     supabase
       .from("materiais")
-      .select("id, titulo, tipo, conteudo_html, arquivo_path, capa_path, url, ordem, fase_id, idioma, entrega, conversa")
+      .select("id, titulo, tipo, conteudo_html, arquivo_path, capa_path, url, ordem, fase_id, idioma, entrega, conversa, recursos")
       .eq("materia_id", id)
       .order("ordem")
       .order("created_at"),
@@ -43,11 +44,72 @@ export default async function TelaModulo({ v, id }: { v: Visao; id: string }) {
     })),
   );
 
+  // Recursos especiais do Espanhol Chave: o espelho de «¿Quién eres?» e a reescrita do Checkpoint do Módulo 5.
+  const recursosDe = (m: { recursos?: string[] | null }) => m.recursos ?? [];
+  const assinar = async (path: string | null) =>
+    path ? ((await supabase.storage.from("entregas").createSignedUrl(path, 3600)).data?.signedUrl ?? null) : null;
+  const rotuloEspelho = (titulo: string) =>
+    titulo.startsWith("Gravação de partida")
+      ? "Comece aqui"
+      : titulo.startsWith("Desafio da Base")
+        ? "Desafio da Base"
+        : titulo.startsWith("Desafio da Ampliação")
+          ? "Desafio da Ampliação"
+          : titulo.startsWith("Desafio Final")
+            ? "Desafio Final"
+            : titulo;
+  async function gravacoesEspelho(materialAtual: string) {
+    // Só as gravações do mesmo idioma: quem faz o Espanhol Chave e o Inglês Chave tem dois espelhos separados.
+    const { data: atual } = await supabase.from("materiais").select("idioma").eq("id", materialAtual).maybeSingle();
+    let q = supabase.from("materiais").select("id, titulo").contains("recursos", ["quien_eres"]);
+    if (atual?.idioma) q = q.eq("idioma", atual.idioma);
+    const { data: fontes } = await q;
+    const ids = (fontes ?? []).map((f) => f.id).filter((x) => x !== materialAtual);
+    if (!ids.length) return [];
+    const { data: es } = await supabase
+      .from("missao_entregas")
+      .select("material_id, created_at, audio_path")
+      .eq("aluno_id", v.alunoId)
+      .in("material_id", ids)
+      .order("created_at", { ascending: false });
+    // A última entrega de cada gravação, da mais antiga para a mais recente.
+    const ultima = new Map<string, { material_id: string; created_at: string; audio_path: string | null }>();
+    for (const e of es ?? []) if (!ultima.has(e.material_id)) ultima.set(e.material_id, e);
+    const lista = [...ultima.values()].sort((a, b) => a.created_at.localeCompare(b.created_at));
+    return Promise.all(
+      lista.map(async (e) => ({
+        titulo: rotuloEspelho((fontes ?? []).find((f) => f.id === e.material_id)?.titulo ?? ""),
+        data: e.created_at,
+        audioUrl: await assinar(e.audio_path),
+      })),
+    );
+  }
+  async function textoCheckpointM5() {
+    const { data: fonte } = await supabase.from("materiais").select("id, titulo").contains("recursos", ["checkpoint_m5"]).limit(1).maybeSingle();
+    if (!fonte) return null;
+    const { data: e } = await supabase
+      .from("missao_entregas")
+      .select("texto, created_at")
+      .eq("aluno_id", v.alunoId)
+      .eq("material_id", fonte.id)
+      .not("texto", "is", null)
+      .order("created_at", { ascending: false })
+      .limit(1)
+      .maybeSingle();
+    return e?.texto ? { titulo: "Checkpoint del Módulo 5", texto: e.texto as string, data: e.created_at as string } : null;
+  }
+  const precisaEspelho = (materiais ?? []).find((m) => recursosDe(m).includes("espelho"));
+  const precisaTexto = (materiais ?? []).some((m) => recursosDe(m).includes("reescrever_m5"));
+  const [espelho, textoAnterior] = await Promise.all([
+    precisaEspelho ? gravacoesEspelho(precisaEspelho.id) : Promise.resolve([]),
+    precisaTexto ? textoCheckpointM5() : Promise.resolve(null),
+  ]);
+
   const progressoMap = new Map((progresso ?? []).map((p) => [p.material_id, p.concluido]));
 
   const materiaisComUrl: (MaterialCardData & { fase_id: string | null })[] = await Promise.all(
     (materiais ?? [])
-      .filter((m) => liberado(lib, m.id) && doIdioma(m.idioma, v.idioma))
+      .filter((m) => liberado(lib, m.id) && doIdioma(m.idioma, v.idioma) && abertoNoPortal(acesso, m.id))
       .map(async (m) => {
         let signedUrl: string | null = null;
         if (m.tipo === "pdf" && m.arquivo_path) {
@@ -67,13 +129,26 @@ export default async function TelaModulo({ v, id }: { v: Visao; id: string }) {
           fase_id: m.fase_id,
           entrega: m.entrega,
           conversa: m.tipo === "missao" ? (m.conversa as Conversa | null) : null,
+          fechada: m.tipo === "missao" && !!acesso?.materiaisConsulta.has(m.id),
           entregas: m.tipo === "missao" ? entregas.filter((e) => e.material_id === m.id) : undefined,
+          recursos: recursosDe(m),
+          espelho: recursosDe(m).includes("espelho") ? espelho : undefined,
+          textoAnterior: recursosDe(m).includes("reescrever_m5") ? textoAnterior : null,
         };
       }),
   );
 
   // Módulo de outro idioma (ex.: trocou para inglês dentro de um módulo de espanhol): volta para a Trilha.
-  if (!materiaisComUrl.length && (materiais ?? []).some((m) => liberado(lib, m.id))) redirect(rota(v, "/trilha"));
+  // Fases do calendário do Portal que ainda não abriram (ou fora do plano), com a data.
+  const travadas = (fases ?? [])
+    .map((f) => ({ titulo: f.titulo as string, trava: acesso?.fases.get(f.id) }))
+    .filter((f): f is { titulo: string; trava: NonNullable<typeof f.trava> } => !!f.trava);
+  const travaModulo = acesso?.modulos.get(id);
+  // Módulo aberto em parte (o resto espera a devolutiva de um Desafio).
+  const travaParcial = (materiais ?? []).some((m) => recursosDe(m).includes("abre_na_entrega"))
+    ? (materiais ?? []).map((m) => acesso?.materiais.get(m.id)).find((t) => t?.tipo === "devolutiva")
+    : undefined;
+  if (!materiaisComUrl.length && !travadas.length && !travaModulo && (materiais ?? []).some((m) => liberado(lib, m.id))) redirect(rota(v, "/trilha"));
 
   const semFase = materiaisComUrl.filter((m) => !m.fase_id);
   const totalConcluidos = materiaisComUrl.filter((m) => m.concluido).length;
@@ -135,14 +210,59 @@ export default async function TelaModulo({ v, id }: { v: Visao; id: string }) {
           );
         })()}
 
-        <PlayerModulo
+        {travaModulo?.tipo === "devolutiva" && (
+          <div className="rounded-[20px] border border-dashed border-[var(--gold)] bg-[var(--surface)] p-6 flex flex-col gap-2 max-w-2xl">
+            <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--gold-text)]">Quase lá</span>
+            <p className="m-0 text-[16px] font-semibold">Este módulo abre com a devolutiva do {travaModulo.de}.</p>
+            <p className="m-0 text-sm text-[var(--text-secondary)]">A nossa equipe responde em até 3 dias úteis.</p>
+          </div>
+        )}
+        {!travaModulo && travaParcial?.tipo === "devolutiva" && (
+          <div className="rounded-[20px] border border-dashed border-[var(--gold)] bg-[var(--surface)] p-5 flex flex-col gap-1 max-w-2xl">
+            <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--gold-text)]">Começo liberado</span>
+            <p className="m-0 text-[15px]">
+              A abertura e a primeira aula já estão abertas. O restante abre com a devolutiva do {travaParcial.de}, em até 3 dias úteis.
+            </p>
+          </div>
+        )}
+        {travaModulo?.tipo === "sequencia" && (
+          <div className="rounded-[20px] border border-dashed border-[var(--gold)] bg-[var(--surface)] p-6 flex flex-col gap-2 max-w-2xl">
+            <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--gold-text)]">Ainda fechado</span>
+            <p className="m-0 text-[16px] font-semibold">Este módulo abre quando você concluir {travaModulo.depois}.</p>
+            <p className="m-0 text-sm text-[var(--text-secondary)]">
+              Para concluir, entregue a missão que fecha o módulo (o Checkpoint). Assim você chega aqui com a base pronta.
+            </p>
+          </div>
+        )}
+
+        {!travaModulo && (materiaisComUrl.length > 0 || !travadas.length) && <PlayerModulo
           readOnly={v.previa}
           alunoId={v.alunoId}
           grupos={[
             ...(fases ?? []).map((f) => ({ titulo: f.titulo as string | null, itens: materiaisComUrl.filter((m) => m.fase_id === f.id) })),
             { titulo: (fases?.length ?? 0) > 0 ? "Outros" : null, itens: semFase },
           ].filter((g) => g.itens.length)}
-        />
+        />}
+
+        {travadas.length > 0 && (
+          <section className="flex flex-col gap-3">
+            <h2 className="m-0 font-serif text-[22px] font-semibold">{materiaisComUrl.length ? "Próximas semanas" : "Este capítulo ainda não abriu"}</h2>
+            <ul className="m-0 p-0 list-none grid gap-2 sm:grid-cols-2">
+              {travadas.map((f) => (
+                <li key={f.titulo} className="flex items-center justify-between gap-3 rounded-2xl border border-[var(--border)] bg-[var(--surface)] px-4 py-3 opacity-80">
+                  <span className="flex items-center gap-2.5 min-w-0">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true" className="shrink-0 text-[var(--text-secondary)]">
+                      <rect x="4" y="11" width="16" height="10" rx="2" />
+                      <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+                    </svg>
+                    <span className="text-[15px] font-medium truncate">{f.titulo}</span>
+                  </span>
+                  <span className="shrink-0 text-xs font-semibold text-[var(--gold-text)]">{textoTrava(f.trava)}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
       </div>
     </TrilhaProgressProvider>
   );

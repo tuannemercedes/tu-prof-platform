@@ -12,8 +12,10 @@ export type Trilha = {
   descricao: string | null;
   fases: Fase[];
   materiaisSemFase: MaterialStatus[];
-  total: number;
+  total: number; // itens da trilha (vídeos, páginas, missões)
   concluidos: number;
+  aulas: number; // aulas de verdade: etapas chamadas «Aula N · …» (Espanhol Chave)
+  aulasConcluidas: number; // aula concluída = todos os itens dela concluídos
 };
 
 type MaterialRow = {
@@ -66,6 +68,8 @@ export async function getTrilhasDoAluno(
         materiaisSemFase: [],
         total: 0,
         concluidos: 0,
+        aulas: 0,
+        aulasConcluidas: 0,
       });
     }
     const trilha = mapa.get(row.materias.id)!;
@@ -92,10 +96,16 @@ export async function getTrilhasDoAluno(
 
   return [...mapa.values()]
     .sort((a, b) => a.ordem - b.ordem || a.titulo.localeCompare(b.titulo))
-    .map(({ fasesMap, ...t }) => ({
-      ...t,
-      fases: [...fasesMap.values()].sort((a, b) => a.ordem - b.ordem),
-    }));
+    .map(({ fasesMap, ...t }) => {
+      const fases = [...fasesMap.values()].sort((a, b) => a.ordem - b.ordem);
+      const aulas = fases.filter((f) => /^Aula \d+\b/.test(f.titulo));
+      return {
+        ...t,
+        fases,
+        aulas: aulas.length,
+        aulasConcluidas: aulas.filter((f) => f.materiais.length && f.materiais.every((m) => m.concluido)).length,
+      };
+    });
 }
 
 export function pct(concluidos: number, total: number) {

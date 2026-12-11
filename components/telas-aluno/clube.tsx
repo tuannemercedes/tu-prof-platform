@@ -26,7 +26,7 @@ export default async function TelaClube({ v }: { v: Visao }) {
   if (!config || !temAcesso) {
     return (
       <p className="max-w-2xl m-0 bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-5 text-[15px] text-[var(--text-secondary)]">
-        O {NOME_CLUBE} é um benefício dos alunos do Espanhol Chave, do Portal e da mentoria.
+        O {NOME_CLUBE} é um benefício dos alunos das formações Chave, do Portal e da mentoria.
       </p>
     );
   }

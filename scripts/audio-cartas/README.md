@@ -1,5 +1,9 @@
 # Áudios das Cartas
 
+**Desde dez/2026 os áudios saem da Azure**, pelo mesmo fluxo das aulas: exporte as frases do banco,
+rode `python3 scripts/audio-cartas/pedidos_azure.py frases.json` e envie `scripts/audio/cartas.json`;
+o workflow "Gerar áudios" cria os mp3. O `gerar.py` (Piper/Kokoro) fica só como reserva.
+
 Os áudios ficam em `public/audio/cartas/<hash>.mp3`, onde o hash são os 16 primeiros
 caracteres do SHA-1 de `"<idioma>|<frase correta>"`. A lista de arquivos gerados fica em
 `lib/cartas-audio.json`. Se a frase mudar, o hash muda e a carta fica sem áudio até gerar de novo
@@ -9,10 +13,12 @@ caracteres do SHA-1 de `"<idioma>|<frase correta>"`. A lista de arquivos gerados
 
 | Idioma | Voz | Uso | Modelo |
 |---|---|---|---|
-| Espanhol | **Claude (México)**, feminina, nativa | **atual** | Piper `es_MX-claude-high` |
+| Espanhol | **Dalia (México)**, Azure neural, a mesma voz base das aulas | **atual (dez/2026)** | Azure `es-MX-DaliaNeural`, velocidade -8% |
+| Inglês | **Ava (EUA)**, Azure neural | **atual (dez/2026)** | Azure `en-US-AvaNeural`, velocidade -8% |
+| Espanhol | Claude (México), feminina, nativa | antiga | Piper `es_MX-claude-high` |
 | Espanhol | **Sharvard (Espanha)**, feminina, nativa | **reserva** (a Tuanne achou menos artificial) | Piper `es_ES-sharvard-medium`, speaker F = 1 |
 | Espanhol | Dora | antiga (sotaque americano, R retroflexo) | Kokoro `ef_dora` |
-| Inglês | **Heart**, feminina, EUA | **atual** | Kokoro `af_heart` |
+| Inglês | Heart, feminina, EUA | antiga | Kokoro `af_heart` |
 
 Os modelos Piper vêm dos releases do sherpa-onnx no GitHub:
 `https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-<nome>.tar.bz2`
