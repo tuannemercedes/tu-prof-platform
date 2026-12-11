@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { todas } from "@/lib/paginar";
 import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 
@@ -32,12 +33,16 @@ export default async function AlunoConteudosPage({
   const [{ data: aluno }, { data: turmaMembros }, { data: materiaisRows }] = await Promise.all([
     supabase.from("profiles").select("id, nome, email").eq("id", id).single(),
     supabase.from("turma_membros").select("turma_id").eq("aluno_id", id),
-    supabase
-      .from("materiais")
-      .select(
-        "id, titulo, tipo, materia_id, materias(id, titulo, categoria), material_turmas(turma_id, turmas(nome)), material_alunos(aluno_id)"
-      )
-      .order("materia_id"),
+    todas((de, ate) =>
+      supabase
+        .from("materiais")
+        .select(
+          "id, titulo, tipo, materia_id, materias(id, titulo, categoria), material_turmas(turma_id, turmas(nome)), material_alunos(aluno_id)"
+        )
+        .order("materia_id")
+        .order("id")
+        .range(de, ate),
+    ),
   ]);
 
   if (!aluno) notFound();

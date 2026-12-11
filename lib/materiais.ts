@@ -1,4 +1,5 @@
 import type { createClient } from "@/lib/supabase/server";
+import { todas } from "@/lib/paginar";
 
 export type MaterialAcessivel = {
   id: string;
@@ -18,13 +19,17 @@ export async function getMateriaisParaAluno(
 ): Promise<MaterialAcessivel[]> {
   const [{ data: turmaMembros }, { data: rows }] = await Promise.all([
     supabase.from("turma_membros").select("turma_id").eq("aluno_id", alunoId),
-    supabase
-      .from("materiais")
-      .select(
-        "id, titulo, materia_id, fase_id, ordem, visivel_todos, materias(id, titulo, categoria), material_turmas(turma_id), material_alunos(aluno_id)"
-      )
-      .order("ordem")
-      .order("created_at"),
+    todas((de, ate) =>
+      supabase
+        .from("materiais")
+        .select(
+          "id, titulo, materia_id, fase_id, ordem, visivel_todos, materias(id, titulo, categoria), material_turmas(turma_id), material_alunos(aluno_id)"
+        )
+        .order("ordem")
+        .order("created_at")
+        .order("id")
+        .range(de, ate),
+    ),
   ]);
 
   const turmaIdsDoAluno = new Set((turmaMembros ?? []).map((t) => t.turma_id));

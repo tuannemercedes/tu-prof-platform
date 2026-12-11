@@ -1,4 +1,5 @@
 import ListaRoja from "@/components/lista-roja";
+import { todas } from "@/lib/paginar";
 import { getAcessoPortal } from "@/lib/portal-acesso";
 import { createClient } from "@/lib/supabase/server";
 import { doIdioma, TEXTOS_IDIOMA } from "@/lib/idioma";
@@ -38,10 +39,14 @@ export default async function TelaAcervo({ v, aba }: { v: Visao; aba?: string })
   const temGlossario = !v.previa || (await getGlossarioAcessoParaAluno(supabase, v.alunoId));
 
   const [{ data: materiais }, { data: termos }] = await Promise.all([
-    supabase
-      .from("materiais")
-      .select("id, titulo, tipo, url, capa_url, capa_path, idioma, materia_id, materias(titulo, categoria)")
-      .order("ordem"),
+    todas((de, ate) =>
+      supabase
+        .from("materiais")
+        .select("id, titulo, tipo, url, capa_url, capa_path, idioma, materia_id, materias(titulo, categoria)")
+        .order("ordem")
+        .order("id")
+        .range(de, ate),
+    ),
     supabase.from("glossario_termos").select("id, termo, definicao, exemplo, idioma, aluno_id, categoria").order("termo"),
   ]);
 
