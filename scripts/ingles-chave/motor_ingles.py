@@ -17,7 +17,7 @@ PEDIDOS = {}  # caminho -> (voz, texto)
 
 # Vozes dos personagens (fio narrativo de 10/12/2026). Escolhidas pela Tuanne em 11/12: Jenny e Brian (EUA), Sonia (Reino Unido),
 # Clara (Canadá), Natasha (Austrália), Neerja (Índia), Abeo (Nigéria). Ryan (Oliver) e Emma (Andrea) seguem provisórias;
-# na página «Vozes de inglês · Tu Prof»; ao trocar aqui, o gerador da Azure refaz os áudios.
+# ao trocar uma voz aqui, o gerador da Azure refaz os áudios.
 VOZES = {
     "narradora": "en-US-JennyNeural",  # narradora da Tu Prof, americana neutra (escolhida em 11/12)
     "sarah": "en-CA-ClaraNeural",      # canadense, gestora
