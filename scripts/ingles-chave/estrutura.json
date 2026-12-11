@@ -1424,5 +1424,464 @@
     ]
    }
   ]
+ },
+ {
+  "titulo": "Módulo 4 · Plans, now and messages",
+  "descricao": "Abril, de volta a Curitiba, com a agenda em três fusos: o que está acontecendo, planos, o motor will, convites, reuniões entre fusos e as primeiras mensagens de Slack e e-mail. Fecha a Base com o Desafio da Base.",
+  "capa": "/capas-prontas/correos.jpg",
+  "fases": [
+   {
+    "titulo": "Boas-vindas",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 0 · Boas-vindas ao Módulo 4",
+      "url": null
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 1 · I'm working on it: o que acontece agora",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · I'm working on it: o que acontece agora",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m4/a01-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m4/a01-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O seu stand-up",
+      "url": null,
+      "enunciado": "Grave a sua parte de um stand-up: o que você está fazendo nesta semana, em três frases com -ing.\n\nVersão profissional: What are you working on? Responda por escrito a «What are you working on?» para um colega de outra área.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 2 · This week I'm meeting…: planos marcados",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · This week I'm meeting…: planos marcados",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m4/a02-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m4/a02-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · What's your week like?",
+      "url": null,
+      "enunciado": "Grave a resposta a «What's your week like?» com a sua agenda real dos próximos dias.\n\nVersão profissional: Propor um horário. Escreva a mensagem para um colega estrangeiro propondo um horário, a partir da sua agenda da semana.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 3 · I'm going to: intenções",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · I'm going to: intenções",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m4/a03-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m4/a03-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Os seus planos",
+      "url": null,
+      "enunciado": "Grave os seus três planos de trabalho para os próximos meses, com going to e plan to.\n\nVersão profissional: Next steps. Escreva a seção «Next steps» de um relatório seu em inglês, com três intenções.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Ouvido Treinado · Gonna, wanna, gotta",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Gonna, wanna, gotta",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios de escuta (10)",
+      "url": "/ingles-chave/m4/ouvido-treinado.html",
+      "exercicios": 10
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão · Cinco reduções",
+      "url": null,
+      "enunciado": "Anote cinco reduções (gonna, wanna, gotta) num episódio de série ou podcast em inglês. Marque como feito.",
+      "entrega": "feito"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 4 · I'll send it: o segundo motor",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · I'll send it: o segundo motor",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m4/a04-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m4/a04-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Respostas com will",
+      "url": null,
+      "enunciado": "Escreva três mensagens curtas respondendo a pedidos de colegas com will, e grave.\n\nVersão profissional: As suas mensagens. Revise a sua última troca de mensagens de trabalho e reescreva as respostas em inglês com will.",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 5 · Let's, how about…?: convidar, aceitar e recusar",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Let's, how about…?: convidar, aceitar e recusar",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m4/a05-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m4/a05-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Convite, sim e não",
+      "url": null,
+      "enunciado": "Escreva e grave um convite, uma aceitação e uma recusa com contraproposta.\n\nVersão profissional: Um convite real. Responda em inglês a um convite de reunião real (ou simulado) recusando com contraproposta.",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Pronúncia em Foco · Vogais curtas e longas",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Vogais curtas e longas: live × leave",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios de escuta (8)",
+      "url": "/ingles-chave/m4/pronuncia-exercicios.html",
+      "exercicios": 8
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão · Seis frases de agenda",
+      "url": null,
+      "enunciado": "Grave seis frases de agenda usando leave, live, sit, seat, full e fool. O monitor comenta em áudio.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 6 · Can we schedule a call?: agendar, remarcar e fusos",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Can we schedule a call?: agendar, remarcar e fusos",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m4/a06-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m4/a06-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Reunião em dois fusos",
+      "url": null,
+      "enunciado": "★ Missão de destaque: escreva a mensagem marcando uma reunião com alguém de outro país, com dia, horário nos dois fusos e assunto.\n\nVersão profissional: Na vida real. Use a moldura na próxima reunião internacional real que você marcar.",
+      "entrega": "texto",
+      "destaque": true
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 7 · Click here, don't forget: instruções com imperativo",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Click here, don't forget: instruções com imperativo",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m4/a07-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m4/a07-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O passo a passo",
+      "url": null,
+      "enunciado": "Escreva um passo a passo de cinco linhas para algo do seu trabalho, com pelo menos um «don't», e grave.\n\nVersão profissional: Instruções de acesso. Escreva as instruções de acesso a uma ferramenta para um parceiro estrangeiro.",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 8 · It's freezing: o tempo como conversa",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · It's freezing: o tempo como conversa",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m4/a08-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m4/a08-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · A abertura da conversa",
+      "url": null,
+      "enunciado": "Abra a próxima conversa em inglês, real ou na comunidade, falando do tempo, e anote como o outro respondeu.\n\nVersão profissional: Quatro estações. Prepare duas frases de abertura de call para cada estação do ano na sua cidade.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aprender a Aprender · Ouvir em três passadas",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ouvir em três passadas",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ouvir em três passadas, na prática",
+      "url": "/ingles-chave/m4/aprender-a-aprender.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão · Um vídeo em três passadas",
+      "url": null,
+      "enunciado": "Aplique as três passadas a um vídeo de 2 a 3 minutos e anote cinco palavras que você não tinha ouvido na primeira. Marque como feito.",
+      "entrega": "feito"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 9 · Hi team: e-mail e Slack simples",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Hi team: e-mail e Slack simples",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m4/a09-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m4/a09-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Três mensagens",
+      "url": null,
+      "enunciado": "Escreva três mensagens de Slack ou Teams em inglês: um pedido, uma resposta e um agradecimento.\n\nVersão profissional: Mensagens reais. Reescreva em inglês, no tom de chat, três mensagens reais que você mandou esta semana.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 10 · Juntando tudo: uma conversa da Base inteira",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Juntando tudo: uma conversa da Base inteira",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m4/a10-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m4/a10-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · A visita",
+      "url": null,
+      "enunciado": "Grave uma conversa de 2 minutos planejando a visita de um colega estrangeiro à sua empresa, com tudo o que você aprendeu na Base.\n\nVersão profissional: A agenda da visita. Escreva o e-mail com a agenda de visita de um parceiro estrangeiro: hotel, dias, horários e próximos passos.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Imersão Cultural · Canadá",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Canadá: o país da Sarah",
+      "url": "/ingles-chave/m4/imersao.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Revisão Inteligente",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · A Andrea marca a visita dela a Curitiba",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Caça aos erros e quiz (19)",
+      "url": "/ingles-chave/m4/revisao-quiz.html",
+      "exercicios": 19
+     },
+     {
+      "tipo": "html",
+      "titulo": "Semáforo: o módulo e a Base",
+      "url": "/ingles-chave/m4/revisao-semaforo.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Checkpoint · Mensagem e áudio",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Checkpoint: mensagem e áudio",
+      "url": "/ingles-chave/m4/checkpoint.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Entregar o Checkpoint do Módulo 4",
+      "url": null,
+      "enunciado": "Duas partes. Escreva aqui a mensagem de cerca de 60 palavras para um colega de outro país (o que você está fazendo nesta semana e uma proposta de reunião com os dois fusos) e grave o áudio de um minuto com os seus planos para a semana e para o mês.\n\nNo fim do texto, escreva a sua autoavaliação: consigo com ajuda · sozinho · e já usei no trabalho · ainda não.",
+      "entrega": "audio_texto",
+      "conclui_modulo": true
+     }
+    ]
+   },
+   {
+    "titulo": "Desafio da Base",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Desafio da Base: as três partes",
+      "url": "/ingles-chave/m4/desafio-da-base.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Desafio da Base · Parte 1 · Oral",
+      "url": null,
+      "enunciado": "Grave o seu perfil de 3 a 4 minutos, sem ler: quem você é, de onde é, o seu cargo e as suas responsabilidades, a equipe, como é a sua semana, do que gosta fora do trabalho e um plano para os próximos meses.\n\nSe preferir gravar em vídeo, cole aqui o link (Google Drive, YouTube não listado ou similar) e grave também o áudio.",
+      "entrega": "audio_texto",
+      "conclui_modulo": true
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Desafio da Base · Parte 2 · Escrita",
+      "url": null,
+      "enunciado": "Escreva uma mensagem de 60 a 80 palavras para um colega de outro país: proponha uma reunião com dia, horário nos dois fusos e assunto, e ofereça algo antes da reunião.",
+      "entrega": "texto",
+      "conclui_modulo": true
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Desafio da Base · Parte 3 · Espelho",
+      "url": null,
+      "enunciado": "Grave de novo, em até um minuto, a resposta a «Tell me about yourself». Depois, ouça a sua gravação de partida, do Comece aqui, e a de agora, lado a lado.",
+      "entrega": "audio",
+      "conclui_modulo": true
+     }
+    ]
+   },
+   {
+    "titulo": "Fechamento da Base",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Fechamento da Base: o Club, o Portal e a Ampliação",
+      "url": null
+     }
+    ]
+   }
+  ]
  }
 ]
