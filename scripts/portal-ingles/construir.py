@@ -47,6 +47,9 @@ VOZES = {
     "olivia": ("en-GB-LibbyNeural", "-2%", None),
     "dana": ("en-US-AriaNeural", "+3%", None),
     "vikram": ("en-IN-AaravNeural", "-2%", None),
+    "anika": ("en-US-JaneNeural", "-4%", None),
+    "beatriz": ("pt-BR-ThalitaMultilingualNeural", "-2%", "+6%"),
+    "mateus": ("pt-BR-MacerioMultilingualNeural", "0%", "+6%"),
 }
 RITMO = {"moderada": "-14%", "natural": "0%", "rápida": "+6%"}
 PEDIDOS = {}  # caminho -> pedido da Azure
@@ -145,7 +148,9 @@ def cap(id_):
         return "express", "Capítulo I · Express", n
     if n <= 26:
         return "connect", "Capítulo II · Connect", n
-    return "position", "Capítulo III · Position", n
+    if n <= 39:
+        return "position", "Capítulo III · Position", n
+    return "act", "Capítulo IV · Act", n
 
 
 # ---------------------------------------------------------------- partes da semana
@@ -289,7 +294,8 @@ def leituras(s, pasta, rotulo, n_cap):
 ENTREGA = {"0b": "registro", "2": "audio", "3": "registro", "4": "registro", "5": "texto", "6": "registro", "8": "audio",
            "9": "texto", "10": "registro", "14": "registro", "15": "texto", "17": "texto", "18": "registro", "19": "texto",
            "20": "texto", "21": "texto", "22": "texto", "23": "registro",
-           "27": "texto", "28": "audio", "30": "registro", "31": "texto", "34": "texto", "35": "registro", "36": "texto"}
+           "27": "texto", "28": "audio", "30": "registro", "31": "texto", "34": "texto", "35": "registro", "36": "texto",
+           "40": "registro", "41": "texto", "44": "audio", "45": "texto", "46": "texto", "47": "registro"}
 
 
 def m(titulo, texto, entrega="audio_texto", recursos=()):
@@ -301,7 +307,7 @@ def m(titulo, texto, entrega="audio_texto", recursos=()):
 def semana(id_):
     s = SEM[id_]
     pasta, rotulo, n = cap(id_)
-    n_cap = {"atrium": 0, "express": 1, "connect": 2, "position": 3}[pasta]
+    n_cap = {"atrium": 0, "express": 1, "connect": 2, "position": 3, "act": 4}[pasta]
     url_ll, total = listening(s, pasta, rotulo, id_)
     itens = [
         video(f"Preparação · {s['en']}"),
@@ -388,6 +394,17 @@ def abertura(n_cap):
         rito = ('<div class="missao"><p class="k">Milestone III · semanas 37 e 38</p><p style="margin:0">Uma proposta do seu trabalho, de 7 a 10 minutos, com recomendação e pedido, '
                 "seguida de 5 minutos de perguntas da turma. O tema é escolhido na semana 34.</p></div>")
         titulo, lead = "Ser ouvido", "Dez situações de trabalho e o Milestone III."
+    elif n_cap == 4:
+        ids = [str(x) for x in range(40, 48)]
+        topo = ('<div class="card dark"><p class="k">Act · agir</p><p style="margin:0">O capítulo de quem conduz: reuniões, times em outros países, negociações com vários lados, '
+                "entrevistas, marca pessoal e conversas difíceis. Termina com o Crossing, a sua situação real, e com o Encerramento.</p></div>"
+                '<div class="card"><p class="k">O que muda no Capítulo IV</p><ul class="lista">'
+                "<li>De participante a condutor: em quase todo Encontro, um aluno conduz e os colegas jogam os cartões.</li>"
+                "<li>Semanas 43 a 45: carreira de verdade, com as suas histórias STAR, a sua faixa salarial, as suas perguntas e o seu «About» do LinkedIn em inglês.</li>"
+                "<li>O follow-up ou o «About» (45), o roteiro de má notícia (46) e o roteiro do Crossing (48) vão para a devolutiva de escrita.</li></ul></div>")
+        rito = ('<div class="missao"><p class="k">The Crossing · semanas 48 a 50</p><p style="margin:0">A sua situação real, conduzida em inglês diante da turma: '
+                "8 a 10 minutos, ao vivo e gravados, com colegas nos papéis. Preparação na 48, ensaio na 49, o rito na 50 e o Encerramento na 51.</p></div>")
+        titulo, lead = "Agir", "Oito situações de quem conduz, o Crossing e o Encerramento."
     else:
         ids = [str(x) for x in range(14, 24)]
         topo = ('<div class="card dark"><p class="k">Connect · construir relações</p><p style="margin:0">O foco sai da própria fala e vai para o outro: opinar, discordar, '
@@ -401,8 +418,8 @@ def abertura(n_cap):
                 "ao vivo e gravada, com um colega no outro papel e um cartão de perfil cultural sorteado na hora.</p></div>")
         titulo, lead = "Construir relações", "Dez situações de trabalho e o Milestone II."
     linhas = [[f"Semana {i}", f'<span class="es">{esc(SEM[i]["en"])}</span>', esc(SEM[i]["pt"])] for i in ids]
-    corpo = topo + "<h2>As dez situações</h2>" + G.tabela(["Quando", "Situação", "O que você treina"], linhas) + rito
-    pasta, rot = {1: ("express", "Capítulo I · Express"), 2: ("connect", "Capítulo II · Connect"), 3: ("position", "Capítulo III · Position")}[n_cap]
+    corpo = topo + f"<h2>As {'oito' if n_cap == 4 else 'dez'} situações</h2>" + G.tabela(["Quando", "Situação", "O que você treina"], linhas) + rito
+    pasta, rot = {1: ("express", "Capítulo I · Express"), 2: ("connect", "Capítulo II · Connect"), 3: ("position", "Capítulo III · Position"), 4: ("act", "Capítulo IV · Act")}[n_cap]
     return G.pagina_livre(f"{pasta}/abertura.html", rot, titulo, lead, corpo, "O Portal · Inglês")
 
 
@@ -459,6 +476,39 @@ def milestone_iii():
         + '<p class="nota">Semana 39 (recesso): checkpoint individual e o começo da escolha da situação real do Crossing.</p>'
     )
     return G.pagina_livre("position/milestone-iii.html", "Rito · semanas 37 e 38", "Milestone III", "Uma proposta do seu trabalho, defendida diante da turma.", corpo, "O Portal · Inglês")
+
+
+def crossing():
+    corpo = (
+        '<div class="card dark"><p class="k">O rito final não é prova de gramática</p><p style="margin:0">É você atravessando, diante da turma, a situação de trabalho que um ano atrás '
+        "você evitaria em inglês: 8 a 10 minutos, ao vivo e gravados, com colegas nos papéis.</p></div>"
+        + "<h2>Escolha a sua situação real</h2>"
+        + '<div class="card"><ul class="lista"><li>Apresentar uma proposta ou um resultado a um cliente ou à liderança.</li><li>Uma entrevista para uma vaga real, interna ou externa.</li>'
+        "<li>Conduzir a reunião que você vai liderar de verdade.</li><li>Uma negociação com fornecedor, cliente ou parceiro.</li><li>Uma conversa difícil: má notícia, feedback, conflito.</li></ul></div>"
+        + G.tabela(["Semana", "O que acontece"], [
+            ["48 · Preparação", "O roteiro: objetivo, interlocutores, estrutura, as três escadas que você mais vai usar e as duas perguntas difíceis que espera. O professor aprova (devolutiva de escrita)."],
+            ["49 · Ensaio", "5 minutos da sua situação com a turma, colegas nos papéis e um cartão cultural escolhido por você. A versão final gravada até a véspera é a devolutiva de fala."],
+            ["50 · The Crossing", "Encontro de 2 h 30. Cada um conduz a sua situação; retorno ao vivo em 3 minutos e a análise completa nas cinco dimensões depois, na ficha."],
+        ])
+        + '<div class="card"><p class="k">O critério</p><p style="margin:0">Você foi, em inglês, o profissional que é em português? Confiança, estrutura, clareza, impacto e técnica, '
+        "comparando com o espelho em português, a First Voice e os Milestones II e III. É essa sequência que vai para o relatório final.</p></div>"
+    )
+    return G.pagina_livre("act/the-crossing.html", "Rito · semanas 48 a 50", "The Crossing", "A sua situação real, conduzida em inglês.", corpo, "O Portal · Inglês")
+
+
+def encerramento():
+    corpo = (
+        '<div class="card dark"><p class="k">Semana 51 · Encerramento</p><p style="margin:0">Um ano que começou no Atrium, com a mesma resposta gravada em português e em inglês. '
+        "Hoje você ouve essas duas gravações de novo, e depois o seu Crossing.</p></div>"
+        + G.tabela(["Momento", "O que acontece"], [
+            ["Vídeo da Tuanne", "A fundadora fecha o ano, em português."],
+            ["O caminho", "Cada um ouve o espelho em português, a gravação de partida em inglês e o Crossing, e diz uma frase sobre o que mudou."],
+            ["Relatório final e certificado", "A sua evolução nas cinco dimensões, do Atrium ao Crossing."],
+            ["O próximo passo", "Club Tu Prof, mentoria individual ou uma nova trilha, conversado com o seu professor."],
+        ])
+        + '<p class="nota">O Portal nunca foi sobre falar inglês perfeito. Foi sobre você ser, em inglês, quem você já é em português.</p>'
+    )
+    return G.pagina_livre("act/encerramento.html", "Semana 51", "Encerramento", "Ouvir o caminho e escolher o próximo passo.", corpo, "O Portal · Inglês")
 
 
 # ---------------------------------------------------------------- capítulos
@@ -522,8 +572,30 @@ def position():
             "capa": "/capas-prontas/negociar.jpg", "fases": fases}
 
 
+def act():
+    fases = [{"titulo": "Abertura do capítulo", "itens": [video("Vídeo · Capítulo IV, Act"), {"tipo": "html", "titulo": "O Capítulo IV: as oito situações", "url": abertura(4)}]}]
+    fases += [semana(str(i)) for i in range(40, 48)]
+    fases.append({"titulo": "The Crossing · semanas 48 a 50", "itens": [
+        video("Vídeo · Como preparar o seu Crossing"),
+        {"tipo": "html", "titulo": "The Crossing: a sua situação real", "url": crossing()},
+        m("The Crossing · O meu roteiro", "Escreva o roteiro da sua situação real: objetivo, interlocutores, estrutura, as três escadas que você mais vai usar e as duas perguntas difíceis que espera. "
+          "O professor aprova o roteiro: é a sua devolutiva de escrita.", "texto"),
+        m("The Crossing · Ensaio gravado", "Grave a versão final da sua situação, de 5 a 10 minutos, até a véspera do Crossing. É a sua devolutiva de fala.", "audio"),
+    ]})
+    fases.append({"titulo": "Encerramento · semana 51", "itens": [
+        video("Vídeo · Encerramento, com a Tuanne"),
+        {"tipo": "html", "titulo": "Encerramento: o caminho e o próximo passo", "url": encerramento()},
+        dict(m("Logbook · Do Atrium ao Crossing",
+               "Ouça o seu espelho em português, a gravação de partida em inglês e o seu Crossing, nessa ordem. Escreva (ou grave) uma frase sobre o que mudou e qual é o seu próximo passo.\n\n"
+               "Quando você guardar este registro, o Portal se fecha.", "registro", ["espelho"]), conclui_modulo=True),
+    ]})
+    return {"titulo": "Capítulo IV · Act",
+            "descricao": "Conduzir: liderar reuniões, alinhar times de outros países, negociar com vários lados, entrevistas, networking e LinkedIn, más notícias e conversas difíceis. Termina no The Crossing e no Encerramento.",
+            "capa": "/capas-prontas/pronta-globo.jpg", "fases": fases}
+
+
 if __name__ == "__main__":
-    estrutura = [atrium(), express(), connect(), position()]
+    estrutura = [atrium(), express(), connect(), position(), act()]
     json.dump(estrutura, open(os.path.join(AQUI, "estrutura.json"), "w"), ensure_ascii=False, indent=1)
     n_it = sum(len(f["itens"]) for c in estrutura for f in c["fases"])
     n_ex = sum(it.get("exercicios", 0) for c in estrutura for f in c["fases"] for it in f["itens"])

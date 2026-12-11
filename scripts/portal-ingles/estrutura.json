@@ -1361,5 +1361,377 @@
     ]
    }
   ]
+ },
+ {
+  "titulo": "Capítulo IV · Act",
+  "descricao": "Conduzir: liderar reuniões, alinhar times de outros países, negociar com vários lados, entrevistas, networking e LinkedIn, más notícias e conversas difíceis. Termina no The Crossing e no Encerramento.",
+  "capa": "/capas-prontas/pronta-globo.jpg",
+  "fases": [
+   {
+    "titulo": "Abertura do capítulo",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Capítulo IV, Act",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "O Capítulo IV: as oito situações",
+      "url": "/portal-ingles/act/abertura.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 40 · Leading a meeting",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Leading a meeting",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da semana: cena, escadas e a sua área",
+      "url": "/portal-ingles/act/s40-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Listening Lab (5)",
+      "url": "/portal-ingles/act/s40-listening.html",
+      "exercicios": 5
+     },
+     {
+      "tipo": "html",
+      "titulo": "Leitura da semana",
+      "url": "/portal-ingles/act/s40-leitura.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da semana · Leading a meeting",
+      "url": null,
+      "enunciado": "Conduzir uma reunião real (ou parte dela) e mandar o recap. Registrar no Logbook o que funcionou.",
+      "entrega": "registro",
+      "recursos": [
+       "logbook"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 41 · Aligning a team in another country",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Aligning a team in another country",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da semana: cena, escadas e a sua área",
+      "url": "/portal-ingles/act/s41-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Listening Lab (5)",
+      "url": "/portal-ingles/act/s41-listening.html",
+      "exercicios": 5
+     },
+     {
+      "tipo": "html",
+      "titulo": "Leitura da semana",
+      "url": "/portal-ingles/act/s41-leitura.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da semana · Aligning a team in another country",
+      "url": null,
+      "enunciado": "Mandar um e-mail (ou fazer uma call) de alinhamento real com expectativas, pergunta de confiança e checkpoint.",
+      "entrega": "texto",
+      "recursos": [
+       "logbook"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 42 · Complex negotiation with several parties",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Complex negotiation with several parties",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da semana: cena, escadas e a sua área",
+      "url": "/portal-ingles/act/s42-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Listening Lab (5)",
+      "url": "/portal-ingles/act/s42-listening.html",
+      "exercicios": 5
+     },
+     {
+      "tipo": "html",
+      "titulo": "Leitura da semana",
+      "url": "/portal-ingles/act/s42-leitura.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da semana · Complex negotiation with several parties",
+      "url": null,
+      "enunciado": "UZUS: negociação avançada. Meta: resumir posições, propor um pacote e checar o consenso.",
+      "entrega": "audio_texto",
+      "recursos": [
+       "logbook"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 43 · Interview I: track record and competencies",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Interview I: track record and competencies",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da semana: cena, escadas e a sua área",
+      "url": "/portal-ingles/act/s43-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Listening Lab (5)",
+      "url": "/portal-ingles/act/s43-listening.html",
+      "exercicios": 5
+     },
+     {
+      "tipo": "html",
+      "titulo": "Leitura da semana",
+      "url": "/portal-ingles/act/s43-leitura.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da semana · Interview I: track record and competencies",
+      "url": null,
+      "enunciado": "UZUS: entrevista por competências. Meta: duas respostas STAR com número e aprendizado.",
+      "entrega": "audio_texto",
+      "recursos": [
+       "logbook"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 44 · Interview II: tough questions, salary and your questions",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Interview II: tough questions, salary and your questions",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da semana: cena, escadas e a sua área",
+      "url": "/portal-ingles/act/s44-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Listening Lab (5)",
+      "url": "/portal-ingles/act/s44-listening.html",
+      "exercicios": 5
+     },
+     {
+      "tipo": "html",
+      "titulo": "Leitura da semana",
+      "url": "/portal-ingles/act/s44-leitura.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da semana · Interview II: tough questions, salary and your questions",
+      "url": null,
+      "enunciado": "Gravar as respostas às 3 perguntas de entrevista que você mais teme. Uma vai para a devolutiva de fala.",
+      "entrega": "audio",
+      "recursos": [
+       "logbook"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 45 · Networking, events and LinkedIn",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Networking, events and LinkedIn",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da semana: cena, escadas e a sua área",
+      "url": "/portal-ingles/act/s45-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Listening Lab (5)",
+      "url": "/portal-ingles/act/s45-listening.html",
+      "exercicios": 5
+     },
+     {
+      "tipo": "html",
+      "titulo": "Leitura da semana",
+      "url": "/portal-ingles/act/s45-leitura.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da semana · Networking, events and LinkedIn",
+      "url": null,
+      "enunciado": "Mandar um follow-up no LinkedIn em inglês para alguém real (ou atualizar o seu «About» em inglês). Vai para a devolutiva de escrita.",
+      "entrega": "texto",
+      "recursos": [
+       "logbook"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 46 · Difficult conversation I: delays, errors and bad news",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Difficult conversation I: delays, errors and bad news",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da semana: cena, escadas e a sua área",
+      "url": "/portal-ingles/act/s46-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Listening Lab (5)",
+      "url": "/portal-ingles/act/s46-listening.html",
+      "exercicios": 5
+     },
+     {
+      "tipo": "html",
+      "titulo": "Leitura da semana",
+      "url": "/portal-ingles/act/s46-leitura.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da semana · Difficult conversation I: delays, errors and bad news",
+      "url": null,
+      "enunciado": "Escrever o roteiro de uma má notícia real ou provável (seis movimentos). Vai para a devolutiva de escrita.",
+      "entrega": "texto",
+      "recursos": [
+       "logbook"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Semana 47 · Difficult conversation II: conflict and performance",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Preparação · Difficult conversation II: conflict and performance",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Kit da semana: cena, escadas e a sua área",
+      "url": "/portal-ingles/act/s47-kit.html"
+     },
+     {
+      "tipo": "html",
+      "titulo": "Listening Lab (5)",
+      "url": "/portal-ingles/act/s47-listening.html",
+      "exercicios": 5
+     },
+     {
+      "tipo": "html",
+      "titulo": "Leitura da semana",
+      "url": "/portal-ingles/act/s47-leitura.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão da semana · Difficult conversation II: conflict and performance",
+      "url": null,
+      "enunciado": "Simulação gravada em dupla de uma conversa difícil. Registrar no Logbook o acordo a que chegaram.",
+      "entrega": "registro",
+      "recursos": [
+       "logbook"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "The Crossing · semanas 48 a 50",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Como preparar o seu Crossing",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "The Crossing: a sua situação real",
+      "url": "/portal-ingles/act/the-crossing.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "The Crossing · O meu roteiro",
+      "url": null,
+      "enunciado": "Escreva o roteiro da sua situação real: objetivo, interlocutores, estrutura, as três escadas que você mais vai usar e as duas perguntas difíceis que espera. O professor aprova o roteiro: é a sua devolutiva de escrita.",
+      "entrega": "texto",
+      "recursos": [
+       "logbook"
+      ]
+     },
+     {
+      "tipo": "missao",
+      "titulo": "The Crossing · Ensaio gravado",
+      "url": null,
+      "enunciado": "Grave a versão final da sua situação, de 5 a 10 minutos, até a véspera do Crossing. É a sua devolutiva de fala.",
+      "entrega": "audio",
+      "recursos": [
+       "logbook"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Encerramento · semana 51",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Encerramento, com a Tuanne",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Encerramento: o caminho e o próximo passo",
+      "url": "/portal-ingles/act/encerramento.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Logbook · Do Atrium ao Crossing",
+      "url": null,
+      "enunciado": "Ouça o seu espelho em português, a gravação de partida em inglês e o seu Crossing, nessa ordem. Escreva (ou grave) uma frase sobre o que mudou e qual é o seu próximo passo.\n\nQuando você guardar este registro, o Portal se fecha.",
+      "entrega": "registro",
+      "recursos": [
+       "logbook",
+       "espelho"
+      ],
+      "conclui_modulo": true
+     }
+    ]
+   }
+  ]
  }
 ]
