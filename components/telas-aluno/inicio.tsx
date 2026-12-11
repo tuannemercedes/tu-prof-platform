@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { todas } from "@/lib/paginar";
 import { createClient } from "@/lib/supabase/server";
 import { getTarefasDoAluno, formatarPrazo } from "@/lib/tarefas";
 import { diaISO, diaDoMes, diaSemanaCurto, hojePorExtenso, hora, quandoCompleto, segundaDaSemana, somarDias } from "@/lib/datas";
@@ -50,7 +51,9 @@ export default async function TelaInicio({ v }: { v: Visao }) {
       .gte("data", agora)
       .order("data")
       .limit(20),
-    supabase.from("materiais").select("id, titulo, materia_id, idioma, materias(id, titulo, categoria)").order("ordem"),
+    todas((de, ate) =>
+      supabase.from("materiais").select("id, titulo, materia_id, idioma, materias(id, titulo, categoria)").order("ordem").order("id").range(de, ate),
+    ),
     supabase.from("progresso").select("material_id, concluido, acessado_em").eq("aluno_id", v.alunoId),
     supabase.from("configuracoes").select("chave, valor").eq("chave", "recado_mentora"),
     supabase.from("turma_membros").select("turmas(nome, idioma)").eq("aluno_id", v.alunoId),

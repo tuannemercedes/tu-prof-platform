@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { todas } from "@/lib/paginar";
 import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 
@@ -30,10 +31,14 @@ export default async function TurmaConteudosPage({
 
   const [{ data: turma }, { data: materiaisRows }] = await Promise.all([
     supabase.from("turmas").select("id, nome").eq("id", id).single(),
-    supabase
-      .from("materiais")
-      .select("id, titulo, tipo, materia_id, materias(id, titulo, categoria), material_turmas(turma_id)")
-      .order("materia_id"),
+    todas((de, ate) =>
+      supabase
+        .from("materiais")
+        .select("id, titulo, tipo, materia_id, materias(id, titulo, categoria), material_turmas(turma_id)")
+        .order("materia_id")
+        .order("id")
+        .range(de, ate),
+    ),
   ]);
 
   if (!turma) notFound();

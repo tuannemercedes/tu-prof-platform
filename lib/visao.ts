@@ -1,4 +1,5 @@
 import { createClient } from "@/lib/supabase/server";
+import { todas } from "@/lib/paginar";
 import { getProfile, getUser } from "@/lib/dal";
 import { getIdiomaDoAluno, idiomasDosProgramas, type Idioma } from "@/lib/idioma";
 
@@ -85,7 +86,9 @@ export async function getLiberados(supabase: Supa, v: Visao): Promise<Liberados>
   if (!v.previa) return null;
   const [{ data: membros }, { data: rows }] = await Promise.all([
     supabase.from("turma_membros").select("turma_id").eq("aluno_id", v.alunoId),
-    supabase.from("materiais").select("id, visivel_todos, material_turmas(turma_id), material_alunos(aluno_id)"),
+    todas((de, ate) =>
+      supabase.from("materiais").select("id, visivel_todos, material_turmas(turma_id), material_alunos(aluno_id)").order("id").range(de, ate),
+    ),
   ]);
   const turmas = new Set((membros ?? []).map((m) => m.turma_id as string));
   type Row = {

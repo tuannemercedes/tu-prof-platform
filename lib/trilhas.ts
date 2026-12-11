@@ -1,4 +1,5 @@
 import type { createClient } from "@/lib/supabase/server";
+import { todas } from "@/lib/paginar";
 import type { Liberados } from "@/lib/visao";
 
 export type MaterialStatus = { id: string; titulo: string; concluido: boolean };
@@ -37,12 +38,18 @@ export async function getTrilhasDoAluno(
   lib: Liberados = null
 ): Promise<Trilha[]> {
   const [{ data: materiaisRows }, { data: fasesRows }, { data: progresso }] = await Promise.all([
-    supabase
-      .from("materiais")
-      .select("id, titulo, materia_id, fase_id, ordem, idioma, materias(id, titulo, categoria, ordem, capa_path, descricao)")
-      .order("ordem")
-      .order("created_at"),
-    supabase.from("fases").select("id, materia_id, titulo, ordem").order("ordem"),
+    todas((de, ate) =>
+      supabase
+        .from("materiais")
+        .select("id, titulo, materia_id, fase_id, ordem, idioma, materias(id, titulo, categoria, ordem, capa_path, descricao)")
+        .order("ordem")
+        .order("created_at")
+        .order("id")
+        .range(de, ate),
+    ),
+    todas<{ id: string; materia_id: string; titulo: string; ordem: number }>((de, ate) =>
+      supabase.from("fases").select("id, materia_id, titulo, ordem").order("ordem").order("id").range(de, ate),
+    ),
     supabase.from("progresso").select("material_id, concluido").eq("aluno_id", alunoId),
   ]);
 
