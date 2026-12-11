@@ -26,7 +26,7 @@ declare
   m jsonb := '{lit}';
   prog uuid; f jsonb; it jsonb; mid uuid; fid uuid; matid uuid; ofa int := 0; oi int := 0;
 begin
-  select id into prog from turmas where nome = 'O Portal';
+  select id into prog from turmas where nome = 'O Portal · Espanhol';
   if prog is null then raise exception 'Programa O Portal não encontrado'; end if;
   if exists (select 1 from materias where titulo = m->>'t') then raise exception 'Capítulo já existe'; end if;
   insert into materias(titulo, descricao, categoria, ordem, capa_path, sem_selo)

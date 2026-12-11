@@ -15,6 +15,8 @@ export type Certificado = {
 
 // Certificado de conclusão do Portal: texto próprio e verso com as competências.
 export const ehConclusaoPortal = (c: Pick<Certificado, "titulo" | "tipo">) => c.tipo !== "participacao" && /o portal/i.test(c.titulo);
+// O Portal existe em espanhol e em inglês («O Portal · Espanhol», «O Portal · Inglês»).
+export const idiomaDoPortal = (titulo: string) => (/ingl[eê]s/i.test(titulo) ? "inglês" : "espanhol");
 
 const fmt = (iso: string, opts: Intl.DateTimeFormatOptions) =>
   new Intl.DateTimeFormat("pt-BR", { timeZone: "UTC", ...opts }).format(new Date(`${iso.slice(0, 10)}T12:00:00Z`));

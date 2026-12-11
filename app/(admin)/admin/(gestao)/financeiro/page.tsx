@@ -588,7 +588,7 @@ function FormPlano({ p, alunos }: { p?: Plano; alunos: { id: string; nome: strin
         </label>
       </div>
       <datalist id="produtos-tuprof">
-        {["Mentoria individual", "Mentoria em dupla", "Espanhol Chave", "Inglês Chave", "O Portal", "Club Tu Prof", "Preparação DELE"].map((x) => (
+        {["Mentoria individual", "Mentoria em dupla", "Espanhol Chave", "Inglês Chave", "O Portal · Espanhol", "O Portal · Inglês", "Club Tu Prof", "Preparação DELE"].map((x) => (
           <option key={x} value={x} />
         ))}
       </datalist>
