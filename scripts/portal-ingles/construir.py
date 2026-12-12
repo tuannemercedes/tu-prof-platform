@@ -600,6 +600,20 @@ if __name__ == "__main__":
     n_it = sum(len(f["itens"]) for c in estrutura for f in c["fases"])
     n_ex = sum(it.get("exercicios", 0) for c in estrutura for f in c["fases"] for it in f["itens"])
     print("capítulos:", len(estrutura), "· itens:", n_it, "· perguntas:", n_ex)
+    # Phrasebank Tu Prof (Acervo): todas as escadas do ano, com áudio, para o aluno filtrar e marcar as suas.
+    frases = []
+    for s_ in DADOS["semanas"]:
+        if "escadas" not in s_:
+            continue
+        pasta, rotulo, _ = cap(s_["id"])
+        for e in s_["escadas"]:
+            for d in e["degraus"]:
+                chave = hashlib.sha1(f"{s_['id']}|{e['funcao']}|{d['nivel']}|{d['ex']}".encode()).hexdigest()[:12]
+                frases.append({"k": chave, "cap": rotulo.split(" · ")[-1], "sem": s_["id"], "sit": s_["en"], "f": e["funcao"],
+                               "n": d["nivel"], "ex": d["ex"], "c": d["ctx"], "ruim": d["ruim"],
+                               "a": None if d["ruim"] else audio(d["ex"])})
+    json.dump(frases, open(os.path.join(RAIZ, "lib", "phrasebank-portal-ingles.json"), "w"), ensure_ascii=False, separators=(",", ":"))
+    print("phrasebank:", len(frases), "frases")
     lista = sorted(PEDIDOS.values(), key=lambda p: ("juntar" in p, p["arquivo"]))
     json.dump(lista, open(os.path.join(RAIZ, "scripts", "audio", "portal-ingles.json"), "w"), ensure_ascii=False, indent=0)
     print("pedidos para a Azure:", len(lista), "· caracteres:", sum(len(p.get("texto", "")) for p in lista))

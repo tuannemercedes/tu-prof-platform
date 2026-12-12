@@ -1,4 +1,5 @@
 import ListaRoja from "@/components/lista-roja";
+import Phrasebank from "@/components/phrasebank";
 import { todas } from "@/lib/paginar";
 import { getAcessoPortal } from "@/lib/portal-acesso";
 import { createClient } from "@/lib/supabase/server";
@@ -30,6 +31,17 @@ async function dadosListaRoja(supabase: Awaited<ReturnType<typeof createClient>>
   if (acesso?.modulos.has(m9.id)) return null;
   const { data } = await supabase.from("lista_roja").select("id, erro, correcao").eq("aluno_id", v.alunoId).order("created_at");
   return data ?? [];
+}
+
+// O Phrasebank aparece no Acervo de inglês de quem tem o O Portal · Inglês (algum conteúdo dele liberado).
+async function dadosPhrasebank(supabase: Awaited<ReturnType<typeof createClient>>, v: Visao, lib: Awaited<ReturnType<typeof getLiberados>>) {
+  const { data: portal } = await supabase.from("turmas").select("id, programa_materias(materia_id)").eq("nome", "O Portal · Inglês").maybeSingle();
+  const mats = ((portal?.programa_materias ?? []) as { materia_id: string }[]).map((x) => x.materia_id);
+  if (!mats.length) return null;
+  const { data: itens } = await supabase.from("materiais").select("id").in("materia_id", mats).limit(400);
+  if (!(itens ?? []).some((x) => liberado(lib, x.id))) return null;
+  const { data } = await supabase.from("phrasebank_favoritos").select("chave").eq("aluno_id", v.alunoId);
+  return (data ?? []).map((x) => x.chave as string);
 }
 
 export default async function TelaAcervo({ v, aba }: { v: Visao; aba?: string }) {
@@ -92,6 +104,12 @@ export default async function TelaAcervo({ v, aba }: { v: Visao; aba?: string })
   });
 
   const listaRoja = idioma === "espanhol" ? await dadosListaRoja(supabase, v, lib) : null;
+  const phrasebank = idioma === "ingles" ? await dadosPhrasebank(supabase, v, lib) : null;
+  const extra = listaRoja
+    ? { label: "Lista roja", sub: "Revisar: os erros que ainda delatam o português", conteudo: <ListaRoja proprios={listaRoja} readOnly={v.previa} /> }
+    : phrasebank
+      ? { label: "Phrasebank", sub: "As escadas do Portal, com áudio, e as frases que você marcou como suas", conteudo: <Phrasebank favoritas={phrasebank} readOnly={v.previa} /> }
+      : null;
 
   return (
     <div>
@@ -103,8 +121,8 @@ export default async function TelaAcervo({ v, aba }: { v: Visao; aba?: string })
       </div>
       <AcervoGaleria
         itens={itens}
-        abaInicial={aba === "biblioteca" ? "biblioteca" : aba === "lista-roja" && listaRoja ? "extra" : "fia"}
-        extra={listaRoja ? { label: "Lista roja", sub: "Revisar: os erros que ainda delatam o português", conteudo: <ListaRoja proprios={listaRoja} readOnly={v.previa} /> } : null}
+        abaInicial={aba === "biblioteca" ? "biblioteca" : (aba === "lista-roja" || aba === "phrasebank") && extra ? "extra" : "fia"}
+        extra={extra}
       />
     </div>
   );
