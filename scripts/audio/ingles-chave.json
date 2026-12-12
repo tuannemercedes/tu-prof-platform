@@ -24,15 +24,33 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/03d6f933e4849fa1.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Sarah said it was the best polenta of her life.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/0463f835c108dac2.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "Can you check the link?",
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/05375797ffe391e8.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "So, how was the week with Sarah?",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/056cdcfbd8e40868.mp3",
 "voz": "en-US-BrianNeural",
 "texto": "Do you work on Saturdays?",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/ingles-chave/058479ca18cc850e.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "She sounded really happy.",
 "velocidade": "0%"
 },
 {
@@ -58,6 +76,18 @@
 "voz": "en-AU-NatashaNeural",
 "texto": "I can go at three. I can't go at three. There's a café in the lobby. There are two restaurants.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/07f5ced4c2819b63.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "The restaurants were full.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/08046b47cdad1cb5.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "I called.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/ingles-chave/089a6d0df00b15cb.mp3",
@@ -126,6 +156,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/10df52545b3c075b.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "They were full, but the food was amazing.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/11107b103fb64b35.mp3",
 "voz": "en-CA-LiamNeural",
 "texto": "It's on your right. About ten minutes on foot.",
@@ -147,6 +183,12 @@
 "arquivo": "public/audio/ingles-chave/11f5278ec874e271.mp3",
 "voz": "en-US-EmmaNeural",
 "texto": "Do you work on Saturdays? What do you do? Does he travel? Where do you live?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/1302f552dffdc17b.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "We were all a bit nervous.",
 "velocidade": "-4%"
 },
 {
@@ -240,6 +282,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/190e19448f285987.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Didja get it?",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/ingles-chave/19da26aba539e676.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "He fixes the problems.",
@@ -279,6 +327,12 @@
 "arquivo": "public/audio/ingles-chave/1d471594d0aba8a3.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I have lunch at 12:30.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/1df11ecbf43e6dbc.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "I started.",
 "velocidade": "-4%"
 },
 {
@@ -348,9 +402,21 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/24470c41bb630872.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "We switched to the backup server.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/247a8de4aa13edd3.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "OK, everyone, that's all for today. Talk soon!",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/25148e049aed2a45.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I'm so jealous. Next time, take me with you!",
 "velocidade": "-4%"
 },
 {
@@ -387,6 +453,12 @@
 "arquivo": "public/audio/ingles-chave/26ad34749738e3e6.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "Perfect. Thanks for the invite!",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/26f018a0b8fc8e79.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I was born here, in Curitiba.",
 "velocidade": "-4%"
 },
 {
@@ -510,6 +582,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/3026ea278fe9ae65.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "The best part was meeting the team.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/3034f37c4b6070f7.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Would you mind sharing your screen?",
@@ -576,6 +654,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/387a80e779c23c28.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Didja see that?",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/ingles-chave/38d5dd6599a871d2.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Any feedback on the trip so far?",
@@ -624,6 +708,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/3f05a6d03c136833.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Did you get the link?",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/3f1cfa6fc09a6172.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "I work at AgroRota. ... I worky at AgroRota.",
@@ -648,6 +738,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/404863b8985efeda.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "We got home at eight.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/40faf2da96288edf.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "He manage the team. ... He manages the team.",
@@ -663,6 +759,12 @@
 "arquivo": "public/audio/ingles-chave/41a8fea8bbf94ef4.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Can you attend the product demo?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/432ff02d9b0f1936.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "I wanted.",
 "velocidade": "-4%"
 },
 {
@@ -711,6 +813,12 @@
 "arquivo": "public/audio/ingles-chave/49332dc02494adc8.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "the integration of the two companies.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/4a044fa173ee8ff3.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I watched the recording of your presentation.",
 "velocidade": "-4%"
 },
 {
@@ -786,6 +894,12 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/ingles-chave/52e2b8c9c94aeb2c.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "It was my first time in South America.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/5372bf1a1cf3307e.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "Great. We're making real progress!",
@@ -822,6 +936,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/58367eb50dd1014e.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "I loved.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/5837123046fc34f9.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "There's one across the street.",
@@ -850,6 +970,12 @@
 "voz": "en-CA-ClaraNeural",
 "texto": "She can call a taxi for you.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/5bc4ae54d209c845.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "I got it on Saturday.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/ingles-chave/5d3c77edcae1e856.mp3",
@@ -885,6 +1011,12 @@
 "arquivo": "public/audio/ingles-chave/612ac16d90d352f3.mp3",
 "voz": "en-CA-LiamNeural",
 "texto": "There are two restaurants.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/61814f521ed09621.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "These things happen. You handled it really well.",
 "velocidade": "-4%"
 },
 {
@@ -936,10 +1068,22 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/6600931a8578828b.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "How was the weather? I heard Curitiba is cold.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/ingles-chave/67094c4bc54c710b.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "This one here is maple.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/67ad7fe6434bc08a.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "I fixed.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/ingles-chave/68dad7238b4c215e.mp3",
@@ -957,6 +1101,12 @@
 "arquivo": "public/audio/ingles-chave/69c50aef9fd26b0d.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I can't access the Wi-Fi.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/6a3273aba41d7904.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Did you have a chance to read the notes?",
 "velocidade": "-4%"
 },
 {
@@ -1014,6 +1164,18 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/71a6bc521c73af25.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "She loved it. She talked to everybody and stayed until seven.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/71c95a5d345274de.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "She fed the ducks.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/71d55933835753ff.mp3",
 "voz": "en-US-BrianNeural",
 "texto": "Nice. I'm gonna send you the training videos tonight.",
@@ -1056,10 +1218,22 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/ingles-chave/75d2c25b4b40f76f.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Five meetings in three days? That's intense.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/768db54bcd530b7a.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "in the harvest season.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/76a2be678abbfd91.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "I got it.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/ingles-chave/773a7d5c5c32cc60.mp3",
@@ -1089,6 +1263,12 @@
 "arquivo": "public/audio/ingles-chave/7961badd8371f964.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "client. ... clients.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/79fa72fc205cbd98.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "We worked until ten.",
 "velocidade": "-4%"
 },
 {
@@ -1164,9 +1344,21 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/8440c413a94c80a5.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "She sounded really happy.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/84dba4eda0769ed2.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I'm going to send it tonight. Do you want to join the demo? I have got to go. We are going to visit Curitiba.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/8500cc336782dad9.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "We missed the bus and waited forty minutes.",
 "velocidade": "-4%"
 },
 {
@@ -1242,6 +1434,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/8f115c61f00750fc.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "My flight was delayed five hours.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/91e6a94a3539dedd.mp3",
 "voz": "en-AU-NatashaNeural",
 "texto": "It's nine a.m. here in Sydney, so it's seven p.m. for you in Curitiba, right?",
@@ -1252,6 +1450,12 @@
 "voz": "en-US-JennyNeural",
 "texto": "I'm gonna send you the videos.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/92d4b94e748b3561.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Didja get it? Whaddid ya do on the weekend? Didja have a good time? I got it on Saturday. Tell 'im about it.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/ingles-chave/9317aef5ee25832e.mp3",
@@ -1290,10 +1494,22 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/9497ff311465b672.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "You handled it really well.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/94f80243375e54f6.mp3",
 "voz": "en-US-BrianNeural",
 "texto": "I can't open the page.",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/ingles-chave/950f07e2bf83c77c.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Yep, got it. Thanks.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/ingles-chave/9538db57f06b53b4.mp3",
@@ -1332,9 +1548,27 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/9922c67f15d03e5d.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "We wanted everything perfect.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/9948f5253adc21a4.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "That would be great. Thank you so much!",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/9980090e8c2dd84d.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Fernanda gave her a tour of the office.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/99eb365dc5d2cefc.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I went to the airport to meet her.",
 "velocidade": "-4%"
 },
 {
@@ -1374,6 +1608,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/9fb8511b75c4b2fb.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "I didn't learn much, but I met some great people.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/ingles-chave/a11d57f217f3052e.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "between Dan's desk and the printer.",
@@ -1401,6 +1641,12 @@
 "arquivo": "public/audio/ingles-chave/a3c7c210887a1e16.mp3",
 "voz": "en-CA-LiamNeural",
 "texto": "You can use the gym.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/a431d6f2364f234c.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "In the end, the demo worked.",
 "velocidade": "-4%"
 },
 {
@@ -1470,9 +1716,21 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/ac0ab23667e66546.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Enough work. How was your weekend?",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/ac990e129472f27f.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "We're making real progress!",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/acbcb7f84c3bec22.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Sarah left two days ago.",
 "velocidade": "-4%"
 },
 {
@@ -1485,6 +1743,18 @@
 "arquivo": "public/audio/ingles-chave/ad38fe4f6c184bff.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "I handle problems with drivers, and I prepare a report every Friday.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/ad399a2e6dcf401d.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "The acquisition was in January, only four months ago.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/ada79405a84822f0.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "She took a lot of pictures.",
 "velocidade": "-4%"
 },
 {
@@ -1572,6 +1842,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/b2866b4c1be14896.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "When was the last time someone visited?",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/b2a3ed8f547bb4dd.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Location: Curitiba, Brazil.",
@@ -1581,6 +1857,12 @@
 "arquivo": "public/audio/ingles-chave/b2e63c2af1cfc73f.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "The report is due on Fridays.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/b343cfe4f4e31aa5.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "You didn't check email? Good for you!",
 "velocidade": "-4%"
 },
 {
@@ -1596,6 +1878,18 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/ingles-chave/b5acaa2059fc75b4.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Terrible. My flight was delayed five hours.",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/ingles-chave/b5cfdae76d974df4.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "We worked until ten.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/b5ec3cd4af9fd7d9.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "So that's plus five five, four one?",
@@ -1608,6 +1902,18 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/b9b61179a470dc18.mp3",
+"voz": "en-AU-NatashaNeural",
+"texto": "I'm so jealous. Next time, take me with you!",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/ba16d22a1644561d.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Really? What happened next?",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/babf4395fb3d3324.mp3",
 "voz": "en-AU-NatashaNeural",
 "texto": "We're gonna visit Curitiba.",
@@ -1617,6 +1923,12 @@
 "arquivo": "public/audio/ingles-chave/bb33618bdf48b57b.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Go straight for three blocks, then turn left.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/bc2d308e47d08c65.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "No way! What happened next?",
 "velocidade": "-4%"
 },
 {
@@ -1638,9 +1950,21 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/beaadc4f37e1d8ce.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Sounds like a good weekend. I got a new bike, so I rode by the lake.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/ingles-chave/beb20637461632ed.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "My team is four analysts. Our office is in Curitiba.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/bf310c2b73caa13e.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "That makes sense. What a week!",
 "velocidade": "-4%"
 },
 {
@@ -1680,9 +2004,39 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/c2558e62430b1e45.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Marina updated the maps.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/c38b0f5cbae764e2.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "She stayed until seven.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/c39284e01cb39678.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Caio checked the server twice.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/c471ac89d4beb135.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Hi, how much is this coat?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/c4af6776704a060b.mp3",
+"voz": "en-AU-NatashaNeural",
+"texto": "I sent it.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/c4e67b8002b844e2.mp3",
+"voz": "en-AU-NatashaNeural",
+"texto": "I updated.",
 "velocidade": "-4%"
 },
 {
@@ -1752,6 +2106,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/c84d3259d78912a8.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "I worked.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/c8743ff86f00698e.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I usually go to farms. What about you?",
@@ -1794,6 +2154,12 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/ingles-chave/cdbd1f63311511e1.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "You looked very calm.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/ingles-chave/ce0e236d9ddc9a7c.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "Yes, please. And could you give me a wake-up call at 5?",
@@ -1812,15 +2178,39 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/d10ddb518308bb05.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Did you get some rest?",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/d1a61d64959d1eec.mp3",
 "voz": "en-US-BrianNeural",
 "texto": "I'm gonna send it.",
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/ingles-chave/d2268b6d2cb2b504.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "You looked very calm.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/d306e31825264b0a.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "It was the best polenta of her life.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/d44f3c86db40f45f.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Does Rafael work on weekends too?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/d4de98486585c846.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Did you get it? What did you do on the weekend? Did you have a good time? I got it on Saturday. Tell him about it.",
 "velocidade": "-4%"
 },
 {
@@ -1884,6 +2274,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/dc6f8d26f98e3747.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Whaddid ya do on the weekend?",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/ingles-chave/e064e550981c845e.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Monday works.",
@@ -1899,6 +2295,12 @@
 "arquivo": "public/audio/ingles-chave/e0fbc01b3c51bc2d.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "See you on Monday!",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/e2522affcc08c1dd.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "How was the weather?",
 "velocidade": "-4%"
 },
 {
@@ -1918,6 +2320,18 @@
 "voz": "en-CA-LiamNeural",
 "texto": "Good morning! How can I help you?",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/e7fa87826b2a57cc.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "The server crashed during the demo.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/e83bdffea56ce3f2.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Whaddid she say?",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/ingles-chave/e87af87d05756ffc.mp3",
@@ -1962,6 +2376,12 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/ingles-chave/ec106d8fe014b307.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Look at it.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/ingles-chave/ec9e3770aadb490e.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I'll send it in ten minutes.",
@@ -1986,9 +2406,27 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/ef3f071534dcb348.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "It was even better in person.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/ef69d31835c3227c.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Can't complain.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/ef9c742d6544ee8c.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Didja get some rest?",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/ingles-chave/f02e2303d9e0f1a1.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "That makes sense. What a week!",
 "velocidade": "-4%"
 },
 {
@@ -1998,9 +2436,33 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/ingles-chave/f12e56f168d6dafd.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "True. It was even better in person.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/f1c5f59cddf1c5a7.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "two restaurants downstairs.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/f258fd7058e79a9a.mp3",
+"voz": "en-AU-NatashaNeural",
+"texto": "Tell 'im about it.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/f364cf6674a327fd.mp3",
+"voz": "en-AU-NatashaNeural",
+"texto": "Didja get it? Whaddid ya do on the weekend? Didja have a good time? I got it on Saturday. Tell 'im about it.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/f39b067a3d31cf52.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "We wanted everything perfect.",
 "velocidade": "-4%"
 },
 {
@@ -2010,9 +2472,33 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/ingles-chave/f4c37dccba26e7fa.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Yep, got it. Thanks.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/ingles-chave/f687a20b75d47c16.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Same here! I hate waiting at airports.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/f6ec5b241436540d.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "I stopped.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/f6f7532bd4251526.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Then, after ten minutes, the screen froze.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/f7e9861c80dd3213.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "In the afternoon, she met the team.",
 "velocidade": "-4%"
 },
 {

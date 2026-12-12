@@ -28,6 +28,39 @@ function t(s) { return UI_ES && UI_DIC[s] != null ? UI_DIC[s] : s; }
     b.setAttribute("aria-pressed", on ? "true" : "false");
   }
   // Toque de novo no mesmo botão para pausar; outro botão troca o áudio.
+  // Velocidade do áudio (como nas Cartas): Normal, Devagar e Bem devagar. Nos primeiros módulos do inglês
+  // (Comece aqui e Base do Inglês Chave; Atrium e Express do Portal), a página já começa em «Devagar».
+  // A escolha do aluno fica guardada por idioma e por faixa, então muda de novo quando o padrão muda.
+  var VELS = [[1, "Normal"], [0.85, "Devagar"], [0.7, "Bem devagar"]];
+  var padraoVel = /\/ingles-chave\/(comece|m[1-4])\//.test(location.pathname) || /\/portal-ingles\/(atrium|express)\//.test(location.pathname) ? 0.85 : 1;
+  var chaveVel = "tp-velocidade-" + (document.documentElement.lang || "x") + "-" + padraoVel;
+  var velocidade = padraoVel;
+  try { var salva = Number(localStorage.getItem(chaveVel)); if (VELS.some(function (x) { return x[0] === salva; })) velocidade = salva; } catch (e) {}
+  function seletorVelocidade() {
+    if (!document.querySelector("[data-ouvir],[data-src]") && !(D.secoes || []).some(function (s) { return (s.itens || []).some(function (i) { return i.audio || i.src; }); })) return;
+    var caixa = document.createElement("div");
+    caixa.className = "velocidade";
+    caixa.setAttribute("role", "group");
+    caixa.setAttribute("aria-label", "Velocidade do áudio");
+    caixa.innerHTML = "<span>Velocidade do áudio</span>";
+    VELS.forEach(function (x) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = x[1];
+      b.setAttribute("aria-pressed", String(velocidade === x[0]));
+      b.addEventListener("click", function () {
+        velocidade = x[0];
+        try { localStorage.setItem(chaveVel, String(x[0])); } catch (e) {}
+        caixa.querySelectorAll("button").forEach(function (o) { o.setAttribute("aria-pressed", String(o === b)); });
+        if (tocando) tocando.playbackRate = velocidade;
+      });
+      caixa.appendChild(b);
+    });
+    var alvo = document.querySelector(".lead") || document.querySelector("h1");
+    if (alvo && alvo.parentNode) alvo.parentNode.insertBefore(caixa, alvo.nextSibling);
+    else document.body.insertBefore(caixa, document.body.firstChild);
+  }
+
   function tocar(src, botao) {
     if (!src) return;
     if (tocando && botao && botao === botaoTocando) {
@@ -38,6 +71,7 @@ function t(s) { return UI_ES && UI_DIC[s] != null ? UI_DIC[s] : s; }
     if (tocando) tocando.pause();
     marcarBotao(botaoTocando, false);
     tocando = new Audio(src);
+    tocando.playbackRate = velocidade;
     botaoTocando = botao || null;
     marcarBotao(botaoTocando, true);
     tocando.onended = function () { marcarBotao(botao, false); };
@@ -68,6 +102,8 @@ function t(s) { return UI_ES && UI_DIC[s] != null ? UI_DIC[s] : s; }
     }
     return a;
   }
+
+  seletorVelocidade();
 
   // Banco Chave: chips que tocam o áudio
   document.querySelectorAll(".banco button[data-src]").forEach(function (b) {
