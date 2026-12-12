@@ -4,14 +4,15 @@ import Link from "next/link";
 import { createClient } from "@/lib/supabase/server";
 import CertificadoArte, { CertificadoVerso } from "@/components/certificado-arte";
 import { BotaoImprimir } from "@/components/relatorio-acoes";
-import { tituloDoTipo, ehConclusaoPortal, type Certificado } from "@/lib/certificados";
+import { tituloDoTipo, ehConclusaoPortal, temVersaoEmIngles, type Certificado } from "@/lib/certificados";
 
 export const metadata: Metadata = { title: "Certificado · Tu Prof", robots: { index: false } };
 
 // Página pública do certificado: o aluno abre e salva em PDF; qualquer pessoa
 // (um recrutador, o RH) confere pelo código que o certificado é verdadeiro.
-export default async function CertificadoPage({ params }: { params: Promise<{ codigo: string }> }) {
+export default async function CertificadoPage({ params, searchParams }: { params: Promise<{ codigo: string }>; searchParams: Promise<{ lang?: string }> }) {
   const { codigo } = await params;
+  const { lang } = await searchParams;
   const supabase = await createClient();
   const { data } = await supabase.rpc("certificado_por_codigo", { p_codigo: codigo });
   const c = (data as Certificado[] | null)?.[0];
@@ -31,6 +32,9 @@ export default async function CertificadoPage({ params }: { params: Promise<{ co
     );
   }
 
+  // O Portal · Inglês: versão em inglês para baixar (?lang=en).
+  const bilingue = temVersaoEmIngles(c);
+  const lingua = bilingue && lang === "en" ? "en" : "pt";
   return (
     <main className="min-h-screen bg-[#f3efe6] print:bg-white text-[#0e1b33] flex flex-col items-center gap-5 print:gap-0 px-4 py-6 print:p-0">
       <style>{`
@@ -45,16 +49,24 @@ export default async function CertificadoPage({ params }: { params: Promise<{ co
           ✓ Certificado válido · {tituloDoTipo(c.tipo).toLowerCase()} emitido pela Tu Prof
         </span>
         <div className="flex items-center gap-3">
+          {bilingue && (
+            <Link
+              href={lingua === "en" ? `/certificado/${c.codigo}` : `/certificado/${c.codigo}?lang=en`}
+              className="h-10 px-3.5 rounded-xl border border-[#c8a66b] text-sm font-semibold flex items-center"
+            >
+              {lingua === "en" ? "Ver em português" : "Versão em inglês"}
+            </Link>
+          )}
           <Link href="/" className="text-sm font-semibold text-[#8a6a1f]">
             Ir para a plataforma
           </Link>
           <BotaoImprimir />
         </div>
       </div>
-      <CertificadoArte c={c} verificacao={`${host}/certificado/${c.codigo}`} />
-      {ehConclusaoPortal(c) && <CertificadoVerso c={c} verificacao={`${host}/certificado/${c.codigo}`} />}
+      <CertificadoArte c={c} verificacao={`${host}/certificado/${c.codigo}`} lingua={lingua} />
+      {ehConclusaoPortal(c) && <CertificadoVerso c={c} verificacao={`${host}/certificado/${c.codigo}`} lingua={lingua} />}
       <p className="print:hidden m-0 text-[13px] text-[#5b6372]">
-        Para salvar em PDF: clique em &quot;Imprimir / salvar em PDF&quot; e escolha &quot;Salvar como PDF&quot;, papel A4 deitado, sem margens{ehConclusaoPortal(c) ? " (o PDF sai com frente e verso)" : ""}.
+        {lingua === "en" ? "Versão em inglês. " : ""}Para salvar em PDF: clique em &quot;Imprimir / salvar em PDF&quot; e escolha &quot;Salvar como PDF&quot;, papel A4 deitado, sem margens{ehConclusaoPortal(c) ? " (o PDF sai com frente e verso)" : ""}.
       </p>
     </main>
   );

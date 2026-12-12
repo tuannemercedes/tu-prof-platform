@@ -30,10 +30,13 @@ export async function emitirCertificado(formData: FormData) {
     inicio: txt(formData, "inicio"),
     fim: txt(formData, "fim"),
     travessia: txt(formData, "travessia"),
+    escopo: txt(formData, "escopo"),
+    turma_id: txt(formData, "turma_id"),
     created_by: profile.id,
   });
   if (error) throw new Error("Não foi possível emitir o certificado.");
   revalidatePath(`/admin/alunos/${alunoId}`);
+  revalidatePath("/admin/encontros");
   revalidatePath("/aluno/evolucao");
 }
 

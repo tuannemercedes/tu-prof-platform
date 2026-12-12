@@ -44,3 +44,39 @@ export async function frequenciaDoAluno(supabase: Db, turmaId: string, alunoId: 
   const f = await frequenciasDaCoorte(supabase, turmaId, a.coorte_id, ateSemana);
   return { ...f.de(alunoId), coorteId: a.coorte_id };
 }
+
+/** Semana do rito final ao vivo (Travessia Final / The Crossing). */
+export const SEMANA_RITO_FINAL = 50;
+
+export type Sugestao = {
+  tipo: "conclusao" | "participacao";
+  escopo: string | null;
+  motivo: string;
+};
+
+/**
+ * Regra do certificado dos Portais (Documento 4):
+ * conclusão = rito final feito + frequência mínima; senão, participação com o período cursado;
+ * quem sai no fim do semestral recebe a participação dos dois primeiros capítulos.
+ */
+export function sugerirCertificado(o: {
+  ingles: boolean;
+  plano: string | null;
+  ritoFeito: boolean;
+  pct: number | null;
+  minima: number;
+}): Sugestao {
+  if (o.plano === "semestral")
+    return {
+      tipo: "participacao",
+      escopo: o.ingles ? "os Capítulos I e II (Express e Connect)" : "os Capítulos I e II (Expressar e Conectar)",
+      motivo: "Plano semestral: participação dos dois primeiros capítulos.",
+    };
+  const rito = o.ingles ? "Crossing" : "Travessia Final";
+  const freqOk = o.pct !== null && o.pct >= o.minima;
+  if (o.ritoFeito && freqOk) return { tipo: "conclusao", escopo: null, motivo: `${rito} feito e frequência de ${o.pct}%.` };
+  const faltas = [!o.ritoFeito ? `${rito} não registrado` : null, !freqOk ? `frequência ${o.pct === null ? "sem registro" : `de ${o.pct}%`} (mínimo ${o.minima}%)` : null]
+    .filter(Boolean)
+    .join(" e ");
+  return { tipo: "participacao", escopo: null, motivo: `Participação: ${faltas}.` };
+}
