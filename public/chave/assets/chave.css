@@ -122,3 +122,9 @@ ul.lista{margin:6px 0 0;padding-left:20px}ul.lista li{margin:5px 0}
 }
 .card.trava{border-style:dashed;color:var(--suave,#4A3A2C);font-size:15px}
 textarea.livre{width:100%;font:inherit;font-size:15px;border:1.5px solid var(--linha);border-radius:12px;padding:10px 12px;margin:4px 0 10px;background:#fff;color:var(--tinta);resize:vertical}
+
+/* Velocidade do áudio */
+.velocidade{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0 4px;font-size:12.5px;color:var(--suave)}
+.velocidade span{margin-right:2px}
+.velocidade button{font:inherit;font-size:12.5px;border:1px solid #d6cab2;background:#fff;border-radius:999px;padding:5px 11px;cursor:pointer;color:var(--tinta,#1b2333)}
+.velocidade button[aria-pressed="true"]{background:var(--noite);border-color:var(--noite);color:#fff}

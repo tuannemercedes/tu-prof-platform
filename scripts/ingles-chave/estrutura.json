@@ -1883,5 +1883,425 @@
     ]
    }
   ]
+ },
+ {
+  "titulo": "Módulo 5 · What happened",
+  "descricao": "Abre a Ampliação. Maio, depois da visita da Sarah a Curitiba: o past simple, os vinte irregulares, o motor did, os sons do -ed, ago e last, was e were, o fim de semana, uma viagem, um problema em ordem e como reagir à história do outro.",
+  "capa": "/capas-prontas/pronta-mapa.jpg",
+  "fases": [
+   {
+    "titulo": "Abertura da Ampliação",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 0A · Abertura da Ampliação",
+      "url": null
+     },
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 0B · Boas-vindas ao Módulo 5",
+      "url": null
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 1 · I worked: o past simple",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · I worked: o past simple",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m5/a01-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m5/a01-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · A sua semana passada",
+      "url": null,
+      "enunciado": "Grave 30 segundos sobre a sua semana passada com pelo menos cinco verbos regulares no passado. Se errar, corrija-se na própria gravação.\n\nVersão profissional: Status da equipe. Escreva três linhas de status para um colega de outro país: o que a sua equipe fez na semana passada.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 2 · Went, had, made: os irregulares que mais aparecem",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Went, had, made: os irregulares que mais aparecem",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m5/a02-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m5/a02-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Os seus vinte irregulares",
+      "url": null,
+      "enunciado": "Escreva a sua lista dos vinte irregulares, cada um com uma frase verdadeira da sua vida. Grave cinco delas.\n\nVersão profissional: A última visita. Conte em 40 segundos a última visita de um cliente ou fornecedor à sua empresa: quando chegou, o que fizeram, o que ele achou.",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 3 · Did you…?: o terceiro motor",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Did you…?: o terceiro motor",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m5/a03-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m5/a03-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Duas perguntas com did",
+      "url": null,
+      "enunciado": "Na próxima conversa de segunda-feira, em inglês ou por escrito, faça duas perguntas com did a um colega e anote as respostas.\n\nVersão profissional: Follow-up. Escreva uma mensagem de follow-up com duas perguntas no passado: Did you get…? Did you have a chance to…?",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Ouvido Treinado · Didja e as palavras que se ligam",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Didja e as palavras que se ligam",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios de escuta (10)",
+      "url": "/ingles-chave/m5/ouvido-treinado.html",
+      "exercicios": 10
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão · Um relato real",
+      "url": null,
+      "enunciado": "Ouça um relato de fim de semana ou de viagem num podcast ou vídeo em inglês e resuma em três frases. Marque como feito.",
+      "entrega": "feito"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 4 · Worked, played, wanted: os três sons do -ed",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Worked, played, wanted: os três sons do -ed",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m5/a04-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m5/a04-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Seis verbos, seis sons",
+      "url": null,
+      "enunciado": "Grave 30 segundos sobre um projeto que você terminou, com seis verbos regulares. Ouça e confira o som de cada -ed.\n\nVersão profissional: O resumo do projeto. Grave o resumo do seu último projeto para um colega estrangeiro: o que vocês planejaram, testaram e entregaram.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Pronúncia em Foco · O -ed: t, d e id",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · O -ed: t, d e id",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios de escuta (8)",
+      "url": "/ingles-chave/m5/pronuncia-exercicios.html",
+      "exercicios": 8
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão · A sua semana, com cada -ed",
+      "url": null,
+      "enunciado": "Grave um relato de 1 minuto da sua semana e, no texto, marque o som de cada -ed (/t/, /d/ ou /ɪd/). O monitor comenta em áudio.",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 5 · Ago, last, yesterday: marcar o tempo",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ago, last, yesterday: marcar o tempo",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m5/a05-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m5/a05-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O seu último mês",
+      "url": null,
+      "enunciado": "Grave a linha do tempo do seu último mês de trabalho: quatro fatos, cada um com um marcador diferente.\n\nVersão profissional: Cronologia do projeto. Escreva para um colega estrangeiro a cronologia de um projeto em quatro linhas, com datas e marcadores.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 6 · Was, were: como estava",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Was, were: como estava",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m5/a06-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m5/a06-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Um evento recente",
+      "url": null,
+      "enunciado": "Grave 40 segundos sobre um evento de trabalho recente: como estava o lugar, como estavam as pessoas e como você estava.\n\nVersão profissional: How was the conference? Responda por escrito «How was the conference?» para um diretor que não foi: três frases com was e were.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 7 · My weekend: contar o fim de semana",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · My weekend: contar o fim de semana",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m5/a07-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m5/a07-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · How was your weekend?",
+      "url": null,
+      "enunciado": "Na segunda-feira, grave a resposta a «How was your weekend?» com o seu fim de semana real, em até 30 segundos.\n\nVersão profissional: Na abertura da reunião. Use a sua resposta na conversa informal do início de uma reunião real, em inglês, e anote a pergunta que o colega fez de volta.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aprender a Aprender · O platô do intermediário",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · O platô do intermediário e a falta de tempo",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Sair do platô, na prática",
+      "url": "/ingles-chave/m5/aprender-a-aprender.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão · Uma estrutura que você evita",
+      "url": null,
+      "enunciado": "Escolha uma estrutura que você evita, use três vezes na semana e grave 1 minuto, ouvindo e anotando duas correções. Marque como feito.",
+      "entrega": "feito"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 8 · Narrar uma viagem",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Narrar uma viagem",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m5/a08-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m5/a08-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Uma viagem ou um projeto",
+      "url": null,
+      "enunciado": "★ Missão de destaque: grave um áudio de 2 minutos sobre uma viagem ou um projeto que marcou você, com a estrutura da Sarah. O monitor comenta em áudio.\n\nVersão profissional: Na abertura com o cliente. Conte o mesmo projeto em 1 minuto, como faria no início de uma reunião com um cliente estrangeiro.",
+      "entrega": "audio",
+      "destaque": true
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 9 · First, then, in the end: sequenciar uma história",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · First, then, in the end: sequenciar uma história",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m5/a09-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m5/a09-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Um problema resolvido",
+      "url": null,
+      "enunciado": "Grave em 1 minuto um problema real do seu trabalho e como ele foi resolvido, com first, then, after that e in the end.\n\nVersão profissional: O e-mail do problema. Escreva o mesmo relato como e-mail curto para um gestor estrangeiro: quatro frases, do problema à solução.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 10 · Really? No way!: reagir à história do outro",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Really? No way!: reagir à história do outro",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m5/a10-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m5/a10-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Três reações e uma pergunta",
+      "url": null,
+      "enunciado": "Na próxima conversa com alguém que fala inglês, use três reações e uma pergunta de continuação. Anote quais usou.\n\nVersão profissional: Repare em português. Num café ou almoço com colegas, em português mesmo, repare em quantas reações curtas você usa. Depois, grave as equivalentes em inglês.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Imersão Cultural · Irlanda",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Irlanda",
+      "url": "/ingles-chave/m5/imersao.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Revisão Inteligente",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · A Andrea pergunta como foi a visita da Sarah",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Caça aos erros e quiz (18)",
+      "url": "/ingles-chave/m5/revisao-quiz.html",
+      "exercicios": 18
+     },
+     {
+      "tipo": "html",
+      "titulo": "Semáforo do módulo",
+      "url": "/ingles-chave/m5/revisao-semaforo.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Checkpoint · Relato escrito",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Checkpoint: relato escrito",
+      "url": "/ingles-chave/m5/checkpoint.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Entregar o Checkpoint do Módulo 5",
+      "url": null,
+      "enunciado": "Escreva aqui o seu relato de cerca de 100 palavras: a sua última semana de trabalho para um colega de outro país, com o que você fez, como foi, um problema e como terminou. Depois, releia e marque cada verbo no passado.\n\nNo fim do texto, escreva a sua autoavaliação: consigo com ajuda · sozinho · e já usei no trabalho · ainda não.",
+      "entrega": "texto",
+      "conclui_modulo": true
+     }
+    ]
+   }
+  ]
  }
 ]
