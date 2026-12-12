@@ -2718,5 +2718,420 @@
     ]
    }
   ]
+ },
+ {
+  "titulo": "Módulo 7 · Explaining how it works",
+  "descricao": "Julho, e a Priya chega em Toronto: a voz passiva, o passo a passo, regras de sistemas, obrigações e proibições, phrasal verbs, causa e consequência e o tutorial de 2 minutos.",
+  "capa": "/capas-prontas/status.jpg",
+  "fases": [
+   {
+    "titulo": "Boas-vindas",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 0 · Boas-vindas ao Módulo 7",
+      "url": null
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 1 · It is updated: a voz passiva",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · It is updated: a voz passiva",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m7/a01-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m7/a01-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Um processo na passiva",
+      "url": null,
+      "enunciado": "Grave 30 segundos explicando um processo do seu trabalho na voz passiva: o que é recebido, verificado, aprovado e enviado.\n\nVersão profissional: Um fluxo da sua área. Escreva em inglês a descrição de um fluxo da sua área em cinco linhas, para um colega estrangeiro.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 2 · Step by step: explicar um processo",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Step by step: explicar um processo",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m7/a02-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m7/a02-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O passo a passo",
+      "url": null,
+      "enunciado": "Grave em 1 minuto o passo a passo de uma tarefa diária do seu trabalho, com quatro passos e os conectores da aula.\n\nVersão profissional: Para um colega novo. Escreva o mesmo passo a passo como uma mensagem para um colega novo de outro país.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 3 · If you click, it opens: regras e sistemas",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · If you click, it opens: regras e sistemas",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m7/a03-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m7/a03-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Três regras de um sistema",
+      "url": null,
+      "enunciado": "Grave 30 segundos explicando três regras de um sistema, aplicativo ou processo que você conhece bem.\n\nVersão profissional: What happens if…? Escreva uma seção «What happens if…?» de três perguntas e respostas para o manual de um processo da sua área.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aprender a Aprender · Shadowing e autogravação",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Shadowing e autogravação",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Shadowing, na prática",
+      "url": "/ingles-chave/m7/aprender-a-aprender.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão · Cinco dias de sombra",
+      "url": null,
+      "enunciado": "Faça shadowing de uma cena deste módulo em cinco dias da semana e grave a última rodada. Marque como feito.",
+      "entrega": "feito"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 4 · Have to, must, don't have to: obrigações",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Have to, must, don't have to: obrigações",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m7/a04-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m7/a04-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Obrigatório, opcional, proibido",
+      "url": null,
+      "enunciado": "Grave 30 segundos explicando a um colega novo o que é obrigatório, opcional e proibido no seu trabalho.\n\nVersão profissional: Conferir os «don't have to». Revise um e-mail ou manual seu em inglês e confira cada «don't have to»: é opcional ou é proibido?",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 5 · Allowed, not allowed: regras da empresa",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Allowed, not allowed: regras da empresa",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m7/a05-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m7/a05-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · As regras da casa",
+      "url": null,
+      "enunciado": "Grave 40 segundos explicando três regras ou políticas da sua empresa a alguém que acabou de chegar.\n\nVersão profissional: Guia para colegas novos. Escreva as cinco regras mais importantes da sua área em inglês, como um guia para colegas novos.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 6 · Set up, log in, follow up: phrasal verbs do trabalho",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Set up, log in, follow up: phrasal verbs do trabalho",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m7/a06-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m7/a06-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O seu dia em phrasal verbs",
+      "url": null,
+      "enunciado": "Grave 30 segundos sobre o início e o fim do seu dia de trabalho com pelo menos cinco phrasal verbs.\n\nVersão profissional: Primeiro dia numa ferramenta. Escreva a lista «primeiro dia» de uma ferramenta da sua empresa com os phrasal verbs certos (sign up, log in, set up, log out).",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Ouvido Treinado · Fala conectada em instruções",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Fala conectada em instruções",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios de escuta (10)",
+      "url": "/ingles-chave/m7/ouvido-treinado.html",
+      "exercicios": 10
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão · Um tutorial sem legenda",
+      "url": null,
+      "enunciado": "Siga um tutorial em vídeo em inglês, do começo ao fim, sem legenda, e faça a tarefa mostrada. Marque como feito.",
+      "entrega": "feito"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 7 · Because, so, due to: causa e consequência",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Because, so, due to: causa e consequência",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m7/a07-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m7/a07-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Causa e consequência",
+      "url": null,
+      "enunciado": "Grave 40 segundos explicando a causa e a consequência de uma mudança recente no seu trabalho.\n\nVersão profissional: Uma justificativa. Escreva um parágrafo de justificativa para um atraso ou mudança de plano, com um conector por frase.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 8 · To ou -ing: verbos que pedem um ou outro",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · To ou -ing: verbos que pedem um ou outro",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m7/a08-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m7/a08-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Planos e hábitos",
+      "url": null,
+      "enunciado": "Grave 30 segundos sobre os seus planos de trabalho para este semestre, com três verbos + to e três verbos + -ing.\n\nVersão profissional: Uma recomendação. Escreva uma recomendação curta para um colega novo com «I suggest…» e «I recommend…», sem to.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 9 · Como funcionam apps, sistemas e serviços",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Como funcionam apps, sistemas e serviços",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m7/a09-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m7/a09-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Um app do seu trabalho",
+      "url": null,
+      "enunciado": "Grave 40 segundos explicando como funciona um app ou sistema do seu trabalho e como resolver um problema comum dele.\n\nVersão profissional: Mensagem para o suporte. Escreva uma mensagem para o suporte técnico em inglês descrevendo um problema: o que você fez, o que aconteceu e a mensagem de erro.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 10 · Ensinar algo em 2 minutos",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ensinar algo em 2 minutos",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m7/a10-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m7/a10-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O seu tutorial de 2 minutos",
+      "url": null,
+      "enunciado": "★ Missão de destaque: grave um tutorial de 2 minutos ensinando uma tarefa do seu trabalho, uma receita ou um hobby, com as cinco partes. O monitor comenta em áudio.\n\nVersão profissional: O guia escrito. Transforme o tutorial num guia escrito de uma página para colegas novos, com os mesmos passos.",
+      "entrega": "audio",
+      "destaque": true
+     }
+    ]
+   },
+   {
+    "titulo": "Pronúncia em Foco · O acento da palavra",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · O acento da palavra",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios de escuta (8)",
+      "url": "/ingles-chave/m7/pronuncia-exercicios.html",
+      "exercicios": 8
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão · O seu tutorial, com as sílabas fortes",
+      "url": null,
+      "enunciado": "Grave o tutorial da Aula 10 e, no texto, marque as sílabas fortes das palavras de três sílabas ou mais. O monitor comenta em áudio.",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Imersão Cultural · Índia",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Índia",
+      "url": "/ingles-chave/m7/imersao.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Revisão Inteligente",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · A Priya explica o painel dela ao Bruno",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Caça aos erros e quiz (18)",
+      "url": "/ingles-chave/m7/revisao-quiz.html",
+      "exercicios": 18
+     },
+     {
+      "tipo": "html",
+      "titulo": "Semáforo do módulo",
+      "url": "/ingles-chave/m7/revisao-semaforo.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Checkpoint · Instruções para um colega novo",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Checkpoint: instruções para um colega novo",
+      "url": "/ingles-chave/m7/checkpoint.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Entregar o Checkpoint do Módulo 7",
+      "url": null,
+      "enunciado": "Escreva aqui as suas instruções de 120 palavras para um colega novo: o princípio, os passos, uma regra e o que fazer se der errado. Depois, escreva o que você marcou na conferência (passiva, once ou after + -ing, regra com if, don't have to ou mustn't).\n\nNo fim, a sua autoavaliação: consigo com ajuda · sozinho · e já usei no trabalho · ainda não.",
+      "entrega": "texto",
+      "conclui_modulo": true
+     }
+    ]
+   }
+  ]
  }
 ]

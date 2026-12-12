@@ -6,6 +6,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/024f4a62632b7768.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Once you log in, turn it on.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/ingles-chave/0262224f4e617809.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "The Vale Verde project, for a farmers' cooperative.",
@@ -66,6 +72,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/05f8ea84d8c532bc.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "After checking the alerts, you approve the routes for the day. Before approving, make sure the weather data is loaded.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/060eb85005b93d8a.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "Bruno, what's your week like?",
@@ -75,6 +87,12 @@
 "arquivo": "public/audio/ingles-chave/069ab57837783599.mp3",
 "voz": "en-AU-NatashaNeural",
 "texto": "Works for me. See you then!",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/0711f9cfb16f606c.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Most people avoid asking questions.",
 "velocidade": "-4%"
 },
 {
@@ -99,6 +117,12 @@
 "arquivo": "public/audio/ingles-chave/089a6d0df00b15cb.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "As many as you want! Any feedback on the trip so far?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/0920cdf913f2fb9e.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "This dashboard was built last year.",
 "velocidade": "-4%"
 },
 {
@@ -210,6 +234,24 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/12a3e32311caadc0.mp3",
+"voz": "en-IN-NeerjaNeural",
+"texto": "Great, so I can delete them if I want?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/12afdcb31c019e77.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "You're allowed to work from home.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/12ffea7f88488c9a.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "You need it to get started.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/1302f552dffdc17b.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "We were all a bit nervous.",
@@ -264,6 +306,12 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/ingles-chave/15cb4d8b5ea70958.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Ha! Most people avoid asking questions. You don't. That helps.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/1600d454f2e1b623.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Never? Not even sometimes?",
@@ -304,6 +352,12 @@
 "voz": "en-US-BrianNeural",
 "texto": "Does she travel a lot?",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/ingles-chave/176a026c08f74bbb.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Make sure you use the company VPN.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/ingles-chave/176abca217304e38.mp3",
@@ -348,6 +402,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/1bdf73afc6a3f2d1.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "We're not allowed to share personal data.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/1c45932dbeb33c42.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "communication.",
@@ -357,6 +417,12 @@
 "arquivo": "public/audio/ingles-chave/1c506cdd54160d00.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Does Rafael work on weekends? Yes, he does.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/1c6459364913fced.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "That's why you see those changes.",
 "velocidade": "-4%"
 },
 {
@@ -420,6 +486,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/21912fcb975eb0c4.mp3",
+"voz": "en-IN-NeerjaNeural",
+"texto": "And the routes? Are they calculated manually?",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/2236102f25502ad5.mp3",
 "voz": "en-US-BrianNeural",
 "texto": "I'm gonna send it tonight. D'you wanna join the demo? I gotta go. We're gonna visit Curitiba.",
@@ -438,6 +510,12 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/ingles-chave/22fcd3f46dafdf6e.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Ah! Good thing I asked.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/238c23b15e90f99a.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "presentation.",
@@ -447,6 +525,12 @@
 "arquivo": "public/audio/ingles-chave/238fdf8f2930a6d8.mp3",
 "voz": "en-AU-NatashaNeural",
 "texto": "It's late.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/2432986dbe18dcb5.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "The way it works is simple. The routes are calculated at night, and every morning, someone has to approve them.",
 "velocidade": "-4%"
 },
 {
@@ -540,6 +624,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/28bdad25534ea403.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "The server backs up everything at midnight. And if something goes wrong, I'll follow up with IT.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/28f4d27e6b7cd233.mp3",
 "voz": "en-US-BrianNeural",
 "texto": "Monday works. Let's do 10 your time.",
@@ -618,6 +708,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/2dff8219bdae2986.mp3",
+"voz": "en-IN-NeerjaNeural",
+"texto": "Turn on the alerts.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/2e04799683246ddb.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "This week is busy. I'm visiting a client on Tuesday, and on Thursday I'm presenting the new routes to the team. Next month, I'm going to train the drivers on the new app. And if you need the data for the report, no problem: I'll send it today.",
@@ -634,6 +730,12 @@
 "voz": "en-US-BrianNeural",
 "texto": "They're loving it, by the way.",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/ingles-chave/2ef2e4435c36b42c.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Can you walk me through the daily process?",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/ingles-chave/2f7db5a7e319930d.mp3",
@@ -720,6 +822,12 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/ingles-chave/3414d5266be6c4dd.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "It rained a lot in Mato Grosso yesterday, so two roads were closed.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/341b6e326df135b9.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Which project are you most proud of?",
@@ -744,6 +852,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/3829f08a115d1de8.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "The whole thing takes about twenty minutes.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/385e74d7631461b2.mp3",
 "voz": "en-US-BrianNeural",
 "texto": "They've done it.",
@@ -765,6 +879,18 @@
 "arquivo": "public/audio/ingles-chave/3a2dac6bf5a32e86.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Will you be online tomorrow?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/3a90c4ea64afcf99.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "The truck turns gray on the screen.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/3a9694aea5b55c2d.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "What if the GPS is off?",
 "velocidade": "-4%"
 },
 {
@@ -795,6 +921,12 @@
 "arquivo": "public/audio/ingles-chave/3caaeaa4cca04d8e.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "This is Sarah's team in Toronto.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/3cfb850501f67097.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "What happens if a truck stops?",
 "velocidade": "-4%"
 },
 {
@@ -876,10 +1008,28 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/414497279486a710.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "After checking the alerts, approve the routes.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/4153c3e4ce2096ba.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Welcome to the expense app. The way it works is simple: receipts are uploaded and approved online. First, log in with your company email. Once you're in, click New expense and take a photo of the receipt. After checking the amount, send it to your manager. If the expense is over 500 reais, it goes to the director. You don't have to print anything, but you mustn't submit the same receipt twice. If you get an error, message the finance team.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/41a8fea8bbf94ef4.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Can you attend the product demo?",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/4270e2432ca9b556.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "develop.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/ingles-chave/432b6d5807b67592.mp3",
@@ -891,6 +1041,18 @@
 "arquivo": "public/audio/ingles-chave/432ff02d9b0f1936.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "I wanted.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/43330ddf3b67dbb3.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Only on a secure network.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/442ea2686367810a.mp3",
+"voz": "en-IN-NeerjaNeural",
+"texto": "Log in, set it up, turn it off, back it up, check it out, pick it up.",
 "velocidade": "-4%"
 },
 {
@@ -1014,6 +1176,18 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/4dc0615625fca49c.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I can't get access to the drivers' app.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/4e3ebba330a28f48.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Finally, click Approve all. That's it. If you get an error, message me on Slack.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/4e8ae524ea3c5fc9.mp3",
 "voz": "en-AU-NatashaNeural",
 "texto": "The meeting is full.",
@@ -1099,6 +1273,12 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/ingles-chave/57a435cfc70f96c7.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I plan to train you next week.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/57d3a9dfc4405132.mp3",
 "voz": "en-AU-NatashaNeural",
 "texto": "I don't mind running, but I love surfing.",
@@ -1120,6 +1300,12 @@
 "arquivo": "public/audio/ingles-chave/5837c40735a786c4.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "You got it. Anything else?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/589764d5a12cc6e2.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I got an error.",
 "velocidade": "-4%"
 },
 {
@@ -1195,6 +1381,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/611cccfccc9fa5b9.mp3",
+"voz": "en-IN-NeerjaNeural",
+"texto": "Nice. What if the GPS is off?",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/612ac16d90d352f3.mp3",
 "voz": "en-CA-LiamNeural",
 "texto": "There are two restaurants.",
@@ -1217,6 +1409,12 @@
 "voz": "en-US-JennyNeural",
 "texto": "Caio is checking the data right now.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/623ba1a85f9a38eb.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Now open the map.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/ingles-chave/62a628c1ba58e6ed.mp3",
@@ -1246,6 +1444,12 @@
 "arquivo": "public/audio/ingles-chave/65506c4fa39654a8.mp3",
 "voz": "en-CA-LiamNeural",
 "texto": "Sure. Go out of the hotel, turn right and walk two blocks. It's on your left, next to the bank.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/656c6881f0a3c8a0.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "IT sets up your account.",
 "velocidade": "-4%"
 },
 {
@@ -1309,6 +1513,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/6beab5f55bd8586c.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Make sure you use the company VPN.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/6d36ff93fb91da64.mp3",
 "voz": "en-US-BrianNeural",
 "texto": "You can send it on Monday, no stress.",
@@ -1318,6 +1528,12 @@
 "arquivo": "public/audio/ingles-chave/6de60653e87cc7bb.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I plan to visit the farms.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/6ebb26b09181d1da.mp3",
+"voz": "en-IN-NeerjaNeural",
+"texto": "Can you walk me through the daily process?",
 "velocidade": "-4%"
 },
 {
@@ -1339,6 +1555,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/703387ce851a84eb.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "So, where does the data come from?",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/704008fe00c94ca8.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "And on Thursday, I'm going to show you the drivers' app.",
@@ -1348,6 +1570,24 @@
 "arquivo": "public/audio/ingles-chave/7054ac2df02accf1.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "I lived in Toronto in 2015.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/70c84cbcc84b9a59.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "The app crashed.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/70fceef5dcca4f3a.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "analysis.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/713de3a5f3a2f1da.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "The app sends an alert to Marina's team.",
 "velocidade": "-4%"
 },
 {
@@ -1441,6 +1681,12 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/ingles-chave/76de11b0968f6170.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "The data is updated every hour.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/773a7d5c5c32cc60.mp3",
 "voz": "en-CA-LiamNeural",
 "texto": "Oh, I'm so sorry about that. Do you have the receipt?",
@@ -1507,15 +1753,33 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/7bf1198160d2af7c.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "available.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/7c79b3fd86b79251.mp3",
 "voz": "en-AU-NatashaNeural",
 "texto": "Can I leave at 6?",
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/7e020d89e77f25a2.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Every truck has a GPS, and the location is sent to our server every five minutes.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/7e29af58dc086d47.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "3 p.m. my time works. I'll send the invite!",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/7e53d69d044212e5.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Exactly. Because of that, we check it twice a day.",
 "velocidade": "-4%"
 },
 {
@@ -1627,6 +1891,18 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/87cb8b1dcfa91ea2.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "The trick is to check the weather filter first.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/88d46847ad51ee34.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I'll follow up with IT.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/88f01bf1f17da67e.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "And cheaper. Fuel costs are twelve percent lower.",
@@ -1649,6 +1925,12 @@
 "arquivo": "public/audio/ingles-chave/8ac688509b770d94.mp3",
 "voz": "en-US-EmmaNeural",
 "texto": "Me, I've worked with Sarah for eight years. Since I joined Northline.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/8acfe710f329d982.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "You have to check the data quality.",
 "velocidade": "-4%"
 },
 {
@@ -1778,6 +2060,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/94772c4a7669bb4b.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Due to the road closures….",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/9497ff311465b672.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "You handled it really well.",
@@ -1799,6 +2087,12 @@
 "arquivo": "public/audio/ingles-chave/9538db57f06b53b4.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Our office is in Curitiba.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/953fab436240c12d.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Log in. Set it up. Turn it off. Back it up. Check it out. Pick it up.",
 "velocidade": "-4%"
 },
 {
@@ -1886,6 +2180,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/9cb089832be29903.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Did you get the invitation email? You need it to get started.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/9d44aef3aec31c6e.mp3",
 "voz": "en-US-BrianNeural",
 "texto": "5 Celsius? That's 41 Fahrenheit.",
@@ -1928,6 +2228,12 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/ingles-chave/9fcb8904b364f60d.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "comfortable.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/ingles-chave/a0a6b2b32399f848.mp3",
 "voz": "en-US-BrianNeural",
 "texto": "I've worked here since 2019. She's been to Mexico. They've done it. We've already sent it.",
@@ -1937,6 +2243,18 @@
 "arquivo": "public/audio/ingles-chave/a11d57f217f3052e.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "between Dan's desk and the printer.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/a12c63a5048ef624.mp3",
+"voz": "en-IN-NeerjaNeural",
+"texto": "policy.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/a297f477d84f0077.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "At the end of the day, log out.",
 "velocidade": "-4%"
 },
 {
@@ -1967,6 +2285,18 @@
 "arquivo": "public/audio/ingles-chave/a431d6f2364f234c.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "In the end, the demo worked.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/a57416cdfa1f2d51.mp3",
+"voz": "en-IN-NeerjaNeural",
+"texto": "Check it out.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/a62382ae602ee86e.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "Can you record the training?",
 "velocidade": "-4%"
 },
 {
@@ -2234,6 +2564,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/b781ac090e1a1649.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "I'll present the analysis on Friday.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/ingles-chave/b7f58b3dc7b44323.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Good evening! Welcome. Checking in?",
@@ -2255,6 +2591,12 @@
 "arquivo": "public/audio/ingles-chave/ba16d22a1644561d.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Really? What happened next?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/ba231a14190b44e1.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "We check it twice a day.",
 "velocidade": "-4%"
 },
 {
@@ -2372,6 +2714,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/c29cba3a6227552f.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "If nobody answers in ten minutes, the system calls the driver automatically.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/c38b0f5cbae764e2.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "She stayed until seven.",
@@ -2387,6 +2735,12 @@
 "arquivo": "public/audio/ingles-chave/c3ed9a70a4965588.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I'd say reliable.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/c419d6946cc73025.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "The way it works is simple.",
 "velocidade": "-4%"
 },
 {
@@ -2423,6 +2777,12 @@
 "arquivo": "public/audio/ingles-chave/c5bdae1d959e1e34.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "Perfect. And in March, we all meet in Toronto.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/c5d924813623c41c.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "Once you log in, set it up. If it's slow, turn it off and back it up. Check it out on the map.",
 "velocidade": "-4%"
 },
 {
@@ -2492,15 +2852,33 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/c8b1489e820a62d6.mp3",
+"voz": "en-IN-NeerjaNeural",
+"texto": "First, log in. Then set up the filters, and after that, turn on the alerts.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/c8fca4d1f28be1db.mp3",
 "voz": "en-US-BrianNeural",
 "texto": "So, what do you guys do in your free time?",
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/ingles-chave/c950e5cdbaab1fe7.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "You don't have to approve the routes.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/c9bc89875595f0ac.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "Slacky. ... Slack.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/ca5d6b1b0f7cec54.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Due to the road closures, the trucks got new routes.",
 "velocidade": "-4%"
 },
 {
@@ -2510,9 +2888,21 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/cbdeed96e80fcb58.mp3",
+"voz": "en-IN-NeerjaNeural",
+"texto": "Set it up.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/cc022a2f3b0640ee.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Caio manages the data.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/cc6910977f87c519.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "No, no! Sorry, I mean you mustn't delete them. We need them for the reports. It's a rule.",
 "velocidade": "-4%"
 },
 {
@@ -2588,6 +2978,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/d2cb5bdd887e701c.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Pay attention to the red ones.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/d306e31825264b0a.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "It was the best polenta of her life.",
@@ -2621,6 +3017,12 @@
 "arquivo": "public/audio/ingles-chave/d59498b0576de13f.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "How's the weather in Curitiba?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/d7222144c2878821.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Bruno shares his screen with Priya.",
 "velocidade": "-4%"
 },
 {
@@ -2696,6 +3098,12 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/ingles-chave/de7f9407ad0c4fa2.mp3",
+"voz": "en-IN-NeerjaNeural",
+"texto": "OK, first, log in.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/e064e550981c845e.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Monday works.",
@@ -2706,6 +3114,18 @@
 "voz": "en-CA-LiamNeural",
 "texto": "Certainly. Would you like a breakfast box? The restaurant opens at 6:30.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/e0bce13107f1a2e2.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Ah. The code expires after twenty-four hours. I'll send you a new one.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/e0f0181e29079c2b.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Turn it off.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/ingles-chave/e0fbc01b3c51bc2d.mp3",
@@ -2804,6 +3224,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/ebe7065e28912291.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Marina will finish testing on Friday.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/ebf495b6c995ed67.mp3",
 "voz": "en-US-BrianNeural",
 "texto": "Can't complain.",
@@ -2825,6 +3251,18 @@
 "arquivo": "public/audio/ingles-chave/ecf1b8f6c2b96aeb.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "You can send it on Monday, no stress.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/ed479ecf46b7059c.mp3",
+"voz": "en-IN-NeerjaNeural",
+"texto": "Makes sense. Data protection.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/ee098433a5483f98.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "I plan to train you on the alerts next week. Marina will finish testing the new version on Friday.",
 "velocidade": "-4%"
 },
 {
@@ -2918,6 +3356,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/f3f13c07a3a71ce0.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "You mustn't delete them.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/f41e8c3d6498bae1.mp3",
 "voz": "en-US-BrianNeural",
 "texto": "Do you live here?",
@@ -2972,6 +3416,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/f89851113b4307b2.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I suggest starting with the map.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/f97a9b56703b32ae.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "What does a normal Monday look like?",
@@ -3008,9 +3458,33 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/fb5e92aca593baa5.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Before you leave, back it up.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/ingles-chave/fb77f45ab90300a2.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "No, I've never managed a team abroad. But I've worked with teams in three countries.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/fbeeb79b6efb8d1d.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Click Approve all. That's it.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/fc0e11ae164343f3.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "The server backs up everything at midnight.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/fc91f1ff8ebac53d.mp3",
+"voz": "en-IN-NeerjaNeural",
+"texto": "Perfect. Thanks for setting this up.",
 "velocidade": "-4%"
 },
 {
@@ -3029,6 +3503,12 @@
 "arquivo": "public/audio/ingles-chave/fed0e3226d307f72.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "These muffins? Those are cinnamon rolls.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/fed4092869919bcd.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Once you're in, check the alerts.",
 "velocidade": "-4%"
 },
 {
