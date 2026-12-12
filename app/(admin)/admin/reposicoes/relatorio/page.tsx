@@ -6,7 +6,10 @@ import { horas, moedaBR } from "@/lib/reposicoes";
 import { deslocarMes, getRelatorioProfessores, mesAtualBR, mesValidoRel } from "@/lib/relatorio-professores";
 import { salvarValorHora } from "@/app/reposicao-actions";
 
-const nomeMes = (mes: string) => new Intl.DateTimeFormat("pt-BR", { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${mes}-15T12:00:00Z`));
+const nomeMes = (mes: string) => {
+  const t = new Intl.DateTimeFormat("pt-BR", { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${mes}-15T12:00:00Z`));
+  return t.charAt(0).toUpperCase() + t.slice(1);
+};
 
 // Relatório mensal por professor: o que foi dado, reposto, perdido (pago) e cancelado (não pago), horas e valor.
 export default async function RelatorioProfessoresPage({ searchParams }: { searchParams: Promise<{ mes?: string }> }) {
@@ -35,7 +38,7 @@ export default async function RelatorioProfessoresPage({ searchParams }: { searc
           <Link href={`?mes=${deslocarMes(mes, -1)}`} className="h-10 px-3 rounded-lg border border-[var(--border-strong)] text-sm flex items-center">
             ←
           </Link>
-          <span className="text-sm font-semibold capitalize min-w-[150px] text-center">{nomeMes(mes)}</span>
+          <span className="text-sm font-semibold min-w-[150px] text-center">{nomeMes(mes)}</span>
           <Link href={`?mes=${deslocarMes(mes, 1)}`} className="h-10 px-3 rounded-lg border border-[var(--border-strong)] text-sm flex items-center">
             →
           </Link>
