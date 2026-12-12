@@ -3,8 +3,9 @@ import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { quandoCompleto } from "@/lib/datas";
 import { lerPrevia, liberaEm, previaLiberada } from "@/lib/previa";
-import { nomeDoProfessor, rota, type Visao } from "@/lib/visao";
-import PedirRemarcacao from "@/components/pedir-remarcacao";
+import { rota, type Visao } from "@/lib/visao";
+import NaoVouPoderIr from "@/components/nao-vou-poder-ir";
+import { configReposicao } from "@/lib/reposicoes";
 import PreviaConteudo from "@/components/previa-conteudo";
 import MarcarPreviaVista from "@/components/marcar-previa-vista";
 import { getFichas } from "@/lib/fichas";
@@ -27,19 +28,7 @@ export default async function TelaAula({ v, id }: { v: Visao; id: string }) {
   const grupo = (aula.turmas as unknown as { nome: string } | null)?.nome;
   const futura = aula.status === "agendada";
   const podeRemarcar = futura && !!aula.aluno_id && !!aula.data && aula.data > new Date().toISOString();
-  const [pedido, professora] = podeRemarcar
-    ? await Promise.all([
-        supabase
-          .from("pedidos_remarcacao")
-          .select("criado_em")
-          .eq("aula_id", aula.id)
-          .eq("aluno_id", v.alunoId)
-          .is("resolvido_em", null)
-          .maybeSingle()
-          .then((r) => r.data),
-        nomeDoProfessor(supabase, v),
-      ])
-    : [null, ""];
+  const cfg = podeRemarcar ? await configReposicao(supabase) : null;
 
   return (
     <div className="flex flex-col gap-5 max-w-2xl">
@@ -95,13 +84,15 @@ export default async function TelaAula({ v, id }: { v: Visao; id: string }) {
 
       {podeRemarcar && (
         <section id="remarcar" className="scroll-mt-24 bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-5 flex flex-col gap-3">
-          <h2 className="m-0 font-serif font-semibold text-[24px]">Precisa remarcar?</h2>
-          <PedirRemarcacao
-            aulaId={aula.id}
-            professora={(professora || "").split(" ")[0] || "A professora"}
-            enviadoEm={pedido ? quandoCompleto(pedido.criado_em) : null}
-            demonstracao={v.previa}
-          />
+          <h2 className="m-0 font-serif font-semibold text-[24px]">Não vai poder ir?</h2>
+          <p className="m-0 text-sm text-[var(--text-secondary)] leading-relaxed">
+            Avise com pelo menos {cfg?.prazo_horas ?? 12} horas de antecedência: a aula vira um crédito de reposição, e você escolhe o novo horário em{" "}
+            <Link href={rota(v, "/reposicoes")} className="font-semibold text-[var(--gold-text)]">
+              Minhas reposições
+            </Link>
+            . Fora do prazo, a aula conta como dada.
+          </p>
+          <NaoVouPoderIr aulaId={aula.id} demonstracao={v.previa} />
         </section>
       )}
     </div>

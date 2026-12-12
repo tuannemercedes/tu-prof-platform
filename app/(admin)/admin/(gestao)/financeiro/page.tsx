@@ -605,6 +605,14 @@ function FormPlano({ p, alunos }: { p?: Plano; alunos: { id: string; nome: strin
           Vence todo dia
           <input type="number" name="dia_vencimento" min={1} max={28} defaultValue={p?.dia_vencimento ?? 10} className={`${campo} w-20`} />
         </label>
+        <label className={rotulo}>
+          Encontros por mês
+          <select name="encontros_mes" defaultValue={p?.encontros_mes ? String(p.encontros_mes) : ""} className={campo}>
+            <option value="">—</option>
+            <option value="4">4 (1 reposição/mês)</option>
+            <option value="8">8 (2 reposições/mês)</option>
+          </select>
+        </label>
       </div>
       <div className="flex flex-wrap gap-3 items-end">
         <label className={rotulo}>

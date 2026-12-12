@@ -18,7 +18,7 @@ export default async function TelaPlano({ v }: { v: Visao }) {
   const temClube = !v.previa || (await getClubeAcessoParaAluno(supabase, v.alunoId));
 
   const fichas = await getFichas(supabase, v);
-  const [todasTarefas, { data: aulas }, { data: temas }, { data: clubeCfg }, { data: todasEtapas }] = await Promise.all([
+  const [todasTarefas, { data: aulas }, { data: temas }, { data: clubeCfg }, { data: todasEtapas }, { count: creditos }] = await Promise.all([
     getTarefasDoAluno(supabase, v.alunoId, lib),
     supabase
       .from("aulas")
@@ -28,6 +28,12 @@ export default async function TelaPlano({ v }: { v: Visao }) {
     supabase.from("clube_temas").select("id, data, hora, tema, idioma").order("data"),
     supabase.from("clube_config").select("dia_horario").eq("id", 1).maybeSingle(),
     supabase.from("plano_etapas").select("id, periodo, tema, entrega, idioma").eq("aluno_id", v.alunoId).order("ordem"),
+    supabase
+      .from("creditos_reposicao")
+      .select("id", { count: "exact", head: true })
+      .eq("aluno_id", v.alunoId)
+      .eq("status", "disponivel")
+      .gte("validade", hoje),
   ]);
   // Rota de aprendizagem (etapas do plano), só do idioma em que a pessoa está.
   const etapas = (todasEtapas ?? []).filter((e) => doIdioma(e.idioma, idioma));
@@ -133,6 +139,17 @@ export default async function TelaPlano({ v }: { v: Visao }) {
             ))}
           </ol>
         </details>
+      )}
+      {!!creditos && (
+        <Link
+          href={rota(v, "/reposicoes")}
+          className="mb-4 flex flex-wrap items-center justify-between gap-2 rounded-[18px] border border-[var(--gold)] bg-[var(--surface)] px-5 py-3.5"
+        >
+          <span className="text-[15px]">
+            Você tem <strong>{creditos} {creditos === 1 ? "crédito de reposição" : "créditos de reposição"}</strong> para agendar.
+          </span>
+          <span className="text-sm font-semibold text-[var(--gold-text)]">Minhas reposições →</span>
+        </Link>
       )}
       <PlanoSemanas semanas={semanas} indiceInicial={indiceAtual} alunoId={v.alunoId} previa={v.previa} proximaSegunda={somarDias(inicioAtual, 7)} />
       <p className="mt-5 text-[13px] text-[var(--text-secondary)] leading-normal">
