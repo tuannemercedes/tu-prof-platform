@@ -8,6 +8,7 @@ import { type MaterialCardData } from "@/components/material-card";
 import PlayerModulo from "@/components/player-modulo";
 import { TrilhaProgressProvider } from "@/components/trilha-progress-context";
 import { abertoNoPortal, getAcessoPortal, textoTrava } from "@/lib/portal-acesso";
+import { fraseDoPhrasebank } from "@/lib/phrasebank";
 
 export default async function TelaModulo({ v, id }: { v: Visao; id: string }) {
   const supabase = await createClient();
@@ -32,7 +33,7 @@ export default async function TelaModulo({ v, id }: { v: Visao; id: string }) {
   const { data: entregasBrutas } = idsMissao.length
     ? await supabase
         .from("missao_entregas")
-        .select("id, material_id, created_at, texto, audio_path, comentario, comentario_em, comentario_nome")
+        .select("id, material_id, created_at, texto, audio_path, comentario, comentario_em, comentario_nome, comentario_audio_path, phrasebank_chave")
         .eq("aluno_id", v.alunoId)
         .in("material_id", idsMissao)
         .order("created_at")
@@ -41,6 +42,10 @@ export default async function TelaModulo({ v, id }: { v: Visao; id: string }) {
     (entregasBrutas ?? []).map(async (e) => ({
       ...e,
       audioUrl: e.audio_path ? ((await supabase.storage.from("entregas").createSignedUrl(e.audio_path, 3600)).data?.signedUrl ?? null) : null,
+      devolutivaUrl: e.comentario_audio_path
+        ? ((await supabase.storage.from("entregas").createSignedUrl(e.comentario_audio_path, 3600)).data?.signedUrl ?? null)
+        : null,
+      phrasebank: fraseDoPhrasebank(e.phrasebank_chave),
     })),
   );
 

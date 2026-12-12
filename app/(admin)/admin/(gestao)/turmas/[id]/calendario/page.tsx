@@ -54,13 +54,15 @@ export default async function CalendarioPortalPage({ params }: { params: Promise
     .map((m) => ({ id: m.aluno_id, nome: m.profiles?.nome ?? "Aluno", acesso: porAluno.get(m.aluno_id) }))
     .sort((a, b) => a.nome.localeCompare(b.nome));
 
+  // O Portal · Inglês chama o Átrio de The Atrium.
+  const atrio = /ingl[eê]s/i.test(turma.nome) ? "The Atrium" : "o Átrio";
   function situacao(a?: Acesso) {
     const c = (coortes ?? []).find((x) => x.id === a?.coorte_id);
-    if (!a || !c) return "Sem turma: só o Átrio está aberto.";
+    if (!a || !c) return `Sem turma: só ${atrio} está aberto.`;
     const teto = a.plano === "semestral" ? SEMANA_FIM_SEMESTRAL : 51;
     if (a.fim && hoje() > a.fim) return `Plano encerrado em ${dataBR(a.fim)}: consulta por ${MESES_CONSULTA} meses, missões fechadas.`;
     const s = Math.min(Math.max(semanaHoje(c.inicio), a.liberar_ate ?? 0), teto);
-    if (s === 0) return `A turma começa em ${dataBR(c.inicio)}. Por enquanto, só o Átrio.`;
+    if (s === 0) return `A turma começa em ${dataBR(c.inicio)}. Por enquanto, só ${atrio}.`;
     return `Aberto até a semana ${s}${s < teto ? ` · a semana ${s + 1} abre em ${dataBR(aberturaDaSemana(c.inicio, s + 1))}` : ""}.`;
   }
 
@@ -142,7 +144,7 @@ export default async function CalendarioPortalPage({ params }: { params: Promise
             <form action={excluirCoorte}>
               <input type="hidden" name="turma_id" value={turma.id} />
               <input type="hidden" name="id" value={c.id} />
-              <BotaoConfirmar className={botaoLinha} mensagem={`Excluir a turma ${c.nome}? Os alunos dela voltam a ver só o Átrio.`}>
+              <BotaoConfirmar className={botaoLinha} mensagem={`Excluir a turma ${c.nome}? Os alunos dela voltam a ver só ${atrio}.`}>
                 Excluir
               </BotaoConfirmar>
             </form>

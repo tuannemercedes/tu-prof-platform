@@ -4,6 +4,7 @@ import { requireStaff } from "@/lib/dal";
 import SubmitButton from "@/components/submit-button";
 import { dataHora } from "@/lib/data-hora";
 import { comentarMissao } from "./actions";
+import DevolutivaPortal from "@/components/devolutiva-portal";
 import { diasUteisDesde, PRAZO_MISSAO_DIAS_UTEIS } from "@/lib/dias-uteis";
 
 type Filtro = "pendentes" | "comentadas" | "todas";
@@ -36,7 +37,7 @@ export default async function MissoesPage({ searchParams }: { searchParams: Prom
   let q = supabase
     .from("missao_entregas")
     .select(
-      "id, created_at, texto, audio_path, comentario, comentario_em, comentario_nome, precisa_correcao, aluno_id, aluno:profiles!missao_entregas_aluno_id_fkey(nome), material:materiais(titulo, materia_id, fase:fases(titulo), materia:materias(titulo))",
+      "id, created_at, texto, audio_path, comentario, comentario_em, comentario_nome, comentario_audio_path, phrasebank_chave, precisa_correcao, aluno_id, aluno:profiles!missao_entregas_aluno_id_fkey(nome), material:materiais(titulo, materia_id, entrega, recursos, fase:fases(titulo), materia:materias(titulo))",
     )
     .order("created_at", { ascending: filtro === "pendentes" })
     .limit(100);
@@ -52,6 +53,9 @@ export default async function MissoesPage({ searchParams }: { searchParams: Prom
     (entregas ?? []).map(async (e) => ({
       ...e,
       audioUrl: e.audio_path ? ((await supabase.storage.from("entregas").createSignedUrl(e.audio_path, 3600)).data?.signedUrl ?? null) : null,
+      devolutivaUrl: e.comentario_audio_path
+        ? ((await supabase.storage.from("entregas").createSignedUrl(e.comentario_audio_path, 3600)).data?.signedUrl ?? null)
+        : null,
     })),
   );
   type Rel<T> = T | T[] | null;
@@ -62,15 +66,19 @@ export default async function MissoesPage({ searchParams }: { searchParams: Prom
       <div className="flex flex-col gap-1.5">
         <h1 className="m-0 font-serif font-semibold text-[40px] leading-[1.05]">Missões</h1>
         <p className="m-0 text-[15px] text-[var(--text-secondary)] max-w-2xl">
-          As Missões que os alunos entregaram nas aulas. Ouça, deixe um comentário curto de correção e ele aparece para o aluno na própria aula
-          (e chega por e-mail). O combinado é comentar em até {PRAZO_MISSAO_DIAS_UTEIS} dias úteis; as mais antigas aparecem primeiro. Missões de
-          «só marcar que fez» não entram aqui: aparecem em Todas.
+          As Missões que os alunos entregaram nas aulas. Ouça, deixe um comentário curto de correção e ele aparece para o aluno na própria aula (e chega por
+          e-mail). O combinado é comentar em até {PRAZO_MISSAO_DIAS_UTEIS} dias úteis; as mais antigas aparecem primeiro. Missões de «só marcar que fez» não
+          entram aqui: aparecem em Todas. No O Portal · Inglês, toda Missão do Logbook recebe a devolutiva semanal, por escrito ou em áudio, com uma frase para
+          o Phrasebank do aluno.
         </p>
       </div>
 
       <div className="flex gap-1.5 flex-wrap">
         {[
-          { v: "pendentes", l: `Aguardando comentário${pendentes ? ` · ${pendentes}` : ""}` },
+          {
+            v: "pendentes",
+            l: `Aguardando comentário${pendentes ? ` · ${pendentes}` : ""}`,
+          },
           { v: "comentadas", l: "Comentadas" },
           { v: "todas", l: "Todas" },
         ].map((x) => (
@@ -86,7 +94,10 @@ export default async function MissoesPage({ searchParams }: { searchParams: Prom
           </Link>
         ))}
         {aluno && (
-          <Link href={`/admin/missoes?f=${filtro}`} className="h-9 px-3.5 rounded-full text-sm font-semibold flex items-center gap-2 border border-[var(--border-strong)]">
+          <Link
+            href={`/admin/missoes?f=${filtro}`}
+            className="h-9 px-3.5 rounded-full text-sm font-semibold flex items-center gap-2 border border-[var(--border-strong)]"
+          >
             Só de {um(lista[0]?.aluno as Rel<{ nome: string | null }>)?.nome ?? "um aluno"} <span aria-hidden="true">✕</span>
           </Link>
         )}
@@ -96,7 +107,17 @@ export default async function MissoesPage({ searchParams }: { searchParams: Prom
         <div className="flex flex-col gap-4">
           {lista.map((e) => {
             const al = um(e.aluno as Rel<{ nome: string | null }>);
-            const mat = um(e.material as Rel<{ titulo: string; materia_id: string; fase: Rel<{ titulo: string }>; materia: Rel<{ titulo: string }> }>);
+            const mat = um(
+              e.material as Rel<{
+                titulo: string;
+                materia_id: string;
+                entrega: string | null;
+                recursos: string[] | null;
+                fase: Rel<{ titulo: string }>;
+                materia: Rel<{ titulo: string }>;
+              }>,
+            );
+            const portalIngles = (mat?.recursos ?? []).includes("logbook");
             const atrasada = !e.comentario_em && e.precisa_correcao && diasUteisDesde(e.created_at) >= PRAZO_MISSAO_DIAS_UTEIS;
             return (
               <article key={e.id} className="rounded-[18px] border border-[var(--border)] bg-[var(--surface)] p-5 flex flex-col gap-3">
@@ -116,30 +137,53 @@ export default async function MissoesPage({ searchParams }: { searchParams: Prom
                 </header>
                 {e.audioUrl && <audio src={e.audioUrl} controls preload="none" className="w-full" />}
                 {e.texto && <p className="m-0 text-[15px] whitespace-pre-wrap rounded-xl bg-[var(--surface-2)] px-4 py-3">{e.texto}</p>}
-                <form action={comentarMissao} className="flex flex-col gap-2">
-                  <input type="hidden" name="id" value={e.id} />
-                  <textarea
-                    name="comentario"
-                    rows={3}
-                    defaultValue={e.comentario ?? ""}
-                    placeholder="Comentário de correção para o aluno: o que ficou bom e um ponto para treinar."
-                    aria-label={`Comentário para ${al?.nome ?? "o aluno"}`}
-                    className="rounded-xl border border-[var(--border-strong)] bg-[var(--surface)] px-3 py-2 text-[15px]"
+                {portalIngles ? (
+                  <DevolutivaPortal
+                    entregaId={e.id}
+                    alunoId={e.aluno_id}
+                    nomeAluno={al?.nome ?? "o aluno"}
+                    comentario={e.comentario}
+                    audioUrl={e.devolutivaUrl}
+                    phrasebank={e.phrasebank_chave}
+                    modo={mat?.entrega === "audio" || mat?.entrega === "audio_texto" ? "fala" : "escrita"}
                   />
-                  <div className="flex flex-wrap items-center gap-3">
-                    <SubmitButton className="h-10 px-4 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-sm font-semibold" pendingText="Salvando...">
-                      {e.comentario ? "Atualizar comentário" : "Enviar comentário"}
-                    </SubmitButton>
-                    {e.comentario_em && (
-                      <span className="text-xs text-[var(--text-secondary)]">
-                        Comentado por {e.comentario_nome ?? "equipe"} em {dataHora(e.comentario_em)}
-                      </span>
-                    )}
-                    <Link href={`/admin/missoes?f=todas&aluno=${e.aluno_id}`} className="text-xs text-[var(--gold-text)] font-semibold ml-auto">
-                      Ver todas deste aluno
+                ) : (
+                  <form action={comentarMissao} className="flex flex-col gap-2">
+                    <input type="hidden" name="id" value={e.id} />
+                    <textarea
+                      name="comentario"
+                      rows={3}
+                      defaultValue={e.comentario ?? ""}
+                      placeholder="Comentário de correção para o aluno: o que ficou bom e um ponto para treinar."
+                      aria-label={`Comentário para ${al?.nome ?? "o aluno"}`}
+                      className="rounded-xl border border-[var(--border-strong)] bg-[var(--surface)] px-3 py-2 text-[15px]"
+                    />
+                    <div className="flex flex-wrap items-center gap-3">
+                      <SubmitButton
+                        className="h-10 px-4 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-sm font-semibold"
+                        pendingText="Salvando..."
+                      >
+                        {e.comentario ? "Atualizar comentário" : "Enviar comentário"}
+                      </SubmitButton>
+                      {e.comentario_em && (
+                        <span className="text-xs text-[var(--text-secondary)]">
+                          Comentado por {e.comentario_nome ?? "equipe"} em {dataHora(e.comentario_em)}
+                        </span>
+                      )}
+                      <Link href={`/admin/missoes?f=todas&aluno=${e.aluno_id}`} className="text-xs text-[var(--gold-text)] font-semibold ml-auto">
+                        Ver todas deste aluno
+                      </Link>
+                    </div>
+                  </form>
+                )}
+                {portalIngles && e.comentario_em && (
+                  <span className="text-xs text-[var(--text-secondary)]">
+                    Devolutiva de {e.comentario_nome ?? "equipe"} em {dataHora(e.comentario_em)} ·{" "}
+                    <Link href={`/admin/missoes?f=todas&aluno=${e.aluno_id}`} className="text-[var(--gold-text)] font-semibold">
+                      ver todas deste aluno
                     </Link>
-                  </div>
-                </form>
+                  </span>
+                )}
               </article>
             );
           })}
