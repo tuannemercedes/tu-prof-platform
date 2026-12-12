@@ -22,7 +22,8 @@ function Bloco({ n, titulo, children }: { n: number | string; titulo: string; ch
 }
 
 const vazio = <p className="m-0 text-[14px] text-[#8b93a1]">A preencher.</p>;
-const texto = (t?: string | null) => (t?.trim() ? <p className="m-0 text-[15px] leading-relaxed whitespace-pre-line">{t}</p> : vazio);
+const vazioEn = <p className="m-0 text-[14px] text-[#8b93a1]">To be completed.</p>;
+const texto = (t?: string | null, en = false) => (t?.trim() ? <p className="m-0 text-[15px] leading-relaxed whitespace-pre-line">{t}</p> : en ? vazioEn : vazio);
 
 export default function RelatorioFinalDoc({ r, partes = "tudo" }: { r: RelatorioFinal; partes?: "tudo" | "en" }) {
   const d = r.dados;
@@ -48,10 +49,10 @@ export default function RelatorioFinalDoc({ r, partes = "tudo" }: { r: Relatorio
         sessions in English and four live milestones, ending with The Crossing, a real work situation conducted in English.
       </p>
       <Bloco n="1" titulo="Recorded milestones">
-        {texto(d.en_recordings)}
+        {texto(d.en_recordings, true)}
       </Bloco>
       <Bloco n="2" titulo="Progress">
-        {texto(d.en_progress)}
+        {texto(d.en_progress, true)}
       </Bloco>
       <Bloco n="3" titulo="At work">
         {linhas(d.en_work).length ? (
@@ -61,16 +62,20 @@ export default function RelatorioFinalDoc({ r, partes = "tudo" }: { r: Relatorio
             ))}
           </ul>
         ) : (
-          vazio
+          vazioEn
         )}
       </Bloco>
       <Bloco n="4" titulo="Strengths">
-        {texto(d.en_strengths)}
+        {texto(d.en_strengths, true)}
       </Bloco>
       <footer className="mt-auto pt-4 border-t border-[#e6dfcf] flex flex-wrap justify-between gap-3 text-[13px] text-[#5b6372]">
         <span>
-          <strong className="text-[#0e1b33]">{d.professor || "English Communication Lead"}</strong>
-          <br />
+          {d.professor && (
+            <>
+              <strong className="text-[#0e1b33]">{d.professor}</strong>
+              <br />
+            </>
+          )}
           English Communication Lead, Tu Prof
         </span>
         {codigo && (

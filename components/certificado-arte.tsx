@@ -159,7 +159,7 @@ export default function CertificadoArte({
               </>
             ) : (
               <>
-                participou do {c.titulo}, programa de comunicação profissional {ingles ? "e internacional" : `em ${idiomaPortal}`} da Tu Prof
+                participou do programa {c.titulo}, de comunicação profissional {ingles ? "e internacional" : `em ${idiomaPortal}`}, da Tu Prof
                 {c.escopo ? `, cursando ${c.escopo}` : ""}
                 {quando ? `, ${quando}` : ""}.
               </>
