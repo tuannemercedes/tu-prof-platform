@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useRef, useState, useTransition } from "react";
+import { useMemo, useRef, useState, useSyncExternalStore, useTransition } from "react";
 import { alternarPhrasebank } from "@/app/(aluno)/aluno/acervo/phrasebank-actions";
 import FRASES from "@/lib/phrasebank-portal-ingles.json";
 
@@ -10,6 +10,38 @@ type Frase = { k: string; cap: string; sem: string; sit: string; f: string; n: s
 const TODAS = FRASES as Frase[];
 const CAPS = ["Todos", "The Atrium", "Express", "Connect", "Position", "Act"];
 const NIVEIS = ["Todos", "Segura", "Do dia a dia", "Elegante · formal", "O que o brasileiro diz"];
+// Velocidade do áudio: só Normal e Devagar (nível do Portal); a escolha fica guardada no aparelho.
+const VELS: [number, string][] = [[1, "Normal"], [0.85, "Devagar"]];
+const CHAVE_VEL = "tp-velocidade-phrasebank";
+const EVENTO_VEL = "tp-velocidade-phrasebank";
+
+let velMemoria = 1; // se o navegador não deixar guardar, vale a escolha da visita
+
+function lerVel() {
+  try {
+    const v = Number(localStorage.getItem(CHAVE_VEL));
+    return VELS.some(([x]) => x === v) ? v : velMemoria;
+  } catch {
+    return velMemoria;
+  }
+}
+
+function guardarVel(v: number) {
+  velMemoria = v;
+  try {
+    localStorage.setItem(CHAVE_VEL, String(v));
+  } catch {}
+  window.dispatchEvent(new Event(EVENTO_VEL));
+}
+
+function assinarVel(aviso: () => void) {
+  window.addEventListener("storage", aviso);
+  window.addEventListener(EVENTO_VEL, aviso);
+  return () => {
+    window.removeEventListener("storage", aviso);
+    window.removeEventListener(EVENTO_VEL, aviso);
+  };
+}
 
 export default function Phrasebank({ favoritas, readOnly }: { favoritas: string[]; readOnly: boolean }) {
   const [cap, setCap] = useState("Todos");
@@ -20,6 +52,12 @@ export default function Phrasebank({ favoritas, readOnly }: { favoritas: string[
   const [erro, setErro] = useState<string | null>(null);
   const [, start] = useTransition();
   const tocando = useRef<HTMLAudioElement | null>(null);
+  const vel = useSyncExternalStore(assinarVel, lerVel, () => 1);
+
+  function mudarVel(v: number) {
+    if (tocando.current) tocando.current.playbackRate = v;
+    guardarVel(v);
+  }
 
   const lista = useMemo(() => {
     const q = busca.trim().toLowerCase();
@@ -50,6 +88,7 @@ export default function Phrasebank({ favoritas, readOnly }: { favoritas: string[
   function ouvir(src: string) {
     tocando.current?.pause();
     const a = new Audio(src);
+    a.playbackRate = vel;
     tocando.current = a;
     a.play().catch(() => {});
   }
@@ -110,7 +149,17 @@ export default function Phrasebank({ favoritas, readOnly }: { favoritas: string[
         className="w-full h-11 rounded-xl border border-[var(--border-strong)] bg-[var(--surface)] px-3 text-[15px]"
       />
       {erro && <p className="m-0 text-sm text-[var(--danger,#b3261e)]">{erro}</p>}
-      <p className="m-0 text-[13px] text-[var(--text-secondary)]">{lista.length} frases</p>
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <p className="m-0 text-[13px] text-[var(--text-secondary)]">{lista.length} frases</p>
+        <div className="flex items-center gap-2" role="group" aria-label="Velocidade do áudio">
+          <span className="text-[13px] text-[var(--text-secondary)]">Velocidade do áudio</span>
+          {VELS.map(([v, r]) => (
+            <button key={v} type="button" aria-pressed={vel === v} className={chip(vel === v)} onClick={() => mudarVel(v)}>
+              {r}
+            </button>
+          ))}
+        </div>
+      </div>
       {grupos.length === 0 && (
         <p className="m-0 text-[15px]">{minhas ? "Você ainda não marcou nenhuma frase. Toque na estrela ao lado das que quiser guardar." : "Nenhuma frase com esse filtro."}</p>
       )}
