@@ -6,6 +6,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/0262224f4e617809.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "The Vale Verde project, for a farmers' cooperative.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/02886f2898a90433.mp3",
 "voz": "en-AU-NatashaNeural",
 "texto": "I'm here too.",
@@ -144,6 +150,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/0d69a07d9d236ec1.mp3",
+"voz": "en-US-EmmaNeural",
+"texto": "We sent it on Monday.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/0f608716727c1691.mp3",
 "voz": "en-AU-NatashaNeural",
 "texto": "D'you wanna join?",
@@ -174,9 +186,21 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/114326f73d0e2382.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Canada.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/ingles-chave/117497fd9db9307d.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "She doesn't sleep much in our calls!",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/11a451d3b2878af1.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "She's very friendly. Everybody likes her.",
 "velocidade": "-4%"
 },
 {
@@ -195,6 +219,12 @@
 "arquivo": "public/audio/ingles-chave/134474f43681c8ee.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "Sure, here's some information. There are five people, and we have two hours.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/138f2452699b4117.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Caio is quiet, but very proactive.",
 "velocidade": "-4%"
 },
 {
@@ -255,6 +285,18 @@
 "arquivo": "public/audio/ingles-chave/167b6d4fc2078558.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Will do. Anything else?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/16cb951b392939d8.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "We used to plan everything in spreadsheets.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/16f8597bd2502bfb.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Not yet. She's traveling.",
 "velocidade": "-4%"
 },
 {
@@ -330,6 +372,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/1d83b62d6c46c50a.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "problem.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/1df11ecbf43e6dbc.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "I started.",
@@ -388,6 +436,12 @@
 "voz": "en-US-BrianNeural",
 "texto": "It's late.",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/ingles-chave/238c23b15e90f99a.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "presentation.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/ingles-chave/238fdf8f2930a6d8.mp3",
@@ -456,6 +510,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/26dc7dd2b1d843ce.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "I learned to work with forty farms at the same time.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/26f018a0b8fc8e79.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I was born here, in Curitiba.",
@@ -465,6 +525,12 @@
 "arquivo": "public/audio/ingles-chave/27fee3d4ba445174.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Does she work in Toronto?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/28518588481a2897.mp3",
+"voz": "en-AU-NatashaNeural",
+"texto": "Then say that! That's the strongest sentence in the letter.",
 "velocidade": "-4%"
 },
 {
@@ -508,6 +574,12 @@
 "voz": "en-CA-ClaraNeural",
 "texto": "I am here. You are on mute. What is your name? It is late. We are a team. That is right.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/2a00d04e5c57b3ae.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "When was that?",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/ingles-chave/2a42829ef1a40283.mp3",
@@ -582,6 +654,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/2ff8c766385c285c.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Fuel costs are twelve percent lower.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/3026ea278fe9ae65.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "The best part was meeting the team.",
@@ -603,6 +681,12 @@
 "arquivo": "public/audio/ingles-chave/30a8804097343b85.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "I'm gonna send it tonight. D'you wanna join the demo? I gotta go. We're gonna visit Curitiba.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/32027d79fef6c43c.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "When was that?",
 "velocidade": "-4%"
 },
 {
@@ -636,6 +720,12 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/ingles-chave/341b6e326df135b9.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Which project are you most proud of?",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/3487a9c3ac601137.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "nine nine eight oh seven.",
@@ -652,6 +742,12 @@
 "voz": "en-CA-ClaraNeural",
 "texto": "So Caio manages the data. Great.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/385e74d7631461b2.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "They've done it.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/ingles-chave/387a80e779c23c28.mp3",
@@ -672,6 +768,24 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/3ac475cca5cbc26f.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Perfect. You're almost there.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/3aede9846ca8f66e.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "But it's one of the best teams I've ever worked with.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/3bdc3bdab1a72722.mp3",
+"voz": "en-AU-NatashaNeural",
+"texto": "percent.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/3c17b0788e4b8f6f.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Here's some information.",
@@ -687,6 +801,12 @@
 "arquivo": "public/audio/ingles-chave/3d3efff547ed92ae.mp3",
 "voz": "en-CA-LiamNeural",
 "texto": "You're right. I'll remove it now. Thanks for letting us know!",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/3dc8b69c7a46eb2b.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Have you ever managed a team abroad?",
 "velocidade": "-4%"
 },
 {
@@ -762,9 +882,27 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/432b6d5807b67592.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Rafael is outgoing and patient.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/432ff02d9b0f1936.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "I wanted.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/448b7b28073748b1.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Now the app sends the routes automatically, and we only call when there's a problem.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/4523900c9d36adc8.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I've never worked abroad.",
 "velocidade": "-4%"
 },
 {
@@ -810,6 +948,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/48e41d7a3897c1a0.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "result.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/ingles-chave/49332dc02494adc8.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "the integration of the two companies.",
@@ -831,6 +975,12 @@
 "arquivo": "public/audio/ingles-chave/4a6b8da43ca645dd.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "I usually work from home on Mondays.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/4a8de0879d30120f.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Tell me about your biggest project.",
 "velocidade": "-4%"
 },
 {
@@ -888,6 +1038,13 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/51aba274bbd8dc6a.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "And the reports are more accurate. Toronto loves that.",
+"velocidade": "-4%",
+"tom": "-9%"
+},
+{
 "arquivo": "public/audio/ingles-chave/52ced1dba9454f38.mp3",
 "voz": "en-US-BrianNeural",
 "texto": "thanks.",
@@ -906,6 +1063,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/5390412870a8938d.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "contract.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/539c120042f04c9a.mp3",
 "voz": "en-CA-LiamNeural",
 "texto": "And there's a coffee shop in the lobby.",
@@ -921,6 +1084,12 @@
 "arquivo": "public/audio/ingles-chave/570ca8f1310cf9c2.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "So, Bruno, what do you do at AgroRota?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/5787cc2ec99a8fef.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "One of the best teams I've ever worked with.",
 "velocidade": "-4%"
 },
 {
@@ -954,6 +1123,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/58d9429f5fa6dbba.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Yes, I've read it twice!",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/58f03f1bce1affba.mp3",
 "voz": "en-CA-LiamNeural",
 "texto": "Oh, I'm sorry about that. Let me check.",
@@ -984,6 +1159,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/5ecfe1caf3e6c6ef.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Caio is quiet, but very proactive. He finds problems before they happen.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/5f8116af6350a1d0.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "And your family? Do you have kids?",
@@ -1005,6 +1186,12 @@
 "arquivo": "public/audio/ingles-chave/60eaf9e29d0a71a5.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Hmm, let me check and get back to you.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/611a6e811d70820d.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "It was the best project of my career.",
 "velocidade": "-4%"
 },
 {
@@ -1158,6 +1345,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/7054ac2df02accf1.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "I lived in Toronto in 2015.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/71900ea82221ba42.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I don't mind running.",
@@ -1194,6 +1387,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/732df7edf5f81a76.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "As a result, deliveries got faster.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/73b232656c76266c.mp3",
 "voz": "en-US-BrianNeural",
 "texto": "What time is it there?",
@@ -1209,6 +1408,12 @@
 "arquivo": "public/audio/ingles-chave/744e9dc5bb063ae3.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "Great. And have a break before, it's a long day!",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/74ff73add31deb22.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "I've worked here since 2019. She's been to Mexico. They've done it. We've already sent it.",
 "velocidade": "-4%"
 },
 {
@@ -1248,6 +1453,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/780b21a5fc9cb9a2.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I've worked in logistics for nine years, and I've been a coordinator since 2022. I've led three big projects and I've worked with teams in four countries. We used to plan everything in spreadsheets. Now we use an app, and deliveries are twenty percent faster. One of the best projects I've ever worked on was our new route system.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/784137a55dfc99c5.mp3",
 "voz": "en-IN-NeerjaNeural",
 "texto": "We need to discuss the budget before we contact the client.",
@@ -1269,6 +1480,12 @@
 "arquivo": "public/audio/ingles-chave/79fa72fc205cbd98.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "We worked until ten.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/7ac3edd33721c4a6.mp3",
+"voz": "en-US-EmmaNeural",
+"texto": "She's busy.",
 "velocidade": "-4%"
 },
 {
@@ -1332,6 +1549,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/82659b88f77f5c77.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "What was AgroRota like before the acquisition?",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/82e1e1f23a060528.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "think.",
@@ -1362,10 +1585,22 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/857aab035af97d7e.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "The shortest deadline.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/8643afce16d59122.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I handle problems with drivers.",
 "velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/864a9e9923737a8c.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "I've worked here since 2019.",
+"velocidade": "0%"
 },
 {
 "arquivo": "public/audio/ingles-chave/864f405117d5c4be.mp3",
@@ -1392,15 +1627,46 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/88f01bf1f17da67e.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "And cheaper. Fuel costs are twelve percent lower.",
+"velocidade": "-4%",
+"tom": "-9%"
+},
+{
+"arquivo": "public/audio/ingles-chave/8a5a4ca4f2be6e74.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I've just finished the cover letter.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/8a6e29d4d675eddf.mp3",
 "voz": "en-CA-LiamNeural",
 "texto": "Two hundred and fifty, yes. Plus tax, so about two eighty-two.",
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/8ac688509b770d94.mp3",
+"voz": "en-US-EmmaNeural",
+"texto": "Me, I've worked with Sarah for eight years. Since I joined Northline.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/8ba4b58ff2986211.mp3",
+"voz": "en-US-EmmaNeural",
+"texto": "She's been to Mexico.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/8cc6040fa7009cdd.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "We're a very international team!",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/8ccd1d063e040c0c.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "So apply. The deadline is June 30.",
 "velocidade": "-4%"
 },
 {
@@ -1413,6 +1679,12 @@
 "arquivo": "public/audio/ingles-chave/8de1f838557e44ef.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I'm responsible for the routes.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/8e14f69ece9342a3.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "You've led the route project.",
 "velocidade": "-4%"
 },
 {
@@ -1437,6 +1709,18 @@
 "arquivo": "public/audio/ingles-chave/8f115c61f00750fc.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "My flight was delayed five hours.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/91ac46279b6a40cb.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "She's done it.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/91c2722a9d9701bc.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "Ha! I'd say reliable.",
 "velocidade": "-4%"
 },
 {
@@ -1578,9 +1862,27 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/9a9986b862fd6253.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "I've known her for years.",
+"velocidade": "0%"
+},
+{
 "arquivo": "public/audio/ingles-chave/9b071d7d2110b790.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Welcome to Toronto! Let me show you around.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/9bf6933466ecb920.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "about.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/9c83cf3351d24e71.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I have worked here since 2019. She has been to Mexico. They have done it. We have already sent it.",
 "velocidade": "-4%"
 },
 {
@@ -1596,6 +1898,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/9df27a2f12984582.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I've worked here since 2019.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/9e0f1acf3724bef0.mp3",
 "voz": "en-NG-AbeoNeural",
 "texto": "We should've tested the integration before the launch.",
@@ -1608,9 +1916,21 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/9f92c66f02e93c5f.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "And they renewed the contract.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/9fb8511b75c4b2fb.mp3",
 "voz": "en-US-BrianNeural",
 "texto": "I didn't learn much, but I met some great people.",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/ingles-chave/a0a6b2b32399f848.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "I've worked here since 2019. She's been to Mexico. They've done it. We've already sent it.",
 "velocidade": "0%"
 },
 {
@@ -1659,6 +1979,12 @@
 "arquivo": "public/audio/ingles-chave/a6b88205599aa4e3.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Hey, guys, how's it going?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/a6e97dc41620afbb.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "Not yet. She's traveling. She'll send it on Monday.",
 "velocidade": "-4%"
 },
 {
@@ -1716,6 +2042,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/abe902fbbe0c1866.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "Perfect. You're almost there.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/ac0ab23667e66546.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Enough work. How was your weekend?",
@@ -1755,6 +2087,12 @@
 "arquivo": "public/audio/ingles-chave/ada79405a84822f0.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "She took a lot of pictures.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/adab00fc8401f08b.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "She's just left.",
 "velocidade": "-4%"
 },
 {
@@ -1902,6 +2240,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/b9721b92e20c3457.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "That's true. I've learned a lot this year.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/b9b61179a470dc18.mp3",
 "voz": "en-AU-NatashaNeural",
 "texto": "I'm so jealous. Next time, take me with you!",
@@ -1926,9 +2270,21 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/bbd2fba1d48cbf81.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I went for a trade fair.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/bc2d308e47d08c65.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "No way! What happened next?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/bd3f6c4c330e9278.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "The app sends the routes automatically.",
 "velocidade": "-4%"
 },
 {
@@ -1980,6 +2336,12 @@
 "velocidade": "0%"
 },
 {
+"arquivo": "public/audio/ingles-chave/c0561beb84fb2256.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "The situation was this: the trucks were arriving late.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/c0a51b1d28040ab7.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "My wife's name is Júlia, and our daughter is Alice.",
@@ -2022,6 +2384,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/c3ed9a70a4965588.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I'd say reliable.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/c471ac89d4beb135.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Hi, how much is this coat?",
@@ -2055,6 +2423,12 @@
 "arquivo": "public/audio/ingles-chave/c5bdae1d959e1e34.mp3",
 "voz": "en-CA-ClaraNeural",
 "texto": "Perfect. And in March, we all meet in Toronto.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/c5eb6a1597d3bc58.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "The reports are more accurate.",
 "velocidade": "-4%"
 },
 {
@@ -2142,6 +2516,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/cd17971c6638d405.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "So I proposed daily routes with real-time traffic data. I tested it with ten drivers first.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/cd279303b5bb8725.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "Thanks, you too. Have a great day!",
@@ -2152,6 +2532,12 @@
 "voz": "en-US-BrianNeural",
 "texto": "Honestly, it was kind of a mess, you know, but we figured it out.",
 "velocidade": "0%"
+},
+{
+"arquivo": "public/audio/ingles-chave/cd8e38fdf6d59e45.mp3",
+"voz": "en-US-EmmaNeural",
+"texto": "I've worked with Sarah for eight years.",
+"velocidade": "-4%"
 },
 {
 "arquivo": "public/audio/ingles-chave/cdbd1f63311511e1.mp3",
@@ -2169,6 +2555,12 @@
 "arquivo": "public/audio/ingles-chave/ceb83321b4583b8a.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "What do you mean by sync?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/ced514cb6e4dbfcf.mp3",
+"voz": "en-US-EmmaNeural",
+"texto": "They always ask this: how long have you been a coordinator?",
 "velocidade": "-4%"
 },
 {
@@ -2205,6 +2597,12 @@
 "arquivo": "public/audio/ingles-chave/d44f3c86db40f45f.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "Does Rafael work on weekends too?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/d4d24a30ad2b773f.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I've known Sarah since January.",
 "velocidade": "-4%"
 },
 {
@@ -2250,6 +2648,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/d9ad16ebd83783f2.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "How long have you been a coordinator?",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/da3c8ac4822bbead.mp3",
 "voz": "en-GB-RyanNeural",
 "texto": "Sales rose by fifteen percent, to two million.",
@@ -2274,9 +2678,21 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/dc437eb4d3552bde.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "The new system is better in every way.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/dc6f8d26f98e3747.mp3",
 "voz": "en-US-BrianNeural",
 "texto": "Whaddid ya do on the weekend?",
+"velocidade": "0%"
+},
+{
+"arquivo": "public/audio/ingles-chave/de347da078ef5240.mp3",
+"voz": "en-US-BrianNeural",
+"texto": "Sure. But they'll ask, so have an answer ready.",
 "velocidade": "0%"
 },
 {
@@ -2316,6 +2732,12 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/e5d54c1dc2c2c449.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Since I joined Northline.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/e667b7daa10164fe.mp3",
 "voz": "en-CA-LiamNeural",
 "texto": "Good morning! How can I help you?",
@@ -2346,9 +2768,21 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/e930649f53b41ed3.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "The client saved a lot of money.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/e977b5b3e508b287.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "I'm based in Sydney.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/e98a60406db6956e.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I've been a coordinator for three years.",
 "velocidade": "-4%"
 },
 {
@@ -2397,6 +2831,12 @@
 "arquivo": "public/audio/ingles-chave/ee8077b6e071714f.mp3",
 "voz": "en-US-JennyNeural",
 "texto": "The kitchen is at the end of the hall.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/eea04e0ff4ea584e.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Deliveries are twenty percent faster than last year.",
 "velocidade": "-4%"
 },
 {
@@ -2466,6 +2906,18 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/f3ceb43829559ea8.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Since then, I've led two more projects.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/f3d1fd6097cdc385.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "So I proposed daily routes.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/f41e8c3d6498bae1.mp3",
 "voz": "en-US-BrianNeural",
 "texto": "Do you live here?",
@@ -2484,6 +2936,18 @@
 "velocidade": "-4%"
 },
 {
+"arquivo": "public/audio/ingles-chave/f68dda45bb1409e9.mp3",
+"voz": "en-CA-ClaraNeural",
+"texto": "So, what was AgroRota like before the acquisition?",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/f6bb9740f8f2ee24.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "I've been to Mexico twice.",
+"velocidade": "-4%"
+},
+{
 "arquivo": "public/audio/ingles-chave/f6ec5b241436540d.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "I stopped.",
@@ -2493,6 +2957,12 @@
 "arquivo": "public/audio/ingles-chave/f6f7532bd4251526.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "Then, after ten minutes, the screen froze.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/f6fe794f5f322a7a.mp3",
+"voz": "en-US-JennyNeural",
+"texto": "Have you seen the job posting?",
 "velocidade": "-4%"
 },
 {
@@ -2535,6 +3005,12 @@
 "arquivo": "public/audio/ingles-chave/fac738a6e634a2fd.mp3",
 "voz": "pt-BR-MacerioMultilingualNeural",
 "texto": "And I'll call Caio, he has the new numbers.",
+"velocidade": "-4%"
+},
+{
+"arquivo": "public/audio/ingles-chave/fb77f45ab90300a2.mp3",
+"voz": "pt-BR-MacerioMultilingualNeural",
+"texto": "No, I've never managed a team abroad. But I've worked with teams in three countries.",
 "velocidade": "-4%"
 },
 {
