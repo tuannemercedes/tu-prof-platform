@@ -2303,5 +2303,420 @@
     ]
    }
   ]
+ },
+ {
+  "titulo": "Módulo 6 · Experiences and results",
+  "descricao": "Junho, e a Northline abre uma vaga para a América Latina: o present perfect sem medo, experiências, already e yet, for e since, antes e agora, pessoas, comparações e o caso de trabalho em quatro partes, contado em 2 minutos.",
+  "capa": "/capas-prontas/presenting.jpg",
+  "fases": [
+   {
+    "titulo": "Boas-vindas",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo 0 · Boas-vindas ao Módulo 6",
+      "url": null
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 1 · I've worked: o present perfect sem medo",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · I've worked: o present perfect sem medo",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m6/a01-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m6/a01-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · A sua trajetória",
+      "url": null,
+      "enunciado": "Grave 30 segundos sobre a sua trajetória até hoje: desde quando você trabalha onde trabalha e três coisas que você já fez.\n\nVersão profissional: O seu perfil. Reescreva o primeiro parágrafo do seu perfil profissional em inglês com o present perfect.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 2 · Have you ever…?: experiências",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Have you ever…?: experiências",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m6/a02-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m6/a02-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Três perguntas de entrevista",
+      "url": null,
+      "enunciado": "Grave as suas respostas a três perguntas: Have you ever worked abroad? Have you ever led a project? Have you ever had to fix a big problem?\n\nVersão profissional: Conhecer um colega. Escreva três perguntas «Have you ever…?» para conhecer um colega novo de outro país e use pelo menos uma numa conversa real.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Ouvido Treinado · O have que some",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · O have que some",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios de escuta (10)",
+      "url": "/ingles-chave/m6/ouvido-treinado.html",
+      "exercicios": 10
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão · Uma entrevista simulada",
+      "url": null,
+      "enunciado": "Assista a uma entrevista de emprego simulada em inglês e anote as experiências que o candidato cita. Marque como feito.",
+      "entrega": "feito"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 3 · Already, yet, just: o que já aconteceu",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Already, yet, just: o que já aconteceu",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m6/a03-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m6/a03-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · A sua lista de tarefas",
+      "url": null,
+      "enunciado": "Escreva a sua lista de tarefas da semana em inglês, com o status de cada uma usando already, just e yet.\n\nVersão profissional: Mensagem de status. Mande uma mensagem curta de status para um colega de outro país, com uma tarefa pronta, uma recém-terminada e uma pendente.",
+      "entrega": "texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 4 · Present perfect ou past simple: quando o «quando» importa",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Present perfect ou past simple: quando o «quando» importa",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m6/a04-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m6/a04-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O seu maior projeto",
+      "url": null,
+      "enunciado": "Grave a resposta a «Tell me about your biggest project» com panorama, detalhes e hoje, em até 1 minuto.\n\nVersão profissional: Uma linha do currículo. Reescreva uma linha de experiência do seu currículo em inglês, separando o que tem data do que continua.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 5 · For e since: há quanto tempo",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · For e since: há quanto tempo",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m6/a05-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m6/a05-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · How long…?",
+      "url": null,
+      "enunciado": "Grave as respostas a três perguntas «How long…?» sobre a sua vida profissional, usando for e since.\n\nVersão profissional: A abertura do perfil. Escreva a linha de abertura do seu perfil profissional em inglês com o tempo de experiência: «I've been… for… years».",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aprender a Aprender · Ler para aprender",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Ler para aprender",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ler para aprender, na prática",
+      "url": "/ingles-chave/m6/aprender-a-aprender.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão · Dez minutos por dia",
+      "url": null,
+      "enunciado": "Leia 10 minutos por dia, durante uma semana, algo em que você entende quase tudo. Marque como feito.",
+      "entrega": "feito"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 6 · I used to: antes e agora",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · I used to: antes e agora",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m6/a06-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m6/a06-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Antes e agora",
+      "url": null,
+      "enunciado": "Grave 40 segundos comparando como era o seu trabalho há alguns anos e como é hoje, com used to e now.\n\nVersão profissional: Um processo que você melhorou. Escreva um antes e depois de um processo que você melhorou, em três linhas, para usar numa entrevista.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 7 · Describing people: aparência e personalidade",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Describing people: aparência e personalidade",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m6/a07-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m6/a07-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Como os colegas descrevem você",
+      "url": null,
+      "enunciado": "Grave a resposta a «How would your colleagues describe you?» com três adjetivos e um exemplo para cada.\n\nVersão profissional: Uma recomendação. Escreva um parágrafo de recomendação de um colega em inglês, com três adjetivos e exemplos.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 8 · Faster, more efficient: comparar",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Faster, more efficient: comparar",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m6/a08-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m6/a08-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Antes e depois com números",
+      "url": null,
+      "enunciado": "Grave 30 segundos comparando um antes e depois do seu trabalho, com pelo menos dois números.\n\nVersão profissional: Três linhas de resultado. Escreva três linhas de resultado para o seu currículo em inglês, cada uma com um comparativo e um número.",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 9 · The best, the most: superlativos",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · The best, the most: superlativos",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m6/a09-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m6/a09-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · Do que você mais se orgulha",
+      "url": null,
+      "enunciado": "Grave a resposta a «What are you most proud of in your career?» em até 45 segundos.\n\nVersão profissional: A frase mais forte. Escreva a frase mais forte do seu perfil profissional com a moldura «one of the… I've ever…».",
+      "entrega": "audio"
+     }
+    ]
+   },
+   {
+    "titulo": "Aula 10 · Um caso de trabalho em quatro partes",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Um caso de trabalho em quatro partes",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios (12)",
+      "url": "/ingles-chave/m6/a10-exercicios.html",
+      "exercicios": 12
+     },
+     {
+      "tipo": "html",
+      "titulo": "Ficha, Banco Chave e Missão",
+      "url": "/ingles-chave/m6/a10-ficha.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão Chave · O seu caso em quatro partes",
+      "url": null,
+      "enunciado": "★ Missão de destaque: grave em 2 minutos um caso real do seu trabalho em quatro partes, como numa entrevista. O monitor comenta em áudio.\n\nVersão profissional: O caso por escrito. Escreva o mesmo caso em 120 palavras, para usar num processo seletivo ou numa avaliação de desempenho.",
+      "entrega": "audio",
+      "destaque": true
+     }
+    ]
+   },
+   {
+    "titulo": "Pronúncia em Foco · O schwa",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · Schwa: o som mais comum do inglês",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Exercícios de escuta (8)",
+      "url": "/ingles-chave/m6/pronuncia-exercicios.html",
+      "exercicios": 8
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Missão · O seu caso, com as sílabas fortes",
+      "url": null,
+      "enunciado": "Grave o seu caso de trabalho da Aula 10 e, no texto, marque as sílabas fortes. O monitor comenta em áudio.",
+      "entrega": "audio_texto"
+     }
+    ]
+   },
+   {
+    "titulo": "Imersão Cultural · Austrália e Nova Zelândia",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Austrália e Nova Zelândia",
+      "url": "/ingles-chave/m6/imersao.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Revisão Inteligente",
+    "itens": [
+     {
+      "tipo": "video",
+      "titulo": "Vídeo · O Rafael pergunta como foi preparar a candidatura",
+      "url": null
+     },
+     {
+      "tipo": "html",
+      "titulo": "Caça aos erros e quiz (19)",
+      "url": "/ingles-chave/m6/revisao-quiz.html",
+      "exercicios": 19
+     },
+     {
+      "tipo": "html",
+      "titulo": "Semáforo do módulo",
+      "url": "/ingles-chave/m6/revisao-semaforo.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Checkpoint · A sua carreira em 2 minutos",
+    "itens": [
+     {
+      "tipo": "html",
+      "titulo": "Checkpoint: a sua carreira em 2 minutos",
+      "url": "/ingles-chave/m6/checkpoint.html"
+     },
+     {
+      "tipo": "missao",
+      "titulo": "Entregar o Checkpoint do Módulo 6",
+      "url": null,
+      "enunciado": "Grave aqui o seu áudio de 2 minutos: «Minha carreira até aqui e onde estou hoje», com há quanto tempo, o que você já fez, como era antes e como é hoje e um resultado com número. No texto, escreva o que você marcou na conferência (present perfect, for ou since, used to, comparativo).\n\nNo fim, a sua autoavaliação: consigo com ajuda · sozinho · e já usei no trabalho · ainda não.",
+      "entrega": "audio_texto",
+      "conclui_modulo": true
+     }
+    ]
+   }
+  ]
  }
 ]

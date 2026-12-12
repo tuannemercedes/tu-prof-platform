@@ -29,7 +29,9 @@ VOZES = {
     "andrea": "en-US-EmmaNeural",      # mexicana, não nativa (a Azure não tem inglês com sotaque mexicano)
     "servico": "en-CA-LiamNeural",      # personagens de serviço sem nome em Toronto (recepção, balcão, loja, rua)
     "bruno": "pt-BR-MacerioMultilingualNeural",  # brasileiro falando inglês (provisória: voz multilíngue brasileira)
+    "caio": "pt-BR-MacerioMultilingualNeural",   # brasileiro, dados (mesma voz do Bruno em outro tom; provisória)
 }
+TOM = {"caio": "-9%"}  # só para diferenciar vozes repetidas; quem não está aqui não muda
 VELOCIDADE = {"dan": "0%"}  # o Dan fala rápido; os outros, um pouco mais devagar
 
 G.TOPO = G.TOPO.replace('lang="es"', 'lang="en"').replace("Espanhol Chave", "Inglês Chave").replace("chave.css?v=7", "chave.css?v=8")
@@ -67,7 +69,7 @@ G.audio = audio
 
 def pedidos_azure(saida=os.path.join(RAIZ, "scripts", "audio", "ingles-chave.json")):
     lista = [
-        {"arquivo": "public" + c, "voz": VOZES[v], "texto": para_falar(t), "velocidade": VELOCIDADE.get(v, "-4%")}
+        dict({"arquivo": "public" + c, "voz": VOZES[v], "texto": para_falar(t), "velocidade": VELOCIDADE.get(v, "-4%")}, **({"tom": TOM[v]} if v in TOM else {}))
         for c, (v, t) in sorted(PEDIDOS.items())
     ]
     json.dump(lista, open(saida, "w"), ensure_ascii=False, indent=0)
