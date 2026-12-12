@@ -45,6 +45,12 @@ const ICONES: Record<string, React.ReactNode> = {
       <path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21" />
     </>
   ),
+  encontros: (
+    <>
+      <rect x="3" y="5" width="18" height="16" rx="2" />
+      <path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4" />
+    </>
+  ),
   financeiro: (
     <>
       <rect x="2.5" y="6" width="19" height="13" rx="2" />
@@ -71,6 +77,7 @@ const ITENS_ADMIN: Item[] = [
     ativo: (p) => ["/admin/turmas", "/admin/aulas", "/admin/materias"].some((r) => p.startsWith(r)),
   },
   { chave: "missoes", href: "/admin/missoes", label: "Missões", ativo: (p) => p.startsWith("/admin/missoes") },
+  { chave: "encontros", href: "/admin/encontros", label: "Encontros", ativo: (p) => p.startsWith("/admin/encontros") },
   { chave: "empresas", href: "/admin/empresas", label: "Empresas", ativo: (p) => p.startsWith("/admin/empresas") },
   {
     chave: "biblioteca",
@@ -91,6 +98,7 @@ const ITENS_PROFESSOR: Item[] = [
   ITENS_ADMIN[0],
   { ...ITENS_ADMIN[1], label: "Meus alunos" },
   ITENS_ADMIN[3],
+  ITENS_ADMIN[4],
   { chave: "config", href: "/admin/conta", label: "Minha conta", ativo: (p) => p.startsWith("/admin/conta") },
 ];
 
