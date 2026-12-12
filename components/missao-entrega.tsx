@@ -17,6 +17,8 @@ export type EntregaMissao = {
   comentario: string | null;
   comentario_em: string | null;
   comentario_nome: string | null;
+  devolutivaUrl?: string | null; // devolutiva em áudio (O Portal · Inglês)
+  phrasebank?: string | null; // frase sugerida «Para o Phrasebank»
 };
 
 // Enunciado em texto simples: parágrafos separados por linha em branco;
@@ -80,7 +82,8 @@ export default function MissaoEntrega({
   const soMarcar = entrega === "feito";
   const registro = entrega === "registro";
   // O Portal · Inglês chama o Diário de Bordo de Logbook (recurso «logbook» nas missões).
-  const diario = recursos.includes("logbook") ? "Logbook" : "Diário de Bordo";
+  const logbook = recursos.includes("logbook");
+  const diario = logbook ? "Logbook" : "Diário de Bordo";
   const pedeAudio = entrega !== "texto" && !soMarcar;
   const pedeTexto = entrega === "texto" || entrega === "audio_texto" || soMarcar || registro;
   const rotulo = registro
@@ -231,8 +234,15 @@ export default function MissaoEntrega({
                     {e.comentario_em ? ` · ${dataHora(e.comentario_em)}` : ""}
                   </span>
                   <p className="m-0 text-[15px] whitespace-pre-wrap">{e.comentario}</p>
+                  {e.devolutivaUrl && <audio src={e.devolutivaUrl} controls preload="none" className="w-full mt-2" />}
+                  {e.phrasebank && (
+                    <p className="m-0 mt-2 text-[14px]">
+                      <span className="font-semibold">Para o seu Phrasebank:</span> ★ {e.phrasebank}{" "}
+                      <span className="text-[var(--text-secondary)]">(já está nas suas frases, no Acervo)</span>
+                    </p>
+                  )}
                 </div>
-              ) : soMarcar || registro ? null : (
+              ) : soMarcar || (registro && !logbook) ? null : (
                 <span className="text-[13px] text-[var(--text-secondary)]">Aguardando o comentário da equipe (até 2 dias úteis).</span>
               )}
             </div>

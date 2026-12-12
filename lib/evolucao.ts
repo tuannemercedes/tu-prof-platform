@@ -103,15 +103,22 @@ export const daRegua = (c: { turma_id?: string | null }, r: Pick<Regua, "turmaId
 
 // Ficha do checkpoint do Portal (checkpoints.detalhes).
 export type DetalhesPortal = {
-  momento?: "regular" | "semana26" | "semana39";
+  momento?: "regular" | "semana13" | "semana26" | "semana39";
+  habilidade?: string; // habilidade do capítulo, em uma frase, com o efeito no interlocutor
   evidencias?: Record<string, string>;
+  espelho?: string; // onde o aluno já é na outra língua quem é em português, e onde ainda não
+  frases?: string[]; // até 3 frases que viraram dele no capítulo (Phrasebank / minhas frases)
   ponto_forte?: string;
   focos?: string[];
   meta?: string;
   habito?: string;
   continuidade?: "segue" | "nao_segue" | "vai_pensar";
   continuidade_data?: string;
-  travessia_candidata?: string;
+  travessia_candidata?: string; // registro antigo (um campo só)
+  candidatas?: string[]; // semana 39: duas ou três situações candidatas ao rito final
 };
+
+/** Nome do rito final de cada Portal. */
+export const ritoFinal = (idioma?: string | null) => (idioma === "ingles" ? "Crossing" : "Travessia");
 
 export const ROTULO_CONTINUIDADE = { segue: "Segue", nao_segue: "Não segue", vai_pensar: "Vai pensar" } as const;

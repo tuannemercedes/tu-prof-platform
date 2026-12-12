@@ -13,12 +13,14 @@ export async function enviarMissao(materialId: string, audioPath: string | null,
   if (audioPath && !audioPath.startsWith(`${user.id}/missoes/${materialId}/`)) return { error: "Arquivo inválido." };
 
   const supabase = await createClient();
-  const { data: material } = await supabase.from("materiais").select("entrega").eq("id", materialId).eq("tipo", "missao").maybeSingle();
+  const { data: material } = await supabase.from("materiais").select("entrega, recursos").eq("id", materialId).eq("tipo", "missao").maybeSingle();
   if (!material) return { error: "Missão não encontrada." };
   if (!missaoAberta(await getAcessoPortal(supabase, user.id), materialId)) return { error: "Esta missão está fechada no seu plano." };
   // "Só marcar que fez" e "registro no Diário de Bordo" não entram na fila de correção.
+  // No O Portal · Inglês (Logbook), todo registro recebe a devolutiva semanal.
   const soMarcar = material.entrega === "feito";
-  const semCorrecao = soMarcar || material.entrega === "registro";
+  const logbook = (material.recursos ?? []).includes("logbook");
+  const semCorrecao = soMarcar || (material.entrega === "registro" && !logbook);
   if (!soMarcar && !audioPath && !texto?.trim()) return { error: "Envie um áudio ou escreva a resposta." };
 
   const { error } = await supabase.from("missao_entregas").insert({

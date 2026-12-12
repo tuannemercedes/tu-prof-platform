@@ -12,7 +12,7 @@ export default async function TelaEvolucao({ v }: { v: Visao }) {
   const supabase = await createClient();
   const idioma = v.idioma;
 
-  const [{ data: checkpoints }, { data: cfg }, professor, { data: certificados }, { data: relatorios }, colecao] = await Promise.all([
+  const [{ data: checkpoints }, { data: cfg }, professor, { data: certificados }, { data: relatorios }, colecao, { data: relFinal }] = await Promise.all([
     supabase
       .from("checkpoints")
       .select("id, data, titulo, niveis, comentario, turma_id, detalhes")
@@ -34,6 +34,10 @@ export default async function TelaEvolucao({ v }: { v: Visao }) {
       .not("publicado_em", "is", null)
       .order("mes", { ascending: false }),
     getColecaoSelos(supabase, v.alunoId, idioma),
+    // Relatório final do O Portal · Inglês, quando publicado.
+    idioma === "ingles"
+      ? supabase.from("relatorios_finais").select("publicado_em").eq("aluno_id", v.alunoId).not("publicado_em", "is", null).limit(1).maybeSingle()
+      : Promise.resolve({ data: null }),
   ]);
 
   // Régua do programa do aluno (O Portal) ou a padrão; checkpoints antigos seguem na régua deles.
@@ -57,6 +61,18 @@ export default async function TelaEvolucao({ v }: { v: Visao }) {
       </div>
 
       <ColecaoSelos colecao={colecao} />
+
+      {relFinal && !v.previa && (
+        <section className="bg-[var(--navy)] text-[var(--on-navy)] rounded-[18px] p-5 flex flex-wrap items-center justify-between gap-3">
+          <div className="flex flex-col gap-1">
+            <p className="m-0 text-xs tracking-[0.1em] uppercase text-[var(--gold-light)] font-semibold">O Portal · Relatório final</p>
+            <p className="m-0 text-[15px]">O seu ano, com as gravações, a evolução e uma página em inglês para mostrar a quem decide.</p>
+          </div>
+          <Link href="/aluno/relatorios/final" className="h-10 px-4 rounded-xl bg-[var(--gold)] text-[var(--navy)] text-sm font-semibold flex items-center">
+            Abrir o relatório
+          </Link>
+        </section>
+      )}
 
       {relatorios && relatorios.length > 0 && !v.previa && (
         <section className="bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-5 flex flex-col gap-2">
@@ -135,12 +151,15 @@ export default async function TelaEvolucao({ v }: { v: Visao }) {
             })}
           </div>
 
-          {(det.ponto_forte || det.focos?.length || det.meta || det.habito) && (
+          {(det.habilidade || det.espelho || det.ponto_forte || det.focos?.length || det.frases?.length || det.meta || det.habito) && (
             <div className="bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-[18px] grid gap-3 [grid-template-columns:repeat(auto-fit,minmax(200px,1fr))]">
               {(
                 [
+                  ["Habilidade do capítulo", det.habilidade],
+                  ["Espelho", det.espelho],
                   ["Ponto forte", det.ponto_forte],
                   [det.focos && det.focos.length > 1 ? "Próximos focos" : "Próximo foco", det.focos?.join(" · ")],
+                  [idioma === "ingles" ? "Para o seu Phrasebank" : "Frases que já são suas", det.frases?.join(" · ")],
                   ["Meta no trabalho real", det.meta],
                   ["Hábito fora da aula", det.habito],
                 ] as const

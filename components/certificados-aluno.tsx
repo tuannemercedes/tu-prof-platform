@@ -97,12 +97,17 @@ export default async function CertificadosAluno({
             {portal && (
               <>
                 <p className="m-0 text-[13px] leading-relaxed rounded-lg border border-[var(--gold)]/50 bg-[var(--surface)] px-3 py-2.5">
-                  <strong>O Portal:</strong> conclusão só com a Travessia Final realizada e a frequência mínima nos encontros. Sem isso, emita
-                  o de participação. Com «O Portal · Espanhol» ou «O Portal · Inglês» no nome e tipo Conclusão, sai o certificado próprio do Portal, com verso.
+                  <strong>O Portal:</strong> conclusão só com o rito final (Travessia Final ou The Crossing) realizado e a frequência mínima nos
+                  Encontros. Sem isso, emita o de participação. O jeito mais fácil é pela tela Encontros, que já sugere o certificado de cada aluno
+                  pela regra. Com «O Portal · Espanhol» ou «O Portal · Inglês» no nome, sai o certificado próprio do Portal (o do inglês também em inglês).
                 </p>
                 <label className={rotulo}>
-                  Travessia Final (opcional)
-                  <input name="travessia" placeholder="Título da Travessia, como vai impresso no certificado" className={campo} />
+                  Travessia Final ou Crossing (opcional)
+                  <input name="travessia" placeholder="Título do rito final, como vai impresso no certificado" className={campo} />
+                </label>
+                <label className={rotulo}>
+                  O que a participação cobre (opcional)
+                  <input name="escopo" placeholder="Ex.: os Capítulos I e II (Express e Connect)" className={campo} />
                 </label>
               </>
             )}

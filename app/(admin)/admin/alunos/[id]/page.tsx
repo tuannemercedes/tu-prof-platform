@@ -1,10 +1,11 @@
 import CartasFicha from "@/components/cartas-ficha";
+import { fraseDoPhrasebank } from "@/lib/phrasebank";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { getProfile } from "@/lib/dal";
 import { diaISO, quandoCompleto, diaCurtoComMes } from "@/lib/datas";
-import { nivel, configEvolucao, configEvolucaoAluno, daRegua, ROTULO_CONTINUIDADE, type DetalhesPortal } from "@/lib/evolucao";
+import { nivel, configEvolucao, configEvolucaoAluno, daRegua, ritoFinal, ROTULO_CONTINUIDADE, type DetalhesPortal } from "@/lib/evolucao";
 import { idiomasDosProgramas, ROTULO_IDIOMA, type Idioma } from "@/lib/idioma";
 import PreviaForm from "@/components/previa-form";
 import AulaMudar from "@/components/aula-mudar";
@@ -181,6 +182,13 @@ export default async function FichaAlunoPage({
 
   // Régua do aluno no idioma da ficha: a do programa (O Portal) ou a padrão.
   const { data: reguaCfg } = await configEvolucaoAluno(supabase, id, idioma);
+  // Frases que o aluno marcou no Phrasebank (O Portal · Inglês): sugestões para a ficha do checkpoint.
+  const frasesPhrasebank =
+    idioma === "ingles"
+      ? ((await supabase.from("phrasebank_favoritos").select("chave").eq("aluno_id", id)).data ?? [])
+          .map((f: { chave: string }) => fraseDoPhrasebank(f.chave))
+          .filter((x): x is string => !!x)
+      : [];
   const regua = reguaCfg.regua;
   const competencias = regua.competencias;
   const naRegua = checkpoints.filter((c) => daRegua(c, regua));
@@ -780,6 +788,7 @@ export default async function FichaAlunoPage({
             turmaId={regua.turmaId}
             programa={regua.programa}
             ficha={regua.ficha}
+            frasesAluno={frasesPhrasebank}
           />
           <section className={card}>
             <h2 className={h2}>Histórico</h2>
@@ -803,7 +812,7 @@ export default async function FichaAlunoPage({
                         .map(([k, v]) => `${k}: ${nivel(v, rotulos)?.rotulo ?? "—"}`)
                         .join(" · ")}
                     </span>
-                    <DetalhesCheckpoint d={dt} />
+                    <DetalhesCheckpoint d={dt} idioma={idioma} />
                     {c.comentario && <span className="text-[13px]">{c.comentario}</span>}
                   </div>
                 );
@@ -813,6 +822,17 @@ export default async function FichaAlunoPage({
             )}
           </section>
           <CartasFicha alunoId={id} idioma={idioma} primeiroNome={primeiroNome} />
+          {programas.some((p) => /o portal · ingl/i.test(p.nome)) && (
+            <section className={card}>
+              <h2 className={h2}>Relatório final · O Portal · Inglês</h2>
+              <p className="m-0 text-sm text-[var(--text-secondary)] leading-relaxed">
+                Semana 51: as oito partes, a mensagem da Tuanne e o English summary, em PDF. {primeiroNome} vê em Evolução depois de publicado.
+              </p>
+              <Link href={`/relatorio/final/${id}`} className="self-start h-10 px-4 rounded-xl border border-[var(--border-strong)] text-sm font-semibold flex items-center">
+                Abrir o relatório final
+              </Link>
+            </section>
+          )}
           <CertificadosAluno
             alunoId={id}
             nome={aluno.nome || aluno.email}
@@ -1089,11 +1109,14 @@ export default async function FichaAlunoPage({
 }
 
 // Ficha do checkpoint do Portal no histórico (só o que foi preenchido).
-function DetalhesCheckpoint({ d }: { d: DetalhesPortal }) {
+function DetalhesCheckpoint({ d, idioma }: { d: DetalhesPortal; idioma?: string | null }) {
   const linhas: [string, string][] = [];
+  if (d.habilidade) linhas.push(["Habilidade do capítulo", d.habilidade]);
   for (const [k, v] of Object.entries(d.evidencias ?? {})) linhas.push([`Evidência · ${k}`, v]);
+  if (d.espelho) linhas.push(["Espelho", d.espelho]);
   if (d.ponto_forte) linhas.push(["Ponto forte", d.ponto_forte]);
   if (d.focos?.length) linhas.push([d.focos.length > 1 ? "Focos" : "Foco", d.focos.join(" · ")]);
+  if (d.frases?.length) linhas.push([idioma === "ingles" ? "Phrasebank" : "Frases", d.frases.join(" · ")]);
   if (d.meta) linhas.push(["Meta no trabalho real", d.meta]);
   if (d.habito) linhas.push(["Hábito fora da aula", d.habito]);
   if (d.continuidade)
@@ -1101,7 +1124,8 @@ function DetalhesCheckpoint({ d }: { d: DetalhesPortal }) {
       "Continuidade",
       `${ROTULO_CONTINUIDADE[d.continuidade]}${d.continuidade_data ? ` · ${d.continuidade_data.split("-").reverse().join("/")}` : ""}`,
     ]);
-  if (d.travessia_candidata) linhas.push(["Travessia candidata", d.travessia_candidata]);
+  if (d.travessia_candidata) linhas.push([`${ritoFinal(idioma)} candidata`, d.travessia_candidata]);
+  if (d.candidatas?.length) linhas.push([`Candidatas ao ${ritoFinal(idioma)}`, d.candidatas.join(" · ")]);
   if (!linhas.length) return null;
   return (
     <dl className="m-0 grid gap-1 text-[13px]">
