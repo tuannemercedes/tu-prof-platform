@@ -135,12 +135,15 @@ export default async function TelaEvolucao({ v }: { v: Visao }) {
             })}
           </div>
 
-          {(det.ponto_forte || det.focos?.length || det.meta || det.habito) && (
+          {(det.habilidade || det.espelho || det.ponto_forte || det.focos?.length || det.frases?.length || det.meta || det.habito) && (
             <div className="bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-[18px] grid gap-3 [grid-template-columns:repeat(auto-fit,minmax(200px,1fr))]">
               {(
                 [
+                  ["Habilidade do capítulo", det.habilidade],
+                  ["Espelho", det.espelho],
                   ["Ponto forte", det.ponto_forte],
                   [det.focos && det.focos.length > 1 ? "Próximos focos" : "Próximo foco", det.focos?.join(" · ")],
+                  [idioma === "ingles" ? "Para o seu Phrasebank" : "Frases que já são suas", det.frases?.join(" · ")],
                   ["Meta no trabalho real", det.meta],
                   ["Hábito fora da aula", det.habito],
                 ] as const
