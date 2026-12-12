@@ -822,6 +822,17 @@ export default async function FichaAlunoPage({
             )}
           </section>
           <CartasFicha alunoId={id} idioma={idioma} primeiroNome={primeiroNome} />
+          {programas.some((p) => /o portal · ingl/i.test(p.nome)) && (
+            <section className={card}>
+              <h2 className={h2}>Relatório final · O Portal · Inglês</h2>
+              <p className="m-0 text-sm text-[var(--text-secondary)] leading-relaxed">
+                Semana 51: as oito partes, a mensagem da Tuanne e o English summary, em PDF. {primeiroNome} vê em Evolução depois de publicado.
+              </p>
+              <Link href={`/relatorio/final/${id}`} className="self-start h-10 px-4 rounded-xl border border-[var(--border-strong)] text-sm font-semibold flex items-center">
+                Abrir o relatório final
+              </Link>
+            </section>
+          )}
           <CertificadosAluno
             alunoId={id}
             nome={aluno.nome || aluno.email}
