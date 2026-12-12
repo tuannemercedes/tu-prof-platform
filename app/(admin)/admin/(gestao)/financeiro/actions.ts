@@ -47,6 +47,7 @@ export async function salvarPlano(formData: FormData) {
     inicio,
     meses: continuo ? null : inteiro(formData, "meses"),
     dia_vencimento: Math.min(Math.max(inteiro(formData, "dia_vencimento") ?? 10, 1), 28),
+    encontros_mes: inteiro(formData, "encontros_mes"),
     observacoes: txt(formData, "observacoes"),
   };
   const { error } = id ? await supabase.from("planos_alunos").update(linha).eq("id", id) : await supabase.from("planos_alunos").insert(linha);

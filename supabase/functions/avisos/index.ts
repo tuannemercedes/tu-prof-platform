@@ -104,6 +104,10 @@ const PREF: Record<string, string | null> = {
   aula_remarcada: "aulas",
   aula_desmarcada: "aulas",
   pedido_remarcacao: null,
+  falta_avisada: "aulas",
+  cancelamento_professor: null,
+  reposicao_agendada: "aulas",
+  credito_vencendo: "aulas",
   comentario: "comentarios",
   missao_comentada: "comentarios",
   semana: "semana",
@@ -243,6 +247,19 @@ async function montar(tipo: string, dados: Record<string, string>, p: Pessoa): P
       };
     }
     if (a.status !== "cancelada") return null;
+    if (a.cancelamento === "professor" && !grupo) {
+      return {
+        assunto: `Aula desmarcada: ${diaExtenso(a.data)}, às ${hora(a.data)}`,
+        html: modelo({
+          sobretitulo: "Aula desmarcada",
+          titulo: "Sua aula foi desmarcada pelo professor",
+          intro: `${ola}a aula <b>${esc(a.tema)}</b> de <b>${esc(diaExtenso(a.data))}, às ${esc(hora(a.data))}</b> não vai acontecer. Você ganhou um crédito de reposição: escolha o novo horário na plataforma.`,
+          blocos: a.motivo ? [{ rotulo: "Motivo", texto: esc(a.motivo) }] : [],
+          botao: { texto: "Escolher o horário da reposição", url: `${APP}/aluno/reposicoes` },
+          rodape: rodapeAluno,
+        }),
+      };
+    }
     const repor = a.cancelamento === "repor";
     return {
       assunto: `Aula desmarcada: ${diaExtenso(a.data)}, às ${hora(a.data)}`,
@@ -254,6 +271,113 @@ async function montar(tipo: string, dados: Record<string, string>, p: Pessoa): P
         }`,
         blocos: a.motivo ? [{ rotulo: "Motivo", texto: esc(a.motivo) }] : [],
         botao: { texto: "Ver no Plano", url: `${APP}/aluno/plano` },
+        rodape: rodapeAluno,
+      }),
+    };
+  }
+
+  // ---------- avisos de falta e reposições ----------
+  if (tipo === "falta_avisada" || tipo === "cancelamento_professor") {
+    const { data: a } = await db
+      .from("aulas")
+      .select("id, data, tema, motivo, avisado_em, cancelamento, aluno_id, profiles!aulas_aluno_id_fkey(nome)")
+      .eq("id", dados.aula_id)
+      .maybeSingle();
+    if (!a?.data) return null;
+    const aluno = (a.profiles as unknown as { nome: string | null } | null)?.nome || "O aluno";
+    const res = dados.resultado;
+    const efeito: Record<string, string> = {
+      credito: "Aviso no prazo: a aula virou crédito de reposição.",
+      limite: "Aviso no prazo, mas além do limite de reposições do mês: sem crédito.",
+      perdida: "Aviso fora do prazo: a aula conta como dada, sem reposição.",
+    };
+    if (tipo === "cancelamento_professor") {
+      return {
+        assunto: `Aula cancelada pelo professor: ${primeiro(aluno)}`,
+        html: modelo({
+          sobretitulo: "Cancelamento do professor",
+          titulo: `Aula de ${aluno} cancelada`,
+          blocos: [
+            { rotulo: "Aula", texto: `${esc(a.tema)}<br>${esc(diaExtenso(a.data))}, às ${esc(hora(a.data))}` },
+            ...(a.motivo ? [{ rotulo: "Motivo", texto: esc(a.motivo) }] : []),
+            { rotulo: "O que acontece", texto: "O aluno ganhou um crédito de reposição. O professor recebe só pela reposição." },
+          ],
+          botao: { texto: "Ver em Reposições", url: `${APP}/admin/reposicoes` },
+          rodape: rodapeEquipe,
+        }),
+      };
+    }
+    if (p.id === a.aluno_id) {
+      return {
+        assunto: `Aviso de falta registrado: ${diaExtenso(a.data)}`,
+        html: modelo({
+          sobretitulo: "Aviso de falta",
+          titulo: "Recebemos o seu aviso",
+          intro: `${ola}a aula <b>${esc(a.tema)}</b> de <b>${esc(diaExtenso(a.data))}, às ${esc(hora(a.data))}</b> foi desmarcada.`,
+          blocos: [{ rotulo: "O que acontece", texto: esc(efeito[res] ?? "") }],
+          botao: res === "credito" ? { texto: "Escolher o horário da reposição", url: `${APP}/aluno/reposicoes` } : { texto: "Ver no Plano", url: `${APP}/aluno/plano` },
+          rodape: rodapeAluno,
+        }),
+      };
+    }
+    return {
+      assunto: `${primeiro(aluno)} avisou que não vai à aula de ${diaExtenso(a.data)}`,
+      html: modelo({
+        sobretitulo: "Aviso de falta",
+        titulo: `${aluno} não vai poder ir`,
+        blocos: [
+          { rotulo: "Aula", texto: `${esc(a.tema)}<br>${esc(diaExtenso(a.data))}, às ${esc(hora(a.data))}` },
+          ...(a.motivo ? [{ rotulo: "Motivo", texto: esc(a.motivo) }] : []),
+          { rotulo: "O que acontece", texto: esc(efeito[res] ?? "") },
+        ],
+        botao: { texto: "Ver em Reposições", url: `${APP}/admin/reposicoes` },
+        rodape: rodapeEquipe,
+      }),
+    };
+  }
+
+  if (tipo === "reposicao_agendada") {
+    const { data: a } = await db
+      .from("aulas")
+      .select("id, data, tema, status, duracao_min, aluno_id, profiles!aulas_aluno_id_fkey(nome)")
+      .eq("id", dados.aula_id)
+      .maybeSingle();
+    if (!a?.data || a.status !== "agendada") return null;
+    const aluno = (a.profiles as unknown as { nome: string | null } | null)?.nome || "O aluno";
+    const ehAluno = p.id === a.aluno_id;
+    const fim = new Date(new Date(a.data).getTime() + (a.duracao_min ?? 60) * 60000);
+    const g = (d: Date) => d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+    const google = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(`Tu Prof · ${a.tema}`)}&dates=${g(new Date(a.data))}/${g(fim)}`;
+    return {
+      assunto: `Reposição marcada: ${diaExtenso(a.data)}, às ${hora(a.data)}`,
+      html: modelo({
+        sobretitulo: "Reposição agendada",
+        titulo: ehAluno ? `Sua reposição é ${quando(a.data)}` : `${aluno} agendou uma reposição`,
+        intro: ehAluno ? `${ola}a reposição já está no seu Plano.` : `${ola}a reposição já está na agenda.`,
+        blocos: [
+          { rotulo: "Quando", texto: `<b>${esc(diaExtenso(a.data))}, às ${esc(hora(a.data))}</b> · ${a.duracao_min ?? 60} min` },
+          {
+            rotulo: "Adicionar à minha agenda",
+            texto: `<a href="${google}" style="color:#8a6a1f">Google Agenda</a> · <a href="${APP}/agenda/aula/${a.id}" style="color:#8a6a1f">Outras agendas (arquivo .ics)</a>`,
+          },
+        ],
+        botao: ehAluno ? { texto: "Ver no Plano", url: `${APP}/aluno/plano` } : { texto: "Ver em Reposições", url: `${APP}/admin/reposicoes` },
+        rodape: ehAluno ? rodapeAluno : rodapeEquipe,
+      }),
+    };
+  }
+
+  if (tipo === "credito_vencendo") {
+    const { data: c } = await db.from("creditos_reposicao").select("status, validade").eq("id", dados.credito_id).maybeSingle();
+    if (!c || c.status !== "disponivel") return null;
+    const venc = c.validade.split("-").reverse().join("/");
+    return {
+      assunto: `Seu crédito de reposição vence em ${venc}`,
+      html: modelo({
+        sobretitulo: "Crédito de reposição",
+        titulo: "Faltam 7 dias para o seu crédito vencer",
+        intro: `${ola}você tem uma reposição para agendar. Depois de ${venc}, o crédito expira.`,
+        botao: { texto: "Escolher o horário", url: `${APP}/aluno/reposicoes` },
         rodape: rodapeAluno,
       }),
     };

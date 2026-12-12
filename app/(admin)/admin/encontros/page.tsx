@@ -68,7 +68,7 @@ export default async function EncontrosPage({ searchParams }: { searchParams: Pr
     if (c) candidata.set(f.aluno_id, c);
   }
   const ingles = /ingl[eê]s/i.test(programa?.nome ?? "");
-  const rito = ingles ? "The Crossing" : "Travessia Final";
+  const rito = ingles ? "Crossing" : "Travessia Final";
   const hojeIso = hoje();
   const daSemana = new Map((freq?.linhas ?? []).filter((l) => l.semana === semana).map((l) => [l.aluno_id, l.presente]));
   const registrada = daSemana.size > 0;

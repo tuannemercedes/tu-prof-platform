@@ -12,6 +12,7 @@ export const CONFIG_PADRAO: ConfigFinanceiro = { limite_mei: 81000, pro_labore: 
 export type Plano = {
   id: string;
   aluno_id: string | null;
+  encontros_mes?: number | null; // 4 ou 8 encontros por mês (limite de reposições)
   cliente: string;
   produto: string | null;
   whatsapp: string | null;
