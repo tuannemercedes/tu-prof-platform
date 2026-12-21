@@ -2,7 +2,8 @@
 
 import { useState, useTransition } from "react";
 import { avaliarAula } from "@/app/avaliacao-actions";
-import { ROTULO_NOTA } from "@/lib/avaliacoes";
+// Rótulos repetidos aqui: lib/avaliacoes importa código só de servidor.
+const ROTULO_NOTA = ["", "Fraca", "Regular", "Boa", "Muito boa", "Excelente"];
 
 // Cartão no Início, de vez em quando: o aluno avalia a última aula para a escola.
 export default function AvaliacaoCartao({ aulaId, tema, quando, previa = false }: { aulaId: string; tema: string; quando: string; previa?: boolean }) {
