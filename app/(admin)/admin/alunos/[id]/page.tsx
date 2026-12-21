@@ -1033,7 +1033,19 @@ export default async function FichaAlunoPage({
           )}
           <section className={`${card} max-w-2xl`}>
             <h2 className={h2}>Mentoria em dupla</h2>
-            {parceira ? (
+            {!ehAdmin ? (
+              <p className="m-0 text-sm text-[var(--text-secondary)]">
+                {parceira ? (
+                  <>
+                    {primeiroNome} faz aula em dupla com <b>{parceira.nome || parceira.email}</b>. Agendar, remarcar, desmarcar e registrar uma aula vale para
+                    as duas.
+                  </>
+                ) : (
+                  `${primeiroNome} faz aula individual.`
+                )}{" "}
+                Formar ou desfazer dupla fica com a administração da escola.
+              </p>
+            ) : parceira ? (
               <>
                 <p className="m-0 text-sm">
                   {primeiroNome} faz aula em dupla com <b>{parceira.nome || parceira.email}</b>. Agendar, remarcar, desmarcar e registrar uma aula vale para as
@@ -1094,12 +1106,17 @@ export default async function FichaAlunoPage({
                 v: aluno.horario,
                 p: "Ex.: quartas, 18h",
               },
-              {
-                n: "plano_nome",
-                l: "Plano",
-                v: aluno.plano_nome,
-                p: "Ex.: plano semestral",
-              },
+              // O plano é comercial: só a administração muda.
+              ...(ehAdmin
+                ? [
+                    {
+                      n: "plano_nome",
+                      l: "Plano",
+                      v: aluno.plano_nome,
+                      p: "Ex.: plano semestral",
+                    },
+                  ]
+                : []),
               {
                 n: "link_aula",
                 l: "Link da sala de aula",

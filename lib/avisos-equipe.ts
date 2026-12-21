@@ -119,6 +119,19 @@ export async function getAvisosEquipe(supabase: Supa, eu: { id: string; role: st
       criadoEm: p.em,
     })
   );
+  // Avaliações das aulas: uma linha só, com quantas chegaram desde a última vez que o sino foi aberto.
+  // A RLS dá à fundadora todas e ao professor só as que o aluno liberou.
+  const { data: avaliacoes } = await supabase.from("avaliacoes_aula").select("nota, criado_em").not("nota", "is", null).gt("criado_em", desde);
+  if (avaliacoes?.length) {
+    const n = avaliacoes.length;
+    const baixas = avaliacoes.filter((a) => (a.nota as number) <= 2).length;
+    novidades.push({
+      id: `av-${avaliacoes.map((a) => a.criado_em).sort().at(-1)}`,
+      titulo: `${n} ${n === 1 ? "nova avaliação" : "novas avaliações"} de aula${baixas ? ` (${baixas} com nota baixa)` : ""}`,
+      href: "/admin/avaliacoes",
+      criadoEm: avaliacoes.map((a) => a.criado_em as string).sort().at(-1)!,
+    });
+  }
   novidades.sort((a, b) => (a.criadoEm < b.criadoEm ? 1 : -1));
   return { pendencias, novidades: novidades.slice(0, 20) };
 }

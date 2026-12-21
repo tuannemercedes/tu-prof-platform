@@ -2,7 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
-import { requireStaff } from "@/lib/dal";
+import { requireAdmin, requireStaff } from "@/lib/dal";
 import { aulasDoPar, duplaDe } from "@/lib/dupla";
 
 // Todas as ações abaixo passam pela RLS: a admin mexe em qualquer aluno,
@@ -31,7 +31,7 @@ function atualizar(alunoId: string) {
 }
 
 export async function salvarDadosAluno(formData: FormData) {
-  await requireStaff();
+  const eu = await requireStaff();
   const alunoId = String(formData.get("aluno_id"));
   const supabase = await createClient();
   const { error } = await supabase
@@ -40,7 +40,8 @@ export async function salvarDadosAluno(formData: FormData) {
       objetivo: txt(formData, "objetivo"),
       foco: txt(formData, "foco"),
       horario: txt(formData, "horario"),
-      plano_nome: txt(formData, "plano_nome"),
+      // O plano (comercial) só a administração muda.
+      ...(eu.role === "admin" ? { plano_nome: txt(formData, "plano_nome") } : {}),
       link_aula: txt(formData, "link_aula"),
     })
     .eq("id", alunoId);
@@ -275,7 +276,7 @@ export async function salvarCheckpoint(
 // Forma ou desfaz uma dupla. Ao desfazer, as aulas futuras deixam de andar juntas
 // (cada uma passa a ser remarcada e registrada separadamente); o histórico fica.
 export async function formarDupla(formData: FormData) {
-  await requireStaff();
+  await requireAdmin();
   const a = String(formData.get("aluno_id"));
   const b = String(formData.get("dupla_com") || "");
   if (!b || a === b) return;
@@ -287,7 +288,7 @@ export async function formarDupla(formData: FormData) {
 }
 
 export async function desfazerDupla(formData: FormData) {
-  await requireStaff();
+  await requireAdmin();
   const a = String(formData.get("aluno_id"));
   const supabase = await createClient();
   const b = await duplaDe(supabase, a);
@@ -381,7 +382,7 @@ export async function salvarPrivadoAluno(formData: FormData) {
 
 // Pedido de exclusão (LGPD): a fundadora conversa com a pessoa, exclui se for o caso e marca como resolvido.
 export async function resolverPedidoConta(formData: FormData) {
-  await requireStaff();
+  await requireAdmin();
   const id = txt(formData, "id");
   const aluno_id = String(formData.get("aluno_id"));
   if (!id) return;
@@ -391,7 +392,7 @@ export async function resolverPedidoConta(formData: FormData) {
 }
 
 export async function resolverPedidoRenovacao(formData: FormData) {
-  await requireStaff();
+  await requireAdmin();
   const id = txt(formData, "id");
   const aluno_id = String(formData.get("aluno_id"));
   if (!id) return;

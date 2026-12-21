@@ -2,12 +2,14 @@
 
 import { revalidatePath } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
+import { requireAdmin } from "@/lib/dal";
 
 function caminho(turmaId: string) {
   return `/admin/turmas/${turmaId}/calendario`;
 }
 
 export async function salvarCoorte(formData: FormData) {
+  await requireAdmin();
   const turmaId = String(formData.get("turma_id") || "");
   const id = String(formData.get("id") || "");
   const nome = String(formData.get("nome") || "").trim();
@@ -20,6 +22,7 @@ export async function salvarCoorte(formData: FormData) {
 }
 
 export async function excluirCoorte(formData: FormData) {
+  await requireAdmin();
   const turmaId = String(formData.get("turma_id") || "");
   const id = String(formData.get("id") || "");
   if (!id) return;
@@ -29,6 +32,7 @@ export async function excluirCoorte(formData: FormData) {
 }
 
 export async function salvarAcessoPortal(formData: FormData) {
+  await requireAdmin();
   const turmaId = String(formData.get("turma_id") || "");
   const alunoId = String(formData.get("aluno_id") || "");
   if (!alunoId) return;
@@ -50,13 +54,17 @@ export async function salvarAcessoPortal(formData: FormData) {
   if (atual?.chave_encerrado_em && (!fim || fim >= hoje)) {
     const { data: inclui } = await supabase.from("turma_inclui").select("inclui_id").eq("turma_id", turmaId);
     if (inclui?.length)
-      await supabase.from("turma_membros").upsert(inclui.map((i) => ({ turma_id: i.inclui_id, aluno_id: alunoId })), { onConflict: "turma_id,aluno_id", ignoreDuplicates: true });
+      await supabase.from("turma_membros").upsert(
+        inclui.map((i) => ({ turma_id: i.inclui_id, aluno_id: alunoId })),
+        { onConflict: "turma_id,aluno_id", ignoreDuplicates: true },
+      );
     await supabase.from("portal_acessos").update({ chave_encerrado_em: null }).eq("aluno_id", alunoId);
   }
   revalidatePath(caminho(turmaId));
 }
 
 export async function alternarLiberacaoModulo(formData: FormData) {
+  await requireAdmin();
   const turmaId = String(formData.get("turma_id") || "");
   const alunoId = String(formData.get("aluno_id") || "");
   const materiaId = String(formData.get("materia_id") || "");
