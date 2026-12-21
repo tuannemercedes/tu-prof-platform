@@ -60,10 +60,12 @@ export async function agendarAula(formData: FormData) {
   // Em dupla: agenda a mesma aula para as duas pessoas, ligadas pelo par_id.
   const dupla = await duplaDe(supabase, alunoId);
   const par = dupla ? crypto.randomUUID() : null;
-  const { error } = await supabase.from("aulas").insert([
-    { ...linha, aluno_id: alunoId, par_id: par, reposicao_de: txt(formData, "reposicao_de") },
-    ...(dupla ? [{ ...linha, aluno_id: dupla, par_id: par }] : []),
-  ]);
+  const { error } = await supabase
+    .from("aulas")
+    .insert([
+      { ...linha, aluno_id: alunoId, par_id: par, reposicao_de: txt(formData, "reposicao_de") },
+      ...(dupla ? [{ ...linha, aluno_id: dupla, par_id: par }] : []),
+    ]);
   if (error) throw new Error("Não foi possível agendar.");
   atualizar(alunoId);
 }
@@ -74,6 +76,7 @@ export async function registrarAula(formData: FormData) {
   const aulaId = txt(formData, "aula_id");
   const tema = txt(formData, "tema");
   const resumo = txt(formData, "resumo");
+  const notaInterna = txt(formData, "nota_interna");
   const tarefa = txt(formData, "tarefa");
   const entrega = String(formData.get("entrega") || "feito");
   if (!tema) return { error: "Informe o tema da aula." };
@@ -99,18 +102,25 @@ export async function registrarAula(formData: FormData) {
     idAula = data.find((a) => a.aluno_id === alunoId)?.id ?? null;
   }
 
+  if (notaInterna && idAula) {
+    const { error } = await supabase
+      .from("aula_notas_internas")
+      .upsert({ aula_id: idAula, aluno_id: alunoId, nota: notaInterna, autor_id: profile.id, updated_at: new Date().toISOString() });
+    if (error) return { error: "A aula foi salva, mas a nota interna não. Tente de novo." };
+  }
+
   if (tarefa) {
     const { error } = await supabase.from("tarefas").insert(
       [alunoId, ...(paraDupla ? [dupla!] : [])].map((quem) => ({
-      aluno_id: quem,
-      aula_id: idAula,
-      idioma: lerIdioma(formData),
-      texto: tarefa,
-      entrega: ["feito", "texto", "audio", "link"].includes(entrega) ? entrega : "feito",
-      link_url: txt(formData, "link_url"),
-      prazo: txt(formData, "prazo"),
-      created_by: profile.id,
-    }))
+        aluno_id: quem,
+        aula_id: idAula,
+        idioma: lerIdioma(formData),
+        texto: tarefa,
+        entrega: ["feito", "texto", "audio", "link"].includes(entrega) ? entrega : "feito",
+        link_url: txt(formData, "link_url"),
+        prazo: txt(formData, "prazo"),
+        created_by: profile.id,
+      })),
     );
     if (error) return { error: "A aula foi salva, mas a tarefa não. Tente de novo." };
   }
@@ -119,11 +129,30 @@ export async function registrarAula(formData: FormData) {
   return { ok: true };
 }
 
+// Nota interna de uma aula já registrada: só a equipe vê. Vazia apaga.
+export async function salvarNotaInterna(formData: FormData) {
+  const profile = await requireStaff();
+  const alunoId = String(formData.get("aluno_id"));
+  const aulaId = String(formData.get("aula_id"));
+  const nota = txt(formData, "nota_interna");
+  const supabase = await createClient();
+  const { error } = nota
+    ? await supabase
+        .from("aula_notas_internas")
+        .upsert({ aula_id: aulaId, aluno_id: alunoId, nota, autor_id: profile.id, updated_at: new Date().toISOString() })
+    : await supabase.from("aula_notas_internas").delete().eq("aula_id", aulaId);
+  if (error) throw new Error("Não foi possível salvar a nota interna.");
+  atualizar(alunoId);
+}
+
 export async function excluirAula(formData: FormData) {
   await requireStaff();
   const alunoId = String(formData.get("aluno_id"));
   const supabase = await createClient();
-  await supabase.from("aulas").delete().in("id", await aulasDoPar(supabase, String(formData.get("id"))));
+  await supabase
+    .from("aulas")
+    .delete()
+    .in("id", await aulasDoPar(supabase, String(formData.get("id"))));
   atualizar(alunoId);
 }
 
@@ -150,7 +179,10 @@ export async function excluirTarefa(formData: FormData) {
   await requireStaff();
   const alunoId = String(formData.get("aluno_id"));
   const supabase = await createClient();
-  await supabase.from("tarefas").delete().eq("id", String(formData.get("id")));
+  await supabase
+    .from("tarefas")
+    .delete()
+    .eq("id", String(formData.get("id")));
   atualizar(alunoId);
 }
 
@@ -182,10 +214,7 @@ export async function salvarEtapa(formData: FormData) {
   if (id) {
     await supabase.from("plano_etapas").update(dados).eq("id", id);
   } else {
-    const { count } = await supabase
-      .from("plano_etapas")
-      .select("*", { count: "exact", head: true })
-      .eq("aluno_id", alunoId);
+    const { count } = await supabase.from("plano_etapas").select("*", { count: "exact", head: true }).eq("aluno_id", alunoId);
     await supabase.from("plano_etapas").insert({ ...dados, aluno_id: alunoId, ordem: count ?? 0, idioma: lerIdioma(formData) });
   }
   atualizar(alunoId);
@@ -195,7 +224,10 @@ export async function excluirEtapa(formData: FormData) {
   await requireStaff();
   const alunoId = String(formData.get("aluno_id"));
   const supabase = await createClient();
-  await supabase.from("plano_etapas").delete().eq("id", String(formData.get("id")));
+  await supabase
+    .from("plano_etapas")
+    .delete()
+    .eq("id", String(formData.get("id")));
   atualizar(alunoId);
 }
 
@@ -204,19 +236,10 @@ export async function aplicarModelo(formData: FormData) {
   const alunoId = String(formData.get("aluno_id"));
   const turmaId = String(formData.get("turma_id"));
   const supabase = await createClient();
-  const { data: modelo } = await supabase
-    .from("programa_etapas")
-    .select("ordem, periodo, tema, entrega")
-    .eq("turma_id", turmaId)
-    .order("ordem");
+  const { data: modelo } = await supabase.from("programa_etapas").select("ordem, periodo, tema, entrega").eq("turma_id", turmaId).order("ordem");
   if (!modelo?.length) return;
-  const { count } = await supabase
-    .from("plano_etapas")
-    .select("*", { count: "exact", head: true })
-    .eq("aluno_id", alunoId);
-  await supabase
-    .from("plano_etapas")
-    .insert(modelo.map((m, i) => ({ ...m, ordem: (count ?? 0) + i, aluno_id: alunoId, idioma: lerIdioma(formData) })));
+  const { count } = await supabase.from("plano_etapas").select("*", { count: "exact", head: true }).eq("aluno_id", alunoId);
+  await supabase.from("plano_etapas").insert(modelo.map((m, i) => ({ ...m, ordem: (count ?? 0) + i, aluno_id: alunoId, idioma: lerIdioma(formData) })));
   atualizar(alunoId);
 }
 
@@ -229,7 +252,7 @@ export async function salvarCheckpoint(
   titulo: string,
   idioma: "espanhol" | "ingles" | null,
   turmaId: string | null = null,
-  detalhes: Record<string, unknown> = {}
+  detalhes: Record<string, unknown> = {},
 ) {
   const profile = await requireStaff();
   const supabase = await createClient();
@@ -268,7 +291,10 @@ export async function desfazerDupla(formData: FormData) {
   const a = String(formData.get("aluno_id"));
   const supabase = await createClient();
   const b = await duplaDe(supabase, a);
-  await supabase.from("profiles").update({ dupla_com: null }).in("id", [a, ...(b ? [b] : [])]);
+  await supabase
+    .from("profiles")
+    .update({ dupla_com: null })
+    .in("id", [a, ...(b ? [b] : [])]);
   await supabase
     .from("aulas")
     .update({ par_id: null })
@@ -284,8 +310,7 @@ export async function salvarFicha(formData: FormData) {
   const aluno_id = txt(formData, "aluno_id");
   const titulo = txt(formData, "titulo");
   const arquivo = formData.get("arquivo");
-  const doArquivo =
-    arquivo instanceof File && arquivo.size > 0 && /\.html?$/i.test(arquivo.name) ? (await arquivo.text()).trim() || null : null;
+  const doArquivo = arquivo instanceof File && arquivo.size > 0 && /\.html?$/i.test(arquivo.name) ? (await arquivo.text()).trim() || null : null;
   const conteudo_html = doArquivo ?? txt(formData, "conteudo_html");
   const url = txt(formData, "url");
   if (!aluno_id || !titulo || (!conteudo_html && !url)) return;

@@ -10,8 +10,7 @@ const ENTREGAS = [
   { valor: "link", label: "Link externo", ajuda: "Um botão leva à UZUS, a um Google Docs ou formulário." },
 ];
 
-const campo =
-  "h-[46px] rounded-[10px] border border-[var(--border-strong)] bg-[var(--surface)] px-3.5 text-[15px] font-normal";
+const campo = "h-[46px] rounded-[10px] border border-[var(--border-strong)] bg-[var(--surface)] px-3.5 text-[15px] font-normal";
 
 type Props = {
   alunoId: string;
@@ -48,8 +47,8 @@ export default function RegistrarAulaForm({ alunoId, primeiroNome, aulaHoje, idi
     <form ref={formRef} action={enviar} className="bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-[22px] flex flex-col gap-4">
       <h2 className="m-0 font-serif font-semibold text-[26px]">Registrar a aula de hoje</h2>
       <p className="m-0 text-sm text-[var(--text-secondary)]">
-        Tema e resumo e pronto. O registro fica em Aulas anteriores (ao lado) e {primeiroNome} vê o resumo no Plano, na semana da aula. A
-        tarefa aparece para ele no Início e no Plano, com o prazo.
+        Tema e resumo e pronto. A nota interna é só para a equipe. O registro fica em Aulas anteriores (ao lado) e {primeiroNome} vê o resumo no Plano, na
+        semana da aula. A tarefa aparece para ele no Início e no Plano, com o prazo.
       </p>
       <input type="hidden" name="aluno_id" value={alunoId} />
       {idioma && <input type="hidden" name="idioma" value={idioma} />}
@@ -65,6 +64,17 @@ export default function RegistrarAulaForm({ alunoId, primeiroNome, aulaHoje, idi
           rows={3}
           placeholder="Resumo curto da aula e vocabulário que apareceu"
           className="rounded-[10px] border border-[var(--border-strong)] bg-[var(--surface)] px-3.5 py-3 text-[15px] font-normal resize-y"
+        />
+      </label>
+      <label className="flex flex-col gap-1.5 text-[13px] font-semibold">
+        <span>
+          Nota interna <span className="font-normal text-[var(--text-secondary)]">· só a equipe vê, {primeiroNome} não</span>
+        </span>
+        <textarea
+          name="nota_interna"
+          rows={2}
+          placeholder="Ex.: travou nos números; estava cansado; retomar o pretérito na próxima"
+          className="rounded-[10px] border border-[var(--border-strong)] bg-[var(--surface-2)] px-3.5 py-3 text-[15px] font-normal resize-y"
         />
       </label>
       <label className="flex flex-col gap-1.5 text-[13px] font-semibold">
@@ -97,9 +107,7 @@ export default function RegistrarAulaForm({ alunoId, primeiroNome, aulaHoje, idi
           ))}
         </div>
         <p className="m-0 text-[13px] text-[var(--text-secondary)]">{ajuda}</p>
-        {entrega === "link" && (
-          <input name="link_url" type="url" placeholder="https://..." aria-label="Link da atividade" className={campo} />
-        )}
+        {entrega === "link" && <input name="link_url" type="url" placeholder="https://..." aria-label="Link da atividade" className={campo} />}
         <label className="flex items-center gap-2 text-[13px] font-semibold">
           Prazo (opcional)
           <input name="prazo" type="date" className="h-10 rounded-[10px] border border-[var(--border-strong)] bg-[var(--surface)] px-3 text-sm font-normal" />

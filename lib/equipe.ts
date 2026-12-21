@@ -9,7 +9,7 @@ export type ResumoAluno = {
   email: string;
   professorId: string | null;
   professorNome: string;
-  programas: { id: string; nome: string; idioma: string }[];
+  programas: { id: string; nome: string; idioma: string; empresa_id?: string | null }[];
   tarefasTotal: number;
   tarefasFeitas: number;
   tarefasAtrasadas: number;
@@ -41,10 +41,13 @@ export async function getResumoEquipe(supabase: Supa, opcoes: { soDe?: string | 
   const [{ data: perfis }, { data: membros }, { data: tarefas }, { data: entregas }, { data: aulas }, { data: checkpoints }, { data: pedidos }] =
     await Promise.all([
       supabase.from("profiles").select("id, nome, email, role, professor_id").order("nome"),
-      supabase.from("turma_membros").select("aluno_id, turma_id, turmas(id, nome, idioma)"),
+      supabase.from("turma_membros").select("aluno_id, turma_id, turmas(id, nome, idioma, empresa_id)"),
       supabase.from("tarefas").select("id, aluno_id, turma_id, prazo"),
       supabase.from("tarefa_entregas").select("tarefa_id, aluno_id, concluida"),
-      supabase.from("aulas").select("id, aluno_id, turma_id, data, tema, status, cancelamento, reposicao_de, turmas(nome, empresa_id, professor_id, empresas(nome))").order("data"),
+      supabase
+        .from("aulas")
+        .select("id, aluno_id, turma_id, data, tema, status, cancelamento, reposicao_de, turmas(nome, empresa_id, professor_id, empresas(nome))")
+        .order("data"),
       supabase.from("checkpoints").select("aluno_id, data").order("data", { ascending: false }),
       supabase.from("pedidos_remarcacao").select("aluno_id").is("resolvido_em", null),
     ]);
@@ -58,9 +61,9 @@ export async function getResumoEquipe(supabase: Supa, opcoes: { soDe?: string | 
   if (opcoes.soDe === "admin") alunos = alunos.filter((a) => !a.professor_id);
   else if (opcoes.soDe) alunos = alunos.filter((a) => a.professor_id === opcoes.soDe);
 
-  const progDe = new Map<string, { id: string; nome: string; idioma: string }[]>();
+  const progDe = new Map<string, { id: string; nome: string; idioma: string; empresa_id?: string | null }[]>();
   (membros ?? []).forEach((m) => {
-    const t = m.turmas as unknown as { id: string; nome: string; idioma: string } | null;
+    const t = m.turmas as unknown as { id: string; nome: string; idioma: string; empresa_id: string | null } | null;
     if (!t) return;
     progDe.set(m.aluno_id, [...(progDe.get(m.aluno_id) ?? []), t]);
   });
@@ -82,7 +85,7 @@ export async function getResumoEquipe(supabase: Supa, opcoes: { soDe?: string | 
       nome: a.nome || a.email,
       email: a.email,
       professorId: a.professor_id,
-      professorNome: a.professor_id ? nomeDe.get(a.professor_id) ?? "Professor" : adminNome,
+      professorNome: a.professor_id ? (nomeDe.get(a.professor_id) ?? "Professor") : adminNome,
       programas: progDe.get(a.id) ?? [],
       tarefasTotal: minhas.length,
       tarefasFeitas: ok.length,

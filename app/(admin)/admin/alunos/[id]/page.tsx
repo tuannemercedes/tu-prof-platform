@@ -38,6 +38,7 @@ import {
   salvarPrivadoAluno,
   resolverPedidoConta,
   resolverPedidoRenovacao,
+  salvarNotaInterna,
 } from "./actions";
 import Avatar from "@/components/avatar";
 
@@ -91,6 +92,7 @@ export default async function FichaAlunoPage({
     { data: privado },
     { data: pedidoExclusao },
     { data: pedidoRenovacao },
+    { data: notasInternas },
   ] = await Promise.all([
     supabase.from("turma_membros").select("turma_id, turmas(id, nome, idioma)").eq("aluno_id", id),
     supabase
@@ -99,22 +101,17 @@ export default async function FichaAlunoPage({
       .eq("aluno_id", id)
       .order("data", { ascending: false }),
     supabase.from("plano_etapas").select("id, periodo, tema, entrega, idioma").eq("aluno_id", id).order("ordem"),
-    supabase.from("checkpoints").select("id, data, titulo, niveis, comentario, idioma, turma_id, detalhes").eq("aluno_id", id).order("data", { ascending: false }),
-    configEvolucao(supabase),
     supabase
-      .from("tarefas")
-      .select("id, texto, entrega, prazo, created_at, aluno_id, idioma")
+      .from("checkpoints")
+      .select("id, data, titulo, niveis, comentario, idioma, turma_id, detalhes")
       .eq("aluno_id", id)
-      .order("created_at", { ascending: false }),
+      .order("data", { ascending: false }),
+    configEvolucao(supabase),
+    supabase.from("tarefas").select("id, texto, entrega, prazo, created_at, aluno_id, idioma").eq("aluno_id", id).order("created_at", { ascending: false }),
     supabase.from("tarefa_entregas").select("tarefa_id, concluida, resposta, arquivo_path, comentario").eq("aluno_id", id),
     supabase.from("glossario_termos").select("id, termo, definicao, exemplo, categoria, idioma").eq("aluno_id", id).order("termo"),
     aluno.professor_id ? supabase.from("profiles").select("nome, email").eq("id", aluno.professor_id).maybeSingle() : Promise.resolve({ data: null }),
-    supabase
-      .from("pedidos_remarcacao")
-      .select("id, aula_id, mensagem, sugestao, criado_em")
-      .eq("aluno_id", id)
-      .is("resolvido_em", null)
-      .order("criado_em"),
+    supabase.from("pedidos_remarcacao").select("id, aula_id, mensagem, sugestao, criado_em").eq("aluno_id", id).is("resolvido_em", null).order("criado_em"),
     // Contrato do financeiro (só a admin enxerga): dá o prazo das reposições.
     supabase
       .from("planos_alunos")
@@ -127,10 +124,17 @@ export default async function FichaAlunoPage({
     supabase.from("fichas").select("id, titulo, descricao, idioma, aula_id, url, created_at").eq("aluno_id", id).order("created_at", { ascending: false }),
     supabase.from("aluno_notas").select("idioma, area, interesses, temas, evitar, observacoes").eq("aluno_id", id),
     // Só volta algo para a fundadora (RLS); para professores, fica vazio.
-    supabase.from("aluno_privado").select("empresa, cargo, telefone, email_contato, endereco, observacoes, cidade, linkedin, aniversario").eq("aluno_id", id).maybeSingle(),
+    supabase
+      .from("aluno_privado")
+      .select("empresa, cargo, telefone, email_contato, endereco, observacoes, cidade, linkedin, aniversario")
+      .eq("aluno_id", id)
+      .maybeSingle(),
     supabase.from("pedidos_conta").select("id, mensagem, criado_em").eq("aluno_id", id).is("resolvido_em", null).maybeSingle(),
     supabase.from("pedidos_renovacao").select("id, criado_em").eq("aluno_id", id).is("resolvido_em", null).limit(1).maybeSingle(),
+    // O aluno não lê esta tabela (RLS): só a equipe.
+    supabase.from("aula_notas_internas").select("aula_id, nota").eq("aluno_id", id),
   ]);
+  const notaDaAula = new Map((notasInternas ?? []).map((n) => [n.aula_id, n.nota as string]));
   // Plano de estudo do Checkpoint do Módulo 12 do Espanhol Chave (base da devolutiva final).
   const { data: fontePlano } = await supabase.from("materiais").select("id").contains("recursos", ["plano_estudo"]).limit(1).maybeSingle();
   const { data: planoEstudo } = fontePlano
@@ -218,12 +222,7 @@ export default async function FichaAlunoPage({
     { chave: "dados", label: "Dados do aluno" },
   ];
 
-  const linha = [
-    programas.map((p) => p.nome).join(", ") || "Sem programa",
-    aluno.plano_nome,
-    aluno.horario,
-    `professor(a) ${nomeProf}`,
-  ]
+  const linha = [programas.map((p) => p.nome).join(", ") || "Sem programa", aluno.plano_nome, aluno.horario, `professor(a) ${nomeProf}`]
     .filter(Boolean)
     .join(" · ");
 
@@ -270,7 +269,10 @@ export default async function FichaAlunoPage({
             </form>
           )}
           {ehAdmin && pedidoRenovacao && (
-            <form action={resolverPedidoRenovacao} className="flex flex-wrap items-center gap-2 rounded-xl bg-[var(--warning-bg)] border border-[var(--gold)] px-3 py-2 text-sm">
+            <form
+              action={resolverPedidoRenovacao}
+              className="flex flex-wrap items-center gap-2 rounded-xl bg-[var(--warning-bg)] border border-[var(--gold)] px-3 py-2 text-sm"
+            >
               <input type="hidden" name="id" value={pedidoRenovacao.id} />
               <input type="hidden" name="aluno_id" value={id} />
               <b>Quer renovar o plano</b>
@@ -392,10 +394,7 @@ export default async function FichaAlunoPage({
           >
             Relatório do mês
           </Link>
-          <Link
-            href={`/previa/${id}`}
-            className="h-11 px-[18px] rounded-xl border border-[var(--accent)] font-semibold text-sm flex items-center gap-2"
-          >
+          <Link href={`/previa/${id}`} className="h-11 px-[18px] rounded-xl border border-[var(--accent)] font-semibold text-sm flex items-center gap-2">
             <svg
               width="18"
               height="18"
@@ -578,8 +577,8 @@ export default async function FichaAlunoPage({
             <section className={card}>
               <h2 className={h2}>Tarefas e entregas</h2>
               <p className="m-0 text-sm text-[var(--text-secondary)] leading-relaxed">
-                As tarefas aparecem para {primeiroNome} no Início (com o prazo) e no Plano, na semana do prazo. Quando ele entrega, a resposta, o
-                áudio ou o link aparecem aqui embaixo de cada tarefa para você comentar.
+                As tarefas aparecem para {primeiroNome} no Início (com o prazo) e no Plano, na semana do prazo. Quando ele entrega, a resposta, o áudio ou o
+                link aparecem aqui embaixo de cada tarefa para você comentar.
               </p>
               {tarefas.length ? (
                 tarefas.map((t) => {
@@ -653,13 +652,7 @@ export default async function FichaAlunoPage({
                     <option value="link">Link externo</option>
                   </select>
                   <input name="prazo" type="date" aria-label="Prazo" className={campo} />
-                  <input
-                    name="link_url"
-                    type="url"
-                    placeholder="Link (se for externo)"
-                    aria-label="Link"
-                    className={`${campo} flex-1 min-w-[160px]`}
-                  />
+                  <input name="link_url" type="url" placeholder="Link (se for externo)" aria-label="Link" className={`${campo} flex-1 min-w-[160px]`} />
                 </div>
                 <div>
                   <SubmitButton className={botaoLinha} pendingText="Adicionando..." savedText="✓ Adicionada">
@@ -672,8 +665,8 @@ export default async function FichaAlunoPage({
             <section className={card}>
               <h2 className={h2}>Aulas anteriores</h2>
               <p className="m-0 text-sm text-[var(--text-secondary)] leading-relaxed">
-                Cada aula registrada fica aqui, com o resumo. {primeiroNome} vê o mesmo resumo no Plano, na semana da aula, e ele entra no
-                relatório do mês.
+                Cada aula registrada fica aqui, com o resumo. {primeiroNome} vê o mesmo resumo no Plano, na semana da aula, e ele entra no relatório do mês. A
+                nota interna fica só com a equipe.
               </p>
               {realizadas.length ? (
                 realizadas.map((a) => (
@@ -705,6 +698,35 @@ export default async function FichaAlunoPage({
                       </span>
                     )}
                     {a.resumo && <span className="text-[13px] text-[var(--text-secondary)]">{a.resumo}</span>}
+                    {a.status !== "cancelada" && (
+                      <details className="text-[13px]">
+                        <summary className="cursor-pointer w-fit text-[var(--text-secondary)]">
+                          {notaDaAula.has(a.id) ? (
+                            <>
+                              <span className="font-semibold text-[var(--gold-text)]">Nota interna:</span> {notaDaAula.get(a.id)}
+                            </>
+                          ) : (
+                            "+ Nota interna"
+                          )}
+                        </summary>
+                        <form action={salvarNotaInterna} className="mt-2 flex flex-col gap-2">
+                          <input type="hidden" name="aluno_id" value={id} />
+                          <input type="hidden" name="aula_id" value={a.id} />
+                          <textarea
+                            name="nota_interna"
+                            rows={2}
+                            defaultValue={notaDaAula.get(a.id) ?? ""}
+                            placeholder={`Só a equipe vê. ${primeiroNome} não vê.`}
+                            className="rounded-[10px] border border-[var(--border-strong)] bg-[var(--surface-2)] px-3 py-2 text-[14px] resize-y"
+                          />
+                          <div>
+                            <SubmitButton className={botaoLinha} pendingText="Salvando..." savedText="✓ Salva">
+                              Salvar nota
+                            </SubmitButton>
+                          </div>
+                        </form>
+                      </details>
+                    )}
                   </div>
                 ))
               ) : (
@@ -721,9 +743,9 @@ export default async function FichaAlunoPage({
             <div className="flex flex-col gap-1 max-w-xl">
               <h2 className={h2}>Plano do semestre</h2>
               <p className="m-0 text-sm text-[var(--text-secondary)] leading-relaxed">
-                O mapa do semestre: em cada período, o tema e a <b>entrega real</b>, ou seja, o que {primeiroNome} vai conseguir fazer no
-                trabalho ao final (ex.: conduzir a weekly em espanhol). Ele vê esse mapa no topo do Plano e acompanha o que já cumpriu. Para
-                começar rápido, use o modelo do programa e ajuste.
+                O mapa do semestre: em cada período, o tema e a <b>entrega real</b>, ou seja, o que {primeiroNome} vai conseguir fazer no trabalho ao final
+                (ex.: conduzir a weekly em espanhol). Ele vê esse mapa no topo do Plano e acompanha o que já cumpriu. Para começar rápido, use o modelo do
+                programa e ajuste.
               </p>
             </div>
             {programas.length > 0 && (
@@ -760,10 +782,7 @@ export default async function FichaAlunoPage({
               </button>
             </form>
           ))}
-          <form
-            action={salvarEtapa}
-            className="grid gap-2.5 items-center pt-2 [grid-template-columns:minmax(110px,140px)_minmax(0,1fr)_minmax(0,1fr)_auto]"
-          >
+          <form action={salvarEtapa} className="grid gap-2.5 items-center pt-2 [grid-template-columns:minmax(110px,140px)_minmax(0,1fr)_minmax(0,1fr)_auto]">
             <input type="hidden" name="aluno_id" value={id} />
             <input type="hidden" name="idioma" value={idioma} />
             <input name="periodo" required placeholder="Ex.: Janeiro" aria-label="Período" className={campo} />
@@ -828,7 +847,10 @@ export default async function FichaAlunoPage({
               <p className="m-0 text-sm text-[var(--text-secondary)] leading-relaxed">
                 Semana 51: as oito partes, a mensagem da Tuanne e o English summary, em PDF. {primeiroNome} vê em Evolução depois de publicado.
               </p>
-              <Link href={`/relatorio/final/${id}`} className="self-start h-10 px-4 rounded-xl border border-[var(--border-strong)] text-sm font-semibold flex items-center">
+              <Link
+                href={`/relatorio/final/${id}`}
+                className="self-start h-10 px-4 rounded-xl border border-[var(--border-strong)] text-sm font-semibold flex items-center"
+              >
                 Abrir o relatório final
               </Link>
             </section>
@@ -848,7 +870,8 @@ export default async function FichaAlunoPage({
           <form action={salvarFicha} className={card}>
             <h2 className={h2}>Nova ficha</h2>
             <p className="m-0 text-sm text-[var(--text-secondary)]">
-              A ficha aparece para {primeiroNome}{nomeParceira ? ` e ${nomeParceira}` : ""} em Plano → Fichas de aula e dentro da aula escolhida.
+              A ficha aparece para {primeiroNome}
+              {nomeParceira ? ` e ${nomeParceira}` : ""} em Plano → Fichas de aula e dentro da aula escolhida.
             </p>
             <input type="hidden" name="aluno_id" value={id} />
             <input type="hidden" name="idioma" value={idioma} />
@@ -884,7 +907,11 @@ export default async function FichaAlunoPage({
             </label>
             <label className="flex flex-col gap-1.5 text-[13px] font-semibold">
               Ou cole o HTML da ficha
-              <textarea name="conteudo_html" rows={5} className="rounded-[10px] border border-[var(--border-strong)] bg-[var(--surface)] p-3 text-[13px] font-mono font-normal" />
+              <textarea
+                name="conteudo_html"
+                rows={5}
+                className="rounded-[10px] border border-[var(--border-strong)] bg-[var(--surface)] p-3 text-[13px] font-mono font-normal"
+              />
             </label>
             <div>
               <SubmitButton className={botao}>Publicar ficha</SubmitButton>
@@ -933,9 +960,7 @@ export default async function FichaAlunoPage({
             <GlossarioImportForm categoria={null} alunoId={id} />
           </section>
           <section className={card}>
-            <h2 className={h2}>
-              Termos ({(termosAluno ?? []).filter((t) => !t.idioma || t.idioma === idioma || t.idioma === "espanhol_ingles").length})
-            </h2>
+            <h2 className={h2}>Termos ({(termosAluno ?? []).filter((t) => !t.idioma || t.idioma === idioma || t.idioma === "espanhol_ingles").length})</h2>
             {(termosAluno ?? []).length ? (
               <ul className="m-0 p-0 list-none divide-y divide-[var(--border)] border border-[var(--border)] rounded-xl">
                 {(termosAluno ?? [])
@@ -1011,8 +1036,8 @@ export default async function FichaAlunoPage({
             {parceira ? (
               <>
                 <p className="m-0 text-sm">
-                  {primeiroNome} faz aula em dupla com <b>{parceira.nome || parceira.email}</b>. Agendar, remarcar, desmarcar e registrar uma aula
-                  vale para as duas; tarefas, glossário e evolução continuam individuais.
+                  {primeiroNome} faz aula em dupla com <b>{parceira.nome || parceira.email}</b>. Agendar, remarcar, desmarcar e registrar uma aula vale para as
+                  duas; tarefas, glossário e evolução continuam individuais.
                 </p>
                 <form action={desfazerDupla}>
                   <input type="hidden" name="aluno_id" value={id} />
