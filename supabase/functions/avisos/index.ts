@@ -40,30 +40,25 @@ const prazoTexto = (p: string | null) => {
   const hoje = diaLocal();
   if (p === hoje) return "hoje";
   if (p === somarDias(hoje, 1)) return "amanhã";
-  return fmt({ weekday: "long", day: "numeric", month: "short" }).format(new Date(`${p}T15:00:00Z`)).replace("-feira", "").replace(".", "");
+  return fmt({ weekday: "long", day: "numeric", month: "short" })
+    .format(new Date(`${p}T15:00:00Z`))
+    .replace("-feira", "")
+    .replace(".", "");
 };
 
 // ---------- e-mail ----------
-const esc = (s: unknown) =>
-  String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
+const esc = (s: unknown) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 const primeiro = (n: string | null | undefined) => (n || "").trim().split(" ")[0] || "";
 
 type Bloco = { rotulo?: string; texto: string };
-function modelo(p: {
-  sobretitulo: string;
-  titulo: string;
-  intro?: string;
-  blocos?: Bloco[];
-  botao?: { texto: string; url: string };
-  rodape: string;
-}) {
+function modelo(p: { sobretitulo: string; titulo: string; intro?: string; blocos?: Bloco[]; botao?: { texto: string; url: string }; rodape: string }) {
   const blocos = (p.blocos ?? [])
     .map(
       (b) => `<tr><td style="padding:0 0 12px 0">
         <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#f6f2e8;border-radius:12px"><tr><td style="padding:14px 16px">
           ${b.rotulo ? `<div style="font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:#8a6a1f;font-weight:bold;padding-bottom:4px">${esc(b.rotulo)}</div>` : ""}
           <div style="font-size:15px;line-height:1.5;color:#1d2433">${b.texto}</div>
-        </td></tr></table></td></tr>`
+        </td></tr></table></td></tr>`,
     )
     .join("");
   const botao = p.botao
@@ -113,9 +108,23 @@ const PREF: Record<string, string | null> = {
   semana: "semana",
   entrega: "entregas",
   diario: "diario",
+  avaliacao_baixa: "avaliacoes",
+  avaliacoes_mes: "avaliacoes",
 };
 
-type Pessoa = { id: string; email: string; nome: string | null; role: string; avisos: Record<string, unknown>; link_aula: string | null; professor_id: string | null; liberado_em: string | null };
+const ROTULO_NOTA = ["", "Fraca", "Regular", "Boa", "Muito boa", "Excelente"];
+const MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
+
+type Pessoa = {
+  id: string;
+  email: string;
+  nome: string | null;
+  role: string;
+  avisos: Record<string, unknown>;
+  link_aula: string | null;
+  professor_id: string | null;
+  liberado_em: string | null;
+};
 type Email = { assunto: string; html: string } | null;
 
 const ROTULO_ENTREGA: Record<string, string> = {
@@ -129,8 +138,7 @@ async function membros(turma: string) {
   const { data } = await db.from("turma_membros").select("aluno_id").eq("turma_id", turma);
   return (data ?? []).map((m) => m.aluno_id as string);
 }
-const destinos = async (aluno: string | null, turma: string | null) =>
-  aluno ? [aluno] : turma ? await membros(turma) : [];
+const destinos = async (aluno: string | null, turma: string | null) => (aluno ? [aluno] : turma ? await membros(turma) : []);
 
 async function nomeProfessorDe(p: Pessoa) {
   if (p.professor_id) {
@@ -176,10 +184,13 @@ async function montar(tipo: string, dados: Record<string, string>, p: Pessoa): P
             rotulo: "Seus dados de acesso",
             texto: `Endereço: <a href="${APP}" style="color:#0e1b33">${esc(APP.replace(/^https?:\/\//, ""))}</a><br>E-mail: <b>${esc(p.email)}</b><br>Senha: <b style="font-family:Menlo,Consolas,monospace;letter-spacing:.5px">${esc(dados.senha)}</b>`,
           },
-          ...(programas.length && !equipe ? [{ rotulo: programas.length === 1 ? "Seu programa" : "Seus programas", texto: programas.map(esc).join("<br>") }] : []),
+          ...(programas.length && !equipe
+            ? [{ rotulo: programas.length === 1 ? "Seu programa" : "Seus programas", texto: programas.map(esc).join("<br>") }]
+            : []),
           {
             rotulo: "Duas dicas",
-            texto: "Troque a senha por uma sua em <b>Meu perfil</b>, logo no primeiro acesso.<br>No celular, abra o endereço e escolha <b>Adicionar à tela de início</b>: a plataforma fica como um app.",
+            texto:
+              "Troque a senha por uma sua em <b>Meu perfil</b>, logo no primeiro acesso.<br>No celular, abra o endereço e escolha <b>Adicionar à tela de início</b>: a plataforma fica como um app.",
           },
         ],
         botao: { texto: "Entrar na plataforma", url: `${APP}/login` },
@@ -210,7 +221,7 @@ async function montar(tipo: string, dados: Record<string, string>, p: Pessoa): P
     const [a, m] = mes.split("-").map(Number);
     const nomeMes = new Intl.DateTimeFormat("pt-BR", { month: "long", timeZone: "UTC" }).format(new Date(Date.UTC(a, m - 1, 15)));
     const prof = await nomeProfessorDe(p);
-    const trecho = (r.comentario ?? "").length > 500 ? `${r.comentario!.slice(0, 500)}...` : r.comentario ?? "";
+    const trecho = (r.comentario ?? "").length > 500 ? `${r.comentario!.slice(0, 500)}...` : (r.comentario ?? "");
     return {
       assunto: `Seu relatório de ${nomeMes} na Tu Prof`,
       html: modelo({
@@ -225,7 +236,11 @@ async function montar(tipo: string, dados: Record<string, string>, p: Pessoa): P
   }
 
   if (tipo === "aula_remarcada" || tipo === "aula_desmarcada") {
-    const { data: a } = await db.from("aulas").select("id, data, tema, status, aluno_id, motivo, remarcada_de, cancelamento, turmas(nome)").eq("id", dados.aula_id).maybeSingle();
+    const { data: a } = await db
+      .from("aulas")
+      .select("id, data, tema, status, aluno_id, motivo, remarcada_de, cancelamento, turmas(nome)")
+      .eq("id", dados.aula_id)
+      .maybeSingle();
     if (!a?.data) return null;
     const grupo = (a.turmas as unknown as { nome: string } | null)?.nome;
     if (tipo === "aula_remarcada") {
@@ -237,7 +252,14 @@ async function montar(tipo: string, dados: Record<string, string>, p: Pessoa): P
           titulo: `Nova data: ${quando(a.data)}`,
           intro: `${ola}a aula <b>${esc(a.tema)}</b>${grupo ? ` (${esc(grupo)})` : ""} mudou de dia ou horário.`,
           blocos: [
-            ...(a.remarcada_de ? [{ rotulo: "Antes", texto: `<span style="text-decoration:line-through;color:#7a8190">${esc(diaExtenso(a.remarcada_de))}, às ${esc(hora(a.remarcada_de))}</span>` }] : []),
+            ...(a.remarcada_de
+              ? [
+                  {
+                    rotulo: "Antes",
+                    texto: `<span style="text-decoration:line-through;color:#7a8190">${esc(diaExtenso(a.remarcada_de))}, às ${esc(hora(a.remarcada_de))}</span>`,
+                  },
+                ]
+              : []),
             { rotulo: "Agora", texto: `<b>${esc(diaExtenso(a.data))}, às ${esc(hora(a.data))}</b>` },
             ...(a.motivo ? [{ rotulo: "Motivo", texto: esc(a.motivo) }] : []),
           ],
@@ -315,7 +337,10 @@ async function montar(tipo: string, dados: Record<string, string>, p: Pessoa): P
           titulo: "Recebemos o seu aviso",
           intro: `${ola}a aula <b>${esc(a.tema)}</b> de <b>${esc(diaExtenso(a.data))}, às ${esc(hora(a.data))}</b> foi desmarcada.`,
           blocos: [{ rotulo: "O que acontece", texto: esc(efeito[res] ?? "") }],
-          botao: res === "credito" ? { texto: "Escolher o horário da reposição", url: `${APP}/aluno/reposicoes` } : { texto: "Ver no Plano", url: `${APP}/aluno/plano` },
+          botao:
+            res === "credito"
+              ? { texto: "Escolher o horário da reposição", url: `${APP}/aluno/reposicoes` }
+              : { texto: "Ver no Plano", url: `${APP}/aluno/plano` },
           rodape: rodapeAluno,
         }),
       };
@@ -346,7 +371,11 @@ async function montar(tipo: string, dados: Record<string, string>, p: Pessoa): P
     const aluno = (a.profiles as unknown as { nome: string | null } | null)?.nome || "O aluno";
     const ehAluno = p.id === a.aluno_id;
     const fim = new Date(new Date(a.data).getTime() + (a.duracao_min ?? 60) * 60000);
-    const g = (d: Date) => d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+    const g = (d: Date) =>
+      d
+        .toISOString()
+        .replace(/[-:]/g, "")
+        .replace(/\.\d{3}/, "");
     const google = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(`Tu Prof · ${a.tema}`)}&dates=${g(new Date(a.data))}/${g(fim)}`;
     return {
       assunto: `Reposição marcada: ${diaExtenso(a.data)}, às ${hora(a.data)}`,
@@ -502,7 +531,9 @@ async function montar(tipo: string, dados: Record<string, string>, p: Pessoa): P
         titulo: `${quem} ${oque}`,
         blocos: [
           { rotulo: "Tarefa", texto: esc(t.texto) },
-          ...(e.resposta ? [{ rotulo: "Resposta", texto: esc(e.resposta.length > 600 ? `${e.resposta.slice(0, 600)}...` : e.resposta).replace(/\n/g, "<br>") }] : []),
+          ...(e.resposta
+            ? [{ rotulo: "Resposta", texto: esc(e.resposta.length > 600 ? `${e.resposta.slice(0, 600)}...` : e.resposta).replace(/\n/g, "<br>") }]
+            : []),
         ],
         botao: { texto: e.arquivo_path ? "Ouvir e comentar" : "Ler e comentar", url: `${APP}/admin/alunos/${dados.aluno_id}` },
         rodape: rodapeEquipe,
@@ -527,7 +558,12 @@ async function montar(tipo: string, dados: Record<string, string>, p: Pessoa): P
           ...(pv.objetivo ? [{ rotulo: "Objetivo", texto: esc(pv.objetivo) }] : []),
           ...(pv.situacao ? [{ rotulo: "A situação", texto: esc(pv.situacao).replace(/\n/g, "<br>") }] : []),
           ...(expr.length
-            ? [{ rotulo: "Expressões-chave", texto: expr.map((e) => `<b>${esc(e.frase)}</b>${e.traducao ? ` <span style="color:#7a8190">· ${esc(e.traducao)}</span>` : ""}`).join("<br>") }]
+            ? [
+                {
+                  rotulo: "Expressões-chave",
+                  texto: expr.map((e) => `<b>${esc(e.frase)}</b>${e.traducao ? ` <span style="color:#7a8190">· ${esc(e.traducao)}</span>` : ""}`).join("<br>"),
+                },
+              ]
             : []),
           ...(pv.preparo ? [{ rotulo: "Para chegar preparado", texto: esc(pv.preparo) }] : []),
         ],
@@ -548,10 +584,7 @@ async function montar(tipo: string, dados: Record<string, string>, p: Pessoa): P
         sobretitulo: tipo === "aula_1h" ? "Daqui a pouco" : "Lembrete de aula",
         titulo: tipo === "aula_1h" ? `Sua aula começa às ${hora(a.data)}` : `Sua próxima aula é ${quando(a.data)}`,
         intro: `${ola}${tipo === "aula_1h" ? "separe uns minutos antes para revisar o que vamos usar." : "até lá!"}`,
-        blocos: [
-          { rotulo: "Tema", texto: esc(a.tema) },
-          ...(grupo ? [{ rotulo: "Grupo", texto: esc(grupo) }] : []),
-        ],
+        blocos: [{ rotulo: "Tema", texto: esc(a.tema) }, ...(grupo ? [{ rotulo: "Grupo", texto: esc(grupo) }] : [])],
         botao: link ? { texto: "Entrar na aula", url: link } : { texto: "Ver no Plano", url: `${APP}/aluno/plano` },
         rodape: rodapeAluno,
       }),
@@ -565,7 +598,14 @@ async function montar(tipo: string, dados: Record<string, string>, p: Pessoa): P
     const turmas = (m ?? []).map((x) => x.turma_id);
     const filtro = turmas.length ? `aluno_id.eq.${p.id},turma_id.in.(${turmas.join(",")})` : `aluno_id.eq.${p.id}`;
     const [{ data: aulas }, { data: tarefas }, { data: entregas }] = await Promise.all([
-      db.from("aulas").select("data, tema").or(filtro).eq("status", "agendada").gte("data", `${segunda}T03:00:00Z`).lt("data", `${proxima}T03:00:00Z`).order("data"),
+      db
+        .from("aulas")
+        .select("data, tema")
+        .or(filtro)
+        .eq("status", "agendada")
+        .gte("data", `${segunda}T03:00:00Z`)
+        .lt("data", `${proxima}T03:00:00Z`)
+        .order("data"),
       db.from("tarefas").select("id, texto, prazo").or(filtro).gte("prazo", segunda).lt("prazo", proxima).order("prazo"),
       db.from("tarefa_entregas").select("tarefa_id, concluida").eq("aluno_id", p.id),
     ]);
@@ -580,14 +620,120 @@ async function montar(tipo: string, dados: Record<string, string>, p: Pessoa): P
         intro: "Aqui está o que vem pela frente nesta semana.",
         blocos: [
           ...(aulas?.length
-            ? [{ rotulo: aulas.length === 1 ? "Aula" : "Aulas", texto: aulas.map((a) => `<b>${esc(diaExtenso(a.data!))}, ${esc(hora(a.data!))}</b> · ${esc(a.tema)}`).join("<br>") }]
+            ? [
+                {
+                  rotulo: aulas.length === 1 ? "Aula" : "Aulas",
+                  texto: aulas.map((a) => `<b>${esc(diaExtenso(a.data!))}, ${esc(hora(a.data!))}</b> · ${esc(a.tema)}`).join("<br>"),
+                },
+              ]
             : []),
           ...(pendentes.length
-            ? [{ rotulo: "Tarefas", texto: pendentes.map((t) => `${esc(t.texto)}${t.prazo ? ` <span style="color:#7a8190">(até ${esc(prazoTexto(t.prazo))})</span>` : ""}`).join("<br>") }]
+            ? [
+                {
+                  rotulo: "Tarefas",
+                  texto: pendentes
+                    .map((t) => `${esc(t.texto)}${t.prazo ? ` <span style="color:#7a8190">(até ${esc(prazoTexto(t.prazo))})</span>` : ""}`)
+                    .join("<br>"),
+                },
+              ]
             : []),
         ],
         botao: { texto: "Abrir meu Plano", url: `${APP}/aluno/plano` },
         rodape: rodapeAluno,
+      }),
+    };
+  }
+
+  if (tipo === "avaliacao_baixa") {
+    const { data: a } = await db
+      .from("avaliacoes_aula")
+      .select("nota, comentario, mostrar_professor, professor_id, aluno:profiles!avaliacoes_aula_aluno_id_fkey(nome, email), aula:aulas(tema, data)")
+      .eq("id", dados.avaliacao_id)
+      .maybeSingle();
+    if (!a || a.nota === null) return null;
+    const aluno = (Array.isArray(a.aluno) ? a.aluno[0] : a.aluno) as { nome: string | null; email: string } | null;
+    const aula = (Array.isArray(a.aula) ? a.aula[0] : a.aula) as { tema: string; data: string | null } | null;
+    const { data: prof } = a.professor_id ? await db.from("profiles").select("nome, email").eq("id", a.professor_id).maybeSingle() : { data: null };
+    const quemAluno = aluno?.nome || aluno?.email || "Um aluno";
+    return {
+      assunto: `Avaliação baixa: nota ${a.nota} de ${primeiro(quemAluno) || quemAluno}`,
+      html: modelo({
+        sobretitulo: "Avaliação da aula",
+        titulo: `Nota ${a.nota} · ${ROTULO_NOTA[a.nota]}`,
+        intro: `${ola}${esc(quemAluno)} avaliou a aula${aula ? ` «${esc(aula.tema)}»${aula.data ? ` de ${esc(fmt({ day: "numeric", month: "long" }).format(new Date(aula.data)))}` : ""}` : ""}${prof ? `, com ${esc(prof.nome || prof.email)}` : ""}.`,
+        blocos: [
+          ...(a.comentario ? [{ rotulo: "Comentário", texto: esc(a.comentario).replace(/\n/g, "<br>") }] : []),
+          { texto: a.mostrar_professor ? "O aluno liberou esta avaliação para o professor." : "O professor não vê esta avaliação: o aluno não liberou." },
+        ],
+        botao: { texto: "Ver avaliações", url: `${APP}/admin/avaliacoes` },
+        rodape: rodapeEquipe,
+      }),
+    };
+  }
+
+  if (tipo === "avaliacoes_mes") {
+    const [ano, mes] = dados.mes.split("-").map(Number);
+    const inicio = new Date(Date.UTC(ano, mes - 1, 1, 3)).toISOString();
+    const fim = new Date(Date.UTC(ano, mes, 1, 3)).toISOString();
+    const { data: lista } = await db
+      .from("avaliacoes_aula")
+      .select("nota, comentario, professor_id, criado_em, aluno:profiles!avaliacoes_aula_aluno_id_fkey(nome, email)")
+      .not("nota", "is", null)
+      .gte("criado_em", inicio)
+      .lt("criado_em", fim)
+      .order("criado_em");
+    type L = {
+      nota: number;
+      comentario: string | null;
+      professor_id: string | null;
+      aluno: { nome: string | null; email: string } | { nome: string | null; email: string }[] | null;
+    };
+    const avs = (lista ?? []) as unknown as L[];
+    if (!avs.length) return null;
+    const ids = [...new Set(avs.map((a) => a.professor_id).filter(Boolean))] as string[];
+    const { data: profs } = ids.length ? await db.from("profiles").select("id, nome, email").in("id", ids) : { data: [] };
+    const nomeProf = new Map((profs ?? []).map((x) => [x.id, x.nome || x.email]));
+    const media = (ns: number[]) => (ns.reduce((t, x) => t + x, 0) / ns.length).toFixed(1).replace(".", ",");
+    const porProf = new Map<string, number[]>();
+    avs.forEach((a) => porProf.set(a.professor_id ?? "", [...(porProf.get(a.professor_id ?? "") ?? []), a.nota]));
+    const nomeAluno = (a: L) => {
+      const x = Array.isArray(a.aluno) ? a.aluno[0] : a.aluno;
+      return x?.nome || x?.email || "Aluno";
+    };
+    const comentarios = avs.filter((a) => a.comentario);
+    const baixas = avs.filter((a) => a.nota <= 2).length;
+    const nomeMes = MESES[mes - 1];
+    return {
+      assunto: `Avaliações de ${nomeMes}: média ${media(avs.map((a) => a.nota))} (${avs.length})`,
+      html: modelo({
+        sobretitulo: "Resumo do mês",
+        titulo: `Avaliações das aulas · ${nomeMes}`,
+        intro: `${ola}${avs.length} ${avs.length === 1 ? "avaliação chegou" : "avaliações chegaram"} em ${nomeMes}, com média <b>${media(avs.map((a) => a.nota))}</b> de 5${baixas ? ` · ${baixas} com nota 1 ou 2` : ""}.`,
+        blocos: [
+          {
+            rotulo: "Por professor",
+            texto: [...porProf.entries()]
+              .map(
+                ([id, ns]) =>
+                  `${esc(nomeProf.get(id) ?? "Sem professor")} · média <b>${media(ns)}</b> · ${ns.length} ${ns.length === 1 ? "avaliação" : "avaliações"}`,
+              )
+              .join("<br>"),
+          },
+          ...(comentarios.length
+            ? [
+                {
+                  rotulo: "Comentários",
+                  texto:
+                    comentarios
+                      .slice(0, 15)
+                      .map((a) => `<b>${a.nota}</b> · ${esc(primeiro(nomeAluno(a)) || nomeAluno(a))}: ${esc(a.comentario)}`)
+                      .join("<br><br>") + (comentarios.length > 15 ? `<br><br>e mais ${comentarios.length - 15} na plataforma.` : ""),
+                },
+              ]
+            : []),
+        ],
+        botao: { texto: "Ver todas", url: `${APP}/admin/avaliacoes` },
+        rodape: rodapeEquipe,
       }),
     };
   }
@@ -601,7 +747,15 @@ async function montar(tipo: string, dados: Record<string, string>, p: Pessoa): P
       .gte("data", `${somarDias(hoje, -14)}T03:00:00Z`)
       .lt("data", `${somarDias(hoje, 1)}T03:00:00Z`)
       .order("data");
-    type A = { data: string; tema: string; status: string; aluno_id: string | null; turma_id: string | null; profiles: { nome: string; professor_id: string | null } | null; turmas: { nome: string; professor_id: string | null } | null };
+    type A = {
+      data: string;
+      tema: string;
+      status: string;
+      aluno_id: string | null;
+      turma_id: string | null;
+      profiles: { nome: string; professor_id: string | null } | null;
+      turmas: { nome: string; professor_id: string | null } | null;
+    };
     // A admin vê tudo; o professor, só as aulas dos alunos e grupos dele.
     const minhas = ((aulas ?? []) as unknown as A[]).filter((a) => {
       const prof = a.aluno_id ? a.profiles?.professor_id : a.turmas?.professor_id;
@@ -630,12 +784,26 @@ async function montar(tipo: string, dados: Record<string, string>, p: Pessoa): P
         sobretitulo: "Seu dia na Tu Prof",
         titulo: `Bom dia${nome ? `, ${nome}` : ""}`,
         blocos: [
-          ...(deHoje.length ? [{ rotulo: "Aulas de hoje", texto: deHoje.map((a) => `<b>${esc(hora(a.data))}</b> · ${esc(quem(a))} · ${esc(a.tema)}`).join("<br>") }] : []),
+          ...(deHoje.length
+            ? [{ rotulo: "Aulas de hoje", texto: deHoje.map((a) => `<b>${esc(hora(a.data))}</b> · ${esc(quem(a))} · ${esc(a.tema)}`).join("<br>") }]
+            : []),
           ...(semRegistro.length
-            ? [{ rotulo: "Já passaram e faltam registrar", texto: semRegistro.map((a) => `${esc(fmt({ day: "2-digit", month: "2-digit" }).format(new Date(a.data)))} · ${esc(quem(a))} · ${esc(a.tema)}`).join("<br>") }]
+            ? [
+                {
+                  rotulo: "Já passaram e faltam registrar",
+                  texto: semRegistro
+                    .map((a) => `${esc(fmt({ day: "2-digit", month: "2-digit" }).format(new Date(a.data)))} · ${esc(quem(a))} · ${esc(a.tema)}`)
+                    .join("<br>"),
+                },
+              ]
             : []),
           ...(minhasMissoes.length
-            ? [{ rotulo: "Missões para comentar", texto: `<b>${minhasMissoes.length}</b> ${minhasMissoes.length === 1 ? "entrega espera" : "entregas esperam"} o seu comentário${atrasadas ? ` · ${atrasadas} há mais de 2 dias` : ""}. <a href="${APP}/admin/missoes">Abrir a fila</a>` }]
+            ? [
+                {
+                  rotulo: "Missões para comentar",
+                  texto: `<b>${minhasMissoes.length}</b> ${minhasMissoes.length === 1 ? "entrega espera" : "entregas esperam"} o seu comentário${atrasadas ? ` · ${atrasadas} há mais de 2 dias` : ""}. <a href="${APP}/admin/missoes">Abrir a fila</a>`,
+                },
+              ]
             : []),
         ],
         botao: { texto: "Abrir o painel", url: `${APP}/admin` },
@@ -664,7 +832,8 @@ async function agendar() {
     for (const d of await destinos(a.aluno_id, a.turma_id)) {
       // Com prévia: um e-mail 48h antes com a prévia (no lugar do lembrete da véspera).
       if (a.previa && falta > 3 * H) linhas.push({ tipo: "aula_previa", destinatario: d, dados: { aula_id: a.id }, chave: `aula48:${a.id}:${d}:${t}` });
-      if (!a.previa && falta > 3 * H && falta <= 24 * H) linhas.push({ tipo: "aula_vespera", destinatario: d, dados: { aula_id: a.id }, chave: `aula24:${a.id}:${d}:${t}` });
+      if (!a.previa && falta > 3 * H && falta <= 24 * H)
+        linhas.push({ tipo: "aula_vespera", destinatario: d, dados: { aula_id: a.id }, chave: `aula24:${a.id}:${d}:${t}` });
       if (falta <= 70 * 60 * 1000) linhas.push({ tipo: "aula_1h", destinatario: d, dados: { aula_id: a.id }, chave: `aula1h:${a.id}:${d}:${t}` });
     }
   }
@@ -687,6 +856,13 @@ async function agendar() {
       if (p.role === "aluno" && segunda) linhas.push({ tipo: "semana", destinatario: p.id, dados: { dia: hoje }, chave: `semana:${p.id}:${hoje}` });
       if (p.role !== "aluno") linhas.push({ tipo: "diario", destinatario: p.id, dados: { dia: hoje }, chave: `diario:${p.id}:${hoje}` });
     }
+  }
+
+  // Dia 1º de manhã: resumo das avaliações do mês anterior para a administração.
+  if (h >= 7 && h < 12 && hoje.endsWith("-01")) {
+    const mes = somarDias(hoje, -1).slice(0, 7);
+    const { data: admins } = await db.from("profiles").select("id").eq("role", "admin");
+    for (const a of admins ?? []) linhas.push({ tipo: "avaliacoes_mes", destinatario: a.id, dados: { mes }, chave: `avmes:${a.id}:${mes}` });
   }
 
   if (linhas.length) await db.from("avisos_fila").upsert(linhas, { onConflict: "chave", ignoreDuplicates: true });
@@ -751,7 +927,10 @@ async function enviar() {
     try {
       email = await montar(item.tipo, (item.dados ?? {}) as Record<string, string>, p);
     } catch (e) {
-      await db.from("avisos_fila").update({ status: "erro", erro: String(e).slice(0, 300) }).eq("id", item.id);
+      await db
+        .from("avisos_fila")
+        .update({ status: "erro", erro: String(e).slice(0, 300) })
+        .eq("id", item.id);
       r.erros++;
       continue;
     }
@@ -777,7 +956,7 @@ async function enviar() {
         .update(
           tentativas >= 3
             ? { status: "erro", erro, tentativas, ...(item.tipo === "boas_vindas" ? { dados: {} } : {}) }
-            : { erro, tentativas, enviar_apos: new Date(Date.now() + 15 * 60 * 1000).toISOString() }
+            : { erro, tentativas, enviar_apos: new Date(Date.now() + 15 * 60 * 1000).toISOString() },
         )
         .eq("id", item.id);
       r.erros++;

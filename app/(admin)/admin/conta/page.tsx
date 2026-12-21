@@ -5,7 +5,7 @@ import SenhaForm from "@/components/senha-form";
 import SubmitButton from "@/components/submit-button";
 import AvisosPreferencias from "@/components/avisos-preferencias";
 import AbasConfig from "@/components/abas-config";
-import { AVISOS_EQUIPE } from "@/lib/avisos";
+import { AVISOS_ADMIN, AVISOS_EQUIPE } from "@/lib/avisos";
 import { salvarMinhaConta } from "./actions";
 
 const card = "bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-5 flex flex-col gap-4";
@@ -66,7 +66,7 @@ export default async function MinhaContaPage() {
 
       <section className={card}>
         <h2 className={h2}>Os seus avisos por e-mail</h2>
-        <AvisosPreferencias opcoes={AVISOS_EQUIPE} atuais={(eu.avisos ?? {}) as Record<string, unknown>} />
+        <AvisosPreferencias opcoes={eu.role === "admin" ? [...AVISOS_EQUIPE, ...AVISOS_ADMIN] : AVISOS_EQUIPE} atuais={(eu.avisos ?? {}) as Record<string, unknown>} />
       </section>
     </div>
   );

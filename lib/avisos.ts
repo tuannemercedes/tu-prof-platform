@@ -12,6 +12,15 @@ export const AVISOS_EQUIPE: OpcaoAviso[] = [
   { chave: "diario", titulo: "Resumo do dia", descricao: "De manhã: aulas do dia, aulas que faltam registrar e Missões para comentar." },
 ];
 
+// Só para a administração da escola.
+export const AVISOS_ADMIN: OpcaoAviso[] = [
+  {
+    chave: "avaliacoes",
+    titulo: "Avaliações das aulas",
+    descricao: "Na hora, quando chega uma nota 1 ou 2. E no dia 1º, o resumo do mês com médias e comentários.",
+  },
+];
+
 export const ROTULO_TIPO: Record<string, string> = {
   teste: "Teste",
   boas_vindas: "Boas-vindas",
@@ -25,4 +34,6 @@ export const ROTULO_TIPO: Record<string, string> = {
   semana: "Resumo da semana",
   entrega: "Entrega de aluno",
   diario: "Resumo do dia",
+  avaliacao_baixa: "Avaliação baixa",
+  avaliacoes_mes: "Avaliações do mês",
 };
