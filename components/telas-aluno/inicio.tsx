@@ -10,6 +10,8 @@ import { abertoNoPortal, getAcessoPortal } from "@/lib/portal-acesso";
 import { getLiberados, liberado, nomeDoProfessor, rota, type Visao, filtroAulas } from "@/lib/visao";
 import TarefaItem from "@/components/tarefa-item";
 import PesquisaCartao from "@/components/pesquisa-cartao";
+import AvaliacaoCartao from "@/components/avaliacao-cartao";
+import { avaliacaoPendente } from "@/lib/avaliacoes";
 import AvisoRenovacao from "@/components/aviso-renovacao";
 import { MESES_CONSULTA } from "@/lib/portal-acesso";
 import ClubeCartao from "@/components/clube-cartao";
@@ -119,6 +121,8 @@ export default async function TelaInicio({ v }: { v: Visao }) {
   const respondeu = (q: (typeof candidatas)[number]) => (q.pesquisa_respostas ?? []).some((r: { aluno_id: string }) => r.aluno_id === v.alunoId);
   const escolhida = candidatas.find((q) => !respondeu(q)) ?? candidatas[0] ?? null;
   const pesquisa = escolhida ? { ...escolhida, respondida: respondeu(escolhida) } : null;
+  // Avaliação da última aula individual, de vez em quando (não aparece junto com a pesquisa da empresa).
+  const avaliacao = pesquisa ? null : await avaliacaoPendente(supabase, v.alunoId, idioma);
 
   // Club Tu Prof: o próximo encontro do idioma em que a pessoa está.
   let clube: { id: string; tema: string; quando: string; vou: boolean | null; aberta: boolean; prazo: string } | null = null;
@@ -308,7 +312,7 @@ export default async function TelaInicio({ v }: { v: Visao }) {
           </section>
         )}
 
-        {(recado || clube || pesquisa) && (
+        {(recado || clube || pesquisa || avaliacao) && (
           <section className="pt-7 flex flex-col gap-3 lg:col-span-2">
             {recado && (
               <div className="bg-[var(--warning-bg)] rounded-2xl p-[18px] flex flex-col gap-2">
@@ -319,6 +323,7 @@ export default async function TelaInicio({ v }: { v: Visao }) {
                 {nomeProfessor && <span className="text-[13px] text-[var(--text-secondary)]">{nomeProfessor}</span>}
               </div>
             )}
+            {avaliacao && <AvaliacaoCartao aulaId={avaliacao.aulaId} tema={avaliacao.tema} quando={quandoCompleto(avaliacao.data)} previa={v.previa} />}
             {pesquisa && <PesquisaCartao id={pesquisa.id} titulo={pesquisa.titulo} previa={v.previa} respondida={pesquisa.respondida} />}
             {clube && (
               <ClubeCartao
