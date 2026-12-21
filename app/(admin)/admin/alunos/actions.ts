@@ -16,7 +16,9 @@ export async function addAluno(formData: FormData) {
   // Usa a chave de serviço (cria login): só a admin pode chamar.
   await requireAdmin();
 
-  const email = String(formData.get("email") || "").trim().toLowerCase();
+  const email = String(formData.get("email") || "")
+    .trim()
+    .toLowerCase();
   const nome = String(formData.get("nome") || "").trim();
   const papel = lerPapel(formData.get("papel"));
   const professorId = String(formData.get("professor_id") || "") || null;
@@ -48,11 +50,7 @@ export async function addAluno(formData: FormData) {
   if (!pessoaId) return { error: "Não foi possível criar a pessoa." };
 
   const supabase = await createClient();
-  const { data: atual } = await supabase
-    .from("profiles")
-    .select("role")
-    .eq("id", pessoaId)
-    .single();
+  const { data: atual } = await supabase.from("profiles").select("role").eq("id", pessoaId).single();
 
   // Nunca rebaixa uma conta de admin que já exista com esse e-mail.
   if (atual?.role === "admin") {
@@ -71,9 +69,7 @@ export async function addAluno(formData: FormData) {
     .eq("id", pessoaId);
 
   if (papel === "aluno" && turmaIds.length) {
-    await supabase
-      .from("turma_membros")
-      .upsert(turmaIds.map((turma_id) => ({ turma_id, aluno_id: pessoaId })));
+    await supabase.from("turma_membros").upsert(turmaIds.map((turma_id) => ({ turma_id, aluno_id: pessoaId })));
   }
 
   // E-mail de boas-vindas com link, login e senha (só para conta nova).
@@ -111,7 +107,9 @@ export async function liberarAlunos(formData: FormData) {
 export async function alterarEmail(formData: FormData) {
   await requireAdmin();
   const id = String(formData.get("aluno_id") || "");
-  const email = String(formData.get("email") || "").trim().toLowerCase();
+  const email = String(formData.get("email") || "")
+    .trim()
+    .toLowerCase();
   if (!id || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return;
   const admin = createAdminClient();
   const { error } = await admin.auth.admin.updateUserById(id, { email, email_confirm: true });
@@ -135,6 +133,7 @@ export async function resetAlunoPassword(alunoId: string) {
 }
 
 export async function updateAlunoTurmas(formData: FormData) {
+  await requireAdmin();
   const alunoId = String(formData.get("aluno_id") || "");
   const turmaIds = formData.getAll("turmas").map(String);
   const professorId = String(formData.get("professor_id") || "") || null;
@@ -145,9 +144,7 @@ export async function updateAlunoTurmas(formData: FormData) {
   await supabase.from("turma_membros").delete().eq("aluno_id", alunoId);
 
   if (turmaIds.length) {
-    await supabase
-      .from("turma_membros")
-      .insert(turmaIds.map((turma_id) => ({ turma_id, aluno_id: alunoId })));
+    await supabase.from("turma_membros").insert(turmaIds.map((turma_id) => ({ turma_id, aluno_id: alunoId })));
   }
 
   revalidatePath("/admin/alunos");
