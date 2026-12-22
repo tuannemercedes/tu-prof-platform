@@ -3,46 +3,32 @@ import { getTarefasDoAluno } from "@/lib/tarefas";
 
 export type Novidade = {
   id: string;
-  tipo: "material" | "clube" | "planner" | "correcao" | "aula" | "tarefa" | "missao";
+  tipo: "material" | "clube" | "planner" | "correcao" | "aula" | "tarefa" | "missao" | "recado";
   titulo: string;
   href: string;
   criadoEm: string;
 };
 
-export async function getNovidadesParaAluno(
-  supabase: Awaited<ReturnType<typeof createClient>>,
-  alunoId: string,
-  desde: string
-): Promise<Novidade[]> {
-  const [
-    { data: turmaMembros },
-    { data: materiaisRows },
-    { data: clubeConfig },
-    { data: clubeTemas },
-    { data: plannerRows },
-    { data: correcoes },
-  ] = await Promise.all([
-    supabase.from("turma_membros").select("turma_id").eq("aluno_id", alunoId),
-    supabase
-      .from("materiais")
-      .select(
-        "id, titulo, materia_id, created_at, visivel_todos, material_turmas(turma_id), material_alunos(aluno_id)"
-      )
-      .gt("created_at", desde),
-    supabase.from("clube_config").select("visivel_todos").eq("id", 1).maybeSingle(),
-    supabase.from("clube_temas").select("id, tema, created_at").gt("created_at", desde),
-    supabase
-      .from("planner_itens")
-      .select(
-        "id, texto, created_at, planner_dias!inner(planner_id, planners!inner(visivel_todos, planner_turmas(turma_id), planner_alunos(aluno_id)))"
-      )
-      .gt("created_at", desde),
-    supabase
-      .from("missao_entregas")
-      .select("id, comentario_em, comentario_nome, material_id, materiais(titulo, materia_id)")
-      .eq("aluno_id", alunoId)
-      .gt("comentario_em", desde),
-  ]);
+export async function getNovidadesParaAluno(supabase: Awaited<ReturnType<typeof createClient>>, alunoId: string, desde: string): Promise<Novidade[]> {
+  const [{ data: turmaMembros }, { data: materiaisRows }, { data: clubeConfig }, { data: clubeTemas }, { data: plannerRows }, { data: correcoes }] =
+    await Promise.all([
+      supabase.from("turma_membros").select("turma_id").eq("aluno_id", alunoId),
+      supabase
+        .from("materiais")
+        .select("id, titulo, materia_id, created_at, visivel_todos, material_turmas(turma_id), material_alunos(aluno_id)")
+        .gt("created_at", desde),
+      supabase.from("clube_config").select("visivel_todos").eq("id", 1).maybeSingle(),
+      supabase.from("clube_temas").select("id, tema, created_at").gt("created_at", desde),
+      supabase
+        .from("planner_itens")
+        .select("id, texto, created_at, planner_dias!inner(planner_id, planners!inner(visivel_todos, planner_turmas(turma_id), planner_alunos(aluno_id)))")
+        .gt("created_at", desde),
+      supabase
+        .from("missao_entregas")
+        .select("id, comentario_em, comentario_nome, material_id, materiais(titulo, materia_id)")
+        .eq("aluno_id", alunoId)
+        .gt("comentario_em", desde),
+    ]);
 
   const turmaIds = new Set((turmaMembros ?? []).map((t) => t.turma_id));
   const novidades: Novidade[] = [];
@@ -57,10 +43,7 @@ export async function getNovidadesParaAluno(
     material_alunos: { aluno_id: string }[];
   };
   ((materiaisRows ?? []) as unknown as MatRow[]).forEach((m) => {
-    const acessivel =
-      m.visivel_todos ||
-      m.material_turmas.some((mt) => turmaIds.has(mt.turma_id)) ||
-      m.material_alunos.some((ma) => ma.aluno_id === alunoId);
+    const acessivel = m.visivel_todos || m.material_turmas.some((mt) => turmaIds.has(mt.turma_id)) || m.material_alunos.some((ma) => ma.aluno_id === alunoId);
     if (acessivel) {
       novidades.push({
         id: m.id,
@@ -78,17 +61,28 @@ export async function getNovidadesParaAluno(
       supabase.from("clube_turmas").select("turma_id"),
       supabase.from("clube_alunos").select("aluno_id").eq("aluno_id", alunoId),
     ]);
-    temClube =
-      (clubeTurmas ?? []).some((ct) => turmaIds.has(ct.turma_id)) || (clubeAlunos ?? []).length > 0;
+    temClube = (clubeTurmas ?? []).some((ct) => turmaIds.has(ct.turma_id)) || (clubeAlunos ?? []).length > 0;
   }
   if (temClube) {
     // Vários temas publicados de uma vez viram um aviso só.
     const novos = clubeTemas ?? [];
     if (novos.length === 1) {
-      novidades.push({ id: novos[0].id, tipo: "clube", titulo: `Novo tema no Club Tu Prof: ${novos[0].tema}`, href: "/aluno/clube", criadoEm: novos[0].created_at });
+      novidades.push({
+        id: novos[0].id,
+        tipo: "clube",
+        titulo: `Novo tema no Club Tu Prof: ${novos[0].tema}`,
+        href: "/aluno/clube",
+        criadoEm: novos[0].created_at,
+      });
     } else if (novos.length > 1) {
       const ultimo = novos.reduce((a, b) => (a.created_at > b.created_at ? a : b));
-      novidades.push({ id: ultimo.id, tipo: "clube", titulo: `${novos.length} novos temas no Club Tu Prof`, href: "/aluno/clube", criadoEm: ultimo.created_at });
+      novidades.push({
+        id: ultimo.id,
+        tipo: "clube",
+        titulo: `${novos.length} novos temas no Club Tu Prof`,
+        href: "/aluno/clube",
+        criadoEm: ultimo.created_at,
+      });
     }
   }
 
@@ -109,9 +103,7 @@ export async function getNovidadesParaAluno(
     const planner = p.planner_dias?.planners;
     if (!planner) return;
     const acessivel =
-      planner.visivel_todos ||
-      planner.planner_turmas.some((pt) => turmaIds.has(pt.turma_id)) ||
-      planner.planner_alunos.some((pa) => pa.aluno_id === alunoId);
+      planner.visivel_todos || planner.planner_turmas.some((pt) => turmaIds.has(pt.turma_id)) || planner.planner_alunos.some((pa) => pa.aluno_id === alunoId);
     if (acessivel) {
       novidades.push({
         id: p.id,
@@ -123,7 +115,13 @@ export async function getNovidadesParaAluno(
     }
   });
 
-  type CorrRow = { id: string; comentario_em: string; comentario_nome: string | null; material_id: string; materiais: { titulo: string; materia_id: string } | null };
+  type CorrRow = {
+    id: string;
+    comentario_em: string;
+    comentario_nome: string | null;
+    material_id: string;
+    materiais: { titulo: string; materia_id: string } | null;
+  };
   ((correcoes ?? []) as unknown as CorrRow[]).forEach((c) => {
     if (!c.materiais) return;
     novidades.push({
@@ -134,6 +132,24 @@ export async function getNovidadesParaAluno(
       criadoEm: c.comentario_em,
     });
   });
+
+  // Respostas da equipe nos Recados que o aluno ainda não leu: uma linha só.
+  const { data: recados } = await supabase
+    .from("recados")
+    .select("id, autor_nome, criado_em")
+    .eq("aluno_id", alunoId)
+    .neq("autor_id", alunoId)
+    .is("lido_em", null)
+    .order("criado_em", { ascending: false });
+  if (recados?.length) {
+    novidades.push({
+      id: recados[0].id,
+      tipo: "recado",
+      titulo: `${recados[0].autor_nome || "A equipe"} respondeu nos Recados${recados.length > 1 ? ` (${recados.length} mensagens)` : ""}`,
+      href: "/aluno/recados",
+      criadoEm: recados[0].criado_em,
+    });
+  }
 
   return novidades.sort((a, b) => (a.criadoEm < b.criadoEm ? 1 : -1));
 }

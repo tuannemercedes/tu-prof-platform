@@ -110,6 +110,8 @@ const PREF: Record<string, string | null> = {
   diario: "diario",
   avaliacao_baixa: "avaliacoes",
   avaliacoes_mes: "avaliacoes",
+  recado_aluno: "recados",
+  recado_equipe: "recados",
 };
 
 const ROTULO_NOTA = ["", "Fraca", "Regular", "Boa", "Muito boa", "Excelente"];
@@ -734,6 +736,32 @@ async function montar(tipo: string, dados: Record<string, string>, p: Pessoa): P
         ],
         botao: { texto: "Ver todas", url: `${APP}/admin/avaliacoes` },
         rodape: rodapeEquipe,
+      }),
+    };
+  }
+
+  if (tipo === "recado_aluno" || tipo === "recado_equipe") {
+    // As mensagens do outro lado que a pessoa ainda não leu (se já leu na plataforma, não manda e-mail).
+    const doAluno = tipo === "recado_aluno";
+    let q = db.from("recados").select("texto, autor_nome, criado_em").eq("aluno_id", dados.aluno_id).is("lido_em", null);
+    q = doAluno ? q.eq("autor_id", dados.aluno_id) : q.neq("autor_id", dados.aluno_id);
+    const { data: novas } = await q.order("criado_em").limit(10);
+    if (!novas?.length) return null;
+    const { data: aluno } = await db.from("profiles").select("nome, email").eq("id", dados.aluno_id).maybeSingle();
+    const nomeAluno = aluno?.nome || aluno?.email || "Um aluno";
+    const quem = doAluno ? nomeAluno : novas[novas.length - 1].autor_nome || "A equipe Tu Prof";
+    return {
+      assunto: doAluno ? `Recado de ${primeiro(nomeAluno) || nomeAluno}` : `${quem} respondeu o seu recado`,
+      html: modelo({
+        sobretitulo: "Recados",
+        titulo: doAluno ? `${nomeAluno} mandou ${novas.length === 1 ? "um recado" : `${novas.length} recados`}` : `${quem} respondeu`,
+        intro: doAluno ? `${ola}responda pela plataforma, em até 24 horas em dias úteis.` : `${ola}a resposta está nos Recados da plataforma.`,
+        blocos: novas.map((r) => ({
+          rotulo: `${doAluno ? primeiro(nomeAluno) : r.autor_nome || "Tu Prof"} · ${fmt({ day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }).format(new Date(r.criado_em))}`,
+          texto: esc(r.texto).replace(/\n/g, "<br>"),
+        })),
+        botao: doAluno ? { texto: "Responder", url: `${APP}/admin/recados/${dados.aluno_id}` } : { texto: "Abrir os Recados", url: `${APP}/aluno/recados` },
+        rodape: doAluno ? rodapeEquipe : rodapeAluno,
       }),
     };
   }
