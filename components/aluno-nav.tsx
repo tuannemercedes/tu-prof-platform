@@ -142,7 +142,7 @@ function LinksExtras({ appUrl, appLabel, contatoUrl, contatoLabel }: Omit<Props,
           rel="noopener noreferrer"
           className="botao-extra block text-center rounded-xl border border-current text-sm font-semibold px-3 py-2.5 opacity-90 hover:opacity-100"
         >
-          {contatoLabel || "Fale com a sua professora"} ↗
+          {contatoLabel || "Fale com a coordenação"} ↗
         </a>
       )}
     </>
