@@ -394,6 +394,9 @@ export default async function FichaAlunoPage({
           >
             Relatório do mês
           </Link>
+          <Link href={`/admin/recados/${id}`} className="h-11 px-[18px] rounded-xl border border-[var(--border-strong)] font-semibold text-sm flex items-center">
+            Recados
+          </Link>
           <Link href={`/previa/${id}`} className="h-11 px-[18px] rounded-xl border border-[var(--accent)] font-semibold text-sm flex items-center gap-2">
             <svg
               width="18"

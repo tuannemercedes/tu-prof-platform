@@ -55,6 +55,12 @@ const ICONES: Record<string, React.ReactNode> = {
       <path d="M9 11h.01M12.5 11h.01M16 11h.01" />
     </>
   ),
+  recados: (
+    <>
+      <rect x="3" y="5" width="18" height="14" rx="2" />
+      <path d="M3 7l9 6 9-6" />
+    </>
+  ),
   evolucao: <path d="M4 20V10M10 20V4M16 20v-7M22 20H2" />,
   cartas: (
     <>
@@ -65,7 +71,8 @@ const ICONES: Record<string, React.ReactNode> = {
 };
 
 // Caminhos relativos à base ("/aluno" para o aluno, "/previa/<id>" na prévia da equipe).
-const ITENS: { chave: string; caminho: string; label: string; ativo: (p: string) => boolean; soComClube?: boolean }[] = [
+// soNaLateral: no celular fica no menu «Mais» (a barra de baixo tem 6 lugares).
+const ITENS: { chave: string; caminho: string; label: string; ativo: (p: string) => boolean; soComClube?: boolean; soNaLateral?: boolean }[] = [
   { chave: "inicio", caminho: "", label: "Início", ativo: (p: string) => p === "" },
   {
     chave: "trilha",
@@ -94,6 +101,7 @@ const ITENS: { chave: string; caminho: string; label: string; ativo: (p: string)
     label: "Evolução",
     ativo: (p: string) => p.startsWith("/evolucao") || p.startsWith("/perfil") || p.startsWith("/relatorios"),
   },
+  { chave: "recados", caminho: "/recados", label: "Recados", ativo: (p: string) => p.startsWith("/recados"), soNaLateral: true },
 ];
 
 function Icone({ nome, ativo }: { nome: string; ativo: boolean }) {
@@ -275,6 +283,9 @@ export default function AlunoNav({ nome, novidades = [], pendencias = [], idioma
                 Club Tu Prof
               </Link>
             )}
+            <Link href={href("/recados")} className="block text-center rounded-xl border border-current text-sm font-semibold px-3 py-2.5">
+              Recados
+            </Link>
             <LinksExtras {...extras} />
             <Link href={previa ? "#" : "/aluno/perfil"} className="block text-sm py-2">
               Meu perfil
@@ -291,7 +302,7 @@ export default function AlunoNav({ nome, novidades = [], pendencias = [], idioma
         aria-label="Menu principal"
         className="sm:hidden fixed bottom-0 inset-x-0 z-30 grid grid-cols-6 bg-[var(--surface)] border-t border-[var(--border)] pb-[env(safe-area-inset-bottom)]"
       >
-        {ITENS.filter((item) => !item.soComClube).map((item) => {
+        {ITENS.filter((item) => !item.soComClube && !item.soNaLateral).map((item) => {
           const ativo = item.ativo(relativo);
           return (
             <Link

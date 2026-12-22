@@ -46,13 +46,55 @@ export async function getAvisosEquipe(supabase: Supa, eu: { id: string; role: st
   type ComNome = { profiles: { nome: string | null } | null };
   const pendencias: AvisoEquipe[] = [];
   if (missoes)
-    pendencias.push({ id: "missoes", titulo: `${missoes} ${missoes === 1 ? "missão esperando" : "missões esperando"} seu comentário`, href: "/admin/missoes", criadoEm: "" });
+    pendencias.push({
+      id: "missoes",
+      titulo: `${missoes} ${missoes === 1 ? "missão esperando" : "missões esperando"} seu comentário`,
+      href: "/admin/missoes",
+      criadoEm: "",
+    });
   ((remarcar ?? []) as unknown as ({ id: string; aluno_id: string; criado_em: string } & ComNome)[]).forEach((p) =>
-    pendencias.push({ id: p.id, titulo: `${primeiro(p.profiles?.nome)} pediu para remarcar uma aula`, href: `/admin/alunos/${p.aluno_id}`, criadoEm: p.criado_em })
+    pendencias.push({
+      id: p.id,
+      titulo: `${primeiro(p.profiles?.nome)} pediu para remarcar uma aula`,
+      href: `/admin/alunos/${p.aluno_id}`,
+      criadoEm: p.criado_em,
+    }),
   );
   ((exclusoes ?? []) as unknown as ({ id: string; aluno_id: string; criado_em: string } & ComNome)[]).forEach((p) =>
-    pendencias.push({ id: p.id, titulo: `${primeiro(p.profiles?.nome)} pediu a exclusão da conta`, href: `/admin/alunos/${p.aluno_id}`, criadoEm: p.criado_em })
+    pendencias.push({
+      id: p.id,
+      titulo: `${primeiro(p.profiles?.nome)} pediu a exclusão da conta`,
+      href: `/admin/alunos/${p.aluno_id}`,
+      criadoEm: p.criado_em,
+    }),
   );
+
+  // Recados esperando resposta (a última mensagem da conversa é do aluno).
+  // Professor: os dele (RLS). Fundadora: os dos alunos sem professor ou dela, e qualquer um parado há mais de 24 h.
+  {
+    const { data: recados } = await supabase
+      .from("recados")
+      .select("aluno_id, autor_id, criado_em, aluno:profiles!recados_aluno_id_fkey(nome, professor_id)")
+      .gt("criado_em", new Date(Date.now() - 60 * 864e5).toISOString())
+      .order("criado_em", { ascending: false })
+      .limit(400);
+    type R = { aluno_id: string; autor_id: string; criado_em: string; aluno: { nome: string | null; professor_id: string | null } | null };
+    const vistos = new Set<string>();
+    ((recados ?? []) as unknown as R[]).forEach((r) => {
+      if (vistos.has(r.aluno_id)) return;
+      vistos.add(r.aluno_id);
+      if (r.autor_id !== r.aluno_id) return;
+      const meu = !admin || !r.aluno?.professor_id || r.aluno.professor_id === eu.id;
+      const parado = Date.now() - Date.parse(r.criado_em) > 24 * 36e5;
+      if (!meu && !parado) return;
+      pendencias.push({
+        id: `rec-${r.aluno_id}`,
+        titulo: `${primeiro(r.aluno?.nome)} mandou um recado${parado ? " (há mais de 24 h)" : ""}`,
+        href: `/admin/recados/${r.aluno_id}`,
+        criadoEm: r.criado_em,
+      });
+    });
+  }
 
   // Fim de plano (só a fundadora): pedidos de renovação e planos que terminam nos próximos 30 dias.
   if (admin) {
@@ -64,7 +106,12 @@ export async function getAvisosEquipe(supabase: Supa, eu: { id: string; role: st
       supabase.from("portal_acessos").select("aluno_id, fim, profiles(nome)").gte("fim", hoje).lte("fim", em30),
     ]);
     ((renovar ?? []) as unknown as ({ id: string; aluno_id: string; criado_em: string } & ComNome)[]).forEach((p) =>
-      pendencias.push({ id: `r-${p.id}`, titulo: `${primeiro(p.profiles?.nome)} quer renovar o plano`, href: `/admin/alunos/${p.aluno_id}`, criadoEm: p.criado_em })
+      pendencias.push({
+        id: `r-${p.id}`,
+        titulo: `${primeiro(p.profiles?.nome)} quer renovar o plano`,
+        href: `/admin/alunos/${p.aluno_id}`,
+        criadoEm: p.criado_em,
+      }),
     );
     const dataBR = (iso: string) => iso.split("-").reverse().slice(0, 2).join("/");
     const avisados = new Set<string>();
@@ -81,7 +128,12 @@ export async function getAvisosEquipe(supabase: Supa, eu: { id: string; role: st
     });
     ((portal ?? []) as unknown as ({ aluno_id: string; fim: string } & ComNome)[]).forEach((p) => {
       if (avisados.has(p.aluno_id)) return;
-      pendencias.push({ id: `fp-${p.aluno_id}`, titulo: `O Portal de ${primeiro(p.profiles?.nome)} termina em ${dataBR(p.fim)}`, href: `/admin/alunos/${p.aluno_id}`, criadoEm: "" });
+      pendencias.push({
+        id: `fp-${p.aluno_id}`,
+        titulo: `O Portal de ${primeiro(p.profiles?.nome)} termina em ${dataBR(p.fim)}`,
+        href: `/admin/alunos/${p.aluno_id}`,
+        criadoEm: "",
+      });
     });
   }
 
@@ -109,7 +161,12 @@ export async function getAvisosEquipe(supabase: Supa, eu: { id: string; role: st
   ((respostas ?? []) as unknown as { pesquisa_id: string; criado_em: string; pesquisas: { empresa_id: string; titulo: string } | null }[]).forEach((r) => {
     if (r.criado_em <= desde || !r.pesquisas) return;
     const a = porPesquisa.get(r.pesquisa_id);
-    porPesquisa.set(r.pesquisa_id, { n: (a?.n ?? 0) + 1, em: a?.em && a.em > r.criado_em ? a.em : r.criado_em, empresa: r.pesquisas.empresa_id, titulo: r.pesquisas.titulo });
+    porPesquisa.set(r.pesquisa_id, {
+      n: (a?.n ?? 0) + 1,
+      em: a?.em && a.em > r.criado_em ? a.em : r.criado_em,
+      empresa: r.pesquisas.empresa_id,
+      titulo: r.pesquisas.titulo,
+    });
   });
   porPesquisa.forEach((p, id) =>
     novidades.push({
@@ -117,7 +174,7 @@ export async function getAvisosEquipe(supabase: Supa, eu: { id: string; role: st
       titulo: `${p.n} ${p.n === 1 ? "nova resposta" : "novas respostas"} na pesquisa “${p.titulo}”`,
       href: `/admin/empresas/${p.empresa}?aba=pesquisa`,
       criadoEm: p.em,
-    })
+    }),
   );
   // Avaliações das aulas: uma linha só, com quantas chegaram desde a última vez que o sino foi aberto.
   // A RLS dá à fundadora todas e ao professor só as que o aluno liberou.
@@ -126,10 +183,16 @@ export async function getAvisosEquipe(supabase: Supa, eu: { id: string; role: st
     const n = avaliacoes.length;
     const baixas = avaliacoes.filter((a) => (a.nota as number) <= 2).length;
     novidades.push({
-      id: `av-${avaliacoes.map((a) => a.criado_em).sort().at(-1)}`,
+      id: `av-${avaliacoes
+        .map((a) => a.criado_em)
+        .sort()
+        .at(-1)}`,
       titulo: `${n} ${n === 1 ? "nova avaliação" : "novas avaliações"} de aula${baixas ? ` (${baixas} com nota baixa)` : ""}`,
       href: "/admin/avaliacoes",
-      criadoEm: avaliacoes.map((a) => a.criado_em as string).sort().at(-1)!,
+      criadoEm: avaliacoes
+        .map((a) => a.criado_em as string)
+        .sort()
+        .at(-1)!,
     });
   }
   novidades.sort((a, b) => (a.criadoEm < b.criadoEm ? 1 : -1));

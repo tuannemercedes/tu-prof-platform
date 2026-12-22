@@ -85,7 +85,7 @@ export default function NotificationBell({ novidades, pendencias = [] }: { novid
                       onClick={() => setAberto(false)}
                       className="block p-3 text-sm hover:bg-[var(--surface-3)]"
                     >
-                      <p className={n.tipo === "correcao" ? "font-semibold" : undefined}>{n.titulo}</p>
+                      <p className={n.tipo === "correcao" || n.tipo === "recado" ? "font-semibold" : undefined}>{n.titulo}</p>
                       <p className="text-xs text-[var(--text-faint)] mt-0.5">{tempoRelativo(n.criadoEm)}</p>
                     </Link>
                   </li>
