@@ -417,6 +417,16 @@ main textarea:focus-visible {
   .botao-ouro::after { display: none; }
 }
 
+/* Campos do login: o preenchimento automático do navegador não pinta de azul-claro */
+.campo-login:-webkit-autofill,
+.campo-login:-webkit-autofill:hover,
+.campo-login:-webkit-autofill:focus {
+  -webkit-text-fill-color: #fff;
+  caret-color: #fff;
+  -webkit-box-shadow: 0 0 0 1000px #18294a inset;
+  transition: background-color 9999s ease-out;
+}
+
 /* Cartão do login: borda de vidro com brilho dourado */
 .login-cartao {
   background: var(--vidro-borda);
