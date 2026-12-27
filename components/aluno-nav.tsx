@@ -26,6 +26,8 @@ type Props = {
   temClube?: boolean;
   foto?: string | null;
   nomeCompleto?: string;
+  // Mentorado: o Plano aparece como «Minha mentoria».
+  mentoria?: boolean;
 };
 
 const ICONES: Record<string, React.ReactNode> = {
@@ -122,7 +124,7 @@ function Icone({ nome, ativo }: { nome: string; ativo: boolean }) {
   );
 }
 
-function LinksExtras({ appUrl, appLabel, contatoUrl, contatoLabel }: Omit<Props, "nome" | "novidades" | "pendencias" | "idioma" | "base" | "previa" | "temClube" | "foto" | "nomeCompleto">) {
+function LinksExtras({ appUrl, appLabel, contatoUrl, contatoLabel }: Omit<Props, "nome" | "novidades" | "pendencias" | "idioma" | "base" | "previa" | "temClube" | "foto" | "nomeCompleto" | "mentoria">) {
   return (
     <>
       {appUrl && (
@@ -149,7 +151,7 @@ function LinksExtras({ appUrl, appLabel, contatoUrl, contatoLabel }: Omit<Props,
   );
 }
 
-export default function AlunoNav({ nome, novidades = [], pendencias = [], idioma: idiomaBase, base = "/aluno", previa = false, temClube = false, foto = null, nomeCompleto, ...extras }: Props) {
+export default function AlunoNav({ nome, novidades = [], pendencias = [], idioma: idiomaBase, base = "/aluno", previa = false, temClube = false, foto = null, nomeCompleto, mentoria = false, ...extras }: Props) {
   const pathname = usePathname();
   const pedido = useSearchParams().get("idioma");
   // Na prévia o idioma escolhido vem do endereço.
@@ -161,6 +163,7 @@ export default function AlunoNav({ nome, novidades = [], pendencias = [], idioma
   const q = previa ? `?idioma=${idioma.atual}` : "";
   const href = (caminho: string) => `${base}${caminho}${q}`;
   const [maisAberto, setMaisAberto] = useState(false);
+  const rotulo = (item: { chave: string; label: string }) => (item.chave === "plano" && mentoria ? "Minha mentoria" : item.label);
 
   return (
     <>
@@ -194,7 +197,7 @@ export default function AlunoNav({ nome, novidades = [], pendencias = [], idioma
                 key={item.chave}
                 href={href(item.caminho)}
                 aria-current={ativo ? "page" : undefined}
-                title={item.label}
+                title={rotulo(item)}
                 className={`barra-item flex items-center gap-3 h-11 px-3 rounded-xl text-[15px] transition-colors ${
                   ativo
                     ? "bg-[var(--navy-2)] text-white font-semibold"
@@ -202,7 +205,7 @@ export default function AlunoNav({ nome, novidades = [], pendencias = [], idioma
                 }`}
               >
                 <Icone nome={item.chave} ativo={ativo} />
-                <span className="barra-texto">{item.label}</span>
+                <span className="barra-texto">{rotulo(item)}</span>
               </Link>
             );
           })}
@@ -314,7 +317,7 @@ export default function AlunoNav({ nome, novidades = [], pendencias = [], idioma
               }`}
             >
               <Icone nome={item.chave} ativo={ativo} />
-              {item.label}
+              {item.chave === "plano" && mentoria ? "Mentoria" : item.label}
             </Link>
           );
         })}

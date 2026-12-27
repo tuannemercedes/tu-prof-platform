@@ -39,7 +39,10 @@ import {
   resolverPedidoConta,
   resolverPedidoRenovacao,
   salvarNotaInterna,
+  salvarGravacao,
 } from "./actions";
+import { CicloMentoriaAdmin, EnviosDoAlunoAdmin } from "@/components/mentoria-admin";
+import { ehMentorado } from "@/lib/mentoria";
 import Avatar from "@/components/avatar";
 
 const card = "bg-[var(--surface)] border border-[var(--border)] rounded-[18px] p-[22px] flex flex-col gap-3.5";
@@ -97,7 +100,7 @@ export default async function FichaAlunoPage({
     supabase.from("turma_membros").select("turma_id, turmas(id, nome, idioma)").eq("aluno_id", id),
     supabase
       .from("aulas")
-      .select("id, data, tema, descricao, resumo, status, idioma, previa, cancelamento, motivo, remarcada_de, reposicao_de")
+      .select("id, data, tema, descricao, resumo, status, idioma, previa, cancelamento, motivo, remarcada_de, reposicao_de, gravacao_url")
       .eq("aluno_id", id)
       .order("data", { ascending: false }),
     supabase.from("plano_etapas").select("id, periodo, tema, entrega, idioma").eq("aluno_id", id).order("ordem"),
@@ -163,6 +166,7 @@ export default async function FichaAlunoPage({
 
   const idiomas = idiomasDosProgramas(programas.map((p) => p.idioma));
   const idioma: Idioma = idiomas.includes(idiomaParam as Idioma) ? (idiomaParam as Idioma) : idiomas[0];
+  const mentoria = await ehMentorado(supabase, id, idioma);
   const bilingue = idiomas.length > 1;
   const doIdiomaAtual = (i: string | null | undefined) => !i || i === idioma;
   const aulas = (todasAulas ?? []).filter((a) => doIdiomaAtual(a.idioma));
@@ -458,6 +462,7 @@ export default async function FichaAlunoPage({
       {aba === "aulas" && (
         <div className="grid gap-5 items-start [grid-template-columns:repeat(auto-fit,minmax(320px,1fr))]">
           <div className="flex flex-col gap-5">
+            <EnviosDoAlunoAdmin alunoId={id} primeiroNome={primeiroNome} />
             <RegistrarAulaForm
               alunoId={id}
               primeiroNome={primeiroNome}
@@ -730,6 +735,22 @@ export default async function FichaAlunoPage({
                         </form>
                       </details>
                     )}
+                    {a.status === "realizada" && (
+                      <form action={salvarGravacao} className="flex gap-2 items-center text-[13px]">
+                        <input type="hidden" name="aluno_id" value={id} />
+                        <input type="hidden" name="aula_id" value={a.id} />
+                        <input
+                          name="gravacao_url"
+                          defaultValue={a.gravacao_url ?? ""}
+                          placeholder="Link da gravação (opcional, o aluno vê)"
+                          aria-label="Link da gravação"
+                          className="h-9 flex-1 min-w-0 rounded-[10px] border border-[var(--border-strong)] bg-[var(--surface)] px-3 text-[13px]"
+                        />
+                        <SubmitButton className={botaoLinha} pendingText="..." savedText="✓">
+                          Salvar
+                        </SubmitButton>
+                      </form>
+                    )}
                   </div>
                 ))
               ) : (
@@ -740,11 +761,12 @@ export default async function FichaAlunoPage({
         </div>
       )}
 
+      {aba === "plano" && mentoria && <CicloMentoriaAdmin alunoId={id} idioma={idioma} primeiroNome={primeiroNome} />}
       {aba === "plano" && (
         <section className={card}>
           <div className="flex flex-wrap gap-3 justify-between items-center">
             <div className="flex flex-col gap-1 max-w-xl">
-              <h2 className={h2}>Plano do semestre</h2>
+              <h2 className={h2}>{mentoria ? "Etapas do ciclo" : "Plano do semestre"}</h2>
               <p className="m-0 text-sm text-[var(--text-secondary)] leading-relaxed">
                 O mapa do semestre: em cada período, o tema e a <b>entrega real</b>, ou seja, o que {primeiroNome} vai conseguir fazer no trabalho ao final
                 (ex.: conduzir a weekly em espanhol). Ele vê esse mapa no topo do Plano e acompanha o que já cumpriu. Para começar rápido, use o modelo do

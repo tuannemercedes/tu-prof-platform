@@ -6,6 +6,7 @@ import { createClient } from "@/lib/supabase/server";
 import { visaoPrevia } from "@/lib/visao";
 import { temUzus } from "@/lib/uzus";
 import { getClubeAcessoParaAluno } from "@/lib/clube";
+import { ehMentorado } from "@/lib/mentoria";
 import AlunoNav from "@/components/aluno-nav";
 import BarraVoltar from "@/components/barra-voltar";
 
@@ -23,6 +24,7 @@ export default async function PreviaLayout({ children, params }: LayoutProps<"/p
   ]);
   if (!v) notFound();
 
+  const mentoria = await ehMentorado(supabase, id, v.idioma);
   const valor = (chave: string) => config?.find((c) => c.chave === chave)?.valor;
   const primeiroNome = v.nome.split(" ")[0];
   const { data: fotoAluno } = await supabase.from("profiles").select("foto_url").eq("id", id).maybeSingle();
@@ -47,7 +49,8 @@ export default async function PreviaLayout({ children, params }: LayoutProps<"/p
             base={v.base}
             previa
             appUrl={uzus ? valor("app_treino_url") : undefined}
-        temClube={temClube}
+            temClube={temClube}
+            mentoria={mentoria}
             appLabel={valor("app_treino_label")}
             contatoUrl={valor("contato_url")}
             contatoLabel={valor("contato_label")}

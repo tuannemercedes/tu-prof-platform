@@ -9,6 +9,7 @@ import { getSelosNaoVistos } from "@/lib/selos";
 import ComemoracaoSelo from "@/components/comemoracao-selo";
 import { temUzus } from "@/lib/uzus";
 import { getClubeAcessoParaAluno } from "@/lib/clube";
+import { ehMentorado } from "@/lib/mentoria";
 
 export default async function AlunoLayout({ children }: { children: React.ReactNode }) {
   const profile = await requireAluno();
@@ -25,6 +26,7 @@ export default async function AlunoLayout({ children }: { children: React.ReactN
     getClubeAcessoParaAluno(supabase, user!.id),
   ]);
 
+  const mentoria = await ehMentorado(supabase, user!.id, idioma.atual);
   const valor = (chave: string) => config?.find((c) => c.chave === chave)?.valor;
   const primeiroNome = (profile.apelido || profile.nome || profile.email).split(" ")[0];
 
@@ -39,6 +41,7 @@ export default async function AlunoLayout({ children }: { children: React.ReactN
         pendencias={pendencias}
         appUrl={uzus ? valor("app_treino_url") : undefined}
         temClube={temClube}
+        mentoria={mentoria}
         appLabel={valor("app_treino_label")}
         contatoUrl={valor("contato_url")}
         contatoLabel={valor("contato_label")}

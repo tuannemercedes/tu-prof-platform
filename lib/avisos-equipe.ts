@@ -96,6 +96,27 @@ export async function getAvisosEquipe(supabase: Supa, eu: { id: string; role: st
     });
   }
 
+  // Material que o mentorado mandou para a próxima aula e ninguém viu ainda (RLS: professor, só os dele).
+  {
+    const { data: envios } = await supabase
+      .from("envios_aluno")
+      .select("aluno_id, criado_em, aluno:profiles!envios_aluno_aluno_id_fkey(nome)")
+      .is("visto_em", null)
+      .order("criado_em", { ascending: false })
+      .limit(50);
+    const vistos = new Set<string>();
+    ((envios ?? []) as unknown as { aluno_id: string; criado_em: string; aluno: { nome: string | null } | null }[]).forEach((e) => {
+      if (vistos.has(e.aluno_id)) return;
+      vistos.add(e.aluno_id);
+      pendencias.push({
+        id: `env-${e.aluno_id}`,
+        titulo: `${primeiro(e.aluno?.nome)} mandou material para a próxima aula`,
+        href: `/admin/alunos/${e.aluno_id}`,
+        criadoEm: e.criado_em,
+      });
+    });
+  }
+
   // Fim de plano (só a fundadora): pedidos de renovação e planos que terminam nos próximos 30 dias.
   if (admin) {
     const hoje = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Bahia" }).format(new Date());
