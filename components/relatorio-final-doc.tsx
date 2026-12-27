@@ -45,7 +45,7 @@ export default function RelatorioFinalDoc({ r, partes = "tudo" }: { r: Relatorio
         )}
       </header>
       <p className="m-0 text-[14px] leading-relaxed text-[#3d4655]">
-        O Portal · English is Tu Prof&apos;s one-year programme in professional and international communication: 38 workplace situations, weekly live
+        O Portal · English is Tu Prof&apos;s one-year programme in international professional communication: 38 workplace situations, weekly live
         sessions in English and four live milestones, ending with The Crossing, a real work situation conducted in English.
       </p>
       <Bloco n="1" titulo="Recorded milestones">

@@ -74,7 +74,7 @@ export default function LoginPage() {
       </div>
 
       <p className="absolute bottom-5 inset-x-0 text-center text-xs tracking-[0.22em] uppercase text-white/45">
-        Comunicação profissional e internacional
+        Comunicação profissional internacional
       </p>
     </main>
   );

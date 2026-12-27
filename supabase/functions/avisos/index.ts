@@ -79,7 +79,7 @@ function modelo(p: { sobretitulo: string; titulo: string; intro?: string; blocos
   <tr><td style="padding:16px 28px 24px 28px"><table role="presentation" width="100%" cellspacing="0" cellpadding="0">${blocos}${botao}</table></td></tr>
   <tr><td style="padding:16px 28px 24px 28px;border-top:1px solid #ece6d8;font-size:12px;line-height:1.5;color:#7a8190">${p.rodape}</td></tr>
 </table>
-<div style="font-size:11px;color:#8b8f99;padding-top:12px">Tu Prof · Comunicação profissional e internacional</div>
+<div style="font-size:11px;color:#8b8f99;padding-top:12px">Tu Prof · Comunicação profissional internacional</div>
 </td></tr></table></body></html>`;
 }
 
