@@ -18,25 +18,25 @@ export default function LoginPage() {
   }
 
   const campo =
-    "w-full h-12 rounded-xl border border-white/15 bg-white/[0.06] px-4 text-[15px] text-white placeholder:text-white/45 transition-colors focus:outline-none focus:border-[#d9b866] focus:bg-white/[0.09] focus:shadow-[0_0_0_3px_rgba(217,184,102,0.2)]";
+    "campo-login w-full h-12 rounded-xl border border-white/15 bg-white/[0.06] px-4 text-[15px] text-white placeholder:text-white/45 transition-colors focus:outline-none focus:border-[#d9b866] focus:bg-white/[0.09] focus:shadow-[0_0_0_3px_rgba(217,184,102,0.2)]";
 
   return (
-    <main className="relative min-h-screen flex items-center justify-center px-4 overflow-hidden bg-[#081120] text-white">
+    <main className="relative min-h-screen flex items-center justify-center px-4 overflow-hidden bg-[#0a1529] text-white">
       <video
         autoPlay
         muted
         loop
         playsInline
-        poster="/videos/login-planeta.jpg"
+        poster="/videos/login-planeta-v2.jpg"
         className="absolute inset-0 w-full h-full object-cover"
       >
-        <source src="/videos/login-planeta.mp4" type="video/mp4" />
+        <source src="/videos/login-planeta-v2.mp4" type="video/mp4" />
       </video>
-      {/* Véu: escurece à esquerda para o cartão respirar e deixa o planeta brilhar */}
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(8,17,32,0.25),rgba(8,17,32,0.75))]" />
+      {/* Véu no azul Tu Prof: escurece as bordas para o cartão respirar e deixa o planeta brilhar */}
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(14,27,51,0.2),rgba(10,21,41,0.72))]" />
 
       <div className="login-cartao relative z-10 w-full max-w-[400px] rounded-[28px] p-[1px]">
-        <div className="relative rounded-[27px] bg-[rgba(9,19,38,0.72)] backdrop-blur-2xl px-8 pt-9 pb-8 space-y-7 overflow-hidden">
+        <div className="relative rounded-[27px] bg-[rgba(14,27,51,0.8)] backdrop-blur-xl px-8 pt-9 pb-8 space-y-7 overflow-hidden">
           {/* luz dourada no canto */}
           <div className="pointer-events-none absolute -top-24 -right-20 w-64 h-64 rounded-full bg-[#c9a24d]/12 blur-3xl" />
           <div className="relative text-center space-y-5">

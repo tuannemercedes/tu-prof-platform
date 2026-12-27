@@ -32,7 +32,7 @@ export default function EsqueciSenhaPage() {
   return (
     <main className="relative min-h-screen flex items-center justify-center px-4 overflow-hidden bg-[#081120] text-white">
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src="/videos/login-planeta.jpg" alt="" aria-hidden="true" className="absolute inset-0 w-full h-full object-cover" />
+      <img src="/videos/login-planeta-v2.jpg" alt="" aria-hidden="true" className="absolute inset-0 w-full h-full object-cover" />
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(8,17,32,0.35),rgba(8,17,32,0.8))]" />
       <div className="login-cartao relative z-10 w-full max-w-[400px] rounded-[28px] p-[1px]">
       <div className="rounded-[27px] bg-[rgba(10,20,40,0.66)] backdrop-blur-2xl px-8 py-9 space-y-6">
