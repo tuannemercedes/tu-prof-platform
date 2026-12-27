@@ -339,7 +339,7 @@ export default async function RelatorioEmpresaView({
           </section>
 
           <footer className="pt-6 border-t border-[#e7e2d6] flex justify-between text-[12px] text-[#5b6372]">
-            <span>Tu Prof · Comunicação profissional e internacional</span>
+            <span>Tu Prof · Comunicação profissional internacional</span>
             <span>Emitido em {dataCurta(hoje)}</span>
           </footer>
         </div>

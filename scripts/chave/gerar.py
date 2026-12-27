@@ -93,7 +93,7 @@ TOPO = """<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name=
 <title>{titulo}</title><link rel="stylesheet" href="/chave/assets/chave.css?v=7"></head><body><div class="w">
 <div class="topo"><img src="/logo-tuprof-claro.png" alt="Tu Prof"><span>Espanhol Chave</span></div>
 <p class="k">{kicker}</p><h1>{titulo}</h1>{lead}"""
-FIM = """<div class="rodape"><span><b>TU PROF</b> · Comunicação profissional e internacional</span><span>{rodape}</span></div>
+FIM = """<div class="rodape"><span><b>TU PROF</b> · Comunicação profissional internacional</span><span>{rodape}</span></div>
 </div><script id="dados" type="application/json">{dados}</script><script src="/chave/assets/chave.js?v=7"></script></body></html>"""
 
 

@@ -110,7 +110,7 @@ export default function CertificadoArte({
           <p style={{ ...centro, top: u(530), margin: "0 auto", width: u(900), fontSize: u(20.5), lineHeight: 1.6, color: k.suave }}>
             {en ? (
               <>
-                has completed {tituloEn(c.titulo)}, Tu Prof&apos;s programme in professional and international communication
+                has completed {tituloEn(c.titulo)}, Tu Prof&apos;s programme in international professional communication
                 {quando ? `, ${quando}` : ""}, comprising 38 workplace situations, four live milestones and The Crossing
                 {travessia ? (
                   <>
@@ -123,7 +123,7 @@ export default function CertificadoArte({
               </>
             ) : (
               <>
-                concluiu {c.titulo}, programa de comunicação profissional e internacional da Tu Prof{quando ? `, ${quando}` : ""}, com 38 situações de
+                concluiu {c.titulo}, programa de comunicação profissional internacional da Tu Prof{quando ? `, ${quando}` : ""}, com 38 situações de
                 trabalho, quatro ritos ao vivo e o Crossing
                 {travessia ? (
                   <>
@@ -153,7 +153,7 @@ export default function CertificadoArte({
           <p style={{ ...centro, top: u(542), margin: "0 auto", width: u(860), fontSize: u(20.5), lineHeight: 1.6, color: k.suave }}>
             {en ? (
               <>
-                took part in {tituloEn(c.titulo)}, Tu Prof&apos;s programme in professional and international communication
+                took part in {tituloEn(c.titulo)}, Tu Prof&apos;s programme in international professional communication
                 {c.escopo ? `, completing ${c.escopo}` : ""}
                 {quando ? `, ${quando}` : ""}.
               </>

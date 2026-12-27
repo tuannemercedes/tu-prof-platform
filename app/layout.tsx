@@ -20,7 +20,7 @@ const arimo = Arimo({
 
 export const metadata: Metadata = {
   title: "Tu Prof",
-  description: "Tu Prof · comunicação profissional e internacional.",
+  description: "Tu Prof · comunicação profissional internacional.",
 };
 
 export const viewport: Viewport = {
