@@ -146,6 +146,18 @@ export async function salvarNotaInterna(formData: FormData) {
   atualizar(alunoId);
 }
 
+// Link da gravação de uma aula dada (o aluno vê na «Minha mentoria»). Vazio apaga.
+export async function salvarGravacao(formData: FormData) {
+  await requireStaff();
+  const alunoId = String(formData.get("aluno_id"));
+  let url = txt(formData, "gravacao_url");
+  if (url && !/^https?:\/\//i.test(url)) url = `https://${url}`;
+  const supabase = await createClient();
+  const { error } = await supabase.from("aulas").update({ gravacao_url: url }).eq("id", String(formData.get("aula_id")));
+  if (error) throw new Error("Não foi possível salvar o link da gravação.");
+  atualizar(alunoId);
+}
+
 export async function excluirAula(formData: FormData) {
   await requireStaff();
   const alunoId = String(formData.get("aluno_id"));
